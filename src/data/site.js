@@ -60,7 +60,12 @@ export const home = {
       en: 'We build homes and commercial spaces turnkey — and check the quality ourselves, so you don’t have to.',
       ru: 'Строим жильё и коммерцию под ключ — и сами контролируем качество, чтобы вам не приходилось перепроверять за нами.',
     },
-    image: '/img/hero-construction.jpg',
+    image: '/img/hero-palm-villa-1920-v1.webp',
+    alt: {
+      uk: 'Розкішна вілла на Palm Jumeirah у сутінках із панорамним басейном та видом на Dubai Marina',
+      en: 'Palm Jumeirah luxury villa at twilight with infinity pool and Dubai Marina skyline',
+      ru: 'Роскошная вилла на Palm Jumeirah в сумерках с панорамным бассейном и видом на Dubai Marina',
+    },
   },
   aboutTeaser: {
     kicker: { uk: 'Про студію', en: 'About the studio', ru: 'О студии' },

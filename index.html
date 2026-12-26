@@ -40,6 +40,23 @@
     <meta data-rh="true" name="twitter:image" content="https://thewallbuilding.com/img/og-thewallbuilding-dubai.jpg" />
 
     <link data-rh="true" rel="canonical" href="https://thewallbuilding.com/" />
+    <script>
+      if (location.pathname === '/' || location.pathname === '/index.html') {
+        [['(max-width: 767px)', '/img/hero-palm-villa-mobile-640-v1.avif 640w, /img/hero-palm-villa-mobile-828-v1.avif 828w'],
+         ['(min-width: 768px)', '/img/hero-palm-villa-1200-v1.avif 1200w, /img/hero-palm-villa-1440-v1.avif 1440w, /img/hero-palm-villa-1920-v1.avif 1920w, /img/hero-palm-villa-2000-v1.avif 2000w']
+        ].forEach(function (entry) {
+          var l = document.createElement('link');
+          l.rel = 'preload';
+          l.as = 'image';
+          l.type = 'image/avif';
+          l.media = entry[0];
+          l.setAttribute('imagesrcset', entry[1]);
+          l.setAttribute('imagesizes', '100vw');
+          l.setAttribute('fetchpriority', 'high');
+          document.head.appendChild(l);
+        });
+      }
+    </script>
     <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
     <link rel="manifest" href="%BASE_URL%site.webmanifest" />

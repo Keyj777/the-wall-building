@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import Magnetic from './Magnetic'
-import Img from './Img'
+import { asset, assetSrcSet } from '../lib/asset'
 import useLocale from '../hooks/useLocale'
 import { home } from '../data/site'
 
@@ -28,7 +28,48 @@ export default function HomeHero() {
   return (
     <section className="home-hero" ref={ref}>
       <motion.div className="home-hero__media" style={{ y, scale }}>
-        <Img className="home-hero__img" src={home.hero.image} alt="Сучасна архітектура" eager />
+        <picture className="pic">
+          <source
+            media="(max-width: 767px)"
+            type="image/avif"
+            srcSet={assetSrcSet('/img/hero-palm-villa-mobile-640-v1.avif 640w, /img/hero-palm-villa-mobile-828-v1.avif 828w')}
+            sizes="100vw"
+            width="828"
+            height="1125"
+          />
+          <source
+            media="(max-width: 767px)"
+            type="image/webp"
+            srcSet={assetSrcSet('/img/hero-palm-villa-mobile-640-v1.webp 640w, /img/hero-palm-villa-mobile-828-v1.webp 828w')}
+            sizes="100vw"
+            width="828"
+            height="1125"
+          />
+          <source
+            type="image/avif"
+            srcSet={assetSrcSet('/img/hero-palm-villa-1200-v1.avif 1200w, /img/hero-palm-villa-1440-v1.avif 1440w, /img/hero-palm-villa-1920-v1.avif 1920w, /img/hero-palm-villa-2000-v1.avif 2000w')}
+            sizes="100vw"
+            width="2000"
+            height="1125"
+          />
+          <source
+            type="image/webp"
+            srcSet={assetSrcSet('/img/hero-palm-villa-1200-v1.webp 1200w, /img/hero-palm-villa-1440-v1.webp 1440w, /img/hero-palm-villa-1920-v1.webp 1920w, /img/hero-palm-villa-2000-v1.webp 2000w')}
+            sizes="100vw"
+            width="2000"
+            height="1125"
+          />
+          <img
+            className="home-hero__img"
+            src={asset(home.hero.image)}
+            alt={loc(home.hero.alt)}
+            width="2000"
+            height="1125"
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </picture>
         <div className="home-hero__overlay" />
         <div className="home-hero__glow" aria-hidden="true" />
       </motion.div>
