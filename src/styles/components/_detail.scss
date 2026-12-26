@@ -2,9 +2,12 @@
 
 .detail {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: fluid(36, 64);
-  @include mq(lg) { grid-template-columns: 1.6fr 1fr; align-items: start; }
+  @include mq(lg) { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; }
+
+  &__main,
+  &__aside { min-width: 0; }
 
   &__lead { font-size: fluid(18, 24); line-height: 1.5; color: $ink; max-width: 40ch; }
   &__subtitle { margin-top: fluid(36, 56); font-size: fluid(22, 32); }
@@ -12,22 +15,32 @@
   &__aside { @include mq(lg) { position: sticky; top: 100px; } }
 
   &__card {
-    padding: 32px;
+    padding: fluid(22, 32);
     border-radius: $radius-lg;
     border: 1px solid $line-2;
     background: $bg-3;
   }
   &__price {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between;
-    gap: 12px;
+    gap: 8px 16px;
     padding-bottom: 20px;
     margin-bottom: 20px;
     border-bottom: 1px solid $line;
   }
   &__price-label { color: $muted; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; }
-  &__price-value { font-family: $font-display; font-size: 1.5rem; color: $accent; text-align: right; }
+  &__price-value {
+    font-family: $font-display;
+    font-size: fluid(19, 24);
+    color: $accent;
+    text-align: right;
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    margin-left: auto;
+  }
   &__price-note { margin: -8px 0 22px; font-size: 0.8rem; line-height: 1.45; color: $muted; }
 
   &__card-title { font-size: 1.4rem; }
