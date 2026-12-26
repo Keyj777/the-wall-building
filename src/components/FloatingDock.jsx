@@ -14,9 +14,7 @@ export default function FloatingDock() {
   useEffect(() => {
     const onScroll = () => setShowTop(window.scrollY > 700)
     window.addEventListener('scroll', onScroll, { passive: true })
-    const socialUrl = (label, fallback) => contact.socials.find((s) => s.label === label)?.href || fallback
-
-  return () => window.removeEventListener('scroll', onScroll)
+    return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
   const socialUrl = (label, fallback) => contact.socials.find((s) => s.label === label)?.href || fallback
@@ -57,11 +55,6 @@ export default function FloatingDock() {
                 <svg className="dock__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.1L2.5 21.5l5.1-1.3A9.4 9.4 0 1 0 12 2.5Zm0 1.9a7.5 7.5 0 0 1 6.5 11.2 7.5 7.5 0 0 1-11 2.7l-.3-.2-3 .8.8-2.9-.2-.3A7.5 7.5 0 0 1 12 4.4Z" fill="currentColor" />
                   <path d="M9 7.4c-.2-.5-.4-.5-.7-.5h-.5c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6 0 1.5 1.1 3 1.3 3.2.2.2 2.1 3.3 5.2 4.5 2.6 1 3.1.8 3.7.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4-.3-.2-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C9.9 9.5 9.3 8 9 7.4Z" fill="currentColor" />
-                </svg>
-              </a>
-              <a className="dock__btn dock__btn--tiktok" href={socialUrl('TikTok', 'https://www.tiktok.com/@thewallbuilding')} target="_blank" rel="noopener noreferrer" aria-label="TikTok">
-                <svg className="dock__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M16.5 2h-3v13.6a2.7 2.7 0 1 1-2.1-2.6V9.8a5.9 5.9 0 1 0 5.1 5.8V9.1a7 7 0 0 0 4.3 1.5V7.4a4 4 0 0 1-4.3-3.9V2Z" fill="currentColor" />
                 </svg>
               </a>
             </motion.div>

@@ -33,7 +33,6 @@ export const contact = {
   socials: [
     { label: 'Telegram', short: 'TG', href: 'https://t.me/The_Wall_Building' },
     { label: 'WhatsApp', short: 'WA', href: 'https://wa.me/971585320771' },
-    { label: 'TikTok', short: 'TT', href: 'https://www.tiktok.com/@thewallbuilding' },
   ],
 }
 

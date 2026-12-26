@@ -60,5 +60,5 @@ export const orgJsonLd = {
   },
   hasMap: 'https://www.google.com/maps/search/?api=1&query=I-Rise+Tower,+Barsha+Heights,+Dubai,+UAE',
   areaServed: ['AE', 'ES'],
-  sameAs: ['https://t.me/The_Wall_Building', 'https://www.tiktok.com/@thewallbuilding'],
+  sameAs: ['https://t.me/The_Wall_Building'],
 }
