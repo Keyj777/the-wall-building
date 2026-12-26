@@ -21,8 +21,8 @@ export default function HomeHero() {
   const { loc } = useLocale()
   const ref = useRef(null)
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
-  const y = useTransform(scrollYProgress, [0, 1], ['0%', '20%'])
-  const scale = useTransform(scrollYProgress, [0, 1], [1.06, 1.2])
+  const y = useTransform(scrollYProgress, [0, 1], ['0%', '6%'])
+  const scale = useTransform(scrollYProgress, [0, 1], [1, 1.12])
   const fade = useTransform(scrollYProgress, [0, 0.85], [1, 0])
 
   return (
@@ -70,8 +70,7 @@ export default function HomeHero() {
             fetchpriority="high"
           />
         </picture>
-        <div className="home-hero__overlay" />
-        <div className="home-hero__glow" aria-hidden="true" />
+        <div className="home-hero__overlay" aria-hidden="true" />
       </motion.div>
 
       <motion.div className="container home-hero__inner" style={{ opacity: fade }}>
