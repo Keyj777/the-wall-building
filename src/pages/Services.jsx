@@ -20,7 +20,7 @@ export default function Services() {
   const { loc } = useLocale()
   return (
     <PageWrap>
-      <Seo title={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги' })} description={loc({ uk: 'Повний цикл — від ідеї до ключів: управління, будівництво, дизайн, інженерія, технагляд, меблі.', en: 'The full cycle — from idea to keys: management, construction, design, engineering, supervision, furniture.', ru: 'Полный цикл — от идеи до ключей: управление, строительство, дизайн, инженерия, технадзор, мебель.' })} path="/services" />
+      <Seo title={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги' })} description={loc({ uk: 'Повний цикл — від ідеї до ключів: управління, будівництво, дизайн, інженерія, технагляд, меблі та комплектація обʼєктів.', en: 'The full cycle — from idea to keys: management, construction, design, engineering, supervision, furniture and FF&E procurement.', ru: 'Полный цикл — от идеи до ключей: управление, строительство, дизайн, инженерия, технадзор, мебель и комплектация объектов.' })} path="/services" />
       <PageHero
         kicker={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги' })}
         title={loc({ uk: 'Повний цикл — від ідеї до ключів', en: 'The full cycle — from idea to keys', ru: 'Полный цикл — от идеи до ключей' })}

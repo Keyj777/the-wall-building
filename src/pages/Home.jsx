@@ -54,7 +54,7 @@ export default function Home() {
             </Reveal>
           </div>
           <ul className="services-grid">
-            {loc(services).slice(0, 6).map((s, i) => <ServiceCard key={s.slug} service={s} index={i} />)}
+            {loc(services).map((s, i) => <ServiceCard key={s.slug} service={s} index={i} />)}
           </ul>
         </div>
       </section>

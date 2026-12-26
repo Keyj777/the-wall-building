@@ -8,6 +8,7 @@ import Seo from '../components/Seo'
 import SectionHead from '../components/SectionHead'
 import ProjectCard from '../components/ProjectCard'
 import { asset } from '../lib/asset'
+import Img from '../components/Img'
 import useLocale from '../hooks/useLocale'
 import { getService, services } from '../data/services'
 import { projects } from '../data/projects'
@@ -129,7 +130,13 @@ export default function ServiceDetail() {
               <Reveal as="li" className="service-card service-card--mini" key={s.slug} delay={i * 0.07}>
                 <Link className="service-card__link" to={`/services/${s.slug}`}>
                   <div className="service-card__media">
-                    <img className="service-card__img" src={asset(s.image)} alt={s.title} loading="lazy" />
+                    <Img
+                      className="service-card__img"
+                      src={s.image}
+                      alt={s.title}
+                      sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw"
+                      style={s.imagePosition ? { objectPosition: s.imagePosition } : undefined}
+                    />
                     <div className="service-card__shade" />
                   </div>
                   <div className="service-card__body">

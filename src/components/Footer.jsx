@@ -33,6 +33,10 @@ const SERVICE_LINKS = [
     to: '/services/furniture',
     label: { uk: 'Виробництво меблів', en: 'Custom Furniture', ru: 'Производство мебели' },
   },
+  {
+    to: '/services/procurement',
+    label: { uk: 'Комплектація обʼєктів', en: 'FF&E Procurement', ru: 'Комплектация объектов' },
+  },
 ]
 
 function FooterAccordionSection({ id, title, isMobile, isOpen, onToggle, children }) {

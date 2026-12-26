@@ -176,13 +176,14 @@ export const services = [
   {
     slug: 'procurement',
     priceFrom: { uk: 'фіксована ставка + 10% від вартості комплектації', en: 'fixed fee + 10% of furnishing cost', ru: 'фиксированная ставка + 10% от стоимости комплектации' },
-    title: { uk: 'Комплектація обʼєктів', en: 'Furnishing & procurement', ru: 'Комплектация объектов' },
+    title: { uk: 'Комплектація обʼєктів', en: 'FF&E Procurement', ru: 'Комплектация объектов' },
     excerpt: {
       uk: 'Закупівля меблів, оздоблення, світла та декору за готовим дизайн-проєктом — в одні руки.',
       en: 'Sourcing furniture, finishes, lighting and decor to a finished design project — handled end to end.',
       ru: 'Закупка мебели, отделки, света и декора по готовому дизайн-проекту — в одни руки.',
     },
-    image: '/img/int-4.jpg',
+    image: '/img/service-procurement-v1.jpg',
+    imagePosition: '50% 45%',
     intro: {
       uk: 'Беремо на себе комплектацію інтерʼєру за вже готовим дизайн-проєктом: підбираємо й закуповуємо оздоблювальні матеріали, меблі, світло, текстиль та обладнання, контролюємо строки поставок і приймаємо товар на обʼєкті. Прямі контракти з постачальниками дають доступ до партнерських умов закупівлі.',
       en: 'We handle furnishing for an already-finished design project: sourcing and buying finishes, furniture, lighting, textiles and equipment, tracking delivery dates, and accepting goods on site. Direct supplier contracts give access to partner pricing.',
