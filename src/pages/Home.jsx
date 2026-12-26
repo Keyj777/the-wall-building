@@ -37,11 +37,7 @@ export default function Home() {
   const { loc } = useLocale()
   return (
     <PageWrap>
-      <Seo
-        description={loc({ uk: 'The Wall Building — будівельна студія повного циклу. Організація, управління та нагляд за будівництвом житлових і комерційних обʼєктів.', en: 'The Wall Building — a full-cycle construction studio. Planning, management and supervision of residential and commercial builds.', ru: 'The Wall Building — строительная студия полного цикла. Организация, управление и надзор за строительством жилых и коммерческих объектов.' })}
-        path="/"
-        jsonLd={orgJsonLd}
-      />
+      <Seo path="/" jsonLd={orgJsonLd} />
       <HomeHero />
 
       {/* Services preview */}
