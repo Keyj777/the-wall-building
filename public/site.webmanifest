@@ -1,14 +1,14 @@
 {
-  "name": "The Wall Building — будівельна студія",
+  "name": "The Wall Building",
   "short_name": "The Wall Building",
-  "description": "Преміальна будівельна студія повного циклу.",
-  "start_url": ".",
-  "scope": ".",
+  "description": "Luxury construction, turnkey villa renovation and bespoke interiors in Dubai.",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#0d0d10",
-  "theme_color": "#0d0d10",
+  "background_color": "#111111",
+  "theme_color": "#111111",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "/android-chrome-192x192.png?v=2", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }

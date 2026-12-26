@@ -62,14 +62,23 @@ export default function FloatingDock() {
         </AnimatePresence>
 
         <button
-          className={`dock__btn dock__btn--burger${open ? ' dock__btn--burger-open' : ''}`}
+          className={`dock__btn dock__btn--contact${open ? ' dock__btn--contact-open' : ''}`}
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? 'Закрити меню звʼязку' : 'Відкрити меню звʼязку'}
           aria-expanded={open}
         >
-          <span className="dock__burger-line" />
-          <span className="dock__burger-line" />
-          <span className="dock__burger-line" />
+          {open ? (
+            <svg className="dock__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            </svg>
+          ) : (
+            <svg className="dock__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 20.5l1.5-5.1A8.5 8.5 0 1 1 21 11.5Z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+              <circle cx="9" cy="11.5" r="1.1" fill="currentColor" />
+              <circle cx="12.5" cy="11.5" r="1.1" fill="currentColor" />
+              <circle cx="16" cy="11.5" r="1.1" fill="currentColor" />
+            </svg>
+          )}
           <span className="dock__pulse" aria-hidden="true" />
         </button>
       </div>

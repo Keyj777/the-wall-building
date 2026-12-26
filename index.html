@@ -16,7 +16,7 @@
     fbq('track', 'PageView');
     </script>
     <!-- End Meta Pixel Code -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#0d0d10" />
 
     <title>The Wall Building — Luxury Construction &amp; Renovation in Dubai</title>
@@ -42,24 +42,30 @@
     <link data-rh="true" rel="canonical" href="https://thewallbuilding.com/" />
     <script>
       if (location.pathname === '/' || location.pathname === '/index.html') {
-        [['(max-width: 767px)', '/img/hero-palm-villa-mobile-640-v1.avif 640w, /img/hero-palm-villa-mobile-828-v1.avif 828w'],
-         ['(min-width: 768px)', '/img/hero-palm-villa-1200-v1.avif 1200w, /img/hero-palm-villa-1440-v1.avif 1440w, /img/hero-palm-villa-1920-v1.avif 1920w, /img/hero-palm-villa-2000-v1.avif 2000w']
+        [
+          { media: '(max-width: 767px) and (orientation: portrait)', type: 'image/jpeg', href: '/img/hero-palm-villa-mobile-9x16-v2.jpg' },
+          { media: '(min-width: 768px) and (max-width: 1199px) and (orientation: portrait)', type: 'image/jpeg', href: '/img/hero-palm-villa-tablet-3x4-v2.jpg' },
+          { media: '(min-width: 1200px), (orientation: landscape)', type: 'image/avif', imagesrcset: '/img/hero-palm-villa-1200-v1.avif 1200w, /img/hero-palm-villa-1440-v1.avif 1440w, /img/hero-palm-villa-1920-v1.avif 1920w, /img/hero-palm-villa-2000-v1.avif 2000w', imagesizes: '100vw' }
         ].forEach(function (entry) {
           var l = document.createElement('link');
           l.rel = 'preload';
           l.as = 'image';
-          l.type = 'image/avif';
-          l.media = entry[0];
-          l.setAttribute('imagesrcset', entry[1]);
-          l.setAttribute('imagesizes', '100vw');
+          l.type = entry.type;
+          l.media = entry.media;
+          if (entry.href) l.href = entry.href;
+          if (entry.imagesrcset) l.setAttribute('imagesrcset', entry.imagesrcset);
+          if (entry.imagesizes) l.setAttribute('imagesizes', entry.imagesizes);
           l.setAttribute('fetchpriority', 'high');
           document.head.appendChild(l);
         });
       }
     </script>
-    <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
-    <link rel="manifest" href="%BASE_URL%site.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg?v=2" />
+    <link rel="icon" type="image/png" sizes="32x32" href="%BASE_URL%favicon-32x32.png?v=2" />
+    <link rel="icon" type="image/png" sizes="16x16" href="%BASE_URL%favicon-16x16.png?v=2" />
+    <link rel="shortcut icon" href="%BASE_URL%favicon.ico?v=2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="%BASE_URL%apple-touch-icon.png?v=2" />
+    <link rel="manifest" href="%BASE_URL%site.webmanifest?v=2" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

@@ -1,16 +1,23 @@
 import { useEffect, useRef, useState } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { brand, nav, contact } from '../data/site'
+import { asset } from '../lib/asset'
 import LanguageToggle from './LanguageToggle'
 import useFocusTrap from '../hooks/useFocusTrap'
 
 export default function Header() {
   const { t } = useTranslation()
+  const { pathname } = useLocation()
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
   const navRef = useRef(null)
   useFocusTrap(navRef, open)
+
+  // Always close mobile navigation when route changes (Back/Forward, logo click, etc.).
+  useEffect(() => {
+    setOpen(false)
+  }, [pathname])
 
   // Close the mobile menu on Escape.
   useEffect(() => {
@@ -35,8 +42,24 @@ export default function Header() {
   return (
     <header className={`header${scrolled ? ' header--scrolled' : ''}${open ? ' header--open' : ''}`}>
       <div className="header__inner container">
-        <Link to="/" className="header__logo" aria-label={`${brand.name} — на головну`}>
-          {brand.name}<span className="header__logo-dot">.</span>
+        <Link
+          to="/"
+          className="header__logo"
+          aria-label={`${brand.name} — ${t('nav.home')}`}
+          onClick={() => setOpen(false)}
+        >
+          <img
+            className="header__logo-mark"
+            src={asset('/img/brand-emblem.svg')}
+            alt=""
+            width={30}
+            height={50}
+            decoding="async"
+            aria-hidden="true"
+          />
+          <span className="header__logo-text">
+            {brand.name}<span className="header__logo-dot">.</span>
+          </span>
         </Link>
 
         <nav ref={navRef} className={`header__nav${open ? ' header__nav--open' : ''}`} aria-label="Main navigation">

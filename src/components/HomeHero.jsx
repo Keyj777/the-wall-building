@@ -30,20 +30,18 @@ export default function HomeHero() {
       <motion.div className="home-hero__media" style={{ y, scale }}>
         <picture className="pic">
           <source
-            media="(max-width: 767px)"
-            type="image/avif"
-            srcSet={assetSrcSet('/img/hero-palm-villa-mobile-640-v1.avif 640w, /img/hero-palm-villa-mobile-828-v1.avif 828w')}
-            sizes="100vw"
-            width="828"
-            height="1125"
+            media="(max-width: 767px) and (orientation: portrait)"
+            type="image/jpeg"
+            srcSet={asset('/img/hero-palm-villa-mobile-9x16-v2.jpg')}
+            width="1125"
+            height="2000"
           />
           <source
-            media="(max-width: 767px)"
-            type="image/webp"
-            srcSet={assetSrcSet('/img/hero-palm-villa-mobile-640-v1.webp 640w, /img/hero-palm-villa-mobile-828-v1.webp 828w')}
-            sizes="100vw"
-            width="828"
-            height="1125"
+            media="(min-width: 768px) and (max-width: 1199px) and (orientation: portrait)"
+            type="image/jpeg"
+            srcSet={asset('/img/hero-palm-villa-tablet-3x4-v2.jpg')}
+            width="1500"
+            height="2000"
           />
           <source
             type="image/avif"

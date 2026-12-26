@@ -8,7 +8,8 @@ export const services = [
       en: 'Full control of timeline, budget and quality at every stage of the build.',
       ru: 'Полный контроль сроков, бюджета и качества на каждом этапе строительства.',
     },
-    image: '/img/office-principal.jpg',
+    image: '/img/service-project-management-v1.jpg',
+    imagePosition: '54% 34%',
     intro: {
       uk: 'Беремо на себе всю координацію обʼєкта: від тендеру підрядників до здачі в експлуатацію. Ви отримуєте один центр відповідальності та прозору звітність.',
       en: 'We take on all the coordination — from tendering contractors to handover. You get one point of responsibility and clear reporting.',
@@ -36,7 +37,8 @@ export const services = [
       en: 'The whole job: from groundworks to final finishes.',
       ru: 'Комплексные работы: от нулевого цикла до финишной отделки.',
     },
-    image: '/img/hero-build.jpg',
+    image: '/img/service-turnkey-construction-v1.jpg',
+    imagePosition: '50% 42%',
     intro: {
       uk: 'Виконуємо повний цикл будівельних робіт власними бригадами та перевіреними підрядниками — з фіксованою кошторисною вартістю.',
       en: 'We do the full cycle with our own crews and trusted contractors — at a fixed, agreed cost.',
@@ -64,7 +66,8 @@ export const services = [
       en: 'Bespoke interiors that balance looks, function and engineering.',
       ru: 'Авторские интерьеры, объединяющие эстетику, функцию и инженерию.',
     },
-    image: '/img/int-2.jpg',
+    image: '/img/service-interior-design-v1.jpg',
+    imagePosition: '50% 40%',
     intro: {
       uk: 'Створюємо інтерʼєри, які виглядають бездоганно й залишаються зручними у щоденному житті. Повний пакет робочої документації.',
       en: 'We design interiors that look sharp and stay liveable day to day. Full set of working drawings included.',
@@ -92,7 +95,8 @@ export const services = [
       en: 'Design and installation of all building systems.',
       ru: 'Проектирование и монтаж всех инженерных систем объекта.',
     },
-    image: '/img/com-office1.jpg',
+    image: '/img/service-engineering-v1.jpg',
+    imagePosition: '52% 38%',
     intro: {
       uk: 'Опалення, вентиляція, кондиціювання, електрика та «розумний дім» — проєктуємо й монтуємо системи, що працюють тихо й надійно.',
       en: 'Heating, ventilation, AC, electrics and smart-home — we design and install systems that run quietly and reliably.',
@@ -120,7 +124,8 @@ export const services = [
       en: 'Independent checks on contractors, materials and compliance.',
       ru: 'Независимый контроль подрядчиков, материалов и соответствия проекту.',
     },
-    image: '/img/hero-house.jpg',
+    image: '/img/service-supervision-v1.jpg',
+    imagePosition: '48% 30%',
     intro: {
       uk: 'Захищаємо ваш бюджет: перевіряємо обсяги, якість матеріалів і робіт, фіксуємо порушення та контролюємо їх усунення.',
       en: 'We protect your budget: checking quantities, material and workmanship quality, logging issues and tracking fixes.',
@@ -148,7 +153,8 @@ export const services = [
       en: 'Our own workshop for cabinetry and upholstered furniture.',
       ru: 'Собственное производство корпусной и мягкой мебели на заказ.',
     },
-    image: '/img/int-4.jpg',
+    image: '/img/service-furniture-v1.jpg',
+    imagePosition: '46% 62%',
     intro: {
       uk: 'Виготовляємо меблі за індивідуальними кресленнями на власному виробництві — точно за дизайн-проєктом і в строк.',
       en: 'We make furniture to custom drawings in our own workshop — exactly to the design and on time.',

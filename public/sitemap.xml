@@ -3,14 +3,28 @@
   <url><loc>https://thewallbuilding.com/</loc><priority>1.0</priority></url>
   <url><loc>https://thewallbuilding.com/about</loc><priority>0.8</priority></url>
   <url><loc>https://thewallbuilding.com/services</loc><priority>0.8</priority></url>
-  <url><loc>https://thewallbuilding.com/services/project-management</loc><priority>0.6</priority></url>
-  <url><loc>https://thewallbuilding.com/services/turnkey-construction</loc><priority>0.6</priority></url>
-  <url><loc>https://thewallbuilding.com/services/interior-design</loc><priority>0.6</priority></url>
-  <url><loc>https://thewallbuilding.com/services/engineering</loc><priority>0.6</priority></url>
-  <url><loc>https://thewallbuilding.com/services/supervision</loc><priority>0.6</priority></url>
-  <url><loc>https://thewallbuilding.com/services/furniture</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/services/project-management</loc><priority>0.7</priority></url>
+  <url><loc>https://thewallbuilding.com/services/turnkey-construction</loc><priority>0.7</priority></url>
+  <url><loc>https://thewallbuilding.com/services/interior-design</loc><priority>0.7</priority></url>
+  <url><loc>https://thewallbuilding.com/services/engineering</loc><priority>0.7</priority></url>
+  <url><loc>https://thewallbuilding.com/services/supervision</loc><priority>0.7</priority></url>
+  <url><loc>https://thewallbuilding.com/services/furniture</loc><priority>0.7</priority></url>
+  <url><loc>https://thewallbuilding.com/services/procurement</loc><priority>0.7</priority></url>
   <url><loc>https://thewallbuilding.com/projects</loc><priority>0.8</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/dubai-palm-jumeirah</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/lipky-residence</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/skyline-penthouse</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/node-hq</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/marin-hotel</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/olive-villa</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/atelier-showroom</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/tytarivska-apartment</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/aurora-clinic</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/reactor-loft</loc><priority>0.6</priority></url>
+  <url><loc>https://thewallbuilding.com/projects/sense-restaurant</loc><priority>0.6</priority></url>
   <url><loc>https://thewallbuilding.com/team</loc><priority>0.7</priority></url>
   <url><loc>https://thewallbuilding.com/journal</loc><priority>0.7</priority></url>
+  <url><loc>https://thewallbuilding.com/estimate</loc><priority>0.8</priority></url>
+  <url><loc>https://thewallbuilding.com/guarantees</loc><priority>0.6</priority></url>
   <url><loc>https://thewallbuilding.com/contacts</loc><priority>0.7</priority></url>
 </urlset>
