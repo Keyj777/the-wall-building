@@ -1,52 +1,316 @@
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
-import { brand, nav, contact } from '../data/site'
+import { scrollToTop } from '../hooks/useLenis'
+import { brand, contact } from '../data/site'
+import { asset } from '../lib/asset'
 import SocialIcon from './SocialIcon'
+import DubaiSkyline from './DubaiSkyline'
+
+const SERVICE_LINKS = [
+  {
+    to: '/services/project-management',
+    label: { uk: 'Управління проєктом', en: 'Project Management', ru: 'Управление проектом' },
+  },
+  {
+    to: '/services/turnkey-construction',
+    label: { uk: 'Будівництво під ключ', en: 'Turnkey Construction', ru: 'Строительство под ключ' },
+  },
+  {
+    to: '/services/interior-design',
+    label: { uk: 'Дизайн інтерʼєру', en: 'Interior Design', ru: 'Дизайн интерьера' },
+  },
+  {
+    to: '/services/engineering',
+    label: { uk: 'Інженерні системи', en: 'Engineering Systems', ru: 'Инженерные системы' },
+  },
+  {
+    to: '/services/supervision',
+    label: { uk: 'Технічний нагляд', en: 'Technical Supervision', ru: 'Технический надзор' },
+  },
+  {
+    to: '/services/furniture',
+    label: { uk: 'Виробництво меблів', en: 'Custom Furniture', ru: 'Производство мебели' },
+  },
+]
+
+function FooterAccordionSection({ id, title, isMobile, isOpen, onToggle, children }) {
+  return (
+    <div className={`footer__col footer__col--accordion${isOpen ? ' footer__col--open' : ''}`}>
+      {isMobile ? (
+        <button
+          type="button"
+          className="footer__accordion-btn"
+          aria-expanded={isOpen}
+          aria-controls={id}
+          onClick={onToggle}
+        >
+          <span className="footer__col-title">{title}</span>
+          <span className="footer__accordion-icon" aria-hidden="true">
+            <span className="footer__accordion-bar footer__accordion-bar--h" />
+            <span className="footer__accordion-bar footer__accordion-bar--v" />
+          </span>
+        </button>
+      ) : (
+        <h3 className="footer__col-title">{title}</h3>
+      )}
+
+      <div
+        id={id}
+        className="footer__accordion-panel"
+        aria-hidden={isMobile && !isOpen ? true : undefined}
+      >
+        <div className="footer__accordion-inner">{children}</div>
+      </div>
+    </div>
+  )
+}
 
 export default function Footer() {
   const { t } = useTranslation()
   const { loc } = useLocale()
+  const footerRef = useRef(null)
+  const [skylineVisible, setSkylineVisible] = useState(false)
+  const [isMobile, setIsMobile] = useState(() =>
+    typeof window !== 'undefined' ? window.matchMedia('(max-width: 767px)').matches : false
+  )
+  const [openAcc, setOpenAcc] = useState({ company: false, services: false })
+
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 767px)')
+    const sync = (ev) => {
+      setIsMobile(ev.matches)
+      if (!ev.matches) setOpenAcc({ company: false, services: false })
+    }
+    setIsMobile(mq.matches)
+    mq.addEventListener('change', sync)
+    return () => mq.removeEventListener('change', sync)
+  }, [])
+
+  useEffect(() => {
+    const el = footerRef.current
+    if (!el) return
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (reduced || typeof IntersectionObserver === 'undefined') {
+      setSkylineVisible(true)
+      return
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setSkylineVisible(true)
+          observer.disconnect()
+        }
+      },
+      { threshold: 0.08 }
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+
   const year = new Date().getFullYear()
+  const whatsappSocial = contact.socials.find((s) => s.label === 'WhatsApp') || {
+    label: 'WhatsApp',
+    href: 'https://wa.me/971585320771',
+  }
+  const telegramSocial = contact.socials.find((s) => s.label === 'Telegram') || {
+    label: 'Telegram',
+    href: 'https://t.me/The_Wall_Building',
+  }
+  const footerSocials = [whatsappSocial, telegramSocial]
+
+  // Note: `/services/procurement` connects active materials & furnishing procurement
+  // until the dedicated Brands & Materials catalog launches.
+  const companyLinks = [
+    { to: '/about', label: t('footer.aboutUs') },
+    { to: '/projects', label: t('footer.projects') },
+    { to: '/team', label: t('footer.ourTeam') },
+    { to: '/journal', label: t('footer.journal') },
+    { to: '/services/procurement', label: t('footer.brandsMaterials') },
+    { to: '/contacts', label: t('nav.contacts') },
+  ]
+
+  const toggleSection = (key) => {
+    setOpenAcc((prev) => ({ ...prev, [key]: !prev[key] }))
+  }
+
   return (
-    <footer className="footer">
+    <footer className="footer" ref={footerRef}>
       <div className="footer__glow" aria-hidden="true" />
+
       <div className="container footer__top">
-        <div className="footer__brand">
-          <Link to="/" className="footer__logo">{brand.name}<span>.</span></Link>
-          <p className="footer__tagline">{t('footer.tagline', { year: brand.since })}</p>
+        {/* Column 01: Brand emblem, description, socials & Dubai Skyline */}
+        <div className="footer__col footer__col--brand">
+          <Link to="/" className="footer__logo" aria-label={`${brand.name} — ${t('nav.home')}`}>
+            <img
+              className="footer__logo-mark"
+              src={asset('/img/brand-emblem.svg')}
+              alt=""
+              width={30}
+              height={50}
+              decoding="async"
+              aria-hidden="true"
+            />
+            <span className="footer__logo-text">
+              {brand.name}<span className="footer__logo-dot">.</span>
+            </span>
+          </Link>
+
+          <p className="footer__desc">{t('footer.description')}</p>
+
+          <div className="footer__brand-media">
+            <div className="footer__socials">
+              {footerSocials.map((s) => (
+                <a
+                  key={s.label}
+                  className="footer__social"
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={s.label}
+                >
+                  <SocialIcon label={s.label} />
+                </a>
+              ))}
+            </div>
+            <DubaiSkyline visible={skylineVisible} />
+          </div>
         </div>
 
-        <nav className="footer__nav" aria-label="Footer">
-          <span className="footer__col-title">{t('nav.home')}</span>
+        {/* Column 02: Company navigation (Accordion on mobile) */}
+        <FooterAccordionSection
+          id="footer-panel-company"
+          title={t('footer.company')}
+          isMobile={isMobile}
+          isOpen={openAcc.company}
+          onToggle={() => toggleSection('company')}
+        >
           <ul className="footer__list">
-            <li><Link className="footer__link" to="/">{t('nav.home')}</Link></li>
-            {nav.map((n) => (
-              <li key={n.to}><Link className="footer__link" to={n.to}>{t(`nav.${n.key}`)}</Link></li>
+            {companyLinks.map((item) => (
+              <li key={item.to}>
+                <Link
+                  className="footer__link"
+                  to={item.to}
+                  tabIndex={isMobile && !openAcc.company ? -1 : undefined}
+                >
+                  {item.label}
+                </Link>
+              </li>
             ))}
           </ul>
-        </nav>
+        </FooterAccordionSection>
 
-        <div className="footer__contacts">
-          <span className="footer__col-title">{t('nav.contacts')}</span>
-          <a className="footer__contact" href={`tel:${contact.phone.replace(/\s/g, '')}`}>{contact.phone}</a>
-          <a className="footer__contact" href={`mailto:${contact.email}`}>{contact.email}</a>
-          <a className="footer__contact footer__contact--muted footer__contact--address" href={contact.addressUrl} target="_blank" rel="noopener noreferrer">{loc(contact.address)}</a>
-          <div className="footer__socials">
-            {contact.socials.map((s) => (
-              <a key={s.label} className="footer__social" href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}><SocialIcon label={s.label} /></a>
+        {/* Column 03: Services navigation (Accordion on mobile) */}
+        <FooterAccordionSection
+          id="footer-panel-services"
+          title={t('footer.services')}
+          isMobile={isMobile}
+          isOpen={openAcc.services}
+          onToggle={() => toggleSection('services')}
+        >
+          <ul className="footer__list">
+            {SERVICE_LINKS.map((item) => (
+              <li key={item.to}>
+                <Link
+                  className="footer__link"
+                  to={item.to}
+                  tabIndex={isMobile && !openAcc.services ? -1 : undefined}
+                >
+                  {loc(item.label)}
+                </Link>
+              </li>
             ))}
+          </ul>
+        </FooterAccordionSection>
+
+        {/* Column 04: Contacts + Get an Estimate CTA */}
+        <div className="footer__col footer__col--contacts">
+          <h3 className="footer__col-title">{t('footer.contacts')}</h3>
+
+          <div className="footer__contacts">
+            <a className="footer__contact-row footer__contact-row--strong" href={`tel:${contact.phone.replace(/\s/g, '')}`}>
+              <svg className="footer__contact-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <span>{contact.phone}</span>
+            </a>
+
+            <a className="footer__contact-row footer__contact-row--strong" href={`mailto:${contact.email}`}>
+              <svg className="footer__contact-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke="currentColor" strokeWidth="1.6" />
+                <path d="m3.5 6 8.5 6.5L20.5 6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+              <span>{contact.email}</span>
+            </a>
+
+            <a
+              className="footer__contact-row footer__contact-row--address"
+              href={contact.addressUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg className="footer__contact-icon footer__contact-icon--pin" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M20 10c0 5-8 11.5-8 11.5S4 15 4 10a8 8 0 1 1 16 0Z"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+                <circle cx="12" cy="10" r="2.6" stroke="currentColor" strokeWidth="1.6" />
+              </svg>
+              <span className="footer__address">
+                <span className="footer__address-line1">Office 3303, I-Rise Tower</span>
+                <span className="footer__address-line2">Barsha Heights, Dubai, UAE</span>
+              </span>
+            </a>
           </div>
+
+          <Link className="footer__cta" to="/estimate">
+            <span>{t('footer.estimateCta')}</span>
+            <svg className="footer__cta-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M6 14 14 6M8 6h6v6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </Link>
         </div>
       </div>
 
-      <div className="container footer__bottom">
-        <span>© {year} {brand.name} Studio. {t('footer.rights')}</span>
-        <nav className="footer__legal" aria-label={t('footer.legal')}>
-          <Link className="footer__legal-link" to="/guarantees">{t('footer.guarantees')}</Link>
-          <Link className="footer__legal-link" to="/privacy">{t('footer.privacy')}</Link>
-          <Link className="footer__legal-link" to="/cookies">{t('footer.cookies')}</Link>
-        </nav>
+      {/* Bottom legal, copyright & back-to-top panel */}
+      <div className="container footer__bottom-wrap">
+        <div className="footer__divider" aria-hidden="true" />
+        <div className="footer__bottom">
+          <p className="footer__copy">
+            © {year} {brand.name}. {t('footer.rights')}
+          </p>
+
+          <div className="footer__bottom-right">
+            <nav className="footer__legal" aria-label={t('footer.legal')}>
+              <Link className="footer__legal-link" to="/guarantees">{t('footer.guarantees')}</Link>
+              <span className="footer__legal-sep" aria-hidden="true">|</span>
+              <Link className="footer__legal-link" to="/privacy">{t('footer.privacy')}</Link>
+              <span className="footer__legal-sep" aria-hidden="true">|</span>
+              <Link className="footer__legal-link" to="/cookies">{t('footer.cookies')}</Link>
+            </nav>
+
+            <button
+              type="button"
+              className="footer__top-btn"
+              onClick={() => scrollToTop(false)}
+              aria-label={t('footer.backToTop')}
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 18V6M6 11l6-6 6 6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
       </div>
     </footer>
   )
