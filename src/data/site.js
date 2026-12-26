@@ -17,13 +17,13 @@ export const nav = [
 ]
 
 export const contact = {
-  phone: '+34 634 238 489',
-  email: 'TheWallBuilding@info.com',
-  addressUrl: 'https://www.google.com/maps/place//data=!4m2!3m1!1s0xd72f70abd81866b:0x437a0a3b4a61b96d?sa=X&ved=1t:8290&ictx=111',
+  phone: '+971 58 532 0771',
+  email: 'info@thewallbuilding.com',
+  addressUrl: 'https://www.google.com/maps/search/?api=1&query=I-Rise+Tower,+Barsha+Heights,+Dubai,+UAE',
   address: {
-    uk: 'C. Marqués de Larios, 9, 3º izquierda y 4º Planta, Distrito Centro, 29015 Малага',
-    en: 'C. Marqués de Larios, 9, 3º izquierda y 4º Planta, Distrito Centro, 29015 Málaga',
-    ru: 'C. Marqués de Larios, 9, 3º izquierda y 4º Planta, Distrito Centro, 29015 Малага',
+    uk: 'Office 3303, I-Rise Tower,\nBarsha Heights, Dubai, UAE',
+    en: 'Office 3303, I-Rise Tower,\nBarsha Heights, Dubai, UAE',
+    ru: 'Office 3303, I-Rise Tower,\nBarsha Heights, Dubai, UAE',
   },
   hours: {
     uk: 'Пн–Пт, 10:00–20:00 · Сб, 10:00–18:00 · Нд — вихідний',
@@ -32,7 +32,7 @@ export const contact = {
   },
   socials: [
     { label: 'Telegram', short: 'TG', href: 'https://t.me/The_Wall_Building' },
-    { label: 'WhatsApp', short: 'WA', href: 'https://wa.me/380937777979' },
+    { label: 'WhatsApp', short: 'WA', href: 'https://wa.me/971585320771' },
     { label: 'TikTok', short: 'TT', href: 'https://www.tiktok.com/@thewallbuilding' },
   ],
 }
@@ -50,7 +50,7 @@ export const clients = [
 
 export const home = {
   hero: {
-    kicker: { uk: 'Будівельна студія повного циклу · Малага', en: 'Full-cycle construction studio · Málaga', ru: 'Строительная студия полного цикла · Малага' },
+    kicker: { uk: 'Будівельна студія повного циклу · Дубай', en: 'Full-cycle construction studio · Dubai', ru: 'Строительная студия полного цикла · Дубай' },
     title: {
       uk: ['Організація, управління', 'та нагляд за будівництвом'],
       en: ['Planning, management', 'and supervision of construction'],

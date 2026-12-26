@@ -33,7 +33,7 @@ export default function Contacts() {
               </li>
               <li className="contacts__item">
                 <span className="contacts__label">{loc({ uk: 'Адреса', en: 'Address', ru: 'Адрес' })}</span>
-                <a className="contacts__value" href={contact.addressUrl} target="_blank" rel="noopener noreferrer">{loc(contact.address)}</a>
+                <a className="contacts__value contacts__value--address" href={contact.addressUrl} target="_blank" rel="noopener noreferrer">{loc(contact.address)}</a>
               </li>
               <li className="contacts__item">
                 <span className="contacts__label">{loc({ uk: 'Графік', en: 'Hours', ru: 'Часы работы' })}</span>
@@ -43,7 +43,7 @@ export default function Contacts() {
 
             <div className="contacts__socials">
               {contact.socials.map((s) => (
-                <a key={s.label} className="contacts__social" href={s.href} aria-label={s.label}>{s.short}</a>
+                <a key={s.label} className="contacts__social" href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}>{s.short}</a>
               ))}
             </div>
 
@@ -52,7 +52,7 @@ export default function Contacts() {
                 className="contacts__map-frame"
                 title={loc({ uk: 'Карта — офіс The Wall Building', en: 'Map — The Wall Building office', ru: 'Карта — офис The Wall Building' })}
                 loading="lazy"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=-4.4324%2C36.7136%2C-4.4084%2C36.7256&layer=mapnik&marker=36.7196%2C-4.4204"
+                src="https://maps.google.com/maps?q=I-Rise+Tower,+Barsha+Heights,+Dubai,+UAE&z=16&output=embed"
               />
             </div>
           </div>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://forma.ua/sitemap.xml
+Sitemap: https://thewallbuilding.com/sitemap.xml

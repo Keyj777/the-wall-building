@@ -74,7 +74,7 @@ export default function ContactForm() {
         </label>
         <label className="form__field">
           <span className="form__label">{t('form.phone')}</span>
-          <input className={`form__input${errors.phone ? ' form__input--error' : ''}`} type="tel" name="phone" placeholder="+380…" />
+          <input className={`form__input${errors.phone ? ' form__input--error' : ''}`} type="tel" name="phone" placeholder="+971…" />
           {errors.phone && <span className="form__err">{errors.phone}</span>}
         </label>
       </div>

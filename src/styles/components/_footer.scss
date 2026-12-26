@@ -58,6 +58,7 @@
     font-weight: 600;
     color: $ink;
     &--muted { font-weight: 400; color: $muted; }
+    &--address { white-space: pre-line; }
   }
   &__socials { display: flex; gap: 10px; margin-top: 14px; }
   &__social {

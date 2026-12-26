@@ -26,7 +26,7 @@
   - `faq.js` — частые вопросы
   - `journal.js` — статьи / журнал
   - `testimonials.js` — отзывы
-- `src/components/Seo.jsx` и `index.html` — заголовки страниц (title/description), Open Graph, canonical и JSON-LD (также проверьте `public/robots.txt` и `public/sitemap.xml` — сейчас там от шаблона указаны старые домены `kasper.ua` / `forma.ua`, при желании попросите Antigravity заменить их на `https://thewallbuilding.com`).
+- `src/components/Seo.jsx`, `index.html`, `public/robots.txt`, `public/sitemap.xml` — заголовки страниц (title/description), Open Graph, canonical (`https://thewallbuilding.com`) и JSON-LD (Schema.org).
 - `public/img/` — фотографии сайта (если добавляете новые фото, после этого нужно прогнать `node scripts/optimize-images.mjs`).
 - `src/components/ContactForm.jsx` — форма обратной связи (отправляет POST-запрос на `/api/telegram`).
 - `api/telegram.js` и `server/telegram-server.mjs` — серверный обработчик заявок в Telegram.
@@ -38,8 +38,8 @@
 
 1. Откройте в Antigravity папку проекта `/Users/mr.sazonov/.gemini/antigravity/scratch/the-wall-building`.
 2. Напишите обычным языком, что нужно изменить — например:
-   - *«Поменяй номер телефона на сайте на +34 ... и обнови живой сайт»*
-   - *«Замени в SEO старый домен kasper.ua и forma.ua на thewallbuilding.com и обнови сайт»*
+   - *«Поменяй график работы или телефон на сайте и обнови живой сайт»*
+   - *«Обнови текст на странице О нас и выложи обновление»*
    - *«Добавь новый проект в портфолио и выложи на сервер»*
 3. После проверки попросите Antigravity **сохранить изменения в GitHub и выложить обновление на сервер Hostiq**.
 
