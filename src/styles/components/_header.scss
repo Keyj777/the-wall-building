@@ -28,8 +28,8 @@
     .header__logo-mark {
       height: 48px;
       @include mq-down(lg) { height: 42px; }
-      @include mq-down(md) { height: 34px; }
-      @media (max-width: 359px) { height: 32px; }
+      @include mq-down(md) { height: 38px; }
+      @media (max-width: 359px) { height: 34px; }
     }
   }
 
@@ -51,15 +51,15 @@
   }
   &__logo-mark {
     display: block;
-    height: 50px;
+    height: 56px;
     width: auto;
-    aspect-ratio: 97.0977 / 161.9766;
+    aspect-ratio: 98.7 / 192.4;
     flex-shrink: 0;
     transition: height $dur $ease-soft;
 
-    @include mq-down(lg) { height: 42px; }
-    @include mq-down(md) { height: 34px; }
-    @media (max-width: 359px) { height: 32px; }
+    @include mq-down(lg) { height: 46px; }
+    @include mq-down(md) { height: 40px; }
+    @media (max-width: 359px) { height: 36px; }
   }
   &__logo-text {
     display: inline-flex;

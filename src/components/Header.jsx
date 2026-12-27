@@ -50,10 +50,10 @@ export default function Header() {
         >
           <img
             className="header__logo-mark"
-            src={asset('/img/brand-emblem.svg')}
+            src={asset('/img/header-logo.svg')}
             alt=""
-            width={30}
-            height={50}
+            width={29}
+            height={56}
             decoding="async"
             aria-hidden="true"
           />
