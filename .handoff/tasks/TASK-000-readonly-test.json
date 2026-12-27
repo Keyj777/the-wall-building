@@ -1,0 +1,17 @@
+{
+  "task_id": "TASK-000-readonly-test",
+  "project": "the-wall-building",
+  "trusted_owner": "Keyj777",
+  "author": "Keyj777",
+  "mode": "readonly_audit",
+  "branch": "integration/agent-bridge",
+  "goal": "Safe read-only integration verification of the agent bridge",
+  "instructions": [
+    "Verify current git branch is integration/agent-bridge and main is untouched at commit b265488.",
+    "Read package.json and list top-level routes/pages without modifying any application source code.",
+    "Write a concise read-only verification summary to .handoff/reports/TASK-000-readonly-test.md and set .handoff/status/TASK-000-readonly-test.json to COMPLETED."
+  ],
+  "allowed_paths": [".handoff/", "package.json"],
+  "forbidden_actions": ["deploy", "modify_main", "modify_production", "modify_source_code"],
+  "created_at": "2026-12-27T19:50:00Z"
+}
