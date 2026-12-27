@@ -2,8 +2,9 @@ import PageWrap from '../components/PageWrap'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
 import ContactForm from '../components/ContactForm'
-import Seo from '../components/Seo'
+import Seo, { orgJsonLd } from '../components/Seo'
 import useLocale from '../hooks/useLocale'
+import { trackContactClick } from '../lib/analytics'
 import { contact, getWhatsappUrl } from '../data/site'
 
 export default function Contacts() {
@@ -13,15 +14,16 @@ export default function Contacts() {
   return (
     <PageWrap>
       <Seo
-        title={loc({ uk: 'Контакти', en: 'Contacts', ru: 'Контакты', ar: 'تواصل معنا' })}
+        title={loc({ uk: 'Контакти офісу в Дубаї', en: 'Contacts', ru: 'Контакты в Дубае', ar: 'تواصل معنا' })}
         description={loc({
-          uk: 'Звʼяжіться зі студією The Wall Building: телефон, email, адреса. Відповідаємо протягом дня.',
-          en: 'Get in touch with The Wall Building: phone, email, address. We reply within a day.',
-          ru: 'Свяжитесь со студией The Wall Building: телефон, email, адрес. Отвечаем в течение дня.',
-          ar: 'تواصلوا مع شركة The Wall Building في دبي: الهاتف، البريد الإلكتروني، عنوان المكتب في برشا هايتس، واتساب.',
+          uk: 'Звʼяжіться зі студією The Wall Building у Дубаї (I-Rise Tower, Barsha Heights): телефон, email, WhatsApp. Відповідаємо протягом дня.',
+          en: 'Get in touch with The Wall Building in Dubai (I-Rise Tower, Barsha Heights): phone, email, WhatsApp. We reply within one business day.',
+          ru: 'Свяжитесь со студией The Wall Building в Дубае (I-Rise Tower, Barsha Heights): телефон, email, WhatsApp. Отвечаем в течение рабочего дня.',
+          ar: 'تواصلوا مع شركة The Wall Building في دبي (برشا هايتس، برج I-Rise): الهاتف، البريد الإلكتروني، عنوان المكتب، واتساب.',
         })}
         path="/contacts"
         crumbs={crumbs}
+        jsonLd={orgJsonLd}
       />
       <PageHero
         kicker={loc({ uk: 'Контакти', en: 'Contacts', ru: 'Контакты', ar: 'تواصل معنا' })}
@@ -42,11 +44,11 @@ export default function Contacts() {
             <ul className="contacts__list">
               <li className="contacts__item">
                 <span className="contacts__label">{loc({ uk: 'Телефон', en: 'Phone', ru: 'Телефон', ar: 'رقم الهاتف' })}</span>
-                <a className="contacts__value" href={`tel:${contact.phone.replace(/\s/g, '')}`} dir="ltr">{contact.phone}</a>
+                <a className="contacts__value" href={`tel:${contact.phone.replace(/\s/g, '')}`} dir="ltr" onClick={() => trackContactClick('phone', 'contacts_page')}>{contact.phone}</a>
               </li>
               <li className="contacts__item">
                 <span className="contacts__label">{loc({ uk: 'Пошта', en: 'Email', ru: 'Почта', ar: 'البريد الإلكتروني' })}</span>
-                <a className="contacts__value" href={`mailto:${contact.email}`} dir="ltr">{contact.email}</a>
+                <a className="contacts__value" href={`mailto:${contact.email}`} dir="ltr" onClick={() => trackContactClick('email', 'contacts_page')}>{contact.email}</a>
               </li>
               <li className="contacts__item">
                 <span className="contacts__label">{loc({ uk: 'Адреса', en: 'Address', ru: 'Адрес', ar: 'عنوان المكتب' })}</span>
@@ -58,6 +60,15 @@ export default function Contacts() {
               </li>
             </ul>
 
+            <p className="contacts__brief">
+              {loc({
+                uk: 'Головний офіс у Дубаї розташований у бізнес-центрі I-Rise Tower (Barsha Heights): проводимо очні технічні наради, перегляди каталогів європейських фабрик і виїзні інспекції на обʼєкти в Palm Jumeirah, Dubai Hills Estate, Emirates Hills, Jumeirah Islands, Downtown Dubai та по всій Європі.',
+                en: 'Our Dubai studio in I-Rise Tower (Barsha Heights) hosts project briefings, material sample reviews and technical procurement consultations for residences across Palm Jumeirah, Dubai Hills Estate, Emirates Hills, Saadiyat Island and European locations.',
+                ru: 'Офис в Дубае расположен в деловом центре I-Rise Tower (Barsha Heights): проводим очные проектные встречи, согласование слэбов и образцов европейских фабрик, а также выездной инженерный аудит объектов в Palm Jumeirah, Dubai Hills Estate, Emirates Hills, Абу-Даби и Европе.',
+                ar: 'يستقبل مكتبنا الرئيسي في برج I-Rise بمنطقة برشا هايتس في دبي اجتماعات العملاء ومراجعة عينات الخامات وجداول المواصفات لمشاريع الفلل في نخلة جميرا ودبي هيلز إستيت وتلال الإمارات وأبوظبي وأوروبا.',
+              })}
+            </p>
+
             <div className="contacts__socials">
               {contact.socials.map((s) => (
                 <a
@@ -67,8 +78,9 @@ export default function Contacts() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
+                  onClick={() => trackContactClick(s.label.toLowerCase(), 'contacts_page')}
                 >
-                  {s.short}
+                  <span aria-hidden="true">{s.short}</span>
                 </a>
               ))}
             </div>
@@ -76,7 +88,7 @@ export default function Contacts() {
             <div className="contacts__map">
               <iframe
                 className="contacts__map-frame"
-                title={loc({ uk: 'Карта — офіс The Wall Building', en: 'Map — The Wall Building office', ru: 'Карта — офис The Wall Building', ar: 'خريطة موقع مكتب The Wall Building في دبي' })}
+                title={loc({ uk: 'Карта — офіс The Wall Building у Дубаї', en: 'Map — The Wall Building office in Dubai', ru: 'Карта — офис The Wall Building в Дубае', ar: 'خريطة موقع مكتب The Wall Building في دبي' })}
                 loading="lazy"
                 src="https://maps.google.com/maps?q=I-Rise+Tower,+Barsha+Heights,+Dubai,+UAE&z=16&output=embed"
               />

@@ -149,7 +149,7 @@ const resources = {
       },
       cookie: {
         text: 'We use cookies for analytics.',
-        accept: 'Accept', decline: 'Decline', more: 'Learn more',
+        accept: 'Accept', decline: 'Decline', more: 'Cookie Policy',
       },
       sections: {
         testimonialsKicker: 'Reviews', testimonialsTitle: 'What our clients say',

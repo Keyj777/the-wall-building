@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import PageWrap from '../components/PageWrap'
@@ -8,33 +8,51 @@ import BrandCard from '../components/BrandCard'
 import SpecificationForm from '../components/SpecificationForm'
 import Reveal from '../components/Reveal'
 import Seo, { orgJsonLdNode } from '../components/Seo'
+import Img from '../components/Img'
 import useLocale from '../hooks/useLocale'
-import { brandCategories, brands, brandsCatalog, draftManufacturers } from '../data/brands'
+import { trackContactClick } from '../lib/analytics'
+import { directoryBrands } from '../data/brandsDirIndex'
+import { procurementCategories } from '../data/procurementCategories'
+import { brandsCatalog } from '../data/brandsMeta'
 import { services } from '../data/services'
 import { contact, getWhatsappUrl } from '../data/site'
 import { SITE_URL } from '../lib/locale'
-import { asset } from '../lib/asset'
 
 export default function Brands() {
   const { t } = useTranslation()
   const { urlLang, lang, loc, lp } = useLocale()
   const [category, setCategory] = useState('all')
   const [query, setQuery] = useState('')
+  const [fullBrandsData, setFullBrandsData] = useState(null)
+
+  useEffect(() => {
+    if (fullBrandsData || (category === 'all' && !query.trim())) return undefined
+    let active = true
+    import('../data/brands').then((mod) => {
+      if (active) setFullBrandsData(mod)
+    })
+    return () => {
+      active = false
+    }
+  }, [category, query, fullBrandsData])
+
+  const activeBrands = fullBrandsData ? fullBrandsData.brands : directoryBrands
+  const draftSource = fullBrandsData ? fullBrandsData.draftManufacturers : []
 
   const catalog = loc(brandsCatalog)
-  const localizedBrands = loc(brands)
-  const localizedDrafts = loc(draftManufacturers)
+  const localizedBrands = loc(activeBrands)
+  const localizedDrafts = loc(draftSource)
   const availableCatSlugs = useMemo(() => {
     const s = new Set(['all'])
-    for (const b of brands) {
+    for (const b of activeBrands) {
       if (b.category) s.add(b.category)
       if (Array.isArray(b.categories)) {
         for (const c of b.categories) s.add(c)
       }
     }
     return s
-  }, [])
-  const categories = loc(brandCategories).filter((c) => availableCatSlugs.has(c.id))
+  }, [activeBrands])
+  const categories = loc(procurementCategories).filter((c) => availableCatSlugs.has(c.id))
   const keyServices = loc(
     services.filter((s) => ['procurement', 'interior-design', 'turnkey-construction', 'furniture'].includes(s.slug)),
   )
@@ -139,7 +157,7 @@ export default function Brands() {
             <a className="btn btn--accent" href="#catalog-inquiry">
               {loc({ uk: 'Запросити комплектацію', en: 'Request quote', ru: 'Запросить расчёт', ar: 'طلب عرض أسعار للتوريد' })}
             </a>
-            <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer">
+            <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', 'brands_strip')}>
               {loc({ uk: 'WhatsApp · Dubai', en: 'WhatsApp · Dubai', ru: 'WhatsApp · Dubai', ar: 'واتساب · دبي' })}
             </a>
           </div>
@@ -162,10 +180,10 @@ export default function Brands() {
           <div className="section__top">
             <SectionHead
               kicker={loc({
-                uk: `Каталог фабрик · ${String(brands.length).padStart(2, '0')} виробників`,
-                en: `Published directory · ${String(brands.length).padStart(2, '0')} houses`,
-                ru: `Опубликованные бренды · ${String(brands.length).padStart(2, '0')} фабрик`,
-                ar: `الدليل المعتمد · ${String(brands.length).padStart(2, '0')} مصانع`,
+                uk: `Каталог фабрик · ${String(directoryBrands.length).padStart(2, '0')} виробників`,
+                en: `Published directory · ${String(directoryBrands.length).padStart(2, '0')} houses`,
+                ru: `Опубликованные бренды · ${String(directoryBrands.length).padStart(2, '0')} фабрик`,
+                ar: `الدليل المعتمد · ${String(directoryBrands.length).padStart(2, '0')} مصانع`,
               })}
               title={loc({ uk: 'Рішення для вілл і пентхаусів у Дубаї', en: 'Architectural brands we source & install', ru: 'Производители для вилл и резиденций', ar: 'علامات معمارية نوفرها ونركبها في دبي' })}
               lead={loc({
@@ -296,7 +314,7 @@ export default function Brands() {
               <Reveal as="li" className="service-card service-card--mini" key={s.slug} delay={i * 0.07}>
                 <Link className="service-card__link" to={lp(`/services/${s.slug}`)}>
                   <div className="service-card__media">
-                    <img className="service-card__img" src={asset(s.image)} alt={s.title} loading="lazy" style={s.imagePosition ? { objectPosition: s.imagePosition } : undefined} />
+                    <Img className="service-card__img" src={s.image} alt={s.title} sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw" style={s.imagePosition ? { objectPosition: s.imagePosition } : undefined} />
                     <div className="service-card__shade" />
                   </div>
                   <div className="service-card__body">
@@ -325,10 +343,10 @@ export default function Brands() {
               })}
             />
             <div className="brand-inquiry__links">
-              <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer">
+              <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', 'brands_inquiry')}>
                 <bdi dir="ltr">WhatsApp · {contact.phone}</bdi>
               </a>
-              <a className="btn btn--ghost" href={`tel:${contact.phone.replace(/\s/g, '')}`} dir="ltr">
+              <a className="btn btn--ghost" href={`tel:${contact.phone.replace(/\s/g, '')}`} dir="ltr" onClick={() => trackContactClick('phone', 'brands_inquiry')}>
                 {contact.phone}
               </a>
               <Link className="btn btn--ghost" to={lp('/estimate')}>

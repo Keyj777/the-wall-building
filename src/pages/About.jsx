@@ -8,7 +8,7 @@ import Clients from '../components/Clients'
 import CTA from '../components/CTA'
 import Reveal from '../components/Reveal'
 import Seo from '../components/Seo'
-import { asset } from '../lib/asset'
+import Img from '../components/Img'
 import useLocale from '../hooks/useLocale'
 
 const values = [
@@ -188,20 +188,19 @@ export default function About() {
       {/* Intro split */}
       <section className="section">
         <div className="container about-intro" ref={ref}>
-          <div className="about-intro__media">
-            <motion.img
+          <motion.div className="about-intro__media" style={{ y }}>
+            <Img
               className="about-intro__img"
-              style={{ y }}
-              src={asset('/img/int-1.jpg')}
+              src="/img/int-1.jpg"
               alt={loc({
                 uk: 'Інтерʼєр проєкту The Wall Building',
                 en: 'The Wall Building project interior',
                 ru: 'Интерьер проекта The Wall Building',
                 ar: 'تصميم داخلي من تنفيذ The Wall Building',
               })}
-              loading="lazy"
+              sizes="(min-width:1024px) 560px, 100vw"
             />
-          </div>
+          </motion.div>
           <div className="about-intro__content">
             <SectionHead
               kicker={loc({ uk: 'Хто ми', en: 'Who we are', ru: 'Кто мы', ar: 'من نحن' })}

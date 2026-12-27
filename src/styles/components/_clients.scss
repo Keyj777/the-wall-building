@@ -31,7 +31,7 @@
     font-family: $font-display;
     font-weight: 500;
     font-size: fluid(22, 40);
-    color: rgba($ink, 0.26);
+    color: rgba($ink, 0.56);
     white-space: nowrap;
     transition: color $dur $ease-soft;
     &:hover { color: $accent; }

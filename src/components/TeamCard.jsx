@@ -2,7 +2,8 @@ import Reveal from './Reveal'
 import Img from './Img'
 import { getInitials } from '../lib/initials'
 
-export default function TeamCard({ member, index = 0 }) {
+export default function TeamCard({ member, index = 0, headingTag = 'h3' }) {
+  const Heading = headingTag
   return (
     <Reveal as="li" className="team-card" delay={(index % 3) * 0.08}>
       <div className="team-card__media">
@@ -16,7 +17,7 @@ export default function TeamCard({ member, index = 0 }) {
         )}
       </div>
       <div className="team-card__body">
-        <h3 className="team-card__name">{member.name}</h3>
+        <Heading className="team-card__name">{member.name}</Heading>
         <span className="team-card__role">{member.role}</span>
       </div>
     </Reveal>

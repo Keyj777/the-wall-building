@@ -2,18 +2,27 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <!-- Meta Pixel Code -->
+    <!-- Meta Pixel Stub + Non-Blocking Deferred Loader (preserves PageView & conversion events without blocking LCP/TBT) -->
     <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1789198265410934');
-    fbq('track', 'PageView');
+    !function(f,b,e,v,n,t,s){
+      if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+      function injectPixel(){
+        if(f.__twbPxLoaded)return;f.__twbPxLoaded=1;
+        t=b.createElement(e);t.async=!0;t.src=v;
+        s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);
+      }
+      ['pointerdown','touchstart','keydown','scroll'].forEach(function(ev){
+        f.addEventListener(ev,injectPixel,{once:!0,passive:!0});
+      });
+      f.addEventListener('load',function(){
+        if('requestIdleCallback' in f){f.requestIdleCallback(injectPixel,{timeout:5500});}
+        else{f.setTimeout(injectPixel,4800);}
+      },{once:!0});
+    }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init','1789198265410934');
+    fbq('track','PageView');
     </script>
     <!-- End Meta Pixel Code -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -43,16 +52,30 @@
     <script>
       if (/^(?:\/(?:ua|ru|en|ar))?\/?(?:index\.html)?$/i.test(location.pathname)) {
         [
-          { media: '(max-width: 767px) and (orientation: portrait)', type: 'image/jpeg', href: '/img/hero-palm-villa-mobile-9x16-v2.jpg' },
-          { media: '(min-width: 768px) and (max-width: 1199px) and (orientation: portrait)', type: 'image/jpeg', href: '/img/hero-palm-villa-tablet-3x4-v2.jpg' },
-          { media: '(min-width: 1200px), (orientation: landscape)', type: 'image/avif', imagesrcset: '/img/hero-palm-villa-1200-v1.avif 1200w, /img/hero-palm-villa-1440-v1.avif 1440w, /img/hero-palm-villa-1920-v1.avif 1920w, /img/hero-palm-villa-2000-v1.avif 2000w', imagesizes: '100vw' }
+          {
+            media: '(max-width: 767px) and (orientation: portrait)',
+            type: 'image/avif',
+            imagesrcset: '/img/hero-palm-villa-mobile-9x16-v2-480.avif 480w, /img/hero-palm-villa-mobile-9x16-v2-768.avif 768w, /img/hero-palm-villa-mobile-9x16-v2-1125.avif 1125w',
+            imagesizes: '100vw'
+          },
+          {
+            media: '(min-width: 768px) and (max-width: 1199px) and (orientation: portrait)',
+            type: 'image/avif',
+            imagesrcset: '/img/hero-palm-villa-tablet-3x4-v2-900.avif 900w, /img/hero-palm-villa-tablet-3x4-v2-1200.avif 1200w, /img/hero-palm-villa-tablet-3x4-v2-1500.avif 1500w',
+            imagesizes: '100vw'
+          },
+          {
+            media: '(min-width: 1200px), (orientation: landscape)',
+            type: 'image/avif',
+            imagesrcset: '/img/hero-palm-villa-1200-v1.avif 1200w, /img/hero-palm-villa-1440-v1.avif 1440w, /img/hero-palm-villa-1920-v1.avif 1920w, /img/hero-palm-villa-2000-v1.avif 2000w',
+            imagesizes: '100vw'
+          }
         ].forEach(function (entry) {
           var l = document.createElement('link');
           l.rel = 'preload';
           l.as = 'image';
           l.type = entry.type;
           l.media = entry.media;
-          if (entry.href) l.href = entry.href;
           if (entry.imagesrcset) l.setAttribute('imagesrcset', entry.imagesrcset);
           if (entry.imagesizes) l.setAttribute('imagesizes', entry.imagesizes);
           l.setAttribute('fetchpriority', 'high');
@@ -60,20 +83,30 @@
         });
       }
     </script>
+    <link rel="preload" as="image" type="image/svg+xml" href="/img/brand-emblem.svg" />
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg?v=3" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="%BASE_URL%favicon-32x32.png?v=3" />
     <link rel="icon" type="image/png" sizes="16x16" href="%BASE_URL%favicon-16x16.png?v=3" />
     <link rel="shortcut icon" href="%BASE_URL%favicon.ico?v=3" />
     <link rel="apple-touch-icon" sizes="180x180" href="%BASE_URL%apple-touch-icon.png?v=3" />
     <link rel="manifest" href="%BASE_URL%site.webmanifest?v=3" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
-      rel="stylesheet"
-    />
   </head>
   <body>
+    <div id="twb-early-loader" aria-hidden="true"></div>
+    <script>
+      (function(){
+        var el=document.getElementById('twb-early-loader');
+        if(!el)return;
+        try{
+          var r=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          var s=window.sessionStorage&&sessionStorage.getItem('intro');
+          if(r||s){el.remove();return;}
+          window.__twbSplashAt=performance.now();
+          el.className='loader';
+          el.innerHTML='<div class="loader__inner"><div class="loader__logo"><img class="loader__logo-svg" src="/img/brand-emblem.svg" alt="" width="98" height="192" decoding="sync"/></div><span class="loader__bar"><span class="loader__bar-fill" style="transform:scaleX(0.38);transition:transform .5s ease"></span></span></div>';
+        }catch(e){el.remove();}
+      })();
+    </script>
     <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1789198265410934&ev=PageView&noscript=1" /></noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>

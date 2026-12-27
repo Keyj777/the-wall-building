@@ -12,7 +12,7 @@ import FAQ from '../components/FAQ'
 import CTA from '../components/CTA'
 import Reveal from '../components/Reveal'
 import Seo, { orgJsonLdNode } from '../components/Seo'
-import { asset } from '../lib/asset'
+import Img from '../components/Img'
 import useLocale from '../hooks/useLocale'
 import { services } from '../data/services'
 import { projects } from '../data/projects'
@@ -129,16 +129,16 @@ export default function Home() {
       <section className="section">
         <div className="container about-teaser">
           <Reveal className="about-teaser__media">
-            <img
+            <Img
               className="about-teaser__img"
-              src={asset(home.aboutTeaser.image)}
+              src={home.aboutTeaser.image}
               alt={loc({
                 uk: 'Інтерʼєр проєкту The Wall Building',
                 en: 'The Wall Building project interior',
                 ru: 'Интерьер проекта The Wall Building',
                 ar: 'تصميم داخلي منفذ بواسطة The Wall Building',
               })}
-              loading="lazy"
+              sizes="(min-width:1024px) 560px, 100vw"
             />
           </Reveal>
           <div className="about-teaser__content">

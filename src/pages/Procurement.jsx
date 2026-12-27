@@ -17,10 +17,9 @@ import {
   procurementMeta,
 } from '../data/procurementCategories'
 import {
-  getManufacturersByCategory,
-  publishedBrands,
-  searchProcurementCatalog,
-} from '../data/brands'
+  getProcurementByCategory,
+  procurementBrands,
+} from '../data/procurementBrandsIndex'
 
 function renderLines(textOrLines) {
   if (Array.isArray(textOrLines)) {
@@ -54,11 +53,22 @@ export default function Procurement() {
   )
   const [query, setQuery] = useState('')
   const [suggestOpen, setSuggestOpen] = useState(false)
+  const [searchEngine, setSearchEngine] = useState(null)
   const [specModal, setSpecModal] = useState({
     open: false,
     categorySlug: '',
     manufacturer: '',
   })
+
+  const ensureSearchLoaded = () => {
+    if (searchEngine) return
+    import('../data/brands').then((mod) => {
+      setSearchEngine({
+        search: mod.searchProcurementCatalog,
+        byCat: mod.getManufacturersByCategory,
+      })
+    }).catch(() => {})
+  }
 
   const brandsSectionRef = useRef(null)
   const searchWrapRef = useRef(null)
@@ -90,7 +100,23 @@ export default function Procurement() {
   }
 
   const isSearching = query.trim().length > 0
-  const searchHits = useMemo(() => searchProcurementCatalog(query), [query])
+  useEffect(() => {
+    if (isSearching && !searchEngine) ensureSearchLoaded()
+  }, [isSearching, searchEngine])
+
+  const searchHits = useMemo(() => {
+    if (!isSearching) return { categories: procurementCategories, published: procurementBrands, drafts: [] }
+    if (searchEngine?.search) return searchEngine.search(query)
+    const q = query.trim().toLowerCase()
+    const matchedPub = procurementBrands.filter(
+      (b) => b.name.toLowerCase().includes(q) || JSON.stringify(b.cardMeta || '').toLowerCase().includes(q),
+    )
+    const matchedCatSlugs = new Set(matchedPub.flatMap((b) => b.categories))
+    const matchedCats = procurementCategories.filter(
+      (c) => matchedCatSlugs.has(c.slug) || JSON.stringify(c.title || '').toLowerCase().includes(q),
+    )
+    return { categories: matchedCats, published: matchedPub, drafts: [] }
+  }, [isSearching, query, searchEngine])
 
   const visibleCategories = useMemo(() => {
     if (isSearching) {
@@ -103,10 +129,10 @@ export default function Procurement() {
   }, [allCats, expandedCats, isSearching, searchHits.categories])
 
   const categoryBrandsData = useMemo(() => {
-    const { published, drafts } = getManufacturersByCategory(categorySlug || '')
+    const { published } = getProcurementByCategory(categorySlug || '')
     return {
       published: loc(published),
-      drafts: loc(drafts),
+      drafts: [],
     }
   }, [categorySlug, loc])
 
@@ -179,7 +205,7 @@ export default function Procurement() {
     ? [{ label: navLabel, to: '/procurement' }, { label: activeCategory.title }]
     : [{ label: navLabel }]
 
-  const brandListForSchema = activeCategory ? categoryBrandsData.published : loc(publishedBrands)
+  const brandListForSchema = activeCategory ? categoryBrandsData.published : loc(procurementBrands)
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -324,8 +350,15 @@ export default function Procurement() {
                   type="search"
                   className="procurement-search__input"
                   value={query}
-                  onFocus={() => setSuggestOpen(true)}
+                  role="combobox"
+                  aria-autocomplete="list"
+                  aria-controls={suggestOpen && localizedQuickSuggestions.length > 0 ? 'procurement-suggest-list' : undefined}
+                  onFocus={() => {
+                    ensureSearchLoaded()
+                    setSuggestOpen(true)
+                  }}
                   onChange={(e) => {
+                    ensureSearchLoaded()
                     setQuery(e.target.value)
                     setSuggestOpen(true)
                   }}
@@ -349,7 +382,7 @@ export default function Procurement() {
               </label>
 
               {suggestOpen && localizedQuickSuggestions.length > 0 && (
-                <ul className="procurement-search__suggest" role="listbox">
+                <ul id="procurement-suggest-list" className="procurement-search__suggest" role="listbox">
                   {localizedQuickSuggestions.map((item) => (
                     <li key={item.id}>
                       {item.type === 'category' && (

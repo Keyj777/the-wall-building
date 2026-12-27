@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
 import { trackEvent } from '../lib/analytics'
 import { procurementCategories } from '../data/procurementCategories'
-import { allManufacturers } from '../data/brands'
+import { manufacturerNames } from '../data/manufacturerNames'
 
 const ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT || '/api/telegram'
 const ALLOWED_EXTS = ['pdf', 'xls', 'xlsx', 'doc', 'docx', 'jpg', 'jpeg', 'png', 'webp']
@@ -285,12 +285,16 @@ export default function SpecificationForm({
       }
 
       setStatus('sent')
-      trackEvent('specification_submit', {
-        category: category || 'general',
-        manufacturer: manufacturer || 'unspecified',
-        filesCount: files.length,
-        lang: urlLang,
-      })
+      trackEvent(
+        'specification_submit',
+        {
+          category: category || 'general',
+          manufacturer: manufacturer || 'unspecified',
+          filesCount: files.length,
+          lang: urlLang,
+        },
+        'Lead',
+      )
       onSuccess?.()
     } catch (err) {
       setStatus('idle')
@@ -421,8 +425,8 @@ export default function SpecificationForm({
             placeholder={labels.manufacturerPh}
           />
           <datalist id={listId}>
-            {allManufacturers.map((m) => (
-              <option key={m.slug} value={m.name} />
+            {manufacturerNames.map((mName) => (
+              <option key={mName} value={mName} />
             ))}
           </datalist>
         </label>
@@ -458,6 +462,7 @@ export default function SpecificationForm({
             className="visually-hidden"
             type="file"
             multiple
+            aria-label={labels.filesLabel}
             accept=".pdf,.xls,.xlsx,.doc,.docx,.jpg,.jpeg,.png,.webp"
             onChange={(e) => {
               appendFiles(e.target.files)

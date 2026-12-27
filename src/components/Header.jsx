@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { brand, nav, contact } from '../data/site'
 import { asset } from '../lib/asset'
+import { trackContactClick } from '../lib/analytics'
 import useLocale from '../hooks/useLocale'
 import LanguageToggle from './LanguageToggle'
 import useFocusTrap from '../hooks/useFocusTrap'
@@ -79,7 +80,12 @@ export default function Header() {
               </li>
             ))}
           </ul>
-          <a className="header__nav-phone" href={`tel:${contact.phone.replace(/\s/g, '')}`} dir="ltr">
+          <a
+            className="header__nav-phone"
+            href={`tel:${contact.phone.replace(/\s/g, '')}`}
+            dir="ltr"
+            onClick={() => trackContactClick('phone', 'header')}
+          >
             {contact.phone}
           </a>
         </nav>

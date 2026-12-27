@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect, useLayoutEffect } from 'react'
+import { Suspense, useEffect, useLayoutEffect } from 'react'
 import { Routes, Route, useLocation, useParams } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
@@ -17,25 +17,44 @@ import {
   normalizeUrlLang,
   syncDocumentLocale,
 } from './lib/locale'
+import {
+  PageAbout,
+  PageBrandDetail,
+  PageBrands,
+  PageContacts,
+  PageEstimate,
+  PageGuarantees,
+  PageHome,
+  PageJournal,
+  PageJournalPost,
+  PageLegal,
+  PageNotFound,
+  PageProcurement,
+  PageProjectDetail,
+  PageProjects,
+  PageServiceDetail,
+  PageServices,
+  PageTeam,
+} from './lib/routePreload'
 
-// Route-level code splitting — each page is its own chunk.
-const Home = lazy(() => import('./pages/Home'))
-const About = lazy(() => import('./pages/About'))
-const Services = lazy(() => import('./pages/Services'))
-const ServiceDetail = lazy(() => import('./pages/ServiceDetail'))
-const Projects = lazy(() => import('./pages/Projects'))
-const ProjectDetail = lazy(() => import('./pages/ProjectDetail'))
-const Team = lazy(() => import('./pages/Team'))
-const Journal = lazy(() => import('./pages/Journal'))
-const JournalPost = lazy(() => import('./pages/JournalPost'))
-const Procurement = lazy(() => import('./pages/Procurement'))
-const Brands = lazy(() => import('./pages/Brands'))
-const BrandDetail = lazy(() => import('./pages/BrandDetail'))
-const Estimate = lazy(() => import('./pages/Estimate'))
-const Guarantees = lazy(() => import('./pages/Guarantees'))
-const Contacts = lazy(() => import('./pages/Contacts'))
-const Legal = lazy(() => import('./pages/Legal'))
-const NotFound = lazy(() => import('./pages/NotFound'))
+// Preloadable route components — initial mount resolves before render (0 CLS) while keeping route splitting.
+const Home = PageHome
+const About = PageAbout
+const Services = PageServices
+const ServiceDetail = PageServiceDetail
+const Projects = PageProjects
+const ProjectDetail = PageProjectDetail
+const Team = PageTeam
+const Journal = PageJournal
+const JournalPost = PageJournalPost
+const Procurement = PageProcurement
+const Brands = PageBrands
+const BrandDetail = PageBrandDetail
+const Estimate = PageEstimate
+const Guarantees = PageGuarantees
+const Contacts = PageContacts
+const Legal = PageLegal
+const NotFound = PageNotFound
 
 const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect
 

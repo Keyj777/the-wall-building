@@ -82,7 +82,7 @@ export default function ProjectDetail() {
             </div>
             {project.scope && (
               <Reveal className="case__scope" delay={0.08}>
-                <h3 className="case__scope-title">{loc({ uk: 'Обсяг робіт', en: 'Scope of work', ru: 'Объём работ', ar: 'نطاق الأعمال المنفذة' })}</h3>
+                <h2 className="case__scope-title">{loc({ uk: 'Обсяг робіт', en: 'Scope of work', ru: 'Объём работ', ar: 'نطاق الأعمال المنفذة' })}</h2>
                 <ul className="case__scope-list">
                   {project.scope.map((s) => (
                     <li className="case__scope-item" key={s}>

@@ -1,19 +1,49 @@
-// Privacy-friendly analytics loader. No-op until the user consents AND an
-// analytics domain/id is provided via env (VITE_PLAUSIBLE_DOMAIN or VITE_GA_ID).
+// Consent-aware, non-blocking analytics & conversion telemetry with event_id deduplication.
+// Never sends raw PII (names, phones, emails) into third-party analytics payloads.
 let loaded = false
+let seq = 0
 
-/** Track a custom event (e.g. CTA click, form submit). No-op until analytics is loaded. */
-export function trackEvent(name, props = {}) {
+function nextEventId(prefix = 'twb') {
+  seq += 1
+  const rand = Math.random().toString(36).slice(2, 8)
+  return `${prefix}_${Date.now()}_${seq}_${rand}`
+}
+
+/**
+ * Fires a custom tracking event across Plausible, GA4 (gtag), and Meta Pixel (queued safely).
+ * Optional metaEventName maps internal business actions to standard Meta Pixel events
+ * (e.g. 'Lead', 'Contact', 'SubmitApplication') with unique eventID for CAPI deduplication.
+ */
+export function trackEvent(name, props = {}, metaEventName = '') {
   if (typeof window === 'undefined') return
-  if (window.plausible) window.plausible(name, { props })
-  if (window.gtag) window.gtag('event', name, props)
+  const eventId = nextEventId(name)
+  const payload = { ...props, event_id: eventId }
+
+  if (typeof window.plausible === 'function') {
+    window.plausible(name, { props: payload })
+  }
+  if (typeof window.gtag === 'function') {
+    window.gtag('event', name, payload)
+  }
+  if (typeof window.fbq === 'function') {
+    if (metaEventName) {
+      window.fbq('track', metaEventName, { content_name: name, ...props }, { eventID: eventId })
+    } else {
+      window.fbq('trackCustom', name, props, { eventID: eventId })
+    }
+  }
+}
+
+/** Helper to track outbound contact channel clicks (WhatsApp, Telegram, Phone, Email). */
+export function trackContactClick(channel, surface = 'site') {
+  trackEvent(`contact_${channel}`, { channel, surface }, 'Contact')
 }
 
 export function initAnalytics() {
   if (loaded) return
   const plausible = import.meta.env.VITE_PLAUSIBLE_DOMAIN
   const ga = import.meta.env.VITE_GA_ID
-  if (!plausible && !ga) return // nothing configured → stay a no-op
+  if (!plausible && !ga) return // nothing configured -> stay a no-op
   loaded = true
 
   if (plausible) {
@@ -30,6 +60,7 @@ export function initAnalytics() {
     document.head.appendChild(s)
     window.dataLayer = window.dataLayer || []
     function gtag() { window.dataLayer.push(arguments) }
+    window.gtag = gtag
     gtag('js', new Date())
     gtag('config', ga)
   }

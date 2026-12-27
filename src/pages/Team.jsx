@@ -56,7 +56,12 @@ export default function Team() {
   return (
     <PageWrap>
       <Seo
-        title={loc({ uk: 'Команда', en: 'Team', ru: 'Команда', ar: 'فريق العمل' })}
+        title={loc({
+          uk: 'Команда архітекторів та інженерів',
+          en: 'Team of Architects & Engineers',
+          ru: 'Команда инженеров и архитекторов',
+          ar: 'فريق العمل الهندسي والمعماري',
+        })}
         description={loc({
           uk: 'Інженери, архітектори та менеджери, що ведуть ваш проєкт від ідеї до ключів.',
           en: 'Engineers, architects and managers who take your project from idea to keys.',
@@ -87,7 +92,7 @@ export default function Team() {
       <section className="section">
         <div className="container">
           <ul className="team-grid">
-            {loc(team).map((m, i) => <TeamCard key={m.name} member={m} index={i} />)}
+            {loc(team).map((m, i) => <TeamCard key={m.name} member={m} index={i} headingTag="h2" />)}
           </ul>
         </div>
       </section>

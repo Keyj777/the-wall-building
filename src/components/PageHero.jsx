@@ -54,34 +54,19 @@ export default function PageHero({
         )}
 
         {kicker && (
-          <motion.span
-            className="page-hero__kicker"
-            initial={typeof window === 'undefined' ? false : { opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-          >
+          <span className="page-hero__kicker">
             {kicker}
-          </motion.span>
+          </span>
         )}
 
-        <motion.h1
-          className="page-hero__title"
-          initial={typeof window === 'undefined' ? false : { opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
-        >
+        <h1 className="page-hero__title">
           {title}
-        </motion.h1>
+        </h1>
 
         {text && (
-          <motion.p
-            className="page-hero__text"
-            initial={typeof window === 'undefined' ? false : { opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.18 }}
-          >
+          <p className="page-hero__text">
             {text}
-          </motion.p>
+          </p>
         )}
       </div>
     </section>

@@ -117,7 +117,7 @@ export function buildHreflangAlternates(basePath = '/') {
     })),
     {
       hreflang: 'x-default',
-      href: tail,
+      href: tail === '/' ? '/' : `/en${tail}`,
       urlLang: 'en',
     },
   ]

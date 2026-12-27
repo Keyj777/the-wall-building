@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { asset } from '../lib/asset'
+import Img from './Img'
 
 /**
  * Draggable before/after image comparison slider.
@@ -36,10 +36,10 @@ export default function BeforeAfter({ before, after, labelBefore = 'До', label
       onTouchMove={onMove}
       onTouchEnd={onUp}
     >
-      <img className="ba__img" src={asset(after)} alt={labelAfter} draggable="false" />
+      <Img className="ba__img" src={after} alt={labelAfter} sizes="(min-width:1024px) 1080px, 100vw" draggable={false} />
       <span className="ba__tag ba__tag--after">{labelAfter}</span>
       <div className="ba__clip" style={{ width: `${pos}%` }}>
-        <img className="ba__img ba__img--before" src={asset(before)} alt={labelBefore} draggable="false" />
+        <Img className="ba__img ba__img--before" src={before} alt={labelBefore} sizes="(min-width:1024px) 1080px, 100vw" draggable={false} />
         <span className="ba__tag ba__tag--before">{labelBefore}</span>
       </div>
       <div className="ba__handle" style={{ left: `${pos}%` }} aria-hidden="true">

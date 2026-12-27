@@ -12,7 +12,7 @@ import Img from '../components/Img'
 import useLocale from '../hooks/useLocale'
 import { getService, services } from '../data/services'
 import { projects } from '../data/projects'
-import { publishedBrands } from '../data/brands'
+import { serviceRelatedBrands } from '../data/serviceRelatedBrands'
 import { getWhatsappUrl } from '../data/site'
 
 const packages = [
@@ -57,9 +57,7 @@ export default function ServiceDetail() {
 
   const service = loc(raw)
   const isProcurement = raw.slug === 'procurement'
-  const relatedBrands = loc(
-    publishedBrands.filter((b) => isProcurement || b.relatedServices.includes(raw.slug)),
-  )
+  const relatedBrands = loc(serviceRelatedBrands[raw.slug] || [])
   const others = loc(services.filter((s) => s.slug !== slug).slice(0, 3))
   const waProcurementHref = getWhatsappUrl(
     lang,
@@ -100,7 +98,7 @@ export default function ServiceDetail() {
       <section className="section">
         <div className="container detail">
           <div className="detail__main">
-            <Reveal as="p" className="detail__lead">{service.intro}</Reveal>
+            <p className="detail__lead">{service.intro}</p>
 
             <Reveal as="h2" className="detail__subtitle" delay={0.05}>{t('labels.steps')}</Reveal>
             <ol className="steps">

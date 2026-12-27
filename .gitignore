@@ -11,3 +11,4 @@ dist_tmp/
 
 .vercel
 server/uploads
+.image-opt-cache.json

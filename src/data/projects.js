@@ -11,10 +11,10 @@ export const projects = [
   {
     slug: 'dubai-palm-jumeirah',
     title: {
-      uk: 'Dubai, Palm Jumeirah',
-      en: 'Dubai, Palm Jumeirah',
-      ru: 'Dubai, Palm Jumeirah',
-      ar: 'دبي، نخلة جميرا (Palm Jumeirah)',
+      uk: 'Вілла Palm Jumeirah, Дубай',
+      en: 'Dubai, Palm Jumeirah Villa',
+      ru: 'Вилла Palm Jumeirah, Дубай',
+      ar: 'فيلا نخلة جميرا، دبي (Palm Jumeirah)',
     },
     cat: 'private',
     tag: PRIVATE,
@@ -124,7 +124,7 @@ export const projects = [
   },
   {
     slug: 'skyline-penthouse',
-    title: { uk: 'Пентхаус «Skyline»', en: '“Skyline” Penthouse', ru: 'Пентхаус «Skyline»', ar: 'بنتهاوس «Skyline»' },
+    title: { uk: 'Панорамний пентхаус «Skyline»', en: '“Skyline” Penthouse', ru: 'Пентхаус «Skyline»', ar: 'بنتهاوس «Skyline»' },
     cat: 'private',
     tag: PRIVATE,
     location: { uk: 'Марбелья', en: 'Marbella', ru: 'Марбелья', ar: 'ماربيا' },
@@ -321,7 +321,7 @@ export const projects = [
   },
   {
     slug: 'atelier-showroom',
-    title: { uk: 'Шоурум «Atelier»', en: '“Atelier” Showroom', ru: 'Шоурум «Atelier»', ar: 'صالة عرض «Atelier»' },
+    title: { uk: 'Інтерʼєр шоуруму «Atelier»', en: '“Atelier” Showroom', ru: 'Шоурум «Atelier»', ar: 'صالة عرض «Atelier»' },
     cat: 'commercial',
     tag: COMMERCIAL,
     location: { uk: 'Барселона', en: 'Barcelona', ru: 'Барселона', ar: 'برشلونة' },
@@ -468,7 +468,7 @@ export const projects = [
   },
   {
     slug: 'reactor-loft',
-    title: { uk: 'Лофт «Reactor»', en: '“Reactor” Loft', ru: 'Лофт «Reactor»', ar: 'لوفت «Reactor» السكني' },
+    title: { uk: 'Лофт-резиденція «Reactor»', en: '“Reactor” Loft', ru: 'Лофт «Reactor»', ar: 'لوفت «Reactor» السكني' },
     cat: 'private',
     tag: PRIVATE,
     location: { uk: 'Малага, узбережжя', en: 'Málaga, seafront', ru: 'Малага, побережье', ar: 'ملقة، الواجهة البحرية' },
@@ -517,7 +517,7 @@ export const projects = [
   },
   {
     slug: 'sense-restaurant',
-    title: { uk: 'Ресторан «Sense»', en: '“Sense” Restaurant', ru: 'Ресторан «Sense»', ar: 'مطعم «Sense»' },
+    title: { uk: 'Інтерʼєр ресторану «Sense»', en: '“Sense” Restaurant', ru: 'Ресторан «Sense»', ar: 'مطعم «Sense»' },
     cat: 'commercial',
     tag: COMMERCIAL,
     location: { uk: 'Малага, центр', en: 'Málaga, city centre', ru: 'Малага, центр', ar: 'ملقة، وسط المدينة' },

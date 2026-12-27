@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
 import { brand, contact, getWhatsappUrl } from '../data/site'
-import { asset } from '../lib/asset'
+import { asset, assetSrcSet } from '../lib/asset'
+import { trackContactClick } from '../lib/analytics'
 import SocialIcon from './SocialIcon'
 
 const SERVICE_LINKS = [
@@ -55,7 +56,7 @@ function FooterAccordionSection({ id, title, isMobile, isOpen, onToggle, childre
           </span>
         </button>
       ) : (
-        <h3 className="footer__col-title">{title}</h3>
+        <h2 className="footer__col-title">{title}</h2>
       )}
 
       <div
@@ -147,21 +148,34 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
+                  onClick={() => trackContactClick(s.label.toLowerCase(), 'footer')}
                 >
                   <SocialIcon label={s.label} />
                 </a>
               ))}
             </div>
             <div className="footer__skyline-wrap" aria-hidden="true">
-              <img
-                className="footer__skyline"
-                src={asset('/img/dubai-skyline-v1.webp')}
-                alt=""
-                width={1867}
-                height={505}
-                loading="lazy"
-                decoding="async"
-              />
+              <picture className="pic">
+                <source
+                  type="image/avif"
+                  srcSet={assetSrcSet('/img/dubai-skyline-v1-420.avif 420w, /img/dubai-skyline-v1-840.avif 840w')}
+                  sizes="(max-width: 767px) 260px, 340px"
+                />
+                <source
+                  type="image/webp"
+                  srcSet={assetSrcSet('/img/dubai-skyline-v1-420.webp 420w, /img/dubai-skyline-v1-840.webp 840w')}
+                  sizes="(max-width: 767px) 260px, 340px"
+                />
+                <img
+                  className="footer__skyline"
+                  src={asset('/img/dubai-skyline-v1.webp')}
+                  alt=""
+                  width={1867}
+                  height={505}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </div>
           </div>
         </div>
@@ -214,10 +228,14 @@ export default function Footer() {
 
         {/* Column 04: Contacts + Get an Estimate CTA */}
         <div className="footer__col footer__col--contacts">
-          <h3 className="footer__col-title">{t('footer.contacts')}</h3>
+          <h2 className="footer__col-title">{t('footer.contacts')}</h2>
 
           <div className="footer__contacts">
-            <a className="footer__contact-row footer__contact-row--strong" href={`tel:${contact.phone.replace(/\s/g, '')}`}>
+            <a
+              className="footer__contact-row footer__contact-row--strong"
+              href={`tel:${contact.phone.replace(/\s/g, '')}`}
+              onClick={() => trackContactClick('phone', 'footer')}
+            >
               <svg className="footer__contact-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path
                   d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
@@ -230,7 +248,11 @@ export default function Footer() {
               <span dir="ltr">{contact.phone}</span>
             </a>
 
-            <a className="footer__contact-row footer__contact-row--strong" href={`mailto:${contact.email}`}>
+            <a
+              className="footer__contact-row footer__contact-row--strong"
+              href={`mailto:${contact.email}`}
+              onClick={() => trackContactClick('email', 'footer')}
+            >
               <svg className="footer__contact-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke="currentColor" strokeWidth="1.6" />
                 <path d="m3.5 6 8.5 6.5L20.5 6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
