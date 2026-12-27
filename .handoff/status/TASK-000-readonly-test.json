@@ -1,0 +1,13 @@
+{
+  "task_id": "TASK-000-readonly-test",
+  "status": "RUNNING",
+  "updated_at": "2026-12-27T19:50:24Z",
+  "started_at": "2026-12-27T19:50:24Z",
+  "completed_at": "",
+  "branch": "integration/agent-bridge",
+  "task_sha256": "9228bc28ca4936340ed5aff1d949b1f169c09006d810b64d2f9f255cd468176b",
+  "commit_sha": "03783fd6851c2a7e13d90f74673c5120fe4bf014",
+  "conversation_id": "4e4a5672-361b-47fe-8998-4705c3296350",
+  "runner": "antigravity-api-test",
+  "reason": "Dispatched to Antigravity Conversations API"
+}
