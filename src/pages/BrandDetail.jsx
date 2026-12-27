@@ -353,16 +353,7 @@ export default function BrandDetail() {
               })
             )}
           </div>
-          <p className="brand-gallery-note">
-            {hasPhotoGallery
-              ? visualDisclaimer
-              : loc({
-                  uk: `${visualDisclaimer} Індивідуальні фотоматеріали Google Flow для ${brand.name} перебувають у черзі на затвердження.`,
-                  en: `${visualDisclaimer} Dedicated Google Flow photography for ${brand.name} is scheduled in our visual registry.`,
-                  ru: `${visualDisclaimer} Для ${brand.name} подготовлено техническое задание в реестре визуализаций Google Flow (без использования дублирующихся фотографий).`,
-                  ar: `${visualDisclaimer} تم إدراج التصورات البصرية المخصصة لعلامة ${brand.name} في جدول الإنتاج عبر Google Flow دون تكرار الصور.`,
-                })}
-          </p>
+          <p className="brand-gallery-note">{visualDisclaimer}</p>
         </div>
       </section>
 

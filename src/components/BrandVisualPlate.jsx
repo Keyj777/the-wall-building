@@ -122,17 +122,17 @@ export default function BrandVisualPlate({
   const schematic = DISCIPLINE_SHAPES[pickDisciplineKey(catSlug)] || DISCIPLINE_SHAPES.living
 
   const ariaLabel = loc({
-    uk: `Архітектурна специфікація ${brand?.name || ''} — візуалізація готується`,
-    en: `Architectural specification sheet for ${brand?.name || ''} — visual render queued`,
-    ru: `Архитектурный паспорт ${brand?.name || ''} — визуализация в очереди Google Flow`,
-    ar: `لوحة المواصفات المعمارية للعلامة ${brand?.name || ''} — التصور قيد الإعداد`,
+    uk: `Архітектурний профіль комплектації ${brand?.name || ''}`,
+    en: `Architectural specification profile for ${brand?.name || ''}`,
+    ru: `Архитектурный профиль комплектации ${brand?.name || ''}`,
+    ar: `الملف المعماري والتقني للعلامة ${brand?.name || ''}`,
   })
 
   const queueTag = loc({
-    uk: variant === 'panel-1' ? 'Композиційний сценарій · ОАЕ' : variant === 'panel-2' ? 'Специфікація матеріалів і вузлів' : variant === 'panel-3' ? 'Монтаж та сервісна інтеграція' : 'Google Flow Queue',
-    en: variant === 'panel-1' ? 'Spatial Composition · UAE' : variant === 'panel-2' ? 'Material & Technical Tolerance' : variant === 'panel-3' ? 'Site Fit-Out & MEP Plan' : 'Google Flow Queue',
-    ru: variant === 'panel-1' ? 'Пространственный сценарий · ОАЭ' : variant === 'panel-2' ? 'Материалы и технические узлы' : variant === 'panel-3' ? 'Интеграция в стройку под ключ' : 'Google Flow Queue',
-    ar: variant === 'panel-1' ? 'التنسيق المكاني · الإمارات' : variant === 'panel-2' ? 'المواد والدقة الهندسية' : variant === 'panel-3' ? 'التكامل الهندسي في الموقع' : 'قيد الإعداد المرئي',
+    uk: variant === 'panel-1' ? 'Композиційний сценарій · ОАЕ' : variant === 'panel-2' ? 'Специфікація матеріалів і вузлів' : variant === 'panel-3' ? 'Монтаж та сервісна інтеграція' : 'Специфікація · ОАЕ',
+    en: variant === 'panel-1' ? 'Spatial Composition · UAE' : variant === 'panel-2' ? 'Material & Technical Tolerance' : variant === 'panel-3' ? 'Site Fit-Out & MEP Plan' : 'Architectural Spec · UAE',
+    ru: variant === 'panel-1' ? 'Пространственный сценарий · ОАЭ' : variant === 'panel-2' ? 'Материалы и технические узлы' : variant === 'panel-3' ? 'Интеграция в стройку под ключ' : 'Спецификация · ОАЭ',
+    ar: variant === 'panel-1' ? 'التنسيق المكاني · الإمارات' : variant === 'panel-2' ? 'المواد والدقة الهندسية' : variant === 'panel-3' ? 'التكامل الهندسي في الموقع' : 'مواصفات التوريد · الإمارات',
   })
 
   const isPanel = variant.startsWith('panel-')
