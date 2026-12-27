@@ -53,39 +53,7 @@ export const publishedCatalogIndex = [
       "ru": "Подбор по проекту, закупка, логистика и монтаж модульных диванов, столов и уличных коллекций для резиденций в Дубае.",
       "ar": "تحديد المواصفات والتوريد والتركيب لأنظمة الجلوس الموديولار وطاولات الطعام والتراسات الخارجية للفلل في دبي."
     },
-    "tagline": {
-      "uk": "Архітектурна стриманість, модульні вітальні та безшовний перехід інтерʼєру на терасу біля басейну.",
-      "en": "Architectural restraint, generous modular living islands and effortless continuity between salons and poolside terraces.",
-      "ru": "Архитектурная строгость, масштабные модульные гостиные и единый стиль жилого пространства с террасой у бассейна.",
-      "ar": "رصانة معمارية، وجزر جلوس موديولار رحبة، وامتداد متناغم بين صالات المعيشة وتراسات المسبح."
-    },
     "productTypes": {
-      "uk": [
-        "Модульні системи для вітальні",
-        "Колекції Indoor–Outdoor для терас",
-        "Столики, консолі та обідні групи",
-        "Приватні спальні та кабінети"
-      ],
-      "en": [
-        "Modular living seating islands",
-        "Indoor–outdoor waterfront collections",
-        "Monolithic tables & architectural sideboards",
-        "Bedroom suites & executive lounges"
-      ],
-      "ru": [
-        "Модульные системы для гостиной",
-        "Уличные коллекции Indoor–Outdoor",
-        "Журнальные столы и обеденные зоны",
-        "Спальни и приватные кабинеты"
-      ],
-      "ar": [
-        "أنظمة الجلوس الموديولار للصالات",
-        "مجموعات Indoor–Outdoor للتراسات",
-        "الطاولات المنحوتة ومجموعات الطعام",
-        "أجنحة النوم والمكاتب التنفيذية"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Модульні системи для вітальні",
         "Колекції Indoor–Outdoor для терас",
@@ -184,39 +152,7 @@ export const publishedCatalogIndex = [
       "ru": "Полный цикл подбора, закупки и установки статусной мебели для меджлисов, столовых и мастер-спален.",
       "ar": "دورة كاملة لتحديد المواصفات والتوريد والتركيب لمجالس الضيافة وصالات الطعام وأجنحة النوم الرئيسية في دبي."
     },
-    "tagline": {
-      "uk": "Скульптурні силуети, сідельна шкіра, рідкісні сорти мармуру та ювелірна обробка деталей для парадних резиденцій.",
-      "en": "Couture upholstery silhouettes, hand-stitched saddle leather and precious stone inlays scaled for grand villas.",
-      "ru": "Выразительные силуэты, седельная кожа с ручной строчкой, редкий мрамор и ювелирные латунные акценты.",
-      "ar": "خطوط تنجيد منحوتة، وجلود سروج مخيطة يدوياً، وتطعيمات رخام نادر ولمسات نحاسية مخصصة للقصور."
-    },
     "productTypes": {
-      "uk": [
-        "Парадні диванні зони та меджліси",
-        "Обідні ансамблі з рідкісного каменю",
-        "Майстер-спальні та гардеробні кімнати",
-        "Терасні рішення преміум-класу"
-      ],
-      "en": [
-        "Grand majlis & curved lounge systems",
-        "Sculptural marble dining collections",
-        "Master bedroom & dressing salon ensembles",
-        "Treated coastal outdoor lounges"
-      ],
-      "ru": [
-        "Парадные гостиные и меджлисы",
-        "Парадные столовые из редкого мрамора",
-        "Мастер-спальни и гардеробные сьюты",
-        "Всепогодные коллекции для патио"
-      ],
-      "ar": [
-        "المجالس الرسمية وصالات الاستقبال",
-        "طاولات الطعام الرخامية الفاخرة",
-        "أجنحة النوم الرئيسية وغرف الملابس",
-        "جلسات التراسات الساحلية الفاخرة"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Парадні диванні зони та меджліси",
         "Обідні ансамблі з рідкісного каменю",
@@ -313,39 +249,7 @@ export const publishedCatalogIndex = [
       "ru": "Инженерный подбор закладных, поставка и герметичный монтаж смесителей и душевых систем премиум-класса.",
       "ar": "تجهيز وتنفيذ الحمامات والسبا: حساب التمديدات المخفية، تشطيبات PVD المتناسقة والتركيب المضمون ضد التسريب."
     },
-    "tagline": {
-      "uk": "Архітектурні змішувачі, стельові wellness-системи та стійкі PVD-покриття для спа-зон вілл.",
-      "en": "Sculptural PVD brassware, ceiling wellness rails and precision concealed manifolds for resort-grade home spas.",
-      "ru": "Скульптурные смесители, потолочные wellness-системы и стойкие PVD-отделки для спа-ванных комнат.",
-      "ar": "خلاطات PVD منحوتة، وأنظمة دوش سقفي للسبا المنزلي وتجهيزات مخفية بمستوى المنتجعات."
-    },
     "productTypes": {
-      "uk": [
-        "Скульптурна сантехніка та фактурний метал",
-        "Стельові системи Private Wellness",
-        "Фінішні PVD-покриття для всього санвузла",
-        "Комплектація кухонних і гостьових зон"
-      ],
-      "en": [
-        "Architectural brassware & machined textures",
-        "Ceiling-recessed wellness & mist showers",
-        "Unified PVD finish ecosystem",
-        "Sculptural guest powder & kitchen fixtures"
-      ],
-      "ru": [
-        "Архитектурные смесители и фактурный металл",
-        "Потолочные системы Private Wellness",
-        "Единые PVD-отделки всей ванной зоны",
-        "Решения для гостевых санузлов и кухонь"
-      ],
-      "ar": [
-        "خلاطات معمارية ومعادن محززة دقيقة",
-        "أنظمة الدوش السقفي وسبا Private Wellness",
-        "منظومة تشطيبات PVD الموحدة للحمام",
-        "تجهيزات حمامات الضيوف والمطابخ"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Скульптурна сантехніка та фактурний метал",
         "Стельові системи Private Wellness",
@@ -441,39 +345,7 @@ export const publishedCatalogIndex = [
       "ru": "Светотехническая спецификация, закладка треков в гипсокартон, настройка DALI/KNX и монтаж светильников.",
       "ar": "تنفيذ متكامل لمنظومة الإضاءة: دمج المسارات الغاطسة بالجبس، تخطيط المحولات، الشحن وبرمجة التعتيم الذكي."
     },
-    "tagline": {
-      "uk": "Магнітні вбудовані шини, антивідблискова оптика та знакові декоративні підвіси для преміальних інтерʼєрів.",
-      "en": "Trimless magnetic ceiling systems, deep low-glare optics and kinetic statement pendants synchronized with smart homes.",
-      "ru": "Безрамочные магнитные шинопроводы, антибликовая оптика и выразительные подвесные светильники под умный дом.",
-      "ar": "مسارات مغناطيسية غاطسة بلا إطار، وبصريات عميقة مضادة للوهج، ومعلقات هندسية متوافقة مع المنازل الذكية."
-    },
     "productTypes": {
-      "uk": [
-        "Безрамкові магнітні шинопроводи",
-        "Глибокі антивідблискові даунлайти",
-        "Знакові декоративні люстри та підвіси",
-        "Торшери, настільне й терасне світло"
-      ],
-      "en": [
-        "Trimless magnetic architectural tracks",
-        "Deep-recessed anti-glare downlights",
-        "Sculptural geometric statement lighting",
-        "Cantilevered floor lamps & outdoor accents"
-      ],
-      "ru": [
-        "Безрамочные магнитные трековые системы",
-        "Антибликовые встраиваемые споты",
-        "Декоративные люстры и акцентные подвесы",
-        "Торшеры, настольный свет и подсветка террас"
-      ],
-      "ar": [
-        "مسارات مغناطيسية معمارية بدون إطار",
-        "وحدات داون لايت عميقة مضادة للوهج",
-        "ثريات هندسية ومعلقات زخرفية أيقونية",
-        "مصابيح أرضية كابولية وإضاءة خارجية"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Безрамкові магнітні шинопроводи",
         "Глибокі антивідблискові даунлайти",
@@ -569,39 +441,7 @@ export const publishedCatalogIndex = [
       "ru": "Комплектация кухонь и шкафов системами AVENTOS, LEGRABOX, MOVENTO с точным присаживанием на производстве и монтажом.",
       "ar": "هندسة وتصنيع وتنفيذ المطابخ والخزائن بأنظمة الرفع AVENTOS وأدراج LEGRABOX وسكك MOVENTO المخفية."
     },
-    "tagline": {
-      "uk": "Безручкові механізми відкривання, ультратонкі металеві боковини та безшумні підйомники на все життя.",
-      "en": "Handleless push-to-open & electric assist systems, slim box profiles and heavy-load synchronized runners built for decades.",
-      "ru": "Бесшумное открытие фасадов без ручек, тонкостенные ящики и надёжные подъёмные системы для высокой нагрузки.",
-      "ar": "أنظمة فتح باللمس دون مقابض ومساعدة كهربائية، وجوانب أدراج فائقة النحافة وسكك متزامنة للأحمال الثقيلة."
-    },
     "productTypes": {
-      "uk": [
-        "Системи підйомників AVENTOS (HF / HK / HS)",
-        "Висувні системи LEGRABOX та MERIVOBOX",
-        "Приховані напрямні MOVENTO (до 70 кг)",
-        "Механізми без ручок TIP-ON BLUMOTION і SERVO-DRIVE"
-      ],
-      "en": [
-        "AVENTOS overhead wall-cabinet lift systems",
-        "LEGRABOX & MERIVOBOX thin metal drawer boxes",
-        "MOVENTO synchronized concealed wood runners",
-        "TIP-ON BLUMOTION & electric SERVO-DRIVE"
-      ],
-      "ru": [
-        "Подъёмные механизмы AVENTOS",
-        "Системы выдвижения LEGRABOX и MERIVOBOX",
-        "Скрытые направляющие MOVENTO до 70 кг",
-        "Открывание без ручек TIP-ON и электропривод SERVO-DRIVE"
-      ],
-      "ar": [
-        "أنظمة الرفع العلوية AVENTOS (HF / HK / HS)",
-        "أنظمة الأدراج المعدنية LEGRABOX وMERIVOBOX",
-        "سكك MOVENTO المخفية المتزامنة (حتى 70 كغ)",
-        "الفتح باللمس TIP-ON BLUMOTION والمحرك الكهربائي SERVO-DRIVE"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Системи підйомників AVENTOS (HF / HK / HS)",
         "Висувні системи LEGRABOX та MERIVOBOX",
@@ -698,12 +538,6 @@ export const publishedCatalogIndex = [
       "ru": "Комплектация и установка систем Hettich для кухонь, гардеробных и скрытых ниш с инженерным расчётом в Дубае.",
       "ar": "توريد ودمج أنظمة أدراج Hettich والمفصلات والأبواب المنزلقة والطوية لمشاريع الفلل في دبي."
     },
-    "tagline": {
-      "uk": "Універсальні меблеві платформи, надтонкі профілі боковин та безшумний хід важких розсувних полотен.",
-      "en": "Single-platform drawer customization, 35-degree wide catch hinges and large-door sliding & folding precision.",
-      "ru": "Единая платформа выдвижных систем, широкая амплитуда демпфирования петель и плавное движение больших фасадов.",
-      "ar": "تخصيص مرن لجوانب الأدراج بسماكة 13 ملم، ومفصلات بإغلاق تلقائي ناعم بزاوية واسعة، وأنظمة أبواب كبيرة."
-    },
     "productTypes": {
       "uk": [
         "Висувні шухляди AvanTech YOU та ArciTech",
@@ -728,32 +562,6 @@ export const publishedCatalogIndex = [
         "مفصلات Sensys بزاوية تخميد واسعة",
         "أنظمة الأبواب المنزلقة والطوية",
         "مقسمات وتجهيزات الخزائن"
-      ]
-    },
-    "subcategories": {
-      "uk": [
-        "Системи висування AvanTech YOU",
-        "Завіси Sensys із плавним доведенням",
-        "Складні двері WingLine L",
-        "Розсувні системи TopLine XL"
-      ],
-      "en": [
-        "AvanTech YOU drawer platforms",
-        "Sensys soft-close concealed hinges",
-        "WingLine L folding door hardware",
-        "TopLine XL sliding wardrobe tracks"
-      ],
-      "ru": [
-        "Системы выдвижения AvanTech YOU",
-        "Петли Sensys с широким углом демпфирования",
-        "Складные двери WingLine L",
-        "Раздвижные системы TopLine XL"
-      ],
-      "ar": [
-        "منصات الأدراج AvanTech YOU",
-        "مفصلات Sensys بالإغلاق الناعم",
-        "أنظمة الأبواب القابلة للطي WingLine L",
-        "سكك الأبواب المنزلقة TopLine XL"
       ]
     },
     "heroImage": "/img/palm-jumeirah-2.jpg",
@@ -830,12 +638,6 @@ export const publishedCatalogIndex = [
       "ru": "Раздвижные перегородки Slido, встроенная подсветка шкафов Loox5 и архитектурная фурнитура Häfele с установкой в Дубае.",
       "ar": "توريد وتركيب أنظمة الأبواب المنزلقة Slido وإضاءة Loox5 وإكسسوارات الأبواب الألمانية في دبي."
     },
-    "tagline": {
-      "uk": "Інженерний підхід 360°: розсувні двері без нижнього порога, світло всередині меблів та єдина система ключів.",
-      "en": "Zero-threshold sliding doors, integrated cabinet lighting and unified project hardware scheduling.",
-      "ru": "Беспороговые раздвижные перегородки, интегрированный свет внутри столярки и комплексная спецификация проёмов.",
-      "ar": "أبواب منزلقة دون عتبات أرضية، وإضاءة خزائن مدمجة، وجدولة متكاملة لجميع الفتحات المعمارية."
-    },
     "productTypes": {
       "uk": [
         "Розсувні механізми Slido для дерева і скла",
@@ -860,32 +662,6 @@ export const publishedCatalogIndex = [
         "إضاءة الخزائن المدمجة Loox5",
         "مفصلات وأذرع الرفع Free",
         "إكسسوارات وأقفال الأبواب المعمارية"
-      ]
-    },
-    "subcategories": {
-      "uk": [
-        "Розсувні системи Slido",
-        "Інтегроване світло меблів Loox5",
-        "Зʼєднувачі й кріплення Ixconnect",
-        "Електронні замки Dialock"
-      ],
-      "en": [
-        "Slido architectural sliding gear",
-        "Loox5 integrated furniture LED systems",
-        "Precision Ixconnect joinery fittings",
-        "Dialock architectural access locking"
-      ],
-      "ru": [
-        "Раздвижные системы Slido",
-        "Встроенный мебельный свет Loox5",
-        "Мебельные стяжки и фурнитура",
-        "Дверная фурнитура и замки Dialock"
-      ],
-      "ar": [
-        "أنظمة الأبواب المنزلقة Slido",
-        "إضاءة الخزائن والأثاث المدمجة Loox5",
-        "مستلزمات الربط الهندسي Ixconnect",
-        "الأقفال الإلكترونية وإكسسوارات الأبواب"
       ]
     },
     "heroImage": "/img/int-2.jpg",
@@ -960,35 +736,7 @@ export const publishedCatalogIndex = [
       "ru": "Увязываем модульные гостиные и потолочные системы хранения Molteni&C с высотой потолков и привязками электрики, организуем закупку в Брианце и чистовую сборку в…",
       "ar": "ندمج أنظمة المعيشة وخزائن Gliss Master ومقتنيات Heritage من Molteni&C مع ارتفاعات الأسقف وتأسيسات الكهرباء، مع الشحن من إيطاليا والتركيب الدقيق في دبي."
     },
-    "tagline": {
-      "uk": "Від ремісничої майстерні Анджело та Джузеппіни Мольтені 1934 року компанія перетворилася на групу, що поєднує модульну інженерію з музейними перевиданнями Джіо Понті.",
-      "en": "Established by Angelo and Giuseppina Molteni in 1934, the Italian house unites precision aluminum–timber joinery systems directed by Vincent Van Duysen with licensed archival classics.",
-      "ru": "Основанная в 1934 году Анджело и Джузеппиной Мольтени мастерская выросла в промышленно-дизайнерскую группу, соединяющую системную архитектуру Винсента Ван Дуйсена и переиздания Джио Понти.",
-      "ar": "من ورشة حرفية أسسها أنجيلو وجوزيبينا مولتيني عام 1934 إلى صرح تصميمي يجمع بين أنظمة فينسنت فان دويسن وإعادة إصدار أيقونات جيو بونتي."
-    },
     "productTypes": {
-      "uk": [
-        "Heritage Collection (Gio Ponti & Masters)",
-        "Системи зберігання Gliss Master та 505 Up",
-        "Модульні вітальні Paul, Marteen і Cleo"
-      ],
-      "en": [
-        "Heritage Collection (Gio Ponti)",
-        "Gliss Master & 505 Up Architectural Systems",
-        "Paul, Marteen & Cleo Living Islands"
-      ],
-      "ru": [
-        "Heritage Collection (Джио Понти)",
-        "Системы Gliss Master и 505 Up",
-        "Модульные диваны Paul, Marteen и Cleo"
-      ],
-      "ar": [
-        "مجموعة Heritage (جيو بونتي)",
-        "أنظمة خزائن Gliss Master و505 Up",
-        "أنظمة الجلوس Paul وMarteen وCleo"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Heritage Collection (Gio Ponti & Masters)",
         "Системи зберігання Gliss Master та 505 Up",
@@ -1086,35 +834,7 @@ export const publishedCatalogIndex = [
       "ru": "Выстраиваем бесшовную архитектуру помещений на базе систем Poliform: связываем гардеробные Senzafine, модульные диваны Brera и Westside, кухни и отделку стен под…",
       "ar": "نوفر الترابط المعماري الكامل لمنازل دبي باستخدام أنظمة Poliform؛ من غرف ملابس Senzafine وأرائك Brera وحتى المطابخ والتكسيات تحت إشراف هندسي واحد."
     },
-    "tagline": {
-      "uk": "Заснована в 1970 році на базі ремісничої майстерні 1942 року, компанія Poliform перетворила корпусні шафи, кухні й мʼякі меблі на єдину безперервну мову інтерʼєру.",
-      "en": "Founded in 1970 out of a 1942 Brianza family cabinetmaking studio by Alberto Spinelli, Aldo Spinelli and Giovanni Anzani, Poliform excels in clean architectural continuity.",
-      "ru": "Бренд вырос из семейной столярной мастерской 1942 года и с 1970 года развивает философию цельного пространства, где диваны, шкафы, двери и кухни говорят на одном материаловедческом языке.",
-      "ar": "انطلقت Poliform عام 1970 من جذور ورشة نجارة عائلية منذ 1942، لتطوّر مفهوماً معمارياً يربط بين الأثاث والخزائن والمطابخ بلغة مواد موحدة وبساطة مدروسة."
-    },
     "productTypes": {
-      "uk": [
-        "Гардеробні системи Senzafine та Lexis",
-        "Системи вітальні Brera та Westside",
-        "Серія крісел Mad (Marcel Wanders) та столи"
-      ],
-      "en": [
-        "Senzafine Wardrobe Systems",
-        "Brera & Westside Living Collections",
-        "Mad Chairs & Poliform Kitchens (Phoenix)"
-      ],
-      "ru": [
-        "Гардеробные системы Senzafine",
-        "Диваны Brera и Westside",
-        "Крісла Mad та кухні Phoenix / Alea Pro"
-      ],
-      "ar": [
-        "أنظمة خزائن Senzafine",
-        "مجموعات الجلوس Brera وWestside",
-        "كراسي Mad ومطابخ Phoenix وAlea Pro"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Гардеробні системи Senzafine та Lexis",
         "Системи вітальні Brera та Westside",
@@ -1211,35 +931,7 @@ export const publishedCatalogIndex = [
       "ru": "Подбираем под свет и планировку вилл знаковые модели Charles, Camaleonda, Le Bambole и UP Series, проверяем светостойкость обивок и привозим на объект под ключ.",
       "ar": "ننسق توريد ووضع أشهر تصاميم ماريو بيليني وأنطونيو شيتيريو في فلل دبي، مع اختبار مقاومة الأقمشة للشمس وضمان النقل الآمن حتى التركيب النهائي."
     },
-    "tagline": {
-      "uk": "Заснована Пʼєро Амброджо Бузнеллі у 1966 році (первісно C&B Italia), фабрика докорінно змінила меблеву індустрію технологією холодноформованого поліуретану на сталевому каркасі.",
-      "en": "Founded by Piero Ambrogio Busnelli in 1966, B&B Italia revolutionized furniture architecture through cold-cure molded polyurethane foam over tubular steel frames.",
-      "ru": "Созданная Пьеро Амброджо Бузнелли в 1966 году фабрика совершила переворот в дизайне, применив стальной каркас и цельноформованный холодный полиуретан без грубых деревянных коробов.",
-      "ar": "منذ تأسيسها على يد بييرو أمبروجيو بوسنيلي عام 1966، أحدثت الشركة ثورة صناعية باستبدال الهياكل الخشبية الثقيلة بهياكل فولاذية مغلفة برغوة البولي يوريثان المصبوبة على البارد."
-    },
     "productTypes": {
-      "uk": [
-        "Camaleonda (Mario Bellini, 1970)",
-        "Charles (Antonio Citterio, 1997)",
-        "Le Bambole та серія UP5_6 (ікони колекції)"
-      ],
-      "en": [
-        "Camaleonda (Mario Bellini)",
-        "Charles Sectional (Antonio Citterio)",
-        "Le Bambole & UP5_6 Archival Icons"
-      ],
-      "ru": [
-        "Camaleonda (Марио Белліни, 1970 / переиздание)",
-        "Charles (Антонио Читтерио, 1997)",
-        "Le Bambole и кресло UP5_6"
-      ],
-      "ar": [
-        "Camaleonda (ماريو بيليني)",
-        "أرائك Charles (أنطونيو شيتيريو)",
-        "أيقونات Le Bambole وكرسي UP5_6"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Camaleonda (Mario Bellini, 1970)",
         "Charles (Antonio Citterio, 1997)",
@@ -1337,35 +1029,7 @@ export const publishedCatalogIndex = [
       "ru": "Полностью интегрируем кухни Boffi в конструктив дубайской виллы: выводим воду, электрику и вентиляцию в полу точно под остров, привозим из Италии и монтируем с…",
       "ar": "نربط مطابخ Boffi بالهيكل الهندسي للفيلا من خلال تأسيس تصريف المياه والتهوية بدقة تحت الجزر، والشحن من إيطاليا، والتركيب الدقيق بتفاوتات ملليمترية."
     },
-    "tagline": {
-      "uk": "Заснована Пʼєро Боффі у 1934 році майстерня першою вивела кухню з утилітарної зони в парадний архітектурний обʼєм, створивши легендарні системи Minikitchen (1963) і безручкову Xila (1972).",
-      "en": "Originating as Piero Boffi’s Brianza workshop in 1934, the company pioneered built-in kitchen modularity—introducing Joe Colombo’s MoMA-featured Minikitchen (1963) and handleless Xila (1972).",
-      "ru": "С 1934 года дом Boffi превратил кухню в центр гостиной — от культового мобильного блока Minikitchen Джо Коломбо (1963) и первой кухни без ручек Xila (1972) до монолитов Захи Хадид.",
-      "ar": "منذ تأسيسها عام 1934، نقلت Boffi المطبخ من حيز الخدمة إلى قلب الصالة عبر أيقونات مثل Minikitchen (1963) وأول مطبخ بدون مقابض Xila (1972)."
-    },
     "productTypes": {
-      "uk": [
-        "Xila (Luigi Massoni, 1972 / сучасна версія)",
-        "Cove (Zaha Hadid Design) та Salinas (Patricia Urquiola)",
-        "Системи K14, Aprile й ванні модулі Boffi"
-      ],
-      "en": [
-        "Xila Handleless Kitchen System",
-        "Cove (Zaha Hadid) & Salinas",
-        "K14, Aprile & Architectural Bath Integration"
-      ],
-      "ru": [
-        "Xila (первая система без ручек, эволюция с 1972 г.)",
-        "Cove (Zaha Hadid Design) и Salinas",
-        "Системы K14, Aprile и интеграция ванных зон"
-      ],
-      "ar": [
-        "نظام Xila بدون مقابض",
-        "تصاميم Cove وSalinas",
-        "أنظمة K14 وAprile وتكامل الحمامات"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Xila (Luigi Massoni, 1972 / сучасна версія)",
         "Cove (Zaha Hadid Design) та Salinas (Patricia Urquiola)",
@@ -1462,35 +1126,7 @@ export const publishedCatalogIndex = [
       "ru": "Проектируем и устанавливаем кухни Bulthaup b3 с силовой рамой «парящей стены»: берём на себя расчёт креплений в бетон, скрытую инженерию, доставку из Германии и…",
       "ar": "ننفذ مطابخ Bulthaup b3 بنظام الجدار الفولاذي المعلق في فلل دبي، متكفلين بتصميم التثبيت الهيكلي والكهرباء المخفية والشحن من بافاريا والتركيب الدقيق."
     },
-    "tagline": {
-      "uk": "Заснована Мартіном Бультхаупом у 1949 році компанія разом із мислителем Отлем Айхером перетворила кухню з набору шафок на ергономічну систему «живого простору» (System Concept 12, b3 і b2).",
-      "en": "Founded by Martin Bulthaup in 1949 in Lower Bavaria, the house partnered with Bauhaus-rooted theorist Otl Aicher to redefine human-scale culinary architecture through the b3 system.",
-      "ru": "С 1949 года фабрика в Нижней Баварии развивает концепцию эргономики и честных материалов. Легендарная система Bulthaup b3 перенесла весь вес кухни на единую многофункциональную стену-раму.",
-      "ar": "منذ تأسيس مارتن بولتوب للمصنع عام 1949، طورت الشركة بالتعاون مع المفكر التصميمي أوتل آيشر مفاهيم الوضوح الوظيفي مثل نظام Bulthaup b3 الجداري المعلق."
-    },
     "productTypes": {
-      "uk": [
-        "Bulthaup b3 (багатофункціональна стіна)",
-        "Bulthaup b2 («майстерня шеф-кухаря»)",
-        "Bulthaup b Solitaire (архітектурні предмети простору)"
-      ],
-      "en": [
-        "Bulthaup b3 Multi-Function Wall Architecture",
-        "Bulthaup b2 Kitchen Workshop & Workbench",
-        "Bulthaup b Solitaire Open Living Elements"
-      ],
-      "ru": [
-        "Bulthaup b3 (парящая архитектура стены)",
-        "Bulthaup b2 (кухонная мастерская-верстак)",
-        "Bulthaup b Solitaire (открытые объекты зала)"
-      ],
-      "ar": [
-        "نظام Bulthaup b3 الجداري",
-        "مطبخ Bulthaup b2 المنفتح",
-        "وحدات Bulthaup b Solitaire المفتوحة"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Bulthaup b3 (багатофункціональна стіна)",
         "Bulthaup b2 («майстерня шеф-кухаря»)",
@@ -1587,35 +1223,7 @@ export const publishedCatalogIndex = [
       "ru": "Учитываем все конструктивные особенности Valcucine — от углубления рабочей зоны 80 см и противовесов New Logica до безопасной доставки закалённых стеклянных…",
       "ar": "ننسق جميع التفاصيل الفنية لمطابخ Valcucine من أسطح العمل العميقة وأنظمة التوازن الخلفية New Logica وحتى شحن الواجهات الزجاجية المقسّاة وتركيبها في دبي."
     },
-    "tagline": {
-      "uk": "Заснована у 1980 році в Порденоне компанія Valcucine першою відмовилась від токсичних клеєних ДСП-корпусів, представивши систему алюмінієвого каркаса Invitrum зі склом і ультратонкими фасадами.",
-      "en": "Founded in 1980 in Pordenone, Valcucine pioneered dematerialized aluminum framing (Invitrum), solvent-free assembly and balanced gravity-assisted ergonomics.",
-      "ru": "С 1980 года фабрика из Порденоне разрабатывает кухни, где тяжесть ДСП заменена анодированной алюминиевой рамой Invitrum и закалённым стеклом или спечённым камнем толщиной в миллиметры.",
-      "ar": "منذ انطلاقها عام 1980 في بوردينوني، ابتكرت فالكوتشيني هياكل Invitrum المصنوعة من الألمنيوم والزجاج بالكامل دون غراء كيميائي أو خشب مضغوط."
-    },
     "productTypes": {
-      "uk": [
-        "Artematica (алюмінієва рама + скло / камінь)",
-        "Genius Loci (інкрустація та прихована шухляда)",
-        "New Logica / Air Logica (ергономічний задній канал)"
-      ],
-      "en": [
-        "Artematica Seamless Glass & Stone",
-        "Genius Loci Drawer-Craft & Precious Inlays",
-        "New Logica Balanced Back-Panel System"
-      ],
-      "ru": [
-        "Artematica (стекло, керамика, дерево без каркасных стыков)",
-        "Genius Loci (выдвижная панель и авторские вставки)",
-        "New Logica / Air Logica (балансирная стена)"
-      ],
-      "ar": [
-        "نظام Artematica للزجاج والحجر الصامت",
-        "نظام Genius Loci بالدرج المصمم والحرفية النادرة",
-        "منظومة New Logica الخلفية المتوازنة"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Artematica (алюмінієва рама + скло / камінь)",
         "Genius Loci (інкрустація та прихована шухляда)",
@@ -1712,35 +1320,7 @@ export const publishedCatalogIndex = [
       "ru": "Берём на себя полный свет под ключ: увязываем выносные драйверы и закладные узлы ГКЛ под гнущиеся линии La Linea и подвесы Discovery, привозим и программируем сцены.",
       "ar": "نتولى دورة الإضاءة بالكامل لمشروعك في دبي: تأسيس المحولات المخفية وتجاويف الجبس لأنظمة La Linea المنسابة وDiscovery المعلقة وبرمجة المشاهد الضوئية."
     },
-    "tagline": {
-      "uk": "Заснована в 1960 році Ернесто Джісмонді й Серджо Маццою компанія Artemide поєднує архітектурну світлотехніку з музейними обʼєктами на кшталт Tolomeo, Tizio та Eclisse.",
-      "en": "Founded in 1960 in Milan by aeronautical engineer Ernesto Gismondi and Sergio Mazza, Artemide unites optical science with iconic forms displayed at MoMA and the Centre Pompidou.",
-      "ru": "Основанная в 1960 году авиационным инженером Эрнесто Джисмонди и дизайнером Серджо Маццой фабрика превратила свет в науку о комфорте зрения — без слепящего блика и мерцания.",
-      "ar": "تأسست Artemide عام 1960 في ميلانو على يد المهندس إرنستو جيزموندي وسيرجيو ماتسا، لتجمع بين الفيزياء البصرية وتصاميم عرضتها أشهر المتاحف العالمية."
-    },
     "productTypes": {
-      "uk": [
-        "Discovery & Yanzi (архітектурна прозорість)",
-        "La Linea та Alphabet of Light (проєктування обʼєму)",
-        "Tolomeo, Tizio, Eclisse та Demetra (ікони колекції)"
-      ],
-      "en": [
-        "Discovery & Yanzi Architectural Pendants",
-        "La Linea & Alphabet of Light Systems",
-        "Tolomeo, Tizio, Demetra & Eclisse Icons"
-      ],
-      "ru": [
-        "Discovery и Yanzi (невесомые подвесы)",
-        "La Linea и Alphabet of Light (3D-линии света)",
-        "Классика: Tolomeo, Tizio, Eclisse и Demetra"
-      ],
-      "ar": [
-        "وحدات Discovery وYanzi المعلقة",
-        "أنظمة La Linea وAlphabet of Light",
-        "الأيقونات التصميمية: Tolomeo وTizio وDemetra"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Discovery & Yanzi (архітектурна прозорість)",
         "La Linea та Alphabet of Light (проєктування обʼєму)",
@@ -1837,35 +1417,7 @@ export const publishedCatalogIndex = [
       "ru": "Увязываем потолочные чаши up-down и блоки питания в стене/потолке с безупречной точностью, доставляем оригинальные серии Mito, Luna и Sento и настраиваем…",
       "ar": "ننسق التركيبات الغاطسة والمحولات في الأسقف لوحدات Mito وLuna وSento ذات التوجيه بالعدسات والتحكم بالإيماءة وتقنية Occhio Air في دبي."
     },
-    "tagline": {
-      "uk": "Заснована у 1999 році в Мюнхені Акселем Майзе (разом із першою модульною лінійкою Puro) компанія переосмислила світло як цілісну систему оптики, сенсорів жестів і фінішної обробки.",
-      "en": "Established in 1999 in Munich by Axel Meise around the modular Puro head–body system, Occhio treats light as customizable architectural matter—balancing precision lenses with touchless motion sensing.",
-      "ru": "Созданная Акселем Майзе в Мюнхене в 1999 году компания построила целую экосистему: одна линейка покрывает весь дом единой оптикой с индексом CRI 97 и управлением жестом руки.",
-      "ar": "تأسست Occhio في ميونخ عام 1999 على يد أكسل مايزه مع منظومة Puro المعيارية، لتجعل الإضاءة أداة معمارية موحدة بالعدسات الدقيقة والتحكم بالإيماءة عبر كامل المسكن."
-    },
     "productTypes": {
-      "uk": [
-        "Mito (sospeso, aura, raggio, largo)",
-        "Luna та Sento (сферні й двосторонні оптичні системи)",
-        "Più, Coro та Gioia (вбудоване світло і торшери)"
-      ],
-      "en": [
-        "Mito Ring & Arc Luminaires",
-        "Luna Fireball Spheres & Sento Modularity",
-        "Più architectural spots & Gioia reading"
-      ],
-      "ru": [
-        "Mito (кольца подвесные, потолочные и торшеры)",
-        "Luna (парящая сфера) и Sento (линзовая классика)",
-        "Più, Coro и настольная серия Gioia"
-      ],
-      "ar": [
-        "مجموعة Mito الدائرية الفاخرة",
-        "وحدات Luna الكروية وSento المعيارية",
-        "إضاءة Più الغاطسة ومصابيح القراءة Gioia"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Mito (sospeso, aura, raggio, largo)",
         "Luna та Sento (сферні й двосторонні оптичні системи)",
@@ -1962,35 +1514,7 @@ export const publishedCatalogIndex = [
       "ru": "Создаём единый нервный центр освещения и солнцезащиты виллы: от ниш скрытых карнизов Sivoia и щитов диммирования 230V до гравировки латунных кнопок Alisse и…",
       "ar": "نصمم وننفذ منظومة الإضاءة والستائر المتكاملة للفيلا: من تجاويف مسارات Sivoia الصامتة ولوحات HomeWorks إلى نقش أزرار Alisse وPalladiom وبرمجتها حسب نمط الحياة."
     },
-    "tagline": {
-      "uk": "Заснована у 1961 році Джоелом та Рут Спіра після винаходу першого напівпровідникового димера, компанія Lutron стала світовим стандартом архітектурного керування світлом і затіненням.",
-      "en": "Founded in 1961 by physicist Joel Spira and Ruth Spira following their invention of the solid-state rotary dimmer, Lutron anchors global luxury lighting control and automated drapery engineering.",
-      "ru": "Созданная физиком Джоэлом Спира в 1961 году компания подарила миру современный диммер. Сегодня Lutron HomeWorks — мировой бенчмарк надёжного управления светом и моторизованными шторами.",
-      "ar": "تأسست على يد الفيزيائي جويل سبيرا وزوجته روث عام 1961 بعد اختراع أول خافت إضاءة إلكتروني، لتصبح المرجع العالمي للتحكم بالإضاءة والستائر المعمارية."
-    },
     "productTypes": {
-      "uk": [
-        "HomeWorks QSX (центральне ядро резиденції)",
-        "Клавіатури Palladiom та Alisse (дизайн інтерʼєру)",
-        "Sivoia QS та карнизи Palladiom (сонцезахист)"
-      ],
-      "en": [
-        "HomeWorks QSX Architectural Core",
-        "Palladiom & Alisse Signature Keypads",
-        "Sivoia QS & Palladiom Wire-Free/Wired Shades"
-      ],
-      "ru": [
-        "HomeWorks QSX (система управления домом)",
-        "Выключатели и панели Alisse / Palladiom",
-        "Шторные системы Sivoia QS и Palladiom"
-      ],
-      "ar": [
-        "نظام HomeWorks QSX المركزي",
-        "مفاتيح Palladiom وAlisse المعمارية",
-        "أنظمة ستائر Sivoia QS وPalladiom"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "HomeWorks QSX (центральне ядро резиденції)",
         "Клавіатури Palladiom та Alisse (дизайн інтерʼєру)",
@@ -2086,35 +1610,7 @@ export const publishedCatalogIndex = [
       "ru": "Поставляем оригинальную сантехнику двумя этапами: сначала скрытые встраиваемые блоки и термостаты в стройку до плитки, затем лицевые панели PVD после финишной…",
       "ar": "توريد على مرحلتين: وصول الأجسام المخفية ومنظمات الضغط قبل التبليط، ثم تركيب التشطيبات المعدنية PVD بعد جلي الرخام."
     },
-    "tagline": {
-      "uk": "Заснована в 1950 році Алоїсом Дорнбрахтом у Вестфалії фабрика перетворила сантехнічні прилади на елемент високої архітектури, створивши легендарну серію Tara.",
-      "en": "Founded in 1950 by Aloys Dornbracht in Iserlohn, the house transformed utility faucets into architectural sculpture through iconic series designed with Sieger Design.",
-      "ru": "Основанная в 1950 году в Изерлоне фабрика первой вывела форму смесителя на уровень архитектурного символа (легендарная серия Tara с крестовидными вентилями).",
-      "ar": "منذ تأسيسها عام 1950 على يد ألويس دورنبرخت، ارتقت الشركة بخلاطات الحمام إلى قطع معمارية رفيعة عبر سلسلة Tara الأيقونية بالتعاون مع Sieger Design."
-    },
     "productTypes": {
-      "uk": [
-        "Tara та Vaia (архетип сучасної класики)",
-        "MEM та Meta (чистий архітектурний мінімалізм)",
-        "Aquahalo, Sensory Sky та LifeSpa (приватне SPA)"
-      ],
-      "en": [
-        "Tara & Vaia Iconic Series",
-        "MEM, Meta & CL.1 Architectural Lines",
-        "Aquahalo, Sensory Sky & LifeSpa Wellness"
-      ],
-      "ru": [
-        "Tara и Vaia (иконы архитектурной классики)",
-        "MEM, Meta и CL.1 (чистая геометрия)",
-        "Aquahalo, Sensory Sky и LifeSpa (домашние СПА)"
-      ],
-      "ar": [
-        "مجموعتا Tara وVaia الأيقونيتان",
-        "خطوط MEM وMeta وCL.1 المعمارية",
-        "أنظمة Aquahalo وSensory Sky للسبا المنزلي"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Tara та Vaia (архетип сучасної класики)",
         "MEM та Meta (чистий архітектурний мінімалізм)",
@@ -2210,35 +1706,7 @@ export const publishedCatalogIndex = [
       "ru": "Закладываем унифицированные скрытые базы iBox 2 на черновой стройке и комплектуем ванные комнаты редкими цветами FinishPlus (Brushed Brass, Bronze, Black Chrome)…",
       "ar": "نؤسس وحدات iBox العالمية في مرحلة السباكة التأسيسية ونورد ألوان FinishPlus الفاخرة لمجموعات Citterio وEdge وAXOR One مع التركيب الكامل."
     },
-    "tagline": {
-      "uk": "Заснований у 1993 році як авангардний дизайнерський бренд групи Hansgrohe SE, AXOR обʼєднав шварцвальдську гідроінженерію з авторськими лінійками Філіпа Старка, Антоніо Чіттеріо та Barber Osgerby.",
-      "en": "Launched in 1993 as the avant-garde luxury label of Hansgrohe SE, AXOR pairs Black Forest hydraulic precision with bespoke forms crafted alongside Philippe Starck, Antonio Citterio and Barber Osgerby.",
-      "ru": "Выделенный в 1993 году в премиальный дизайнерский бренд концерна Hansgrohe SE, AXOR соединил немецкую механику блоков iBox с почерком лучших мировых архитекторов.",
-      "ar": "انطلقت AXOR عام 1993 كعلامة التصميم الفاخر لمجموعة Hansgrohe SE، جامعةً دقة الهندسة الألمانية بتوقيع فيليب ستارك وأنطونيو شيتيريو وبابر أوسجيربي."
-    },
     "productTypes": {
-      "uk": [
-        "AXOR Citterio / Citterio E / Citterio C",
-        "AXOR One & AXOR Starck (монолітна редукція)",
-        "AXOR Edge & MyEdition (індивідуалізація люкс)"
-      ],
-      "en": [
-        "AXOR Citterio Collection (Antonio Citterio)",
-        "AXOR One & AXOR Starck Collections",
-        "AXOR Edge & AXOR MyEdition Bespoke Plates"
-      ],
-      "ru": [
-        "AXOR Citterio (неоклассика и строгий силуэт)",
-        "AXOR One и AXOR Starck",
-        "AXOR Edge и MyEdition (алмазная огранка и вставки)"
-      ],
-      "ar": [
-        "مجموعة AXOR Citterio (أنطونيو شيتيريو)",
-        "مجموعتا AXOR One وAXOR Starck",
-        "مجموعتا AXOR Edge وMyEdition المخصصتان"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "AXOR Citterio / Citterio E / Citterio C",
         "AXOR One & AXOR Starck (монолітна редукція)",
@@ -2334,35 +1802,7 @@ export const publishedCatalogIndex = [
       "ru": "Исключаем риск заказа несовместимого напряжения 110V: подбираем оригинальные версии 220–240V/50Hz под стандарт Дубая, выводим скрытое питание в инсталляцию и…",
       "ar": "نوفر حصراً الإصدارات المتوافقة مع كهرباء الإمارات (230 فولت / 50 هرتز) لموديلات Neorest وWashlet، مع إخفاء التمديدات كلياً خلف الجدار والتركيب المتقن."
     },
-    "tagline": {
-      "uk": "Заснована у 1917 році в Кітакюсю (первісно Toyo Toki) компанія TOTO у 1980 році представила культову технологію Washlet, задавши світовий стандарт інтелектуальних санвузлів.",
-      "en": "Founded in 1917 in Kitakyushu, TOTO reshaped modern residential hygiene when it debuted Washlet in 1980—pairing antibacterial CeFiONtect ceramic glazing with automated electrolyzed water cleansing.",
-      "ru": "Основанная в 1917 году в Японии фабрика совершила технологический прорыв с запуском Washlet в 1980 году, а серия Neorest стала мировым символом премиальной спа-гигиены.",
-      "ar": "منذ تأسيسها عام 1917 في اليابان وإطلاق Washlet عام 1980، أرست TOTO المعايير العالمية للمراحيض الذكية بطلاء CeFiONtect المانع للالتصاق والتعقيم الذاتي EWATER+."
-    },
     "productTypes": {
-      "uk": [
-        "Neorest NX / WX / LS / AS (флагманська серія)",
-        "Washlet (електронні кришки-біде RP / RW / RX)",
-        "Технології Tornado Flush і глазур CeFiONtect"
-      ],
-      "en": [
-        "Neorest NX, WX, LS & AS Smart Suites",
-        "Washlet RW & RX Architectural Bidet Seats",
-        "CeFiONtect Glaze & Tornado Flush Engineering"
-      ],
-      "ru": [
-        "Neorest NX / WX / LS / AS (скульптурный флагман)",
-        "Washlet RW / RX (в сочетании с подвесной керамикой)",
-        "Глазурь CeFiONtect и вихревой смыв Tornado Flush"
-      ],
-      "ar": [
-        "مجموعة Neorest NX وWX وLS الذكية",
-        "مقاعد Washlet الذكية مع المراحيض المعلقة",
-        "طلاء CeFiONtect وتقنية الدفع المائي Tornado Flush"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Neorest NX / WX / LS / AS (флагманська серія)",
         "Washlet (електронні кришки-біде RP / RW / RX)",
@@ -2459,35 +1899,7 @@ export const publishedCatalogIndex = [
       "ru": "Проектируем и изготавливаем премиальную мебель с австрийской механикой Grass: ровные вертикальные борта Vionaro 8–13 мм, бесшумные петли Tiomos и направляющие до…",
       "ar": "نصمم وننفذ المطابخ وغرف الملابس الفاخرة بآليات Grass النمساوية من جدران أدراج Vionaro النحيفة بسمك 8-13 ملم ومفصلات Tiomos وسكك Dynapro."
     },
-    "tagline": {
-      "uk": "Заснована в 1948 році в Гьохсті (Австрія), компанія Grass стала одним із світових лідерів прецизійної фурнітури, вивівши в індустрію приховані напрямні, монолітні боковини Vionaro й високоточні петлі Tiomos.",
-      "en": "Established in 1948 in Höchst, Vorarlberg, Grass pioneered modern concealed cabinet hardware—bridging sculptural minimal geometry with heavy-duty Austrian mechanics.",
-      "ru": "С 1948 года предприятие в австрийском Форарльберге разрабатывает механизмы, на которых держатся самые престижные европейские кухни: от строгих прямых боковин Vionaro до сверхточных петель Tiomos.",
-      "ar": "منذ تأسيسها عام 1948 في النمسا، تقود Grass ابتكارات آليات الحركة المخفية في الخزائن الأوروبية الفاخرة بدءاً من أدراج Vionaro وحتى مفصلات Tiomos."
-    },
     "productTypes": {
-      "uk": [
-        "Vionaro & Vionaro V8 / V13 (тонкі металеві ящики)",
-        "Tiomos (петлі зі схованим демпфером і 0,9 мм зазором)",
-        "Dynapro & Kinvaro (приховані направляючі та підйомники)"
-      ],
-      "en": [
-        "Vionaro V8 / V13 Metal Drawer Platforms",
-        "Tiomos Concealed Soft-Close Hinges",
-        "Dynapro Slides & Kinvaro Lift Systems"
-      ],
-      "ru": [
-        "Vionaro / Vionaro V8 (супертонкий борт 8 мм)",
-        "Tiomos (шарнирные петли с минимальным зазором)",
-        "Dynapro (40–70 кг) и подъёмники Kinvaro"
-      ],
-      "ar": [
-        "أنظمة أدراج Vionaro V8 وV13 النحيفة",
-        "مفصلات Tiomos عالية الدقة",
-        "سكك Dynapro وأذرع الرفع Kinvaro"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Vionaro & Vionaro V8 / V13 (тонкі металеві ящики)",
         "Tiomos (петлі зі схованим демпфером і 0,9 мм зазором)",
@@ -2586,35 +1998,7 @@ export const publishedCatalogIndex = [
       "ru": "Комплектуем виллы плитами Dekton (устойчивыми к прямому солнцу Дубая +55 °C) и кварцем Silestone: делаем цифровой раскрой, невидимый запил 45° и профессиональный…",
       "ar": "نتولى انتقاء دفعات الألواح وقصها بالماء والليزر بزوايا 45 مدمجة وتركيبها على جزر المطابخ وحواف المسابح وواجهات فلل دبي."
     },
-    "tagline": {
-      "uk": "Виростаючи з родинного підприємства мармуру в Альмерії у 1979 році, концерн Cosentino створив кварц Silestone (1990) та ультракомпактний камінь Dekton шляхом спікання мінералів (PST).",
-      "en": "Evolving from a 1979 family marble quarry enterprise in Almería into a global surface pioneer, Cosentino introduced hybrid mineral Silestone (1990) and carbon-neutral sintered Dekton (PST).",
-      "ru": "Зародившись в 1979 году как семейное мраморное предприятие в Альмерии, концерн создал легендарный кварц Silestone (1990) и прорывной ультракомпакт Dekton, заменяющий натуральный камень на жарких фасадах и у барбекю.",
-      "ar": "تطورت شركة عائلية للرخام في ألميريا منذ عام 1979 لتصبح رائدة الأسطح الهندسية بإطلاقها كوارتز Silestone ثم ألواح Dekton الملبدة الخالية من المسام."
-    },
     "productTypes": {
-      "uk": [
-        "Dekton (ультракомпактні спечені плити PST)",
-        "Silestone HybriQ+ (гібридний мінеральний кварц)",
-        "Sensa & Scalea (захищений натуральний камінь)"
-      ],
-      "en": [
-        "Dekton Sintered Ultracompact Slabs",
-        "Silestone HybriQ+ Mineral Surfaces",
-        "Sensa Stain-Protected Granite & Quartzite"
-      ],
-      "ru": [
-        "Dekton (спечённые ультракомпактные слэбы 4–30 мм)",
-        "Silestone (гибридные минеральные слэбы)",
-        "Sensa (природный камень с молекулярной защитой)"
-      ],
-      "ar": [
-        "ألواح Dekton الملبدة الفائقة التحمل",
-        "أسطح Silestone المعدنية HybriQ+",
-        "أحجار Sensa الطبيعية المحمية ضد البقع"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Dekton (ультракомпактні спечені плити PST)",
         "Silestone HybriQ+ (гібридний мінеральний кварц)",
@@ -2711,35 +2095,7 @@ export const publishedCatalogIndex = [
       "ru": "Проводим дистанционный или очный выбор конкретных слэбов из Италии, рассчитываем равномерную матрицу подсветки за ониксом без «световых пятен» и стыкуем…",
       "ar": "نوفر معاينة الألواح الفردية في فيرونا (ولو عن بُعد بالفيديو)، ونصمم إضاءة الأونيكس الخلفية المتجانسة مع مطابقة Bookmatch الدقيقة في دبي."
     },
-    "tagline": {
-      "uk": "Заснований Луїджі Антоліні в 1956 році під Вероною дім Antolini вибирає по всьому світу унікальні родовища кварциту (на кшталт Amazonite або Taj Mahal), прозорого оніксу й напівдорогоцінних плит Precioustone.",
-      "en": "Founded by Luigi Antolini in 1956 outside Verona, Antolini scouts Earth’s most dramatic mineral quarries—offering hand-finished Exclusive marbles, translucent onyxes and semi-precious Precioustone slabs.",
-      "ru": "Созданный Луиджи Антолини в 1956 году дом из Вероны стал мировым лидером по добыче, обработке и защите экзотических слэбов кварцита, полупрозрачного оникса и полудрагоценных пород.",
-      "ar": "تأسست دار Antolini عام 1956 على يد لويجي أنتوليني قرب فيرونا، وتختص بانتقاء أندر الكتل الجيولوجية من الكوارتزيت والأونيكس الشفاف ومجموعة الأحجار شبه الكريمة Precioustone."
-    },
     "productTypes": {
-      "uk": [
-        "Exclusive Collection (кварцити та рідкісний мармур)",
-        "Precioustone & Translucent Onyx (плити під підсвітку)",
-        "Azerocare Plus & фінішні фактури Lether/Strato"
-      ],
-      "en": [
-        "Exclusive Collection (Amazonite & Exotics)",
-        "Precioustone Gems & Translucent Onyx",
-        "Azerocare Plus & Sculpted Texture Finishes"
-      ],
-      "ru": [
-        "Exclusive Collection (редкий кварцит и мрамор)",
-        "Precioustone (полудрагоценные камни и оникс)",
-        "Защита Azerocare и фактурные обработки (Hydro / Leather)"
-      ],
-      "ar": [
-        "المجموعة الحصرية (الكوارتزيت والرخام النادر)",
-        "مجموعة Precioustone والأونيكس الشفاف",
-        "تقنية حماية Azerocare والتشطيبات المنحوتة"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Exclusive Collection (кварцити та рідкісний мармур)",
         "Precioustone & Translucent Onyx (плити під підсвітку)",
@@ -2837,35 +2193,7 @@ export const publishedCatalogIndex = [
       "ru": "Комплектуем пентхаусы и виллы духом тихой роскоши: увязываем коллекционные барные шкафы, шёлковую обивку, бронзу и декор Armani/Casa с архитектурой помещения.",
       "ar": "ننسق توريد ودمج تصاميم Armani/Casa المميزة من خزائن البار المطلية وأقمشة الحرير المنسوجة ومصابيح Logo والبرونز في مساكن دبي الفاخرة."
     },
-    "tagline": {
-      "uk": "Створений у 2000 році інтерʼєрний дім переклав міланську елегантність високої моди на мову меблів, світла й текстилю: теплі відтінки greige, лакований шпон та делікатні мотиви Азії й Ар-деко.",
-      "en": "Launched in 2000 by Giorgio Armani, Armani/Casa translates Milanese couture proportions into calm residences combining greige palettes, Art-Deco silhouettes, luminous silks and rare veneers.",
-      "ru": "Запущенный в 2000 году интерьерный дом Джорджо Армани объединил миланский минимализм, шёлковые обои и намёки на Ар-деко в узнаваемую эстетику благородных приглушённых тонов greige.",
-      "ar": "منذ إطلاقها عام 2000 على يد جورجيو أرماني، ترجمت الدار أناقة الأزياء الراقية إلى أثاث يمزج بين ألوان الـ greige والآرت ديكو والحرير والقشرة النادرة."
-    },
     "productTypes": {
-      "uk": [
-        "New Icons & Heritage Collector Pieces",
-        "Logo Lamp (еталонний символ бренду з 1982 року)",
-        "Мʼякі вітальні й їдальні групи в гамі greige"
-      ],
-      "en": [
-        "New Icons & Atelier Lacquer Editions",
-        "Logo Table & Architectural Lighting Icons",
-        "Couture Upholstery & Dining Suites"
-      ],
-      "ru": [
-        "New Icons (барные шкафы и коллекционные консоли)",
-        "Logo Lamp и коллекция светильников",
-        "Гостиные, спальни и текстиль в тонах Greige"
-      ],
-      "ar": [
-        "مجموعة New Icons وخزائن الأتيليه",
-        "مصابيح Logo الأيقونية والإضاءة المعمارية",
-        "غرف المعيشة والطعام والمنسوجات الفاخرة"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "New Icons & Heritage Collector Pieces",
         "Logo Lamp (еталонний символ бренду з 1982 року)",
@@ -2963,35 +2291,7 @@ export const publishedCatalogIndex = [
       "ru": "Закладываем несущие металлические балки в потолок под раздвижные полотна Velaria без нижнего порога, делаем контрольный обмер проёмов и монтируем Cover и Zenit…",
       "ar": "نجهز الجسور الفولاذية داخل الأسقف لتثبيت أبواب Velaria المنزلقة بدون سكة أرضية، مع الرفع الليزري وتركيب خزائن Cover وZenit بدقة تامة."
     },
-    "tagline": {
-      "uk": "Заснована у 1956 році в Дезіо (первісно Rima Vetraria), компанія Rimadesio перетворила скло й тонкостінний екструдований алюміній на високоточні архітектурні системи зонування та зберігання.",
-      "en": "Founded in 1956 as Rima Vetraria by Francesco Malberti and Luigi Riboldi, Rimadesio champions ultra-thin extruded aluminum and tempered glass across seamless residential division.",
-      "ru": "Основанная в 1956 году как стекольное производство Rima Vetraria в Брианце фабрика создала узнаваемый язык невесомых конструкций из закалённого стекла и алюминия.",
-      "ar": "منذ تأسيسها عام 1956 كمصنع زجاج في بريانزا (Rima Vetraria)، طورت Rimadesio أنظمة عالمية من الألمنيوم المسحوب الدقيق والزجاج المقسّى."
-    },
     "productTypes": {
-      "uk": [
-        "Cover / Cover Freestanding (скляні гардеробні в стіні)",
-        "Modulor & Zenit (буазері та розпірні стійки підлога-стеля)",
-        "Velaria, Daimon, Sail & Moon (розсувні двері й перегородки)"
-      ],
-      "en": [
-        "Cover & Cover Freestanding Wardrobes",
-        "Modulor Wall Panels & Zenit Walk-In",
-        "Velaria, Sail & Moon Architectural Doors"
-      ],
-      "ru": [
-        "Cover (встроенная архитектура гардеробных)",
-        "Modulor (стеновые панели) и Zenit (стойки)",
-        "Перегородки Velaria, Sail и двери Moon"
-      ],
-      "ar": [
-        "نظام خزائن Cover الزجاجية المتكاملة",
-        "نظام Modulor الجداري وZenit للأدراج والأرفف",
-        "أبواب وفواصل Velaria وSail وMoon"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "Cover / Cover Freestanding (скляні гардеробні в стіні)",
         "Modulor & Zenit (буазері та розпірні стійки підлога-стеля)",
@@ -3088,35 +2388,7 @@ export const publishedCatalogIndex = [
       "ru": "Подбираем модели исключительно с допусками ОАЭ (GCC 230V/50Hz, класс компрессоров для жары), обеспечиваем скрытый подвод воды к пароваркам/льдогенераторам и…",
       "ar": "نوفر حصراً أجهزة الخليج (230V/50Hz) المقاومة للحرارة العالية من الفئة 400 و200 وأفران EB 333 مع حساب تهوية الخزائن وتمديدات المياه والتركيب الاحترافي."
     },
-    "tagline": {
-      "uk": "Ведучи історію з кузні 1683 року у Шварцвальді, компанія Gaggenau перейшла від міцної емальованої технології до випуску перших вбудованих печей і культової 90-см духовки EB 333 зі суцільної 3-міліметрової сталі.",
-      "en": "Dating back to a 1683 Black Forest hammer and nail forge, Gaggenau pioneered signature blue-enamel oven interiors and flush stainless architectural craftsmanship including the hand-assembled 90 cm EB 333.",
-      "ru": "Начав историю в 1683 году со сталелитейной мануфактуры в Шварцвальде, фабрика прославилась фирменной голубой эмалью духовок и вручную собранной 90-см моделью EB 333.",
-      "ar": "تعود جذور Gaggenau إلى مصنع حدادة في الغابة السوداء عام 1683، وابتكرت طلاء المينا الأزرق المقاوم للحرارة وفرن EB 333 بواجهة ستيل بسمك 3 ملم."
-    },
     "productTypes": {
-      "uk": [
-        "400 Series & EB 333 (безручкова архітектурна флагманка)",
-        "Vario 400 & 200 Series (модульні поверхні й витяжка у стіл)",
-        "Холодильні та винні колони серій 400 і 200"
-      ],
-      "en": [
-        "400 Series & Iconic 90cm EB 333 Oven",
-        "Vario 400 Cooktops & Downdraft Extraction",
-        "Modular Cooling, Wine Climate & Espresso Columns"
-      ],
-      "ru": [
-        "Серия 400 и духовка EB 333 (90 см)",
-        "Vario 400 / 200 (индукция, теппаньяки, вытяжки)",
-        "Встроенные холодильные и винные колонны"
-      ],
-      "ar": [
-        "الفئة 400 وفرن EB 333 الأيقوني (90 سم)",
-        "سلسلة مواقد Vario 400 والشفاط المدمج بالسطح",
-        "أعمدة التبريد والثلاجات وخزائن النبيذ"
-      ]
-    },
-    "subcategories": {
       "uk": [
         "400 Series & EB 333 (безручкова архітектурна флагманка)",
         "Vario 400 & 200 Series (модульні поверхні й витяжка у стіл)",
@@ -3159,5 +2431,2425 @@ export const publishedCatalogIndex = [
       "skyline-penthouse"
     ],
     "detailModule": "home-appliances"
+  },
+  {
+    "id": "brand-flexform",
+    "slug": "flexform",
+    "code": "26",
+    "name": "Flexform",
+    "aliases": [
+      "Flexform",
+      "Флексформ",
+      "فليكسفورم"
+    ],
+    "publicationStatus": "published",
+    "category": "premium-furniture",
+    "categories": [
+      "premium-furniture",
+      "outdoor-furniture"
+    ],
+    "founded": "1959",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Меда (Бріанца), Італія · Засновано в 1959 р.",
+      "en": "Meda (Brianza), Italy · Founded 1959",
+      "ru": "Меда (Брианца), Италия · Основано в 1959 г.",
+      "ar": "ميدا (بريانزا)، إيطاليا · تأسست عام 1959"
+    },
+    "leadTime": {
+      "uk": "14–18 тижнів (виготовлення в Меді та доставка в Дубай)",
+      "en": "14–18 weeks bespoke production in Meda & UAE freight",
+      "ru": "14–18 недель (производство в Меде и поставка в Дубай)",
+      "ar": "14–18 أسبوعاً للتصنيع في إيطاليا والشحن إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Преміальні меблі",
+      "en": "Premium Furniture",
+      "ru": "Премиальная мебель",
+      "ar": "الأثاث الفاخر"
+    },
+    "cardMeta": {
+      "uk": "Італія · Groundpiece & Gregory",
+      "en": "Italy · Groundpiece & Gregory Sofa Systems",
+      "ru": "Италия · Groundpiece и Gregory",
+      "ar": "إيطاليا · أنظمة Groundpiece وGregory"
+    },
+    "summary": {
+      "uk": "Підбираємо модульні острівні дивани Groundpiece і мʼякі композиції Perry з урахуванням сонячної експозиції панорамних вікон та кліматичного контролю вілли.",
+      "en": "We specify deep modular seating islands, saddle-hide console armrests and breathable linen upholstery calibrated for bright waterfront salons.",
+      "ru": "Комплектуем гостиные модульными системами Groundpiece и Perry, подбираем седельную кожу для подлокотников-консолей и светлый лён под панорамное остекление.",
+      "ar": "نسقنا أرائك Groundpiece وPerry بأذرع جلد السرج المصنوع يدوياً والأقمشة الطبيعية المتناغمة مع الإطلالات البحرية المفتوحة في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Groundpiece & Gregory (Антоніо Чіттеріо)",
+        "Soft Dream, Asolo та Perry (лінійка віталень)",
+        "Лінійка Flexform Outdoor (Vulcano, Atlante, Tessa)"
+      ],
+      "en": [
+        "Groundpiece & Gregory Sofa Systems",
+        "Soft Dream, Perry & Asolo Lounge Collections",
+        "Flexform Outdoor Terrace Editions"
+      ],
+      "ru": [
+        "Groundpiece и Gregory (системы на кожаном ремне)",
+        "Soft Dream, Asolo и модульный диван Perry",
+        "Уличная линия Flexform Outdoor для террас и патио"
+      ],
+      "ar": [
+        "أنظمة Groundpiece وGregory",
+        "مجموعات Soft Dream وPerry وAsolo",
+        "مجموعة Flexform الخارجية للتراسات"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "minotti",
+      "molteni-c",
+      "living-divani"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "premium-furniture"
+  },
+  {
+    "id": "brand-cassina",
+    "slug": "cassina",
+    "code": "27",
+    "name": "Cassina",
+    "aliases": [
+      "Cassina",
+      "Кассина",
+      "كاسينا"
+    ],
+    "publicationStatus": "published",
+    "category": "premium-furniture",
+    "categories": [
+      "premium-furniture",
+      "designer-furniture"
+    ],
+    "founded": "1927",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Меда (Бріанца), Італія · Засновано в 1927 р.",
+      "en": "Meda (Brianza), Italy · Founded 1927",
+      "ru": "Меда (Брианца), Италия · Основано в 1927 г.",
+      "ar": "ميدا (بريانزا)، إيطاليا · تأسست عام 1927"
+    },
+    "leadTime": {
+      "uk": "14–18 тижнів (номерне виробництво й доставка в ОАЕ)",
+      "en": "14–18 weeks numbered Meda crafting & UAE delivery",
+      "ru": "14–18 недель (сертифицированный выпуск в Меде и доставка в Дубай)",
+      "ar": "14–18 أسبوعاً للتصنيع المرقم والشحن إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Преміальні меблі",
+      "en": "Premium Furniture",
+      "ru": "Премиальная мебель",
+      "ar": "الأثاث الفاخر"
+    },
+    "cardMeta": {
+      "uk": "Італія · Cassina I Maestri",
+      "en": "Italy · Cassina I Maestri Archival Editions",
+      "ru": "Италия · Коллекция I Maestri",
+      "ar": "إيطاليا · مجموعة I Maestri التاريخية المرقمة"
+    },
+    "summary": {
+      "uk": "Комплектуємо вілли серійно-номерними перевиданнями Le Corbusier / Perriand із колекції I Maestri та органічними диванами Sengu, гарантуючи точну автентифікацію.",
+      "en": "We source numbered heritage pieces alongside Patricia Urquiola and Piero Lissoni living suites, managing authentication papers and white-glove UAE placement.",
+      "ru": "Оснащаем объекты номерными переизданиями I Maestri (LC2, LC3, Utrecht) и актуальными диванами Патриции Уркиолы с полным пакетом оригинальной документации.",
+      "ar": "نوفر إصدارات I Maestri المرقمة إلى جانب تشكيلات المعاصرة مثل Sengu، مع ضمان التوثيق الكامل والشحن والتركيب الدقيق في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Cassina I Maestri (LC2, LC3, LC4, Capitol Complex, Utrecht)",
+        "I Contemporanei (Sengu, Moncloud, Maralunga, Soriana)",
+        "Столики, їдальні й обʼєкти (La Rotonda, Doge, Mexico, Accordo)"
+      ],
+      "en": [
+        "Cassina I Maestri Archival Editions",
+        "Sengu, Moncloud & Maralunga Contemporary Living",
+        "Signature Dining & Sculptural Tables"
+      ],
+      "ru": [
+        "Коллекция I Maestri (LC2/LC3, LC4, Capitol Complex, Utrecht)",
+        "I Contemporanei: Sengu, Moncloud, Soriana и Maralunga",
+        "Столы и столовые зоны: La Rotonda, Doge, Ventaglio"
+      ],
+      "ar": [
+        "مجموعة I Maestri التاريخية المرقمة",
+        "تشكيلات المعيشة المعاصرة Sengu وMaralunga",
+        "طاولات الطعام النحتية والكنسول"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bb-italia",
+      "minotti",
+      "flexform"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "premium-furniture"
+  },
+  {
+    "id": "brand-giorgetti",
+    "slug": "giorgetti",
+    "code": "28",
+    "name": "Giorgetti",
+    "aliases": [
+      "Giorgetti",
+      "Джорджетти",
+      "جيورجيتي"
+    ],
+    "publicationStatus": "published",
+    "category": "premium-furniture",
+    "categories": [
+      "premium-furniture"
+    ],
+    "founded": "1898",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Меда (Бріанца), Італія · Засновано в 1898 р.",
+      "en": "Meda (Brianza), Italy · Founded 1898",
+      "ru": "Меда (Брианца), Италия · Основано в 1898 г.",
+      "ar": "ميدا (بريانزا)، إيطاليا · تأسست عام 1898"
+    },
+    "leadTime": {
+      "uk": "16–22 тижні (різьблення й інкрустація масиву дерева на замовлення)",
+      "en": "16–22 weeks master cabinetmaking & UAE delivery",
+      "ru": "16–22 недели (сложное точение массива в Меде и доставка в ОАЭ)",
+      "ar": "16–22 أسبوعاً لأعمال النجارة النحتية والشحن إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Преміальні меблі",
+      "en": "Premium Furniture",
+      "ru": "Премиальная мебель",
+      "ar": "الأثاث الفاخر"
+    },
+    "cardMeta": {
+      "uk": "Італія · Крісла Progetti, Hug та Vesper",
+      "en": "Italy · Progetti, Hug & Vesper Sculptural Seating",
+      "ru": "Италия · Кресла Progetti, Hug и диваны Skyline / Adam",
+      "ar": "إيطاليا · كراسي Progetti وHug وأنظمة الجلوس"
+    },
+    "summary": {
+      "uk": "Поєднуємо авторську пластику горіха каналетто, мармурової мозаїки та тонкої шкіри Giorgetti з архітектурним шпоном і паркетом вашого проєкту.",
+      "en": "We match Giorgetti’s sculpted canaletto walnut grains, inlaid cabinetry and saddlery leather precisely against villa millwork and stone palettes.",
+      "ru": "Увязываем скульптурные формы из ореха каналетто и нежной кожи Giorgetti с буазери, паркетом и камнем виллы, обеспечивая бережную доставку и установку.",
+      "ar": "نطابق درجات خشب الجوز المنحوت والجلود الطبيعية من Giorgetti مع تجاليد الحوائط والرخام في مشروعكم بدبي من التحديد وحتى التسليم."
+    },
+    "productTypes": {
+      "uk": [
+        "Крісла Progetti, Hug та Vesper (архівна пластика)",
+        "Кабінети, бари й системи (Erasmo, Atmosphere, Rei)",
+        "Giorgetti Open-Air та спа-колекції (Apsara, Aldìa)"
+      ],
+      "en": [
+        "Progetti, Hug & Vesper Sculptural Seating",
+        "Executive Studies, Cocktail Cabinets & Atmosphere",
+        "Giorgetti Open-Air Luxury Terrace Collections"
+      ],
+      "ru": [
+        "Кресла Progetti, Hug и диваны Skyline / Adam",
+        "Кабинеты, домашние бары и системы хранения Atmosphere",
+        "Коллекция Open-Air для террас и лаунжей вилл"
+      ],
+      "ar": [
+        "كراسي Progetti وHug وأنظمة الجلوس",
+        "المكاتب التنفيذية وخزائن الضيافة الفاخرة",
+        "تشكيلات Open-Air للتراسات والحدائق الفاخرة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "maxalto",
+      "baxter",
+      "riva-1920"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "custom-furniture"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "premium-furniture"
+  },
+  {
+    "id": "brand-baxter",
+    "slug": "baxter",
+    "code": "29",
+    "name": "Baxter",
+    "aliases": [
+      "Baxter",
+      "Бакстер",
+      "باكستر"
+    ],
+    "publicationStatus": "published",
+    "category": "premium-furniture",
+    "categories": [
+      "premium-furniture",
+      "ultra-luxury"
+    ],
+    "founded": "1990",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Лураго-дʼЕрба (Комо), Італія · Засновано в 1990 р.",
+      "en": "Lurago d’Erba (Como), Italy · Founded 1990",
+      "ru": "Лураго-д’Эрба (Комо), Италия · Основано в 1990 г.",
+      "ar": "لوراغو ديربا (كومو)، إيطاليا · تأسست عام 1990"
+    },
+    "leadTime": {
+      "uk": "14–18 тижнів (ручний розкрій шкіри та мармуру в Італії)",
+      "en": "14–18 weeks artisan leather craft & UAE freight",
+      "ru": "14–18 недель (ручной пошив кож и фрахт в Дубай)",
+      "ar": "14–18 أسبوعاً للصناعة الحرفية والشحن إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Преміальні меблі",
+      "en": "Premium Furniture",
+      "ru": "Премиальная мебель",
+      "ar": "الأثاث الفاخر"
+    },
+    "cardMeta": {
+      "uk": "Італія · Budapest Soft, Miami Beach та Tactile",
+      "en": "Italy · Budapest Soft, Miami Beach & Tactile Sofas",
+      "ru": "Италия · Диваны Budapest Soft, Miami Beach и Tactile",
+      "ar": "إيطاليا · أرائك Budapest Soft وMiami Beach وTactile"
+    },
+    "summary": {
+      "uk": "Координуємо добір шліфованої нубукової шкіри, рідкісного мармуру Patagonia і латунних елементів Baxter, доставляючи дивани та масивні столи в ОАЕ без пошкоджень.",
+      "en": "We curate signature full-grain nubuck hides, exotic Patagonia marble table tops and cast brass details from Como directly into your Dubai residence.",
+      "ru": "Подбираем уникальные артикулы натуральной кожи нубук/анилин, редкие слэбы камня и античную латунь, организуя климатическую доставку и финальный уход за кожей в ОАЕ.",
+      "ar": "ننسق اختيار جلود النوبوك والأنيلين النادرة مع ألواح الرخام الطبيعي والنحاس المصقول، وندير الشحن المبرد والتركيب والعناية الاحترافية في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Budapest Soft, Miami Beach та Tactile (Паола Навоне / Італія)",
+        "Chester Moon та Piaf (сучасна інтерпретація капітоне)",
+        "Мармурові столи, консолі й світло (Lagos, Ronchamp, Hesperide)"
+      ],
+      "en": [
+        "Budapest Soft, Miami Beach & Tactile Sofas",
+        "Chester Moon & Piaf Contemporary Couture",
+        "Exotic Stone Tables, Bars & Lighting Atelier"
+      ],
+      "ru": [
+        "Диваны Budapest Soft, Miami Beach и Tactile",
+        "Chester Moon и Piaf (авторская стёжка капитоне)",
+        "Столы из редкого мрамора, латунь и светильники"
+      ],
+      "ar": [
+        "أرائك Budapest Soft وMiami Beach وTactile",
+        "أيقونات Chester Moon وPiaf",
+        "طاولات الرخام النادر والنحاس والإضاءة الفنية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "fendi-casa",
+      "giorgetti",
+      "minotti"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "premium-furniture"
+  },
+  {
+    "id": "brand-maxalto",
+    "slug": "maxalto",
+    "code": "30",
+    "name": "Maxalto",
+    "aliases": [
+      "Maxalto",
+      "Максальто",
+      "ماكسالتو"
+    ],
+    "publicationStatus": "published",
+    "category": "premium-furniture",
+    "categories": [
+      "premium-furniture"
+    ],
+    "founded": "1975",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Новедрате (Комо), Італія · Засновано в 1975 р.",
+      "en": "Novedrate (Como), Italy · Founded 1975",
+      "ru": "Новедрате (Комо), Италия · Основано в 1975 г.",
+      "ar": "نوفيدراتي (كومو)، إيطاليا · تأسست عام 1975"
+    },
+    "leadTime": {
+      "uk": "14–18 тижнів (франко-фабрика Новедрате та логістика в ОАЕ)",
+      "en": "14–18 weeks Novedrate craftsmanship & UAE shipping",
+      "ru": "14–18 недель (производство B&B Group в Италии и поставка в Дубай)",
+      "ar": "14–18 أسبوعاً للتصنيع الإيطالي والشحن إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Преміальні меблі",
+      "en": "Premium Furniture",
+      "ru": "Премиальная мебель",
+      "ar": "الأثاث الفاخر"
+    },
+    "cardMeta": {
+      "uk": "Італія · Febo & Arbiter",
+      "en": "Italy · Febo & Arbiter Signature Living",
+      "ru": "Италия · Коллекции Febo и Arbiter",
+      "ar": "إيطاليا · تشكيلات Febo وArbiter المميزة"
+    },
+    "summary": {
+      "uk": "Інтегруємо дивани Apollo, фірмові крісла Febo з відкритим кравецьким швом та шафи з тонованого шеллаком дуба в респектабельні простори без перевантаження золотом.",
+      "en": "We match Maxalto’s tailored blanket-stitched seating, burnished brass hardware and shellac-finished timber casegoods into serene Dubai estates.",
+      "ru": "Увязываем коллекции Антонио Читтерио (Apollo, Febo, Simplice) с благородным шеллаком, матовой бронзой и текстилем, доставляя в Дубай под ключ.",
+      "ar": "ندمج تصاميم أنطونيو تشيتيريو مثل أرائك Apollo ومقاعد Febo المطرزة يدوياً وخزائن خشب البلوط المصقول بالشيلاك داخل مشاريعكم في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Febo & Arbiter (скульптурний комфорт і кравецький шов)",
+        "Apollo & Lucrezia (мʼяка геометрія віталень)",
+        "Корпусні вітрини й столи (Alcor, Pathos, Recipio, Dives)"
+      ],
+      "en": [
+        "Febo & Arbiter Signature Living",
+        "Apollo & Lucrezia Sofas",
+        "Alcor Sideboards & Pathos Stone Tables"
+      ],
+      "ru": [
+        "Коллекции Febo и Arbiter (флагманская мягкость)",
+        "Диваны Apollo, Lucrezia и кресла Caratos",
+        "Корпусная мебель Alcor и каменные столы Pathos"
+      ],
+      "ar": [
+        "تشكيلات Febo وArbiter المميزة",
+        "أرائك Apollo وLucrezia وكراسي Caratos",
+        "خزائن Alcor وطاولات Pathos الرخامية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bb-italia",
+      "giorgetti",
+      "minotti"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "premium-furniture"
+  },
+  {
+    "id": "brand-living-divani",
+    "slug": "living-divani",
+    "code": "31",
+    "name": "Living Divani",
+    "aliases": [
+      "Living Divani",
+      "Ливинг Дивани",
+      "ليفينج ديفاني"
+    ],
+    "publicationStatus": "published",
+    "category": "premium-furniture",
+    "categories": [
+      "premium-furniture",
+      "outdoor-furniture"
+    ],
+    "founded": "1969",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Анцано-дель-Парко (Комо), Італія · Засновано в 1969 р.",
+      "en": "Anzano del Parco (Como), Italy · Founded 1969",
+      "ru": "Анцано-дель-Парко (Комо), Италия · Основано в 1969 г.",
+      "ar": "أنزانو ديل باركو (كومو)، إيطاليا · تأسست عام 1969"
+    },
+    "leadTime": {
+      "uk": "12–16 тижнів (виготовлення під індивідуальний вибір тканини)",
+      "en": "12–16 weeks Como crafting & UAE air/sea freight",
+      "ru": "12–16 недель (изготовление на заказ в Комо и доставка в Дубай)",
+      "ar": "12–16 أسبوعاً للتصنيع الإيطالي والشحن إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Преміальні меблі",
+      "en": "Premium Furniture",
+      "ru": "Премиальная мебель",
+      "ar": "الأثاث الفاخر"
+    },
+    "cardMeta": {
+      "uk": "Італія · Extrasoft",
+      "en": "Italy · Extrasoft Free-Form Island Seating",
+      "ru": "Италия · Extrasoft",
+      "ar": "إيطاليا · نظام Extrasoft الجزري الحر"
+    },
+    "summary": {
+      "uk": "Вибудовуємо безмежні модульні ланцюги Extrasoft та невагомі на сталевому каркасі Ile Club, точно розраховуючи відступи до вітражів і підлогові килими.",
+      "en": "We map free-flowing Extrasoft islands and crisp floating platforms cleanly across glass-walled villas, matching matte linen weaves and UV stability.",
+      "ru": "Формируем модульные островки Extrasoft и линейные композиции Neowall без перегрузки пространства, точно увязывая высоту с панорамным остеклением.",
+      "ar": "ننسق تشكيلات Extrasoft المرنة ومنصات Neowall والأرائك الطافية مع المساحات المفتوحة والإطلالات البانورامية، متكفلين بالاختيار والشحن والتركيب."
+    },
+    "productTypes": {
+      "uk": [
+        "Extrasoft (модульна революція комфорту)",
+        "Neowall & Ile Club (чітка геометрія Пʼєро Ліссоні)",
+        "Крісла Frog, Era та Outdoor лінійка"
+      ],
+      "en": [
+        "Extrasoft Free-Form Island Seating",
+        "Neowall & Ile Club Architectural Lines",
+        "Frog, Era Accent Chairs & Outdoor Series"
+      ],
+      "ru": [
+        "Extrasoft (знаковая бескаркасная модульность)",
+        "Neowall, Ile Club и системные модели Sumo",
+        "Кресла Frog, Era и уличная линия Outdoor"
+      ],
+      "ar": [
+        "نظام Extrasoft الجزري الحر",
+        "تشكيلات Neowall وIle Club وSumo",
+        "كراسي Frog وEra ومجموعات التراس الخارجية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "flexform",
+      "minotti",
+      "molteni-c"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "premium-furniture"
+  },
+  {
+    "id": "brand-porro",
+    "slug": "porro",
+    "code": "32",
+    "name": "Porro",
+    "aliases": [
+      "Porro",
+      "Порро",
+      "بورو"
+    ],
+    "publicationStatus": "published",
+    "category": "premium-furniture",
+    "categories": [
+      "premium-furniture",
+      "dressing-systems"
+    ],
+    "founded": "1925",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Монтесоларо-ді-Карімате (Бріанца), Італія · Засновано в 1925 р.",
+      "en": "Montesolaro di Carimate (Brianza), Italy · Founded 1925",
+      "ru": "Монтесоларо (Брианца), Италия · Основано в 1925 г.",
+      "ar": "مونتيسولارو دي كاريماتي (بريانزا)، إيطاليا · تأسست عام 1925"
+    },
+    "leadTime": {
+      "uk": "14–18 тижнів (гардеробні Storage та індивідуальні меблі)",
+      "en": "14–18 weeks Carimate fabrication & Dubai installation",
+      "ru": "14–18 недель (выпуск Storage / System и монтаж в ОАЭ)",
+      "ar": "14–18 أسبوعاً للتصنيع الدقيق والتركيب في دبي"
+    },
+    "categoryLabel": {
+      "uk": "Преміальні меблі",
+      "en": "Premium Furniture",
+      "ru": "Премиальная мебель",
+      "ar": "الأثاث الفاخر"
+    },
+    "cardMeta": {
+      "uk": "Італія · Гардеробна система Storage та перегородки Glide",
+      "en": "Italy · Storage Walk-In Closets & Glide Partitions",
+      "ru": "Италия · Гардеробные Storage, Boiserie и двери Glide",
+      "ar": "إيطاليا · غرف الملابس Storage وأبواب Glide المنزلقة"
+    },
+    "summary": {
+      "uk": "Готуємо ніші й підвід електрики 24V для відкритих гардеробних Storage, скляних дверей Iron та бібліотек System, поєднуючи 100-річне ремесло з ювелірним монтажем.",
+      "en": "From wireless-integrated shelf lighting to laser-flat screed prep for glazed Storage walk-in closets, we execute complete Porro architecture in Dubai.",
+      "ru": "Заранее выводим скрытые блоки питания 24V и готовим проёмы под гардеробные Storage и стеллажи System, доставляя и монтируя системы с микронными зазорами.",
+      "ar": "نتولى تأسيس تمديدات الإضاءة المخفية 24 فولت وتسوية الجدران لخزائن Storage الزجاجية ومكتبات System مع الشحن والتركيب الدقيق في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Гардеробна система Storage та перегородки Glide",
+        "System & Boutique (бібліотеки та стінові композиції)",
+        "Столи Ferro, Materic та стільці Romby"
+      ],
+      "en": [
+        "Storage Walk-In Closets & Glide Partitions",
+        "System Modular Bookcases & Boutique",
+        "Ferro, Materic & Jeff Architectural Tables"
+      ],
+      "ru": [
+        "Гардеробные Storage, Boiserie и двери Glide",
+        "Библиотеки System и системы хранения Modern",
+        "Столы Ferro, Materic и кресла Romby / Voyage"
+      ],
+      "ar": [
+        "غرف الملابس Storage وأبواب Glide المنزلقة",
+        "مكتبات System ووحدات التخزين Modern",
+        "طاولات Ferro وMateric وكراسي Romby"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "rimadesio",
+      "poliform",
+      "molteni-c"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "custom-furniture"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "premium-furniture"
+  },
+  {
+    "id": "brand-riva-1920",
+    "slug": "riva-1920",
+    "code": "33",
+    "name": "Riva 1920",
+    "aliases": [
+      "Riva 1920",
+      "Рива 1920",
+      "ريفا 1920"
+    ],
+    "publicationStatus": "published",
+    "category": "premium-furniture",
+    "categories": [
+      "premium-furniture"
+    ],
+    "founded": "1920",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Канту (Бріанца), Італія · Засновано в 1920 р.",
+      "en": "Cantù (Brianza), Italy · Founded 1920",
+      "ru": "Канту (Брианца), Италия · Основано в 1920 г.",
+      "ar": "كانتو (بريانزا)، إيطاليا · تأسست عام 1920"
+    },
+    "leadTime": {
+      "uk": "14–20 тижнів (добір масиву дерева каурі / брікколе й доставка)",
+      "en": "14–20 weeks timber slab selection & Dubai rigging",
+      "ru": "14–20 недель (отбор слэбов дерева в Канту и поставка в ОАЭ)",
+      "ar": "14–20 أسبوعاً لاختيار الألواح الخشبية النادرة والشحن لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Преміальні меблі",
+      "en": "Premium Furniture",
+      "ru": "Премиальная мебель",
+      "ar": "الأثاث الفاخر"
+    },
+    "cardMeta": {
+      "uk": "Італія · Столи Millennium / Authentic Kauri",
+      "en": "Italy · 50,000-Year Kauri Monolithic Tables",
+      "ru": "Италия · Коллекционные столы из реликтового Каури",
+      "ar": "إيطاليا · طاولات خشب الكاوري الأثري"
+    },
+    "summary": {
+      "uk": "Погоджуємо конкретний цільний слэб стародавнього Каурі чи венеціанських брікколе, забезпечуємо клімат-доставку в Дубай і правильне такелажне розміщення.",
+      "en": "We match exact raw Kauri or American walnut slab grain geometry from Cantù prior to dispatch, preserving moisture equilibrium safely in UAE villas.",
+      "ru": "Показываем фото доступных слэбов на складе в Канту для выбора рисунка, обеспечиваем доставку без перепадов влажности и бережную сборку.",
+      "ar": "نستعرض معكم صور الألواح الخشبية الحقيقية من مخزون كانتو لاختيار اللوح الفريد ونضمن النقل المبرد والتثبيت في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Столи Millennium / Authentic Kauri (субфосильне дерево)",
+        "Лінійка Briccole Venezia та вікові горіхові столи (Earth / Bedrock)",
+        "Ароматні скульптури з ліванського кедра і комоди"
+      ],
+      "en": [
+        "50,000-Year Kauri Monolithic Tables",
+        "Venetian Briccole Oak & Bedrock Walnut",
+        "Hand-Lathed Cedar Sculptures & Cabinetmaking"
+      ],
+      "ru": [
+        "Коллекционные столы из реликтового Каури (до 50 000 лет)",
+        "Серия Briccole Venezia и слэбы грецкого ореха Bedrock",
+        "Скульптурные кресла из кедра (Molletta, Clessidra)"
+      ],
+      "ar": [
+        "طاولات خشب الكاوري الأثري (50,000 عام)",
+        "مجموعة البندقية Briccole وألواح الجوز الطبيعي",
+        "منحوتات ومقاعد خشب الأرز الفواح"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "giorgetti",
+      "baxter",
+      "porro"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "premium-furniture"
+  },
+  {
+    "id": "brand-siematic",
+    "slug": "siematic",
+    "code": "34",
+    "name": "SieMatic",
+    "aliases": [
+      "SieMatic",
+      "Зиматик",
+      "Сіематік",
+      "سيماتيك"
+    ],
+    "publicationStatus": "published",
+    "category": "kitchens",
+    "categories": [
+      "kitchens"
+    ],
+    "founded": "1929",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Льоне (Вестфалія), Німеччина · Засновано в 1929 р.",
+      "en": "Löhne (North Rhine-Westphalia), Germany · Founded 1929",
+      "ru": "Лёне (Вестфалия), Германия · Основано в 1929 г.",
+      "ar": "لونه (شمال الراين)، ألمانيا · تأسست عام 1929"
+    },
+    "leadTime": {
+      "uk": "14–18 тижнів (німецька збірка в Льоне та доставка в Дубай)",
+      "en": "14–18 weeks Löhne crafting & UAE fit-out",
+      "ru": "14–18 недель (производство в Германии, доставка и монтаж в ОАЭ)",
+      "ar": "14–18 أسبوعاً للتصنيع الألماني والشحن والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Кухні",
+      "en": "Kitchens",
+      "ru": "Кухни",
+      "ar": "المطابخ المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · SieMatic SLX PURE",
+      "en": "Germany · SieMatic SLX & S2 Handleless Pure",
+      "ru": "Германия · SieMatic SLX и S2 PURE",
+      "ar": "ألمانيا · أنظمة SieMatic SLX وS2 PURE"
+    },
+    "summary": {
+      "uk": "Проєктуємо інтегроване підсвічування парящого острова SLX, увʼязуємо витяжки Bora/Gaggenau і виконуємо чистовий німецький монтаж на обʼєктах ОАЕ.",
+      "en": "We engineer illuminated SLX handle-recess profiles, coordinate recessed downdraft exhausts beneath floor slabs and oversee German installation in Dubai.",
+      "ru": "Проектируем световые парящие каналы SLX, закладываем электрику и отвод воздуха в стяжку под остров и выполняем монтаж по немецким допускам.",
+      "ar": "ننسق الإضاءة المخفية في مسارات ألمنيوم SLX، وتمديدات الشفط الأرضي تحت الجزر، وندير التوريد والتركيب الألماني الدقيق في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "SieMatic SLX PURE (парящий світловий шов)",
+        "SieMatic MONDIAL (архітектурна скульптурність)",
+        "SieMatic CLASSIC & URBAN (вічна елегантність і гнучкість)"
+      ],
+      "en": [
+        "SieMatic SLX & S2 Handleless Pure",
+        "SieMatic MONDIAL Geometric Luxury",
+        "SieMatic CLASSIC & URBAN Suites"
+      ],
+      "ru": [
+        "SieMatic SLX и S2 PURE (световой парящий шов)",
+        "SieMatic MONDIAL (выразительная геометрия камня и металла)",
+        "Линии CLASSIC (рамка) и URBAN (свободная компоновка)"
+      ],
+      "ar": [
+        "أنظمة SieMatic SLX وS2 PURE",
+        "مجموعة SieMatic MONDIAL الهندسية",
+        "تشكيلات CLASSIC وURBAN المتكاملة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bulthaup",
+      "poggenpohl",
+      "boffi"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "kitchens"
+  },
+  {
+    "id": "brand-poggenpohl",
+    "slug": "poggenpohl",
+    "code": "35",
+    "name": "Poggenpohl",
+    "aliases": [
+      "Poggenpohl",
+      "Поггенполь",
+      "بوغينبول"
+    ],
+    "publicationStatus": "published",
+    "category": "kitchens",
+    "categories": [
+      "kitchens"
+    ],
+    "founded": "1892",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Херфорд (Вестфалія), Німеччина · Засновано в 1892 р.",
+      "en": "Herford (North Rhine-Westphalia), Germany · Founded 1892",
+      "ru": "Херфорд (Вестфалия), Германия · Основано в 1892 г.",
+      "ar": "هيرفورد (شمال الراين)، ألمانيا · تأسست عام 1892"
+    },
+    "leadTime": {
+      "uk": "14–18 тижнів (виготовлення в Херфорді та інтеграція у Дубаї)",
+      "en": "14–18 weeks Herford manufacturing & UAE assembly",
+      "ru": "14–18 недель (завод Херфорд, логистика и чистовая сборка в Дубае)",
+      "ar": "14–18 أسبوعاً للتصنيع في هيرفورد والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Кухні",
+      "en": "Kitchens",
+      "ru": "Кухни",
+      "ar": "المطابخ المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · Poggenpohl +MODO",
+      "en": "Germany · Poggenpohl +MODO Architectural Island",
+      "ru": "Германия · Poggenpohl +MODO",
+      "ar": "ألمانيا · نظام Poggenpohl +MODO الشهير"
+    },
+    "summary": {
+      "uk": "Втілюємо концепції масивних стільниць +MODO з висувними лотками й парящих безручкових баз +VENOVO та +SEGMENTO у видових дубайських віллах.",
+      "en": "We engineer signature +MODO cantilevered thick stone decks, crisp handleless +SEGMENTO tall walls and floating +VENOVO islands smoothly into UAE villa layouts.",
+      "ru": "Проектируем интеграцию знакового острова +MODO с массивной столешницей и выдвижными поддонами, а также безручковой серии +SEGMENTO в конструктив виллы.",
+      "ar": "ننفذ تأسيسات وتوريد مطابخ +MODO ذات الأسطح السميكة والأدراج المكشوفة وتصاميم +SEGMENTO و+VENOVO بدقة متكاملة في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Poggenpohl +MODO (Хорхе Пенсі)",
+        "Poggenpohl +SEGMENTO (чистота безручкових площин)",
+        "Poggenpohl +VENOVO та +ARTESIO"
+      ],
+      "en": [
+        "Poggenpohl +MODO Architectural Island",
+        "Poggenpohl +SEGMENTO Pure & Minimal",
+        "Poggenpohl +VENOVO & +ARTESIO"
+      ],
+      "ru": [
+        "Poggenpohl +MODO (толстая парящая столешница)",
+        "Poggenpohl +SEGMENTO (идеальные плоские фасады)",
+        "Линии +VENOVO (парящая архитектура) и +ARTESIO"
+      ],
+      "ar": [
+        "نظام Poggenpohl +MODO الشهير",
+        "مجموعة Poggenpohl +SEGMENTO الصافية",
+        "أنظمة +VENOVO الطافية و+ARTESIO"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "siematic",
+      "bulthaup",
+      "arclinea"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "kitchens"
+  },
+  {
+    "id": "brand-scavolini",
+    "slug": "scavolini",
+    "code": "36",
+    "name": "Scavolini",
+    "aliases": [
+      "Scavolini",
+      "Скаволини",
+      "سكافوليني"
+    ],
+    "publicationStatus": "published",
+    "category": "kitchens",
+    "categories": [
+      "kitchens"
+    ],
+    "founded": "1961",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Монтелаббате (Пезаро), Італія · Засновано в 1961 р.",
+      "en": "Montelabbate (Pesaro), Italy · Founded 1961",
+      "ru": "Монтелаббате (Пезаро), Италия · Основано в 1961 г.",
+      "ar": "مونتيلاباتي (بيزارو)، إيطاليا · تأسست عام 1961"
+    },
+    "leadTime": {
+      "uk": "10–14 тижнів (виробництво в Пезаро та логістика в ОАЕ)",
+      "en": "10–14 weeks Pesaro production & UAE delivery",
+      "ru": "10–14 недель (изготовление в Италии, логистика и сборка в Дубае)",
+      "ar": "10–14 أسبوعاً للتصنيع الإيطالي والشحن إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Кухні",
+      "en": "Kitchens",
+      "ru": "Кухни",
+      "ar": "المطابخ المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Formalia & Status System",
+      "en": "Italy · Formalia & Architectural Aluminum Shelving",
+      "ru": "Италия · Formalia",
+      "ar": "إيطاليا · نظام Formalia والرفوف المعدنية المفتوحة"
+    },
+    "summary": {
+      "uk": "Проєктуємо кухні-вітальні на базі систем Formalia, DeLinea та LiberaMente для апартаментів і сімейних резиденцій, узгоджуючи інженерію, доставку та фінішний монтаж.",
+      "en": "We specify Scavolini’s open modular kitchen-living combinations (Formalia, DeLinea, Carattere) synchronously with rough-in MEP and local installation in Dubai.",
+      "ru": "Комплектуем апартаменты и виллы коллекциями Formalia, DeLinea и LiberaMente, выдерживая баланс эстетики, сроков поставки и ресурса для ежедневной готовки.",
+      "ar": "نوفر تصاميم Formalia وDeLinea وLiberaMente المرنة لتكامل المطبخ مع غرفة المعيشة، مع متابعة التأسيسات الكهربائية والصحية والتركيب بدبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Formalia & Status System (Фабіо Новембре / Vuesse)",
+        "DeLinea & LiberaMente (безручкова ергономіка)",
+        "Carattere & Diesel Social Kitchen"
+      ],
+      "en": [
+        "Formalia & Architectural Aluminum Shelving",
+        "DeLinea & LiberaMente Handleless Editions",
+        "Carattere Contemporary Classic & Diesel Living"
+      ],
+      "ru": [
+        "Formalia (дизайн Витторе Ниолу и Vuesse)",
+        "DeLinea и LiberaMente (чистые фасады без ручек)",
+        "Carattere (тонкая классика) и индастриал Diesel Social"
+      ],
+      "ar": [
+        "نظام Formalia والرفوف المعدنية المفتوحة",
+        "أنظمة DeLinea وLiberaMente بدون مقابض",
+        "تشكيلات Carattere الكلاسيكية وDiesel"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "ernestomeda",
+      "pedini",
+      "arclinea"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "kitchens"
+  },
+  {
+    "id": "brand-arclinea",
+    "slug": "arclinea",
+    "code": "37",
+    "name": "Arclinea",
+    "aliases": [
+      "Arclinea",
+      "Арклинеа",
+      "أركلينيا"
+    ],
+    "publicationStatus": "published",
+    "category": "kitchens",
+    "categories": [
+      "kitchens"
+    ],
+    "founded": "1925",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Кальдоньо (Віченца), Італія · Засновано в 1925 р.",
+      "en": "Caldogno (Vicenza), Italy · Founded 1925",
+      "ru": "Кальдоньо (Виченца), Италия · Основано в 1925 г.",
+      "ar": "كالدوغنو (فيتشنزا)، إيطاليا · تأسست عام 1925"
+    },
+    "leadTime": {
+      "uk": "16–22 тижні (виготовлення PVD сталі й масиву у Віченці)",
+      "en": "16–22 weeks PVD stainless crafting & UAE installation",
+      "ru": "16–22 недели (спецзаказ PVD стали в Италии и монтаж в Дубае)",
+      "ar": "16–22 أسبوعاً لتصنيع الستيل والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Кухні",
+      "en": "Kitchens",
+      "ru": "Кухни",
+      "ar": "المطابخ المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Italia & Convivium",
+      "en": "Italy · Italia & Convivium Culinary Islands",
+      "ru": "Италия · Italia и Convivium",
+      "ar": "إيطاليا · أنظمة الطهي Italia وConvivium"
+    },
+    "summary": {
+      "uk": "Проєктуємо шоу-острови Italia та Convivium із фірмовою PVD-сталлю і підвісними світловими витяжками Era, синхронізуючи вентиляцію великої потужності на віллі.",
+      "en": "We align heavy commercial-grade induction loads, ceiling Era exhaust canopies and seamless PVD stainless benchtop welding cleanly into luxury Dubai kitchens.",
+      "ru": "Закладываем мощную вытяжную вентиляцию, подвод воды под гурмэ-мойки и монтируем культовую PVD-сталь и камень коллекций Антонио Читтерио.",
+      "ar": "نجهز تأسيسات الشفط القوية والكهرباء ثلاثية الطور لتركيب مطابخ Italia وConvivium المصنوعة من الستيل المقاوم بالPVD في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Italia & Convivium (ікони Антоніо Чіттеріо)",
+        "Lignum et Lapis (різьблений масив і монолітний камінь)",
+        "Системи кишенькових шаф Principia, Thea та Pocket Doors"
+      ],
+      "en": [
+        "Italia & Convivium Culinary Islands",
+        "Lignum et Lapis Sculpted Stone & Timber",
+        "Thea, Principia & Pocket-Door Walls"
+      ],
+      "ru": [
+        "Italia и Convivium (легенды шеф-архитектуры)",
+        "Lignum et Lapis (рифлёный массив и каменный остров)",
+        "Thea, Principia и система скрытых стен New Pocket Door"
+      ],
+      "ar": [
+        "أنظمة الطهي Italia وConvivium",
+        "مجموعة Lignum et Lapis من الخشب والحجر",
+        "أنظمة Thea وPrincipia والأبواب الجيبية المخفية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "boffi",
+      "bulthaup",
+      "dada"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "kitchens"
+  },
+  {
+    "id": "brand-dada",
+    "slug": "dada",
+    "code": "38",
+    "name": "Dada",
+    "aliases": [
+      "Dada",
+      "Dada Engineered",
+      "Molteni&C|Dada",
+      "Дада",
+      "دادا"
+    ],
+    "publicationStatus": "published",
+    "category": "kitchens",
+    "categories": [
+      "kitchens"
+    ],
+    "founded": "1926",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Мезеро (Мілан), Італія · Засновано в 1926 р.",
+      "en": "Mesero (Milan), Italy · Founded 1926",
+      "ru": "Мезеро (Милан), Италия · Основано в 1926 г.",
+      "ar": "ميزيرو (ميلانو)، إيطاليا · تأسست عام 1926"
+    },
+    "leadTime": {
+      "uk": "16–20 тижнів (колекції Molteni&C|Dada Engineered)",
+      "en": "16–20 weeks Molteni Group crafting & Dubai fit-out",
+      "ru": "16–20 недель (завод Мезеро и монтаж в Дубае)",
+      "ar": "16–20 أسبوعاً للتصنيع الإيطالي والشحن والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Кухні",
+      "en": "Kitchens",
+      "ru": "Кухни",
+      "ar": "المطابخ المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · VVD",
+      "en": "Italy · VVD Architectural Kitchen System",
+      "ru": "Италия · VVD",
+      "ar": "إيطاليا · نظام المطبخ المعماري VVD"
+    },
+    "summary": {
+      "uk": "Узгоджуємо стельові рельси систем VVD і запатентовану механіку трансформації Tivalì з високою архітектурою Molteni&C на єдиному обʼєкті в ОАЕ.",
+      "en": "From patented push-retractable Tivalì pocket kitchens to razor-thin aluminum VVD frames matching Gliss Master wardrobes, we manage complete technical coordination.",
+      "ru": "Интегрируем кухни Tivalì с исчезающими за один жест дверцами, линейки VVD и Ratio со шпонами эвкалипта и дуба точно в конструктив виллы.",
+      "ar": "ندمج أنظمة Tivalì المخفية وتصاميم VVD وRatio بنفس قشرة الأخشاب والمعادن المستخدمة في صالات Molteni&C، مع التنسيق الهندسي الكامل."
+    },
+    "productTypes": {
+      "uk": [
+        "VVD (Вінсент Ван Дуйсен)",
+        "Tivalì 2.0 (запатентована трансформер-стіна)",
+        "Ratio & Prime (графічна решітка та скошені ручки)"
+      ],
+      "en": [
+        "VVD Architectural Kitchen System",
+        "Tivalì 2.0 Concealable Kitchen Cube",
+        "Ratio & Prime Linear Grids"
+      ],
+      "ru": [
+        "VVD (архитектурный минимализм Винсента Ван Дуйсена)",
+        "Tivalì 2.0 (патентованная скрытая кухня в нише)",
+        "Ratio (архитектурная сетка) и Prime"
+      ],
+      "ar": [
+        "نظام المطبخ المعماري VVD",
+        "مطبخ Tivalì 2.0 القابل للإخفاء التام",
+        "تشكيلات Ratio الهندسية وPrime"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "molteni-c",
+      "boffi",
+      "arclinea"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "kitchens"
+  },
+  {
+    "id": "brand-ernestomeda",
+    "slug": "ernestomeda",
+    "code": "39",
+    "name": "Ernestomeda",
+    "aliases": [
+      "Ernestomeda",
+      "Эрнестомеда",
+      "إيرنستوميدا"
+    ],
+    "publicationStatus": "published",
+    "category": "kitchens",
+    "categories": [
+      "kitchens"
+    ],
+    "founded": "1996",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Монтелаббате (Пезаро), Італія · Засновано в 1996 р.",
+      "en": "Montelabbate (Pesaro), Italy · Founded 1996",
+      "ru": "Монтелаббате (Пезаро), Италия · Основано в 1996 г.",
+      "ar": "مونتيلاباتي (بيزارو)، إيطاليا · تأسست عام 1996"
+    },
+    "leadTime": {
+      "uk": "14–18 тижнів (виробництво в Пезаро та монтаж в ОАЕ)",
+      "en": "14–18 weeks high-tech Pesaro crafting & UAE fit-out",
+      "ru": "14–18 недель (производство в Италии и монтаж под ключ в Дубае)",
+      "ar": "14–18 أسبوعاً للتصنيع الإيطالي والشحن والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Кухні",
+      "en": "Kitchens",
+      "ru": "Кухни",
+      "ar": "المطابخ المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Icon & IconColor",
+      "en": "Italy · Icon & AIR-Door Ventilated Systems",
+      "ru": "Италия · Icon и система вентиляции фасадов AIR",
+      "ar": "إيطاليا · نظام Icon وتقنية أبواب التهوية AIR"
+    },
+    "summary": {
+      "uk": "Інтегруємо запатентовані «дихаючі» дверцята Air-Door (Icon) та модульні відкриті металеві стелажі K-Lab із філігранним проєктом інженерії вілли в Дубаї.",
+      "en": "We specify Ernestomeda’s breathable Icon AIR cabinetry, sliding stone Evolution islands and K-Lab open industrial frames seamlessly across UAE homes.",
+      "ru": "Реализуем запатентованные «дышащие» дверцы Icon (AIR-фильтрация), сдвижные каменные крышки острова Evolution и лёгкую архитектуру K-Lab.",
+      "ar": "نوفر واجهات Icon بنظام التهوية المتكامل AIR، والأسطح المنزلقة Evolution، والهياكل المعدنية K-Lab مع تنسيق كامل للتأسيس والتركيب بدبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Icon & IconColor (Джузеппе Бавузо)",
+        "Sign & Soul (матеріальне багатство 200+ фактур)",
+        "K-Lab & One (відкрита модульність і лаконізм)"
+      ],
+      "en": [
+        "Icon & AIR-Door Ventilated Systems",
+        "Sign & Soul Architectural Suites",
+        "K-Lab Industrial & One Minimalist Series"
+      ],
+      "ru": [
+        "Icon и система вентиляции фасадов AIR (Джузеппе Бавузо)",
+        "Sign (более 200 отделок) и Soul (винтажный шик)",
+        "K-Lab (открытый металлокаркас) и One"
+      ],
+      "ar": [
+        "نظام Icon وتقنية أبواب التهوية AIR",
+        "تشكيلات Sign وSoul بخامات متعددة",
+        "تشكيلة K-Lab الصناعية ومجموعة One"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "scavolini",
+      "pedini",
+      "valcucine"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "kitchens"
+  },
+  {
+    "id": "brand-pedini",
+    "slug": "pedini",
+    "code": "40",
+    "name": "Pedini",
+    "aliases": [
+      "Pedini",
+      "Педини",
+      "بيديني"
+    ],
+    "publicationStatus": "published",
+    "category": "kitchens",
+    "categories": [
+      "kitchens"
+    ],
+    "founded": "1957",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Лукреція-ді-Карточето (Пезаро), Італія · Засновано в 1957 р.",
+      "en": "Lucrezia di Cartoceto (Pesaro), Italy · Founded 1957",
+      "ru": "Лукреция-ди-Карточето (Пезаро), Италия · Основано в 1957 г.",
+      "ar": "لوكريتزيا دي كارتوشيتو (بيزارو)، إيطاليا · تأسست عام 1957"
+    },
+    "leadTime": {
+      "uk": "14–18 тижнів (гнуте формування радіусів у Пезаро й доставка в Дубай)",
+      "en": "14–18 weeks curved thermoforming & UAE delivery",
+      "ru": "14–18 недель (радиусное формование в Италии и монтаж в ОАЭ)",
+      "ar": "14–18 أسبوعاً لتشكيل الجزر المنحنية والشحن والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Кухні",
+      "en": "Kitchens",
+      "ru": "Кухни",
+      "ar": "المطابخ المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Arkè & Arkè Shape",
+      "en": "Italy · Arkè & Arkè Shape Curved Islands",
+      "ru": "Италия · Arkè Shape",
+      "ar": "إيطاليا · جزر Arkè وArkè Shape المنحنية"
+    },
+    "summary": {
+      "uk": "Проєктуємо фірмові радіусні острови Arkè Shape без кутів для сімейних віталень та вигнуті стільниці зі спеченого каменю з ідеальним стикуванням у Дубаї.",
+      "en": "We engineer Pedini’s signature sweeping curved islands, CNC-bent lacquer fronts and sculpted multi-level stone counters precisely into open Dubai salons.",
+      "ru": "Увязываем плавные изогнутые острова Arkè Shape без углов с криволинейной геометрией полов и трассировкой коммуникаций на вилле или в пентхаусе.",
+      "ar": "ننسق توريد وتركيب جزر المطبخ المنحنية Arkè وMaterika، المتوافقة مع انسيابية الصالات الدائرية وتأسيسات السباكة والكهرباء بدبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Arkè & Arkè Shape (легендарна радіусна лінійка)",
+        "Materika & Moka (тактильна мінеральна фактура)",
+        "Arts & Crafts та Quadra (сучасна інтерпретація класики й строгість)"
+      ],
+      "en": [
+        "Arkè & Arkè Shape Curved Islands",
+        "Materika & Moka Tactile Materiality",
+        "Arts & Crafts & Quadra Collections"
+      ],
+      "ru": [
+        "Arkè Shape (знаковый радиусный остров)",
+        "Materika (микроцемент, металл, камень) и Moka",
+        "Arts & Crafts (фрезерованная рамка) и строгая Quadra"
+      ],
+      "ar": [
+        "جزر Arkè وArkè Shape المنحنية",
+        "أنظمة Materika وMoka ذات الملمس الغني",
+        "مجموعات Arts & Crafts وQuadra"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "scavolini",
+      "ernestomeda",
+      "boffi"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "kitchens"
+  },
+  {
+    "id": "brand-vibia",
+    "slug": "vibia",
+    "code": "41",
+    "name": "Vibia",
+    "aliases": [
+      "Vibia",
+      "Вибиа",
+      "Вібіа",
+      "فيبيا"
+    ],
+    "publicationStatus": "published",
+    "category": "lighting",
+    "categories": [
+      "lighting"
+    ],
+    "founded": "1987",
+    "country": {
+      "uk": "Іспанія",
+      "en": "Spain",
+      "ru": "Испания",
+      "ar": "إسبانيا"
+    },
+    "origin": {
+      "uk": "Гава (Барселона), Іспанія · Засновано в 1987 р.",
+      "en": "Gavà (Barcelona), Spain · Founded 1987",
+      "ru": "Гава (Барселона), Испания · Основано в 1987 г.",
+      "ar": "غافا (برشلونة)، إسبانيا · تأسست عام 1987"
+    },
+    "leadTime": {
+      "uk": "8–12 тижнів (конфігурації під стелю у Барселоні та доставка в ОАЕ)",
+      "en": "8–12 weeks Barcelona configuration & Dubai shipping",
+      "ru": "8–12 недель (конфигурирование в Барселоне и монтаж в ОАЕ)",
+      "ar": "8–12 أسبوعاً للتصنيع الإسباني والشحن والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Освітлення",
+      "en": "Lighting",
+      "ru": "Освещение",
+      "ar": "الإضاءة المعمارية والديكورية"
+    },
+    "cardMeta": {
+      "uk": "Іспанія · Plusminus — токопровідна стрічка",
+      "en": "Spain · Plusminus Conductive Textile Belt System",
+      "ru": "Испания · Plusminus",
+      "ar": "إسبانيا · نظام الأحزمة الضوئية الموصلة Plusminus"
+    },
+    "summary": {
+      "uk": "Проєктуємо індивідуальні каскади Wireflow і токопровідні текстильні ремені Plusminus для високих атріумів, закладаємо DALI-драйвери й безпечні підсилення ГКЛ.",
+      "en": "We design custom-height Wireflow cascades and conductive textile Plusminus tracks smoothly into double-height villa atriums alongside concealed DALI dimming.",
+      "ru": "Рассчитываем разводку токопроводящих лент Plusminus и подвесы Wireflow / Algorithms на любую высоту потолка, выводим блоки питания и программируем DALI.",
+      "ar": "نصمم ارتفاعات ثريات Wireflow وتمديدات أحزمة Plusminus الموصلة للكهرباء في الأسقف المزدوجة مع برمجة التعتيم المخفي DALI."
+    },
+    "productTypes": {
+      "uk": [
+        "Plusminus (Штефан Діц) — токопровідна стрічка",
+        "Wireflow & Algorithms (Арік Леві / Тооле-Віржілі)",
+        "Guise, Flamingo, Palma та Knit (теплота фактури)"
+      ],
+      "en": [
+        "Plusminus Conductive Textile Belt System",
+        "Wireflow & Algorithms High-Volume Cascades",
+        "Guise Borosilicate Glass, Flamingo & Palma"
+      ],
+      "ru": [
+        "Plusminus (текстильная токопроводящая шина)",
+        "Wireflow и каскады Algorithms для второго света",
+        "Стекло Guise, нежные крылья Flamingo и флора Palma"
+      ],
+      "ar": [
+        "نظام الأحزمة الضوئية الموصلة Plusminus",
+        "ثريات Wireflow وشلالات Algorithms المرتفعة",
+        "مجموعات Guise الزجاجية وFlamingo وPalma"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "flos",
+      "artemide",
+      "davide-groppi"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "engineering-systems"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "lighting"
+  },
+  {
+    "id": "brand-delta-light",
+    "slug": "delta-light",
+    "code": "42",
+    "name": "Delta Light",
+    "aliases": [
+      "Delta Light",
+      "Дельта Лайт",
+      "دلتا لايت"
+    ],
+    "publicationStatus": "published",
+    "category": "lighting",
+    "categories": [
+      "lighting"
+    ],
+    "founded": "1989",
+    "country": {
+      "uk": "Бельгія",
+      "en": "Belgium",
+      "ru": "Бельгия",
+      "ar": "بلجيكا"
+    },
+    "origin": {
+      "uk": "Вевелгем, Бельгія · Засновано в 1989 р.",
+      "en": "Wevelgem, Belgium · Founded 1989",
+      "ru": "Вевелгем, Бельгия · Основано в 1989 г.",
+      "ar": "ويفلغيم، بلجيكا · تأسست عام 1989"
+    },
+    "leadTime": {
+      "uk": "6–10 тижнів (безрамкові гіпси, шини та фасадний світ із Бельгії)",
+      "en": "6–10 weeks Belgian precision luminaires & Dubai supply",
+      "ru": "6–10 недель (встройки, шины и ландшафт из Бельгии в ОАЕ)",
+      "ar": "6–10 أسابيع للتوريد البلجيكي والشحن والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Освітлення",
+      "en": "Lighting",
+      "ru": "Освещение",
+      "ar": "الإضاءة المعمارية والديكورية"
+    },
+    "cardMeta": {
+      "uk": "Бельгія · Магнітні треки Shiftline / Splitline & Spy",
+      "en": "Belgium · Shiftline Magnetic Tracks & Deep-Dark Spy Spots",
+      "ru": "Бельгия · Безрамочные треки Shiftline / Splitline и споты Spy",
+      "ar": "بلجيكا · المسارات المغناطيسية Shiftline وكشافات Spy الغائرة"
+    },
+    "summary": {
+      "uk": "Проєктуємо світлотехнічні карти DIALux без засліплення, вмуровуємо гіпсові безрамкові корпуси під шпаклівку, монтуємо треки Shiftline та вуличні прожектори IP67.",
+      "en": "We prepare calibrated DIALux lighting studies, oversee zero-crack trimless drywall plaster kits and commission magnetic Shiftline and IP67 exterior circuits in…",
+      "ru": "Выполняем расчёт освещённости DIALux, устанавливаем гипсовые и алюминиевые встройки в уровень потолка без единой трещины и настраиваем сценарии фасада и сада.",
+      "ar": "ننفذ دراسات الإضاءة DIALux، ونركب الصناديق الغاطسة في الجبس بدون حواف ظاهرة مع المسارات المغناطيسية وإضاءة الحدائق المقاومة للحرارة بدبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Магнітні треки Shiftline / Splitline & Spy (інтерʼєрний фундамент)",
+        "Supernova, Hedra та Soliscape (OMA) — велика скульптура і акустика",
+        "Ландшафт і фасадний світ (Logic, Montur, Reo, Walky IP65/IP67)"
+      ],
+      "en": [
+        "Shiftline Magnetic Tracks & Deep-Dark Spy Spots",
+        "Supernova Circles, Hedra & Soliscape by UNStudio",
+        "Exterior Architectural & IP67 Garden Lighting"
+      ],
+      "ru": [
+        "Безрамочные треки Shiftline / Splitline и споты Spy",
+        "Кольца Supernova, системы Fragma и акустика Soliscape",
+        "Ландшафтное и фасадное освещение IP65/IP67 (Logic, Montur)"
+      ],
+      "ar": [
+        "المسارات المغناطيسية Shiftline وكشافات Spy الغائرة",
+        "مجموعات Supernova وFragma ووحدات Soliscape الصوتية",
+        "إضاءة الحدائق والواجهات الخارجية المقاومة للماء والحرارة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "iguzzini",
+      "flos",
+      "lutron"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "interior-design"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "lighting"
+  },
+  {
+    "id": "brand-iguzzini",
+    "slug": "iguzzini",
+    "code": "43",
+    "name": "iGuzzini",
+    "aliases": [
+      "iGuzzini",
+      "Игуццини",
+      "Ігуцціні",
+      "إيغوزيني"
+    ],
+    "publicationStatus": "published",
+    "category": "lighting",
+    "categories": [
+      "lighting"
+    ],
+    "founded": "1959",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Реканаті (Марке), Італія · Засновано в 1959 р.",
+      "en": "Recanati (Marche), Italy · Founded 1959",
+      "ru": "Реканати (Марке), Италия · Основано в 1959 г.",
+      "ar": "ريكاناتي (ماركي)، إيطاليا · تأسست عام 1959"
+    },
+    "leadTime": {
+      "uk": "8–12 тижнів (високоточна проєктна оптика з Італії в ОАЕ)",
+      "en": "8–12 weeks Recanati optical assembly & Dubai shipping",
+      "ru": "8–12 недель (проектная оптика Реканати и монтаж в ОАЕ)",
+      "ar": "8–12 أسبوعاً للتصنيع البصري الإيطالي والشحن لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Освітлення",
+      "en": "Lighting",
+      "ru": "Освещение",
+      "ar": "الإضاءة المعمارية والديكورية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Laser Blade & Laser Blade XS",
+      "en": "Italy · Laser Blade & Laser Blade XS Optics",
+      "ru": "Италия · Laser Blade / XS",
+      "ar": "إيطاليا · نظام Laser Blade الغائر فائق النحافة"
+    },
+    "summary": {
+      "uk": "Впроваджуємо запатентовані мініатюрні оптичні щілини Laser Blade та скульптурний фасадний світ Trick у приватних віллах та арт-колекціях Дубая.",
+      "en": "We bring miniature UGR<10 Laser Blade recessed cells, razor-sharp Palco art framers and dramatic Trick light planes into Dubai private galleries and villas.",
+      "ru": "Проектируем встраиваемые линейки Laser Blade с почти невидимым источником света, точечное кадрирование картин Palco Framer и фасадные лучи Trick.",
+      "ar": "نوفر مصابيح Laser Blade الخالية تماماً من الوهج وأجهزة تأطير اللوحات الفنية Palco وتقنية إضاءة الواجهات Trick بدقة كاملة في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Laser Blade & Laser Blade XS (мікрооптика в стелі)",
+        "Palco & Palco Framer (галерейна і музейна акцентуація)",
+        "Trick, Underscore & Linealuce (світлова графіка фасадів)"
+      ],
+      "en": [
+        "Laser Blade & Laser Blade XS Optics",
+        "Palco Architectural & Art Framing Spots",
+        "Trick Razor Blades & Underscore Facades"
+      ],
+      "ru": [
+        "Laser Blade / XS (невидимый потолочный свет)",
+        "Palco и кадрирующие профилирующие споты Palco Framer",
+        "Trick, Linealuce и Underscore для фасадов и арок"
+      ],
+      "ar": [
+        "نظام Laser Blade الغائر فائق النحافة",
+        "كشافات Palco ومؤطرات اللوحات الفنية Framer",
+        "تشكيلات Trick وLinealuce لإضاءة الواجهات والأقواس"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "delta-light",
+      "flos",
+      "occhio"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "interior-design"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "lighting"
+  },
+  {
+    "id": "brand-foscarini",
+    "slug": "foscarini",
+    "code": "44",
+    "name": "Foscarini",
+    "aliases": [
+      "Foscarini",
+      "Фоскарини",
+      "Фоскаріні",
+      "فوسكاريني"
+    ],
+    "publicationStatus": "published",
+    "category": "lighting",
+    "categories": [
+      "lighting"
+    ],
+    "founded": "1981",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Маркон (Венеція), Італія · Засновано в 1981 р.",
+      "en": "Marcon (Venice), Italy · Founded 1981",
+      "ru": "Маркон (Венеция), Италия · Основано в 1981 г.",
+      "ar": "ماركون (البندقية)، إيطاليا · تأسست عام 1981"
+    },
+    "leadTime": {
+      "uk": "6–10 тижнів (венеціанське видувне скло й збірка під проєкт)",
+      "en": "6–10 weeks Venetian craftsmanship & Dubai shipping",
+      "ru": "6–10 недель (выдувное стекло Мурано и доставка в Дубай)",
+      "ar": "6–10 أسابيع للصناعة الفينيسية والشحن لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Освітлення",
+      "en": "Lighting",
+      "ru": "Освещение",
+      "ar": "الإضاءة المعمارية والديكورية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Caboche Plus & Spokes",
+      "en": "Italy · Caboche Plus & Spokes Statement Pendants",
+      "ru": "Италия · Люстры Caboche Plus и ажурные купола Spokes",
+      "ar": "إيطاليا · ثريات Caboche Plus وأقفاص Spokes الضوئية"
+    },
+    "summary": {
+      "uk": "Підбираємо консольні торшери Twiggy, кришталеві сфери Caboche Plus, ребристе муранське скло Rituals та ажурні підвіси Spokes із димуванням MyLight для теплих…",
+      "en": "We specify iconic cantilevered Twiggy arcs, Murano-blown Rituals glass clusters and shimmering Caboche Plus chandeliers cleanly calibrated to Dubai room scales.",
+      "ru": "Интегрируем знаменитые дуги Twiggy, сияющий Caboche Plus и муранское стекло Rituals / Gregg с плавным управлением яркостью и безопасной доставкой из Венеции.",
+      "ar": "نوفر مصابيح Twiggy المقوّسة وثريات Caboche Plus وزجاج مورانو Rituals بمقاسات مدروسة وشحن مؤمّن وتركيب متقن في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Caboche Plus & Spokes (Патріція Уркіола / Гарсія Куміній)",
+        "Twiggy & Mite / Tite (Марк Садлер, композити)",
+        "Rituals, Gregg & Lumiere (муранське видувне скло)"
+      ],
+      "en": [
+        "Caboche Plus & Spokes Statement Pendants",
+        "Twiggy Floor Arch & Kevlar Mite Columns",
+        "Rituals, Gregg & Lumiere Blown Glass Suites"
+      ],
+      "ru": [
+        "Люстры Caboche Plus и ажурные купола Spokes",
+        "Торшер-дуга Twiggy (углепластик/стекловолокно) и Mite",
+        "Выдувное муранское стекло: Rituals, Gregg и классика Lumiere"
+      ],
+      "ar": [
+        "ثريات Caboche Plus وأقفاص Spokes الضوئية",
+        "مصباح القوس Twiggy وعمود Mite التكنولوجي",
+        "زجاج مورانو المنفوخ يدوياً: Rituals وGregg وLumiere"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "flos",
+      "artemide",
+      "bocci"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "engineering-systems"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "lighting"
+  },
+  {
+    "id": "brand-tom-dixon",
+    "slug": "tom-dixon",
+    "code": "45",
+    "name": "Tom Dixon",
+    "aliases": [
+      "Tom Dixon",
+      "Том Диксон",
+      "Том Діксон",
+      "توم ديكسون"
+    ],
+    "publicationStatus": "published",
+    "category": "lighting",
+    "categories": [
+      "lighting",
+      "designer-furniture"
+    ],
+    "founded": "2002",
+    "country": {
+      "uk": "Велика Британія",
+      "en": "United Kingdom",
+      "ru": "Великобритания",
+      "ar": "المملكة المتحدة"
+    },
+    "origin": {
+      "uk": "Лондон (Коал-Офіс), Велика Британія · Засновано в 2002 р.",
+      "en": "London (Coal Office), United Kingdom · Founded 2002",
+      "ru": "Лондон (Coal Office), Великобритания · Основано в 2002 г.",
+      "ar": "لندن، المملكة المتحدة · تأسست عام 2002"
+    },
+    "leadTime": {
+      "uk": "6–10 тижнів (англійська комплектація і доставка в Дубай)",
+      "en": "6–10 weeks UK specification & Dubai delivery",
+      "ru": "6–10 недель (поставка из Великобритании и монтаж в ОАЕ)",
+      "ar": "6–10 أسابيع للتوريد البريطاني والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Освітлення",
+      "en": "Lighting",
+      "ru": "Освещение",
+      "ar": "الإضاءة المعمارية والديكورية"
+    },
+    "cardMeta": {
+      "uk": "Велика Британія · Melt & Melt Surface / Chandeliers",
+      "en": "United Kingdom · Melt Gold, Copper & Smoke Chandeliers",
+      "ru": "Великобритания · Серия Melt",
+      "ar": "المملكة المتحدة · تشكيلة Melt المضيئة بالذهب والنحاس والكروم"
+    },
+    "summary": {
+      "uk": "Формуємо мультипідвісні каскади з дзеркальних сфер Melt у золоті й міді, витягнутих індійською чеканкою плафонів Beat та металізованих обʼємів Spring.",
+      "en": "We choreograph cluster chandeliers from vacuum-metallized Melt globes, hand-spun brass Beat cones and gleaming Spring ribbons across dramatic Dubai spaces.",
+      "ru": "Собираем эффектные люстры-кластеры из зеркальных пузырей Melt, чеканной латуни Beat и лент Spring с грамотным диммированием и идеальной защитой глянца.",
+      "ar": "نصمم ثريات عنقودية من كرات Melt المعدنية المضيئة وقبعات Beat النحاسية المطرقة يدوياً مع التعتيم الدقيق والتركيب الاحترافي في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Melt & Melt Surface / Chandeliers (вакуумне напилення)",
+        "Beat (Fat, Tall, Wide, Stout, Flat) — чеканна латунь",
+        "Spring, Plane & Etch (геометричні металізовані люстри)"
+      ],
+      "en": [
+        "Melt Gold, Copper & Smoke Chandeliers",
+        "Beat Hand-Spun Brass Pendants",
+        "Spring Ribbon & Etch Photo-Etched Steel"
+      ],
+      "ru": [
+        "Серия Melt (золото, медь, хром, дымчатый шар)",
+        "Beat (коллекция чеканной вручную латуни)",
+        "Люстры Spring (пружинные ленты) и ажурная серия Etch"
+      ],
+      "ar": [
+        "تشكيلة Melt المضيئة بالذهب والنحاس والكروم",
+        "مجموعة Beat النحاسية المطرقة يدوياً",
+        "ثريات Spring الحلزونية ومجموعة Etch المحفورة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "foscarini",
+      "bocci",
+      "flos"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "engineering-systems"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "lighting"
+  },
+  {
+    "id": "brand-bocci",
+    "slug": "bocci",
+    "code": "46",
+    "name": "Bocci",
+    "aliases": [
+      "Bocci",
+      "Боччи",
+      "Боччі",
+      "بوتشي"
+    ],
+    "publicationStatus": "published",
+    "category": "lighting",
+    "categories": [
+      "lighting"
+    ],
+    "founded": "2005",
+    "country": {
+      "uk": "Канада",
+      "en": "Canada",
+      "ru": "Канада",
+      "ar": "كندا"
+    },
+    "origin": {
+      "uk": "Ванкувер, Канада (Студії Берлін) · Засновано в 2005 р.",
+      "en": "Vancouver, Canada (Berlin Studio) · Founded 2005",
+      "ru": "Ванкувер, Канада (Студия в Берлине) · Основано в 2005 г.",
+      "ar": "فانكوفر، كندا (استوديو برلين) · تأسست عام 2005"
+    },
+    "leadTime": {
+      "uk": "10–16 тижнів (кастомне дуття та каскадні плити під стелю)",
+      "en": "10–16 weeks bespoke glass blowing & Dubai rigging",
+      "ru": "10–16 недель (ручное выдувание и сборка каскада в Дубае)",
+      "ar": "10–16 أسبوعاً لنفخ الزجاج والشحن والتركيب الدقيق بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Освітлення",
+      "en": "Lighting",
+      "ru": "Освещение",
+      "ar": "الإضاءة المعمارية والديكورية"
+    },
+    "cardMeta": {
+      "uk": "Канада · Серія 28 та 28s / 28d",
+      "en": "Canada · Series 28 Blown Glass Sphere Clusters",
+      "ru": "Канада · Серия 28",
+      "ar": "كندا · السلسلة 28"
+    },
+    "summary": {
+      "uk": "Проєктуємо індивідуальну схему рознесення 14–100+ скляних сфер Bocci (28, 73, 87) на висоту до 10 м, ховаємо трансформатори в технічну нішу і ювелірно збираємо…",
+      "en": "We map bespoke multi-pendant 28, 73 and 87 atrium clouds across 10-meter stairwells, house remote transformers invisibly and execute rigging carefully on-site.",
+      "ru": "Рассчитываем конструктив потолка под каскады 28, 73 и 87 из 20–100 стеклянных сфер, выносим трансформаторы в ниши и собираем на высоте до 10 метров.",
+      "ar": "نخطط ارتفاعات وتوزيعات 20 إلى 100+ كرة زجاجية في الأسقف المرتفعة حتى 10 أمتار مع إخفاء المحولات تماماً وتركيبها بإتقان في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Серія 28 та 28s / 28d (видування під вакуумом)",
+        "Серія 73 та 87 (текстильна фактура й петлі)",
+        "Серія 14 та Stem-системи (кришталевий мінімалізм і стебла)"
+      ],
+      "en": [
+        "Series 28 Blown Glass Sphere Clusters",
+        "Series 73 Fabric-Glass & Series 87 Loops",
+        "Series 14 Cast Glass & Stem Floor/Wall Lines"
+      ],
+      "ru": [
+        "Серия 28 (вакуумное выдувание цветных кратеров)",
+        "Серии 73 (стекло в керамической ткани) и 87",
+        "Литая классика Series 14 и латунные стебли Stem (84 / 28 / 38)"
+      ],
+      "ar": [
+        "السلسلة 28 (كرات الزجاج المنفوخة بالفراغ)",
+        "سلاسل 73 القماشية و87 الفقاعية",
+        "السلسلة 14 المصبوبة وأنظمة السيقان النحاسية Stem"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "lasvit",
+      "preciosa",
+      "vibia"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "engineering-systems"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "lighting"
+  },
+  {
+    "id": "brand-lasvit",
+    "slug": "lasvit",
+    "code": "47",
+    "name": "Lasvit",
+    "aliases": [
+      "Lasvit",
+      "Ласвит",
+      "Ласвіт",
+      "لاسفيت"
+    ],
+    "publicationStatus": "published",
+    "category": "lighting",
+    "categories": [
+      "lighting",
+      "ultra-luxury"
+    ],
+    "founded": "2007",
+    "country": {
+      "uk": "Чехія",
+      "en": "Czechia",
+      "ru": "Чехия",
+      "ar": "التشيك"
+    },
+    "origin": {
+      "uk": "Новий Бор (Кришталева долина), Чехія · Засновано в 2007 р.",
+      "en": "Nový Bor (Crystal Valley), Czechia · Founded 2007",
+      "ru": "Нови-Бор (Богемия), Чехия · Основано в 2007 г.",
+      "ar": "نوفي بور (وادي الكريستال)، التشيك · تأسست عام 2007"
+    },
+    "leadTime": {
+      "uk": "14–22 тижні (ручне видування богемського кришталю під обʼєкт)",
+      "en": "14–22 weeks bespoke Bohemian glass craft & Dubai rigging",
+      "ru": "14–22 недели (выдувка в Чехии и такелажный монтаж в Дубае)",
+      "ar": "14–22 أسبوعاً لتشكيل الكريستال البوهيمي والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Освітлення",
+      "en": "Lighting",
+      "ru": "Освещение",
+      "ar": "الإضاءة المعمارية والديكورية"
+    },
+    "cardMeta": {
+      "uk": "Чехія · Neverending Glory & Crystal Rock",
+      "en": "Czechia · Neverending Glory & Crystal Rock Drops",
+      "ru": "Чехия · Neverending Glory и Crystal Rock",
+      "ar": "التشيك · تصاميم Neverending Glory وCrystal Rock"
+    },
+    "summary": {
+      "uk": "Інженерно проєктуємо анкерні кріплення до 500 кг під люстри Neverending Glory, застигле скло Frozen та каскади Cipher, доставляємо з Богемії й монтуємо на висоті.",
+      "en": "From 500 kg structural slab reinforcing frames to fragile Bohemian crate air freight and scaffold rigging, we oversee turnkey Lasvit installations across Dubai…",
+      "ru": "Выполняем расчёт усиления перекрытий до 500+ кг, организуем бережную доставку из Богемии и ювелирную сборку стеклянных инсталляций Neverending Glory и Cipher.",
+      "ar": "نتولى الحسابات الإنشائية لتحمل الأوزان الثقيلة حتى 500+ كجم والشحن الجوي الدقيق من التشيك والتركيب بالسقالات لثريات Neverending Glory وCipher."
+    },
+    "productTypes": {
+      "uk": [
+        "Neverending Glory & Crystal Rock (архітектурна скульптура)",
+        "Frozen, Liquid & Cipher (ручне лиття та гравірування)",
+        "Кастомні арт-інсталяції (Atelier Bespoke)"
+      ],
+      "en": [
+        "Neverending Glory & Crystal Rock Drops",
+        "Frozen Sculptural Sheets & Cipher Cylinders",
+        "Bespoke Glass Spatial Commissions"
+      ],
+      "ru": [
+        "Neverending Glory (призрачные люстры) и Crystal Rock",
+        "Frozen (моллированное стекло) и цилиндры Cipher (Yabu Pushelberg)",
+        "Индивидуальные арт-инсталляции под архитектуру виллы"
+      ],
+      "ar": [
+        "تصاميم Neverending Glory وCrystal Rock",
+        "ألواح Frozen المصبوبة وأسطوانات Cipher",
+        "أعمال الكريستال الفنية المخصصة للمساحات"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "preciosa",
+      "bocci",
+      "foscarini"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "lighting"
+  },
+  {
+    "id": "brand-preciosa",
+    "slug": "preciosa",
+    "code": "48",
+    "name": "Preciosa",
+    "aliases": [
+      "Preciosa",
+      "Preciosa Lighting",
+      "Прециоза",
+      "بريسيوزا"
+    ],
+    "publicationStatus": "published",
+    "category": "lighting",
+    "categories": [
+      "lighting",
+      "ultra-luxury"
+    ],
+    "founded": "1724",
+    "country": {
+      "uk": "Чехія",
+      "en": "Czechia",
+      "ru": "Чехия",
+      "ar": "التشيك"
+    },
+    "origin": {
+      "uk": "Каменіцкі-Шенов (Богемія), Чехія · Коріння з 1724 р.",
+      "en": "Kamenický Šenov (Bohemia), Czechia · Roots since 1724",
+      "ru": "Каменицки-Шенов (Богемия), Чехия · Истоки с 1724 г.",
+      "ar": "كامينيتسكي شينوف (بوهيميا)، التشيك · جذور منذ 1724"
+    },
+    "leadTime": {
+      "uk": "14–20 тижнів (високе ювелірне склярство та монтаж в ОАЕ)",
+      "en": "14–20 weeks Crystal Valley crafting & UAE installation",
+      "ru": "14–20 недель (производство в Чехии и сборка в Дубае)",
+      "ar": "14–20 أسبوعاً لصناعة الكريستال التشيكي والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Освітлення",
+      "en": "Lighting",
+      "ru": "Освещение",
+      "ar": "الإضاءة المعمارية والديكورية"
+    },
+    "cardMeta": {
+      "uk": "Чехія · Signature Designs",
+      "en": "Czechia · Signature Bespoke Light Art",
+      "ru": "Чехия · Signature Designs: Crystal Spin, Pearl Wave и Breath of Light",
+      "ar": "التشيك · مجموعة Signature Designs: Crystal Spin وPearl Wave"
+    },
+    "summary": {
+      "uk": "Інженерно проєктуємо анкери під багаторівневі люстри Crystal Spin, Pearl Wave та палацову класику Historic, організовуємо дбайливе перевезення сотень підвісів із…",
+      "en": "We manage structural load bracing, delicate micro-faceted crystal transport and painstaking high-ceiling installation for Preciosa Signature and Historic suites.",
+      "ru": "Готовим усиление перекрытия под классические или кинетические люстры Preciosa, безопасно доставляем тысячи подвесных элементов и собираем на объекте.",
+      "ar": "ندعم الأسقف إنشائياً للأوزان الكبيرة، ونستورد آلاف القطع الكريستالية المصقولة مع التركيب اليدوي المتقن في قصور وفلل دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Signature Designs (Crystal Spin, Pearl Wave, Breath of Light)",
+        "Collections of Heritage & Historic (класика палаців)",
+        "Crystal Grid & Rudolphino (індустріально-сучасна геометрія)"
+      ],
+      "en": [
+        "Signature Bespoke Light Art (Crystal Spin / Pearl Wave)",
+        "Historic & Maria Theresa Heritage Chandeliers",
+        "Crystal Grid & Minimal Geometric Suites"
+      ],
+      "ru": [
+        "Signature Designs: Crystal Spin, Pearl Wave и Breath of Light",
+        "Исторические и дворцовые коллекции (Historic / Maria Theresa)",
+        "Crystal Grid (геометрическая сетка хрусталя)"
+      ],
+      "ar": [
+        "مجموعة Signature Designs: Crystal Spin وPearl Wave",
+        "المجموعات التاريخية ومجموعة Maria Theresa الملكية",
+        "نظام Crystal Grid الهندسي الحديث"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "lasvit",
+      "bocci",
+      "foscarini"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "lighting"
+  },
+  {
+    "id": "brand-louis-poulsen",
+    "slug": "louis-poulsen",
+    "code": "49",
+    "name": "Louis Poulsen",
+    "aliases": [
+      "Louis Poulsen",
+      "Луис Поульсен",
+      "Луїс Поульсен",
+      "لويس بولسن"
+    ],
+    "publicationStatus": "published",
+    "category": "lighting",
+    "categories": [
+      "lighting"
+    ],
+    "founded": "1874",
+    "country": {
+      "uk": "Данія",
+      "en": "Denmark",
+      "ru": "Дания",
+      "ar": "الدنمارк"
+    },
+    "origin": {
+      "uk": "Копенгаген, Данія · Засновано в 1874 р.",
+      "en": "Copenhagen, Denmark · Founded 1874",
+      "ru": "Копенгаген, Дания · Основано в 1874 г.",
+      "ar": "كوبنهاغن، الدنمارك · تأسست عام 1874"
+    },
+    "leadTime": {
+      "uk": "8–12 тижнів (данське виробництво PH Artichoke / Panthella та ОАЕ)",
+      "en": "8–12 weeks Danish crafting & UAE shipping",
+      "ru": "8–12 недель (производство в Дании и доставка в Дубай)",
+      "ar": "8–12 أسبوعاً للتصنيع الدنماركي والشحن بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Освітлення",
+      "en": "Lighting",
+      "ru": "Освещение",
+      "ar": "الإضاءة المعمارية والديكورية"
+    },
+    "cardMeta": {
+      "uk": "Данія · PH Artichoke — 48–84 см",
+      "en": "Denmark · PH Artichoke Iconic Layered Chandeliers",
+      "ru": "Дания · PH Artichoke",
+      "ar": "الدنمارк · ثريا PH Artichoke الأيقونية"
+    },
+    "summary": {
+      "uk": "Інтегруємо легендарні пелюсткові люстри PH Artichoke із міді та латуні, тришарові плафони PH 5, сфери Patera та вуличні садові лінії для спокійних скандинавських…",
+      "en": "We specify authentic PH Artichoke layered chandeliers, glare-free PH 5 dining icons, Panthella lamps and marine outdoor fixtures cleanly calibrated to Dubai estates.",
+      "ru": "Поставляем и монтируем культовые люстры PH Artichoke с 72 ручными пластинами, легендарные PH 5, Panthella и наружный свет без слепящего луча.",
+      "ar": "نوفر ونركّب ثريات PH Artichoke الأيقونية المصنوعة من 72 ورقة نحاسية، ومصابيح PH 5 وPanthella وAJ مع حماية كاملة لضبط التعتيم في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "PH Artichoke (Поуль Хеннінгсен, 1958) — 48–84 см",
+        "PH 5 / PH 3/2 & Patera (їдальні й сфери без засліплення)",
+        "AJ Series (Арне Якобсен), Panthella та Outdoor"
+      ],
+      "en": [
+        "PH Artichoke Iconic Layered Chandeliers",
+        "PH 5, Tri-Opal PH Glass & Patera Suites",
+        "AJ Architectural, Panthella & Marine Outdoor Lights"
+      ],
+      "ru": [
+        "PH Artichoke (72 пластины: медь, латунь, белый/чёрный, стекло)",
+        "PH 5, выдувное стекло PH 3/2 и фибоначчи-сфера Patera",
+        "Серия AJ (Арне Якобсен), Panthella и ландшафт Albertslund / Toldbod"
+      ],
+      "ar": [
+        "ثريا PH Artichoke الأيقونية (72 صفيحة)",
+        "مصابيح PH 5 والزجاج الثلاثي PH 3/2 وكرة Patera",
+        "مجموعة AJ وتصاميم Panthella والإضاءة الخارجية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "artemide",
+      "flos",
+      "vibia"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "engineering-systems"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "lighting"
+  },
+  {
+    "id": "brand-davide-groppi",
+    "slug": "davide-groppi",
+    "code": "50",
+    "name": "Davide Groppi",
+    "aliases": [
+      "Davide Groppi",
+      "Давиде Гроппи",
+      "Давіде Гроппі",
+      "دافيدي غروبي"
+    ],
+    "publicationStatus": "published",
+    "category": "lighting",
+    "categories": [
+      "lighting"
+    ],
+    "founded": "1988",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Пʼяченца, Італія · Засновано в 1988 р.",
+      "en": "Piacenza, Italy · Founded 1988",
+      "ru": "Пьяченца, Италия · Основано в 1988 г.",
+      "ar": "بياتشينزا، إيطاليا · تأسست عام 1988"
+    },
+    "leadTime": {
+      "uk": "8–12 тижнів (мінімалістична італійська мануфактура й наладка в ОАЕ)",
+      "en": "8–12 weeks Piacenza fabrication & UAE setup",
+      "ru": "8–12 недель (производство в Пьяченце и монтаж в Дубае)",
+      "ar": "8–12 أسبوعاً للتصنيع الإيطالي والشحن والتركيب بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Освітлення",
+      "en": "Lighting",
+      "ru": "Освещение",
+      "ar": "الإضاءة المعمارية والديكورية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Nulla & Sampei",
+      "en": "Italy · Nulla 18mm Invisible Pinholes & Sampei Rods",
+      "ru": "Италия · Nulla и торшер Sampei",
+      "ar": "إيطاليا · ثقوب Nulla الخفية 18 ملم ومصابيح Sampei"
+    },
+    "summary": {
+      "uk": "Монтуємо легендарні 18-міліметрові безрамкові отвори Nulla в стелі ГКЛ, токопровідні леза Infinito між стінами та граційні триметрові вудки Sampei із точним…",
+      "en": "We prepare microscopic 18 mm Nulla pinhole openings cleanly in gypsum ceilings, install tensioned Infinito stainless power blades and balance iconic Sampei…",
+      "ru": "Встраиваем культовые «исчезающие» точки Nulla диаметром 18 мм, натягиваем токопроводящие стальные ленты Infinito и монтируем изящные торшеры Sampei в Дубае.",
+      "ar": "ننفذ فتحات Nulla المخفية بالسقف بقطر 18 ملم، ونمد شرائط Infinito الفولاذية الحاملة للإضاءة مع توريد وتركيب مصابيح Sampei الرشيقة في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Nulla & Sampei (подвійні лауреати Compasso d’Oro)",
+        "Infinito & Flash / Endless (токопровідні лінійки і стрічки)",
+        "Moon & Origine / Tetatet (поетична атмосфера)"
+      ],
+      "en": [
+        "Nulla 18mm Invisible Pinholes & Sampei Rods",
+        "Infinito Tension Blades & Endless Conductive Ribbon",
+        "Moon Japanese Paper Sphere & Origine / Tetatet"
+      ],
+      "ru": [
+        "Nulla (отверстие 18 мм в потолке) и торшер Sampei",
+        "Infinito (натяжная стальная лента) и клеящаяся лента Endless",
+        "Шар Moon (японская бумага), Origine и беспроводные Tetatet"
+      ],
+      "ar": [
+        "ثقوب Nulla الخفية 18 ملم ومصابيح Sampei",
+        "شرائط Infinito الفولاذية المشدودة ومسار Endless",
+        "كرة القمر Moon ومصابيح الموائد اللاسلكية Tetatet"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "iguzzini",
+      "vibia",
+      "flos"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "interior-design"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "skyline-penthouse"
+    ],
+    "detailModule": "lighting"
   }
 ]

@@ -1,4 +1,7 @@
-// Detailed 4-language editorial data for Lighting published brands (Stage 1: Artemide, Occhio, Lutron)
+// Detailed 4-language editorial data for Lighting published brands (Stage 1: Artemide, Occhio, Lutron; Stage 2: Vibia..Davide Groppi)
+import batchLt2a from './batches/lt-2a.js'
+import batchLt2b from './batches/lt-2b.js'
+
 const brandsMap = {
   artemide: {
     id: 'brand-artemide',
@@ -730,4 +733,4 @@ const brandsMap = {
   },
 }
 
-export default brandsMap
+export default { ...brandsMap, ...batchLt2a, ...batchLt2b }

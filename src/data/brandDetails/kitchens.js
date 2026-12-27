@@ -1,4 +1,7 @@
-// Detailed 4-language editorial data for Kitchens published brands (Stage 1: Boffi, Bulthaup, Valcucine)
+// Detailed 4-language editorial data for Kitchens published brands (Stage 1: Boffi, Bulthaup, Valcucine; Stage 2: SieMatic..Pedini)
+import batchKt2a from './batches/kt-2a.js'
+import batchKt2b from './batches/kt-2b.js'
+
 const brandsMap = {
   boffi: {
     id: 'brand-boffi',
@@ -730,4 +733,4 @@ const brandsMap = {
   },
 }
 
-export default brandsMap
+export default { ...brandsMap, ...batchKt2a, ...batchKt2b }

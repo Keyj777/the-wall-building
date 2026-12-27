@@ -1,4 +1,7 @@
 // Detailed 4-language editorial data for Premium Furniture published brands
+import batchPf2a from './batches/pf-2a.js'
+import batchPf2b from './batches/pf-2b.js'
+
 const brandsMap = {
   'molteni-c': {
     id: 'brand-molteni-c',
@@ -730,4 +733,4 @@ const brandsMap = {
   },
 }
 
-export default brandsMap
+export default { ...brandsMap, ...batchPf2a, ...batchPf2b }

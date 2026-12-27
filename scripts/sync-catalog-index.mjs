@@ -39,15 +39,9 @@ function buildMetaFromDetail(raw, catMap) {
     }),
   )
 
-  const tagline = raw.tagline || Object.fromEntries(
-    LANGS.map((l) => [l, locPick(raw.history?.lead, l) || locPick(summary, l)]),
-  )
-
   const productTypes = raw.productTypes || Object.fromEntries(
     LANGS.map((l) => [l, (raw.collections || []).map((c) => locPick(c.name, l)).filter(Boolean)]),
   )
-
-  const subcategories = raw.subcategories || productTypes
 
   return {
     id: raw.id,
@@ -65,9 +59,7 @@ function buildMetaFromDetail(raw, catMap) {
     categoryLabel,
     cardMeta,
     summary,
-    tagline,
     productTypes,
-    subcategories,
     heroImage: raw.heroImage ?? null,
     heroPosition: raw.heroPosition || '50% 48%',
     cardImage: raw.cardImage ?? null,
