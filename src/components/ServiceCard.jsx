@@ -4,9 +4,10 @@ import useLocale from '../hooks/useLocale'
 import Reveal from './Reveal'
 import Img from './Img'
 
-export default function ServiceCard({ service, index = 0 }) {
+export default function ServiceCard({ service, index = 0, headingTag = 'h3' }) {
   const { t } = useTranslation()
   const { lp } = useLocale()
+  const Heading = headingTag
   return (
     <Reveal as="li" className="service-card" delay={(index % 3) * 0.08}>
       <Link className="service-card__link" to={lp(`/services/${service.slug}`)}>
@@ -22,7 +23,7 @@ export default function ServiceCard({ service, index = 0 }) {
         </div>
         <div className="service-card__body">
           <span className="service-card__index">{String(index + 1).padStart(2, '0')}</span>
-          <h3 className="service-card__title">{service.title}</h3>
+          <Heading className="service-card__title">{service.title}</Heading>
           <p className="service-card__text">{service.excerpt}</p>
           <span className="service-card__more">
             {t('cta.more')} <span className="service-card__arrow" aria-hidden="true">→</span>

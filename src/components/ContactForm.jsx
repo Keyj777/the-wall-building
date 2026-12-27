@@ -64,7 +64,7 @@ export default function ContactForm({ contextLabel = '', defaultType = '', messa
         await new Promise((r) => setTimeout(r, 700)) // demo delay
       }
       setStatus('sent')
-      trackEvent('lead_submit', { type: data.type || 'unknown', lang: activeLang })
+      trackEvent('lead_submit', { type: data.type || 'unknown', lang: activeLang }, 'Lead')
       form.reset()
     } catch {
       setStatus('error')

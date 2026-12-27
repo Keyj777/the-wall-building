@@ -47,19 +47,19 @@ export const procurementMeta = {
   },
   seo: {
     uk: {
-      title: 'Комплектація та меблювання обʼєктів у Дубаї — каталог 25 категорій | The Wall Building',
+      title: 'Комплектація та меблювання обʼєктів у Дубаї | The Wall Building',
       description: 'Підбір, специфікація, закупівля на фабриках Європи, доставка в ОАЕ та чистовий монтаж меблів, освітлення, сантехніки, фурнітури та оздоблювальних матеріалів під ключ.',
     },
     en: {
-      title: 'Luxury Villa Procurement & Sourcing Catalog in Dubai — 25 Categories | The Wall Building',
+      title: 'Luxury Villa Procurement & Sourcing in Dubai | The Wall Building',
       description: 'Turnkey sourcing, factory procurement, UAE import logistics and installation across furniture, kitchens, architectural lighting, sanitaryware, hardware and surfaces.',
     },
     ru: {
-      title: 'Комплектация и меблировка объектов в Дубае — каталог 25 категорий | The Wall Building',
+      title: 'Комплектация и меблировка объектов в Дубае | The Wall Building',
       description: 'Подбор, проверка спецификаций, закупка у европейских и мировых производителей, логистика в Дубай и профессиональный монтаж мебели, света, сантехники и материалов.',
     },
     ar: {
-      title: 'التوريد والتجهيز وتأثيث المشاريع في دبي — كتالوج من 25 فئة | The Wall Building',
+      title: 'التوريد وتأثيث المشاريع والفلل في دبي | The Wall Building',
       description: 'خدمات التوريد المتكامل وتأثيث الفلل والمشاريع في دبي من كبرى المصانع الأوروبية والعالمية: الأثاث، المطابخ، الإضاءة، الأدوات الصحية، المفصلات والأحجار الطبيعية.',
     },
   },

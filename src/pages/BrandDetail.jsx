@@ -14,7 +14,9 @@ import SpecificationForm from '../components/SpecificationForm'
 import ProjectCard from '../components/ProjectCard'
 import Seo, { orgJsonLdNode } from '../components/Seo'
 import useLocale from '../hooks/useLocale'
-import { brands, brandsCatalog, getBrand } from '../data/brands'
+import { trackContactClick } from '../lib/analytics'
+import { brandsCatalog } from '../data/brandsMeta'
+import { getProcurementBrand, procurementBrands } from '../data/procurementBrandsIndex'
 import { useBrandDetail } from '../data/brandDetailContext'
 import { services } from '../data/services'
 import { projects } from '../data/projects'
@@ -28,7 +30,7 @@ export default function BrandDetail() {
   const { urlLang, lang, loc, lp } = useLocale()
   const [lb, setLb] = useState(null)
 
-  const indexEntry = getBrand(slug)
+  const indexEntry = getProcurementBrand(slug)
   const { detail } = useBrandDetail(slug)
   const raw = detail ? { ...(indexEntry || {}), ...detail } : indexEntry
   if (!raw) {
@@ -71,16 +73,16 @@ export default function BrandDetail() {
       }
     }
     if (Array.isArray(raw.alternativeSlugs)) {
-      for (const altSlug of raw.alternativeSlugs) addCandidate(getBrand(altSlug))
+      for (const altSlug of raw.alternativeSlugs) addCandidate(getProcurementBrand(altSlug))
     }
     const rawCats = raw.categories || [raw.category]
-    for (const candidate of brands) {
+    for (const candidate of procurementBrands) {
       if (picked.length >= 3) break
       if ((candidate.categories || [candidate.category]).some((c) => rawCats.includes(c))) {
         addCandidate(candidate)
       }
     }
-    for (const candidate of brands) {
+    for (const candidate of procurementBrands) {
       if (picked.length >= 3) break
       addCandidate(candidate)
     }
@@ -454,11 +456,11 @@ export default function BrandDetail() {
               <Reveal as="li" className="service-card service-card--mini" key={s.slug} delay={i * 0.07}>
                 <Link className="service-card__link" to={lp(`/services/${s.slug}`)}>
                   <div className="service-card__media">
-                    <img
+                    <Img
                       className="service-card__img"
-                      src={asset(s.image)}
+                      src={s.image}
                       alt={s.title}
-                      loading="lazy"
+                      sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw"
                       style={s.imagePosition ? { objectPosition: s.imagePosition } : undefined}
                     />
                     <div className="service-card__shade" />
@@ -528,10 +530,10 @@ export default function BrandDetail() {
             />
 
             <div className="brand-inquiry__links">
-              <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer">
+              <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', `brand_${brand.slug}`)}>
                 <bdi dir="ltr">WhatsApp · {contact.phone}</bdi>
               </a>
-              <a className="btn btn--ghost" href={`tel:${contact.phone.replace(/\s/g, '')}`} dir="ltr">
+              <a className="btn btn--ghost" href={`tel:${contact.phone.replace(/\s/g, '')}`} dir="ltr" onClick={() => trackContactClick('phone', `brand_${brand.slug}`)}>
                 {contact.phone}
               </a>
               <Link className="btn btn--ghost" to={lp('/estimate')}>
@@ -578,6 +580,7 @@ export default function BrandDetail() {
                 to={`/brands/${b.slug}`}
                 ctaLabel={loc({ uk: 'Детальніше', en: 'View details', ru: 'Подробнее', ar: 'عرض التفاصيل' })}
                 delay={i * 0.06}
+                variant="procurement"
               />
             ))}
           </ul>

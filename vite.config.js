@@ -20,6 +20,9 @@ function devTelegramMiddleware() {
 export default defineConfig({
   base,
   plugins: [react(), devTelegramMiddleware()],
+  build: {
+    manifest: true,
+  },
   server: {
     allowedHosts: 'all',
   },

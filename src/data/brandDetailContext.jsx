@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState } from 'react'
-import { getBrand } from './brands'
+import { getProcurementBrand } from './procurementBrandsIndex'
 
 const BrandDetailContext = createContext(null)
 
@@ -44,7 +44,7 @@ export async function loadBrandDetailAsync(slug) {
     }
   }
 
-  const indexEntry = getBrand(slug)
+  const indexEntry = getProcurementBrand(slug)
   if (!indexEntry) return null
 
   const catKey = indexEntry.detailModule || indexEntry.category
@@ -72,7 +72,7 @@ export function BrandDetailProvider({ value, children }) {
 
 export function useBrandDetail(slug) {
   const ssrBrand = useContext(BrandDetailContext)
-  const indexFallback = getBrand(slug)
+  const indexFallback = getProcurementBrand(slug)
 
   const [detail, setDetail] = useState(() => {
     if (ssrBrand && ssrBrand.slug === slug) return ssrBrand

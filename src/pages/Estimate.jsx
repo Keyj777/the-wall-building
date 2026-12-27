@@ -5,6 +5,7 @@ import PageHero from '../components/PageHero'
 import Seo from '../components/Seo'
 import Reveal from '../components/Reveal'
 import useLocale from '../hooks/useLocale'
+import { trackEvent, trackContactClick } from '../lib/analytics'
 
 // Rates are in USD per m² (base, "standard" finish, turnkey scope).
 const types = [
@@ -82,8 +83,23 @@ export default function Estimate() {
             </Reveal>
 
             <Reveal className="estimate__group" delay={0.05}>
-              <span className="estimate__label">{loc({ uk: 'Площа', en: 'Area', ru: 'Площадь', ar: 'المساحة الإجمالية' })} — <b>{area} {m2}</b></span>
-              <input className="estimate__range" type="range" min="40" max="800" step="10" value={area} onChange={(e) => setArea(+e.target.value)} />
+              <label className="estimate__label" htmlFor="estimate-area">{loc({ uk: 'Площа', en: 'Area', ru: 'Площадь', ar: 'المساحة الإجمالية' })} — <b>{area} {m2}</b></label>
+              <input
+                id="estimate-area"
+                className="estimate__range"
+                type="range"
+                min="40"
+                max="800"
+                step="10"
+                value={area}
+                aria-label={loc({ uk: 'Площа обʼєкта у квадратних метрах', en: 'Property area in square metres', ru: 'Площадь объекта в квадратных метрах', ar: 'المساحة الإجمالية بالمتر المربع' })}
+                onChange={(e) => {
+                  const val = +e.target.value
+                  setArea(val)
+                }}
+                onMouseUp={() => trackEvent('estimate_interact', { type, finish, scope, area })}
+                onTouchEnd={() => trackEvent('estimate_interact', { type, finish, scope, area })}
+              />
               <div className="estimate__scale"><span>40 {m2}</span><span>800 {m2}</span></div>
             </Reveal>
 
@@ -117,13 +133,19 @@ export default function Estimate() {
             </span>
             <p className="estimate__note">
               {loc({
-                uk: 'Ціни орієнтовні для планування. Точну вартість погоджуємо індивідуально залежно від країни та обʼєкта — фіксований кошторис складаємо після зустрічі.',
-                en: 'Prices are indicative for planning purposes. The exact cost is agreed individually depending on the country and project — we prepare a fixed estimate after a meeting.',
-                ru: 'Цены ориентировочные для планирования. Точную стоимость согласуем индивидуально в зависимости от страны и объекта — фиксированную смету составляем после встречи.',
-                ar: 'هذه الأرقام استرشادية لأغراض التخطيط الأولي؛ وتُحدد التكلفة التعاقدية الثابتة بدقة بعد دراسة المخططات وموقع العقار.',
+                uk: 'Ціни орієнтовні для планування. Точну вартість погоджуємо індивідуально залежно від країни та обʼєкта — фіксований кошторис складаємо після зустрічі. Для вілл і пентхаусів у Дубаї також враховуємо погодження (NOC), інженерні розділи та графік комплектації.',
+                en: 'Prices are indicative for planning purposes. The exact cost is agreed individually depending on the country and project — we prepare a fixed estimate after a meeting, including regulatory NOCs, MEP specifications and procurement scheduling.',
+                ru: 'Цены ориентировочные для планирования. Точную стоимость согласуем индивидуально в зависимости от страны и объекта — фиксированную смету и ведомость объёмов работ (BOQ) составляем после аудита планировки или выезда инженера на объект в Дубае.',
+                ar: 'هذه الأرقام استرشادية لأغراض التخطيط الأولي؛ وتُحدد التكلفة التعاقدية الثابتة بدقة بعد دراسة المخططات ومعاينة العقار مع إدراج متطلبات التراخيص الهندسية والأعمال الميكانيكية.',
               })}
             </p>
-            <Link className="btn btn--accent btn--block btn--lg" to={lp('/contacts')}>{loc({ uk: 'Отримати точний кошторис', en: 'Get an exact estimate', ru: 'Получить точную смету', ar: 'طلب مقايسة دقيقة ومفصلة' })}</Link>
+            <Link
+              className="btn btn--accent btn--block btn--lg"
+              to={lp('/contacts')}
+              onClick={() => trackContactClick('estimate_request_quote', 'estimate')}
+            >
+              {loc({ uk: 'Отримати точний кошторис', en: 'Get an exact estimate', ru: 'Получить точную смету', ar: 'طلب مقايسة دقيقة ومفصلة' })}
+            </Link>
           </Reveal>
         </div>
       </section>

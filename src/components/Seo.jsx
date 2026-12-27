@@ -13,6 +13,9 @@ import {
 const SITE = SITE_URL
 const DEFAULT_OG = `${SITE}/img/og-thewallbuilding-dubai.jpg`
 
+const ROOT_HOME_TITLE = 'The Wall Building — Turnkey Villa Construction & Design in Dubai'
+const ROOT_HOME_DESC = 'Turnkey construction, renovation, architectural fit-out and bespoke interiors for luxury villas and residences in Dubai & Europe.'
+
 const DEFAULT_TITLES = {
   en: 'The Wall Building — Luxury Construction & Renovation in Dubai',
   uk: 'The Wall Building — Преміальне будівництво та дизайн інтерʼєрів у Дубаї',
@@ -64,9 +67,11 @@ export default function Seo({
     if (explicitInfo?.isPrefixed) return buildLocalePath(explicitInfo.basePath, explicitInfo.prefix)
     if (routeInfo.isPrefixed) return buildLocalePath(explicitInfo?.basePath || routeInfo.basePath, routeInfo.prefix)
     const raw = explicitInfo?.basePath || routeInfo.basePath || '/'
-    return raw === '/' ? '/' : raw
+    // Legacy unprefixed subpages consolidate cleanly onto /en/... rather than creating duplicate canonicals.
+    return raw === '/' ? '/' : buildLocalePath(raw, 'en')
   })()
 
+  const isLegacyUnprefixedSubpage = !routeInfo.isPrefixed && !explicitInfo?.isPrefixed && canonicalPath !== '/'
   const basePathForAlternates = explicitInfo?.basePath || routeInfo.basePath || '/'
   const resolvedAlternates =
     alternates === false
@@ -75,15 +80,17 @@ export default function Seo({
         ? alternates
         : buildHreflangAlternates(basePathForAlternates)
 
-  // Keep root URL's default English social title unless on a localized/subpage route.
+  // Keep root URL distinct for Global/Dubai social sharing vs /en/ localized route.
   const isUnprefixedHome = !routeInfo.isPrefixed && canonicalPath === '/'
   const fullTitle = title
     ? title.includes('The Wall Building')
       ? title
       : `${title} — The Wall Building`
-    : DEFAULT_TITLES[isUnprefixedHome ? 'en' : activeLang] || DEFAULT_TITLES.en
+    : isUnprefixedHome
+      ? ROOT_HOME_TITLE
+      : DEFAULT_TITLES[activeLang] || DEFAULT_TITLES.en
 
-  const desc = description || DEFAULT_DESCRIPTIONS[isUnprefixedHome ? 'en' : activeLang] || DEFAULT_DESCRIPTIONS.en
+  const desc = description || (isUnprefixedHome ? ROOT_HOME_DESC : DEFAULT_DESCRIPTIONS[activeLang] || DEFAULT_DESCRIPTIONS.en)
   const url = canonicalPath === '/' || canonicalPath === '' ? `${SITE}/` : `${SITE}${canonicalPath}`
   const img = image && image.startsWith('http') ? image : `${SITE}${image || '/img/og-thewallbuilding-dubai.jpg'}`
 
@@ -126,6 +133,7 @@ export default function Seo({
     <Helmet htmlAttributes={{ lang: activeLang, dir: effectiveDir }}>
       <title>{fullTitle}</title>
       <meta name="description" content={desc} />
+      {isLegacyUnprefixedSubpage && <meta name="robots" content="noindex, follow" />}
       <link rel="canonical" href={url} />
       {resolvedAlternates.map((alt) => (
         <link
@@ -160,9 +168,21 @@ export default function Seo({
 }
 
 export const orgJsonLdNode = {
-  '@type': ['GeneralContractor', 'LocalBusiness'],
+  '@type': ['Organization', 'GeneralContractor', 'LocalBusiness'],
   name: 'THE WALL BUILDING',
   url: SITE,
+  logo: {
+    '@type': 'ImageObject',
+    url: `${SITE}/android-chrome-512x512.png`,
+    width: 512,
+    height: 512,
+  },
+  image: {
+    '@type': 'ImageObject',
+    url: DEFAULT_OG,
+    width: 1200,
+    height: 630,
+  },
   telephone: '+971585320771',
   email: 'info@thewallbuilding.com',
   address: {

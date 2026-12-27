@@ -3,6 +3,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { scrollToTop } from '../hooks/useLenis'
 import { contact, getWhatsappUrl } from '../data/site'
+import { trackContactClick } from '../lib/analytics'
 import useLocale from '../hooks/useLocale'
 
 /**
@@ -86,6 +87,7 @@ export default function FloatingDock() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Telegram"
+                onClick={() => trackContactClick('telegram', 'floating_dock')}
               >
                 <svg className="dock__icon" viewBox="0 0 22 22" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                   <path
@@ -110,6 +112,7 @@ export default function FloatingDock() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"
+                onClick={() => trackContactClick('whatsapp', 'floating_dock')}
               >
                 <svg className="dock__icon" viewBox="0 0 22 22" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                   <path

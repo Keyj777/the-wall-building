@@ -52,9 +52,9 @@ export default function BrandCard({
             </>
           ) : (
             <>
-              <span className="brand-card__origin">{brand.origin}</span>
+              <span className="brand-card__origin">{brand.origin || brand.cardMeta}</span>
               <Heading className="brand-card__title" dir="ltr">{brand.name}</Heading>
-              <p className="brand-card__text">{brand.summary}</p>
+              {brand.summary && <p className="brand-card__text">{brand.summary}</p>}
               <span className="brand-card__more">
                 {ctaLabel} <span className="brand-card__arrow" aria-hidden="true">→</span>
               </span>

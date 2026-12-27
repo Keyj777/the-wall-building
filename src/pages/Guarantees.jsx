@@ -96,7 +96,7 @@ export default function Guarantees() {
             {guarantees.map((g, i) => (
               <Reveal as="li" className="guarantee" key={g.n} delay={(i % 4) * 0.07}>
                 <div className="guarantee__num" dir="ltr">{g.n}<span className="guarantee__unit">{loc(g.unit)}</span></div>
-                <h3 className="guarantee__title">{loc(g.title)}</h3>
+                <h2 className="guarantee__title">{loc(g.title)}</h2>
                 <p className="guarantee__text">{loc(g.text)}</p>
               </Reveal>
             ))}

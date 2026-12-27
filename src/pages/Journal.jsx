@@ -20,7 +20,12 @@ export default function Journal() {
   return (
     <PageWrap>
       <Seo
-        title={loc({ uk: 'Журнал', en: 'Journal', ru: 'Журнал', ar: 'المجلة الهندسية' })}
+        title={loc({
+          uk: 'Журнал — Архітектура та будівництво',
+          en: 'Journal — Architecture & Fit-Out Insights',
+          ru: 'Журнал — Строительство и дизайн в Дубае',
+          ar: 'المجلة الهندسية ومقالات التصميم',
+        })}
         description={loc({
           uk: 'Думки та інсайти про будівництво, дизайн і управління проєктами від студії The Wall Building.',
           en: 'Thoughts and insights on construction, design and project management from The Wall Building.',
@@ -75,7 +80,7 @@ export default function Journal() {
                     </div>
                     <div className="post-card__body">
                       <span className="post-card__meta">{p.category} · {p.read} {t('labels.minRead')}</span>
-                      <h3 className="post-card__title">{p.title}</h3>
+                      <h2 className="post-card__title">{p.title}</h2>
                       <p className="post-card__excerpt">{p.excerpt}</p>
                       <span className="post-card__more">{t('labels.readMore')} <span aria-hidden="true">→</span></span>
                     </div>

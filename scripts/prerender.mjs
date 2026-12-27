@@ -18,7 +18,7 @@ function stripFallbackHeadTags(html) {
     .replace(/<!-- Open Graph \/ Twitter[\s\S]*?-->\s*/i, '')
 }
 
-function buildPageHtml(templateClean, { url, i18nLang, appHtml, helmet, preloadedBrand }) {
+function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet, preloadedBrand }) {
   const htmlAttrs = helmet?.htmlAttributes?.toString() || `lang="${i18nLang}" dir="${i18nLang === 'ar' ? 'rtl' : 'ltr'}"`
   const headParts = [
     helmet?.title?.toString() || '',
@@ -26,9 +26,28 @@ function buildPageHtml(templateClean, { url, i18nLang, appHtml, helmet, preloade
     helmet?.link?.toString() || '',
     helmet?.script?.toString() || '',
   ]
+  void basePath
+
+  // Preload only the active language's primary WOFF2 font subset cleanly.
   if (i18nLang === 'ar') {
     headParts.push('<link id="twb-arabic-font" rel="stylesheet" href="/fonts/ibm-plex-sans-arabic.css" />')
+    headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/ibm-plex-sans-arabic/ibm-plex-sans-arabic-arabic-500-normal.woff2" crossorigin />')
+    headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-latin.woff2" crossorigin />')
+  } else if (i18nLang === 'uk' || i18nLang === 'ru') {
+    headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-cyrillic.woff2" crossorigin />')
+    headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-latin.woff2" crossorigin />')
+  } else {
+    headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-latin.woff2" crossorigin />')
   }
+
+  // Extract above-the-fold PageHero or ProcurementHero AVIF srcset for immediate inner-route LCP discovery.
+  const pageHeroMatch = appHtml.match(/<div class="(?:page-hero__media|procurement-hero__bg)">[\s\S]*?<source[^>]+type="image\/avif"[^>]+srcSet="([^"]+)"[\s\S]*?<\/div>/i)
+  if (pageHeroMatch?.[1]) {
+    headParts.push(
+      `<link rel="preload" as="image" type="image/avif" imagesrcset="${pageHeroMatch[1]}" imagesizes="100vw" fetchpriority="high" />`,
+    )
+  }
+
   const headMarkup = headParts.filter(Boolean).join('\n    ')
   const brandJsonScript = preloadedBrand
     ? `<script id="__TWB_BRAND__" type="application/json">${JSON.stringify(preloadedBrand).replace(/</g, '\\u003c')}</script>`
@@ -82,6 +101,8 @@ async function main() {
 
   const rawTemplate = fs.readFileSync(templatePath, 'utf-8')
   const templateClean = stripFallbackHeadTags(rawTemplate)
+  const manifestPath = path.join(DIST, '.vite/manifest.json')
+  const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) : null
 
   // Save clean SPA 404 shell (using root default English head before overwriting index.html)
   const entryPath = path.join(DIST_SSR, 'entry-prerender.js')
@@ -95,10 +116,12 @@ async function main() {
     const { appHtml, helmet, preloadedBrand } = await ssr.render(route.url, route.i18nLang)
     const html = buildPageHtml(templateClean, {
       url: route.url,
+      basePath: route.basePath,
       i18nLang: route.i18nLang,
       appHtml,
       helmet,
       preloadedBrand,
+      manifest,
     })
 
     const outFile = routeToFilePath(route.url)
@@ -118,8 +141,9 @@ async function main() {
     fs.writeFileSync(path.join(ROOT, 'public', 'sitemap.xml'), sitemapXml, 'utf-8')
   }
 
-  // Remove temporary SSR bundle directory and any temporary brand-emblem exploration SVGs if present
+  // Remove internal build metadata & SSR bundle before deployment.
   fs.rmSync(DIST_SSR, { recursive: true, force: true })
+  fs.rmSync(path.join(DIST, '.vite'), { recursive: true, force: true })
   const distImgDir = path.join(DIST, 'img')
   if (fs.existsSync(distImgDir)) {
     for (const f of fs.readdirSync(distImgDir)) {

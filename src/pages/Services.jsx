@@ -83,7 +83,7 @@ export default function Services() {
       <section className="section">
         <div className="container">
           <ul className="services-grid">
-            {loc(services).map((s, i) => <ServiceCard key={s.slug} service={s} index={i} />)}
+            {loc(services).map((s, i) => <ServiceCard key={s.slug} service={s} index={i} headingTag="h2" />)}
           </ul>
         </div>
       </section>
