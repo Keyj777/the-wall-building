@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import LoaderLogo from './LoaderLogo'
 
@@ -14,12 +14,14 @@ export default function Loader() {
   const seen = typeof sessionStorage !== 'undefined' && sessionStorage.getItem('intro')
   const [show, setShow] = useState(!seen && !reduced)
   const [loaded, setLoaded] = useState(false)
+  const [exiting, setExiting] = useState(false)
 
   useEffect(() => {
     if (!show) return
     let cancelled = false
     let settleTimer
     let exitTimer
+    let cleanupTimer
     let safetyTimer
     let onLoad = null
 
@@ -43,16 +45,23 @@ export default function Loader() {
     Promise.race([Promise.all([waitLoad, waitFonts]), safetyCap]).then(() => {
       if (cancelled) return
       const now = typeof performance !== 'undefined' ? performance.now() : Date.now()
-      const minRevealWait = Math.max(0, 380 - (now - mountedAt))
+      // Ensure the logo stays visible at least 1000 ms total before exit starts (780 ms + 220 ms bar completion),
+      // without adding any extra 1s delay if actual page load already took >= 780 ms.
+      const barFinishDelay = Math.max(0, 780 - (now - mountedAt))
       settleTimer = setTimeout(() => {
         if (cancelled) return
         setLoaded(true)
         sessionStorage.setItem('intro', '1')
         document.body.style.overflow = ''
         exitTimer = setTimeout(() => {
-          if (!cancelled) setShow(false)
+          if (cancelled) return
+          setExiting(true)
+          // Fallback unmount in case background-tab throttling stalls animation callbacks.
+          cleanupTimer = setTimeout(() => {
+            if (!cancelled) setShow(false)
+          }, 600)
         }, 220)
-      }, minRevealWait)
+      }, barFinishDelay)
     })
 
     return () => {
@@ -60,35 +69,39 @@ export default function Loader() {
       clearTimeout(safetyTimer)
       clearTimeout(settleTimer)
       clearTimeout(exitTimer)
+      clearTimeout(cleanupTimer)
       if (onLoad) window.removeEventListener('load', onLoad)
       document.body.style.overflow = ''
     }
   }, [show])
 
+  if (!show) return null
+
   return (
-    <AnimatePresence>
-      {show && (
-        <motion.div
-          className="loader"
-          role="status"
-          aria-live="polite"
-          aria-label="The Wall Building"
-          initial={{ opacity: 1 }}
-          exit={{
-            opacity: 0,
-            pointerEvents: 'none',
-            transition: { duration: 0.38, delay: 0.24, ease: [0.22, 1, 0.36, 1] },
-          }}
-        >
-          <motion.div
-            className="loader__inner"
-            exit={{
-              opacity: 0,
-              y: -10,
-              scale: 0.985,
-              transition: { duration: 0.22, ease: [0.4, 0, 1, 1] },
-            }}
-          >
+    <div
+      className="loader"
+      role="status"
+      aria-live="polite"
+      aria-label="The Wall Building"
+      style={{
+        opacity: exiting ? 0 : 1,
+        pointerEvents: exiting ? 'none' : undefined,
+        transition: 'opacity 460ms cubic-bezier(0.4, 0, 0.2, 1)',
+      }}
+      onTransitionEnd={(e) => {
+        if (exiting && e.target === e.currentTarget && e.propertyName === 'opacity') {
+          setShow(false)
+        }
+      }}
+    >
+      <div
+        className="loader__inner"
+        style={{
+          opacity: exiting ? 0 : 1,
+          transform: exiting ? 'translate3d(0, -8px, 0) scale(0.985)' : 'translate3d(0, 0, 0) scale(1)',
+          transition: 'opacity 400ms cubic-bezier(0.4, 0, 0.2, 1), transform 400ms cubic-bezier(0.4, 0, 0.2, 1)',
+        }}
+      >
             <motion.div
               className="loader__logo"
               initial={{ opacity: 0, scale: 0.94, y: 12 }}
@@ -115,9 +128,7 @@ export default function Loader() {
                 transition={{ duration: loaded ? 0.22 : 0.65, ease: [0.16, 1, 0.3, 1] }}
               />
             </span>
-          </motion.div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+      </div>
+    </div>
   )
 }
