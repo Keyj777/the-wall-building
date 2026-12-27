@@ -40,7 +40,18 @@
     font-weight: 600;
     font-size: 0.9rem;
     color: $accent;
+
+    span {
+      display: inline-block;
+      transition: transform $dur $ease-out;
+    }
   }
+  &__link:hover &__more span { transform: translateX(4px); }
+}
+
+html[dir="rtl"] .post-card {
+  &__more span { transform: scaleX(-1); }
+  &__link:hover &__more span { transform: translateX(-4px) scaleX(-1); }
 }
 
 // Article body

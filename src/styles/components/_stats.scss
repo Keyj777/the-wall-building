@@ -16,12 +16,12 @@
 
 .stat {
   position: relative;
-  padding-left: 22px;
+  padding-inline-start: 22px;
 
   &::before {
     content: '';
     position: absolute;
-    left: 0; top: 6px;
+    inset-inline-start: 0; top: 6px;
     width: 2px; height: calc(100% - 12px);
     background: linear-gradient($accent-2, $accent-deep);
     border-radius: 3px;
@@ -37,4 +37,9 @@
   }
   &__suffix { color: $accent; }
   &__label { margin-top: 12px; color: $muted; font-size: 0.98rem; }
+}
+
+html[dir="rtl"] .stat__value {
+  justify-content: flex-end;
+  direction: ltr;
 }

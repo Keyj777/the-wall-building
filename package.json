@@ -6,7 +6,9 @@
   "description": "Сайт будівельної студії Kasper. Vite + React, стилі на SCSS (BEM).",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node -e \"require('fs').copyFileSync('dist/index.html','dist/404.html')\"",
+    "build:client": "vite build",
+    "build:ssr": "vite build --ssr src/entry-prerender.jsx --outDir dist-ssr",
+    "build": "vite build && vite build --ssr src/entry-prerender.jsx --outDir dist-ssr && node scripts/prerender.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

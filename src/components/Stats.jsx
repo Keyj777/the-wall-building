@@ -6,7 +6,7 @@ function Stat({ value, suffix, label }) {
   const [ref, n] = useCountUp(value)
   return (
     <div className="stat" ref={ref}>
-      <div className="stat__value">{n}<span className="stat__suffix">{suffix}</span></div>
+      <div className="stat__value" dir="ltr">{n}<span className="stat__suffix">{suffix}</span></div>
       <div className="stat__label">{label}</div>
     </div>
   )

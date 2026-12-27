@@ -82,7 +82,7 @@
 
   &__plus {
     position: absolute;
-    top: 18px; right: 18px;
+    top: 18px; inset-inline-end: 18px;
     z-index: 1;
     width: 46px; height: 46px;
     display: grid;
@@ -107,4 +107,11 @@
       color: $on-accent;
     }
   }
+}
+
+html[dir="rtl"] .project-card__plus {
+  transform: scale(0.7) scaleX(-1);
+}
+html[dir="rtl"] .project-card__link:hover .project-card__plus {
+  transform: scale(1) scaleX(-1);
 }

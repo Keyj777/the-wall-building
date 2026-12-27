@@ -29,9 +29,21 @@
     &:hover { color: $accent; }
     &--address {
       white-space: pre-line;
-      text-align: right;
-      @include mq-down(sm) { text-align: left; }
+      text-align: left;
+      html[dir="rtl"] & {
+        text-align: left;
+        @include mq-down(sm) { text-align: right; }
+      }
     }
+  }
+  a.contacts__value {
+    display: inline-flex;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding-block: 8px;
+    margin-block: -8px;
+    touch-action: manipulation;
   }
 
   &__socials { display: flex; gap: 10px; margin-top: 28px; }
@@ -119,11 +131,19 @@
     text-align: center;
   }
   &__honeypot {
-    position: absolute !important;
-    left: -9999px;
+    position: fixed !important;
+    inset-block-start: 0;
+    inset-inline-start: -9999px;
     width: 1px; height: 1px;
     opacity: 0;
     pointer-events: none;
+  }
+}
+
+html[dir="rtl"] .form__input {
+  &[type="tel"],
+  &[type="email"] {
+    text-align: right;
   }
 }
 

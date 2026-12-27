@@ -12,7 +12,7 @@ export default function Loader() {
     typeof window !== 'undefined' &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches
   const seen = typeof sessionStorage !== 'undefined' && sessionStorage.getItem('intro')
-  const [show, setShow] = useState(!seen && !reduced)
+  const [show, setShow] = useState(typeof window !== 'undefined' && !seen && !reduced)
   const [loaded, setLoaded] = useState(false)
   const [exiting, setExiting] = useState(false)
 

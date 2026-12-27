@@ -9,6 +9,12 @@ export function scrollToTop(immediate = true) {
   else window.scrollTo(0, 0)
 }
 
+export function scrollToElement(el, offset = -96) {
+  if (!el) return
+  if (lenisInstance) lenisInstance.scrollTo(el, { offset, immediate: false })
+  else el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+
 /**
  * Global Lenis smooth-scroll. Respects prefers-reduced-motion.
  */

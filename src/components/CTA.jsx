@@ -7,7 +7,7 @@ import { cta } from '../data/site'
 
 export default function CTA() {
   const { t } = useTranslation()
-  const { loc } = useLocale()
+  const { loc, lp } = useLocale()
   return (
     <section className="cta section">
       <div className="container">
@@ -20,7 +20,7 @@ export default function CTA() {
           </div>
           <Reveal className="cta__actions" delay={0.15}>
             <Magnetic>
-              <Link className="btn btn--accent btn--lg" to="/contacts">{t('cta.leaveRequest')}</Link>
+              <Link className="btn btn--accent btn--lg" to={lp('/contacts')}>{t('cta.leaveRequest')}</Link>
             </Magnetic>
           </Reveal>
         </div>

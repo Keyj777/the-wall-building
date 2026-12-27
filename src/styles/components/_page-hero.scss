@@ -67,7 +67,21 @@
   font-size: 0.85rem;
   color: rgba($ink, 0.6);
 
-  &__link { transition: color $dur $ease-soft; &:hover { color: $accent; } }
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding-block: 11px;
+    margin-block: -11px;
+    touch-action: manipulation;
+    transition: color $dur $ease-soft;
+    &:hover { color: $accent; }
+  }
   &__sep { margin: 0 8px; color: rgba($ink, 0.3); }
   &__current { color: $ink; }
+}
+
+html[dir="rtl"] .page-hero__glow {
+  background: radial-gradient(55% 60% at 20% 20%, rgba($accent, 0.22), transparent 60%);
 }

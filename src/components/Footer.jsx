@@ -2,38 +2,38 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
-import { brand, contact } from '../data/site'
+import { brand, contact, getWhatsappUrl } from '../data/site'
 import { asset } from '../lib/asset'
 import SocialIcon from './SocialIcon'
 
 const SERVICE_LINKS = [
   {
     to: '/services/project-management',
-    label: { uk: 'Управління проєктом', en: 'Project Management', ru: 'Управление проектом' },
+    label: { uk: 'Управління проєктом', en: 'Project Management', ru: 'Управление проектом', ar: 'إدارة المشاريع الهندسية' },
   },
   {
     to: '/services/turnkey-construction',
-    label: { uk: 'Будівництво під ключ', en: 'Turnkey Construction', ru: 'Строительство под ключ' },
+    label: { uk: 'Будівництво під ключ', en: 'Turnkey Construction', ru: 'Строительство под ключ', ar: 'البناء والتنفيذ على المفتاح' },
   },
   {
     to: '/services/interior-design',
-    label: { uk: 'Дизайн інтерʼєру', en: 'Interior Design', ru: 'Дизайн интерьера' },
+    label: { uk: 'Дизайн інтерʼєру', en: 'Interior Design', ru: 'Дизайн интерьера', ar: 'التصميم الداخلي الفاخر' },
   },
   {
     to: '/services/engineering',
-    label: { uk: 'Інженерні системи', en: 'Engineering Systems', ru: 'Инженерные системы' },
+    label: { uk: 'Інженерні системи', en: 'Engineering Systems', ru: 'Инженерные системы', ar: 'الأنظمة الهندسية' },
   },
   {
     to: '/services/supervision',
-    label: { uk: 'Технічний нагляд', en: 'Technical Supervision', ru: 'Технический надзор' },
+    label: { uk: 'Технічний нагляд', en: 'Technical Supervision', ru: 'Технический надзор', ar: 'الإشراف الفني والهندسي' },
   },
   {
     to: '/services/furniture',
-    label: { uk: 'Виробництво меблів', en: 'Custom Furniture', ru: 'Производство мебели' },
+    label: { uk: 'Виробництво меблів', en: 'Custom Furniture', ru: 'Производство мебели', ar: 'تصنيع الأثاث حسب الطلب' },
   },
   {
     to: '/services/procurement',
-    label: { uk: 'Комплектація обʼєктів', en: 'FF&E Procurement', ru: 'Комплектация объектов' },
+    label: { uk: 'Комплектація обʼєктів', en: 'FF&E Procurement', ru: 'Комплектация объектов', ar: 'توريد وتأثيث المشاريع' },
   },
 ]
 
@@ -71,7 +71,7 @@ function FooterAccordionSection({ id, title, isMobile, isOpen, onToggle, childre
 
 export default function Footer() {
   const { t } = useTranslation()
-  const { loc } = useLocale()
+  const { lang, loc, lp } = useLocale()
   const [isMobile, setIsMobile] = useState(() =>
     typeof window !== 'undefined' ? window.matchMedia('(max-width: 767px)').matches : false
   )
@@ -89,9 +89,9 @@ export default function Footer() {
   }, [])
 
   const year = new Date().getFullYear()
-  const whatsappSocial = contact.socials.find((s) => s.label === 'WhatsApp') || {
+  const whatsappSocial = {
     label: 'WhatsApp',
-    href: 'https://wa.me/971585320771',
+    href: getWhatsappUrl(lang),
   }
   const telegramSocial = contact.socials.find((s) => s.label === 'Telegram') || {
     label: 'Telegram',
@@ -99,8 +99,6 @@ export default function Footer() {
   }
   const footerSocials = [whatsappSocial, telegramSocial]
 
-  // Note: `/services/procurement` connects active materials & furnishing procurement
-  // until the dedicated Brands & Materials catalog launches.
   const companyLinks = [
     { to: '/about', label: t('footer.aboutUs') },
     { to: '/projects', label: t('footer.projects') },
@@ -121,7 +119,7 @@ export default function Footer() {
       <div className="container footer__top">
         {/* Column 01: Brand emblem, description, socials & Dubai Skyline */}
         <div className="footer__col footer__col--brand">
-          <Link to="/" className="footer__logo" aria-label={`${brand.name} — ${t('nav.home')}`}>
+          <Link to={lp('/')} className="footer__logo" dir="ltr" aria-label={`${brand.name} — ${t('nav.home')}`}>
             <img
               className="footer__logo-mark"
               src={asset('/img/brand-emblem.svg')}
@@ -180,7 +178,7 @@ export default function Footer() {
               <li key={item.to}>
                 <Link
                   className="footer__link"
-                  to={item.to}
+                  to={lp(item.to)}
                   tabIndex={isMobile && !openAcc.company ? -1 : undefined}
                 >
                   {item.label}
@@ -203,7 +201,7 @@ export default function Footer() {
               <li key={item.to}>
                 <Link
                   className="footer__link"
-                  to={item.to}
+                  to={lp(item.to)}
                   tabIndex={isMobile && !openAcc.services ? -1 : undefined}
                 >
                   {loc(item.label)}
@@ -228,7 +226,7 @@ export default function Footer() {
                   strokeLinejoin="round"
                 />
               </svg>
-              <span>{contact.phone}</span>
+              <span dir="ltr">{contact.phone}</span>
             </a>
 
             <a className="footer__contact-row footer__contact-row--strong" href={`mailto:${contact.email}`}>
@@ -236,7 +234,7 @@ export default function Footer() {
                 <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke="currentColor" strokeWidth="1.6" />
                 <path d="m3.5 6 8.5 6.5L20.5 6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
-              <span>{contact.email}</span>
+              <span dir="ltr">{contact.email}</span>
             </a>
 
             <a
@@ -255,14 +253,14 @@ export default function Footer() {
                 />
                 <circle cx="12" cy="10" r="2.6" stroke="currentColor" strokeWidth="1.6" />
               </svg>
-              <span className="footer__address">
+              <span className="footer__address" dir="ltr">
                 <span className="footer__address-line1">Office 3303, I-Rise Tower</span>
                 <span className="footer__address-line2">Barsha Heights, Dubai, UAE</span>
               </span>
             </a>
           </div>
 
-          <Link className="footer__cta" to="/estimate">
+          <Link className="footer__cta" to={lp('/estimate')}>
             <span>{t('footer.estimateCta')}</span>
             <svg className="footer__cta-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
               <path d="M6 14 14 6M8 6h6v6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
@@ -276,16 +274,16 @@ export default function Footer() {
         <div className="footer__divider" aria-hidden="true" />
         <div className="footer__bottom">
           <p className="footer__copy">
-            © {year} {brand.name}. {t('footer.rights')}
+            <bdi dir="ltr">© {year} {brand.name}</bdi> · {t('footer.rights')}
           </p>
 
           <div className="footer__bottom-right">
             <nav className="footer__legal" aria-label={t('footer.legal')}>
-              <Link className="footer__legal-link" to="/guarantees">{t('footer.guarantees')}</Link>
+              <Link className="footer__legal-link" to={lp('/guarantees')}>{t('footer.guarantees')}</Link>
               <span className="footer__legal-sep" aria-hidden="true">|</span>
-              <Link className="footer__legal-link" to="/privacy">{t('footer.privacy')}</Link>
+              <Link className="footer__legal-link" to={lp('/privacy')}>{t('footer.privacy')}</Link>
               <span className="footer__legal-sep" aria-hidden="true">|</span>
-              <Link className="footer__legal-link" to="/cookies">{t('footer.cookies')}</Link>
+              <Link className="footer__legal-link" to={lp('/cookies')}>{t('footer.cookies')}</Link>
             </nav>
           </div>
         </div>

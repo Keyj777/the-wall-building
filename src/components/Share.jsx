@@ -1,12 +1,11 @@
-import useLocale from '../hooks/useLocale'
+import { useTranslation } from 'react-i18next'
 
 /**
  * Share buttons: uses the native Web Share API when available, with
  * Telegram / Facebook / copy-link fallbacks.
  */
 export default function Share({ title }) {
-  const { loc } = useLocale()
-  const shareLabel = loc({ uk: 'Поділитись', en: 'Share', ru: 'Поделиться' })
+  const { t } = useTranslation()
   const url = typeof window !== 'undefined' ? window.location.href : ''
 
   const native = async () => {
@@ -20,14 +19,14 @@ export default function Share({ title }) {
 
   return (
     <div className="share">
-      <span className="share__label">{shareLabel}</span>
+      <span className="share__label">{t('labels.share')}</span>
       <div className="share__btns">
         {typeof navigator !== 'undefined' && navigator.share && (
-          <button className="share__btn" onClick={native} aria-label="Поділитись">↗</button>
+          <button className="share__btn" onClick={native} aria-label={t('labels.share')}>↗</button>
         )}
         <a className="share__btn" href={`https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(title)}`} target="_blank" rel="noopener noreferrer" aria-label="Telegram">TG</a>
         <a className="share__btn" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener noreferrer" aria-label="Facebook">FB</a>
-        <button className="share__btn" onClick={copy} aria-label="Скопіювати посилання">⧉</button>
+        <button className="share__btn" onClick={copy} aria-label={t('labels.copyLink')}>⧉</button>
       </div>
     </div>
   )

@@ -15,6 +15,42 @@
     overflow: hidden;
     aspect-ratio: 3 / 4;
     border: 1px solid $line;
+    background: $bg-3;
+  }
+  &__monogram {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: grid;
+    place-items: center;
+    background:
+      radial-gradient(65% 55% at 50% 35%, rgba($accent, 0.14), transparent 72%),
+      linear-gradient(180deg, rgba($ink, 0.03), transparent 55%),
+      $bg-3;
+  }
+  &__monogram-index {
+    position: absolute;
+    top: 18px;
+    inset-inline-start: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    color: rgba($accent, 0.72);
+  }
+  &__monogram-ring {
+    width: clamp(92px, 11vw, 122px);
+    height: clamp(92px, 11vw, 122px);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba($accent, 0.48);
+    background: radial-gradient(circle at 32% 28%, rgba($accent, 0.18), rgba($bg, 0.88));
+    font-family: $font-display;
+    font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: $accent-2;
+    transition: transform $dur $ease-out, border-color $dur $ease-soft;
   }
   &__img {
     width: 100%; height: 100%;
@@ -27,4 +63,5 @@
   &__role { display: block; margin-top: 6px; color: $accent; font-size: 0.92rem; }
 
   &:hover .team-card__img { transform: scale(1.05); filter: grayscale(0) brightness(1); }
+  &:hover .team-card__monogram-ring { transform: scale(1.04); border-color: $accent; }
 }

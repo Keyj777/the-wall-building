@@ -27,7 +27,25 @@
   &__text { margin-top: 16px; color: $ink-2; flex: 1; }
 
   &__author { margin-top: 26px; display: flex; align-items: center; gap: 14px; }
-  &__avatar { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; }
+  &__avatar {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+
+    &--initials {
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba($accent, 0.45);
+      background: radial-gradient(circle at 30% 25%, rgba($accent, 0.16), rgba($bg, 0.92));
+      color: $accent-2;
+      font-family: $font-display;
+      font-weight: 600;
+      font-size: 0.94rem;
+      letter-spacing: 0.04em;
+    }
+  }
   &__name { display: block; font-weight: 600; color: $ink; }
   &__role { display: block; font-size: 0.86rem; color: $accent; }
 

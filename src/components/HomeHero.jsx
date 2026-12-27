@@ -18,7 +18,7 @@ const lineVariants = {
 
 export default function HomeHero() {
   const { t } = useTranslation()
-  const { loc } = useLocale()
+  const { loc, lp } = useLocale()
   const ref = useRef(null)
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
   const y = useTransform(scrollYProgress, [0, 1], ['0%', '6%'])
@@ -72,51 +72,53 @@ export default function HomeHero() {
       </motion.div>
 
       <motion.div className="container home-hero__inner" style={{ opacity: fade }}>
-        <motion.span
-          className="home-hero__kicker"
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7 }}
-        >
-          {loc(home.hero.kicker)}
-        </motion.span>
+        <div className="home-hero__copy">
+          <motion.span
+            className="home-hero__kicker"
+            initial={typeof window === 'undefined' ? false : { opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7 }}
+          >
+            {loc(home.hero.kicker)}
+          </motion.span>
 
-        <h1 className="home-hero__title">
-          {loc(home.hero.title).map((line, i) => (
-            <span className="home-hero__line" key={i}>
-              <motion.span
-                className="home-hero__line-inner"
-                custom={i}
-                variants={lineVariants}
-                initial="hidden"
-                animate="show"
-              >
-                {line}
-              </motion.span>
-            </span>
-          ))}
-        </h1>
+          <h1 className="home-hero__title">
+            {loc(home.hero.title).map((line, i) => (
+              <span className="home-hero__line" key={i}>
+                <motion.span
+                  className="home-hero__line-inner"
+                  custom={i}
+                  variants={lineVariants}
+                  initial={typeof window === 'undefined' ? false : 'hidden'}
+                  animate="show"
+                >
+                  {line}
+                </motion.span>
+              </span>
+            ))}
+          </h1>
 
-        <motion.p
-          className="home-hero__text"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.7 }}
-        >
-          {loc(home.hero.text)}
-        </motion.p>
+          <motion.p
+            className="home-hero__text"
+            initial={typeof window === 'undefined' ? false : { opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.7 }}
+          >
+            {loc(home.hero.text)}
+          </motion.p>
+        </div>
 
         <motion.div
           className="home-hero__actions"
-          initial={{ opacity: 0, y: 20 }}
+          initial={typeof window === 'undefined' ? false : { opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.85 }}
         >
           <Magnetic>
-            <Link className="btn btn--accent btn--lg" to="/contacts">{t('cta.start')}</Link>
+            <Link className="btn btn--accent btn--lg" to={lp('/contacts')}>{t('cta.start')}</Link>
           </Magnetic>
           <Magnetic>
-            <Link className="btn btn--outline btn--lg" to="/projects">{t('cta.works')}</Link>
+            <Link className="btn btn--outline btn--lg" to={lp('/projects')}>{t('cta.works')}</Link>
           </Magnetic>
         </motion.div>
       </motion.div>

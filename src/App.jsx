@@ -1,6 +1,7 @@
-import { Suspense, lazy } from 'react'
-import { Routes, Route, useLocation } from 'react-router-dom'
+import { Suspense, lazy, useEffect, useLayoutEffect } from 'react'
+import { Routes, Route, useLocation, useParams } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import useLenis from './hooks/useLenis'
 import Layout from './layout/Layout'
 import ScrollToTop from './layout/ScrollToTop'
@@ -10,6 +11,12 @@ import Grain from './components/Grain'
 import BlueprintGrid from './components/BlueprintGrid'
 import CookieConsent from './components/CookieConsent'
 import FloatingDock from './components/FloatingDock'
+import {
+  extractLocaleRoute,
+  getSavedLtrLang,
+  normalizeUrlLang,
+  syncDocumentLocale,
+} from './lib/locale'
 
 // Route-level code splitting — each page is its own chunk.
 const Home = lazy(() => import('./pages/Home'))
@@ -27,16 +34,76 @@ const Contacts = lazy(() => import('./pages/Contacts'))
 const Legal = lazy(() => import('./pages/Legal'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
+const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect
+
+function LocaleRouteSync() {
+  const { pathname } = useLocation()
+  const { i18n } = useTranslation()
+
+  const applySync = () => {
+    const { isPrefixed, i18nLang } = extractLocaleRoute(pathname)
+    if (isPrefixed && i18nLang) {
+      if (i18n.language !== i18nLang) {
+        i18n.changeLanguage(i18nLang)
+      }
+      syncDocumentLocale(i18nLang)
+      return
+    }
+    if (i18n.language === 'ar') {
+      const ltr = getSavedLtrLang()
+      i18n.changeLanguage(ltr)
+      syncDocumentLocale(ltr)
+    } else {
+      syncDocumentLocale(i18n.language)
+    }
+  }
+
+  useIsomorphicLayoutEffect(applySync, [pathname, i18n])
+
+  return null
+}
+
+function PrefixedPage({ element }) {
+  const { lang } = useParams()
+  if (!normalizeUrlLang(lang)) return <NotFound />
+  return element
+}
+
+function renderInnerRoutes(prefixed = false) {
+  const wrap = (el) => (prefixed ? <PrefixedPage element={el} /> : el)
+  return (
+    <>
+      <Route index element={wrap(<Home />)} />
+      <Route path="about" element={wrap(<About />)} />
+      <Route path="services" element={wrap(<Services />)} />
+      <Route path="services/:slug" element={wrap(<ServiceDetail />)} />
+      <Route path="projects" element={wrap(<Projects />)} />
+      <Route path="projects/:slug" element={wrap(<ProjectDetail />)} />
+      <Route path="team" element={wrap(<Team />)} />
+      <Route path="journal" element={wrap(<Journal />)} />
+      <Route path="journal/:slug" element={wrap(<JournalPost />)} />
+      <Route path="estimate" element={wrap(<Estimate />)} />
+      <Route path="guarantees" element={wrap(<Guarantees />)} />
+      <Route path="contacts" element={wrap(<Contacts />)} />
+      <Route path="privacy" element={wrap(<Legal kind="privacy" />)} />
+      <Route path="cookies" element={wrap(<Legal kind="cookies" />)} />
+      <Route path="*" element={<NotFound />} />
+    </>
+  )
+}
+
 export default function App() {
   useLenis()
   const location = useLocation()
+  const { t } = useTranslation()
 
   return (
     <>
+      <LocaleRouteSync />
       <Loader />
       <BlueprintGrid />
       <Grain />
-      <a className="skip-link" href="#main">Перейти до контенту</a>
+      <a className="skip-link" href="#main">{t('labels.skipToContent')}</a>
 
       <Layout>
         <ScrollToTop />
@@ -44,21 +111,8 @@ export default function App() {
           <Suspense fallback={<div className="route-fallback" aria-busy="true" />}>
             <AnimatePresence mode="wait">
               <Routes location={location} key={location.pathname}>
-                <Route path="/" element={<Home />} />
-                <Route path="/about" element={<About />} />
-                <Route path="/services" element={<Services />} />
-                <Route path="/services/:slug" element={<ServiceDetail />} />
-                <Route path="/projects" element={<Projects />} />
-                <Route path="/projects/:slug" element={<ProjectDetail />} />
-                <Route path="/team" element={<Team />} />
-                <Route path="/journal" element={<Journal />} />
-                <Route path="/journal/:slug" element={<JournalPost />} />
-                <Route path="/estimate" element={<Estimate />} />
-                <Route path="/guarantees" element={<Guarantees />} />
-                <Route path="/contacts" element={<Contacts />} />
-                <Route path="/privacy" element={<Legal kind="privacy" />} />
-                <Route path="/cookies" element={<Legal kind="cookies" />} />
-                <Route path="*" element={<NotFound />} />
+                <Route path="/:lang">{renderInnerRoutes(true)}</Route>
+                <Route path="/">{renderInnerRoutes(false)}</Route>
               </Routes>
             </AnimatePresence>
           </Suspense>

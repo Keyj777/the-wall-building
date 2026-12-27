@@ -1,18 +1,20 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
+import useLocale from '../hooks/useLocale'
 import Img from './Img'
 
 export default function ProjectCard({ project }) {
+  const { lp } = useLocale()
   return (
     <motion.li
       className="project-card"
       layout
-      initial={{ opacity: 0, scale: 0.96 }}
+      initial={typeof window === 'undefined' ? false : { opacity: 0, scale: 0.96 }}
       animate={{ opacity: 1, scale: 1 }}
       exit={{ opacity: 0, scale: 0.96 }}
       transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
     >
-      <Link className="project-card__link" to={`/projects/${project.slug}`}>
+      <Link className="project-card__link" to={lp(`/projects/${project.slug}`)}>
         <div className="project-card__media">
           <Img className="project-card__img" src={project.cover} alt={project.title} sizes="(min-width:1024px) 33vw, (min-width:480px) 50vw, 100vw" />
         </div>

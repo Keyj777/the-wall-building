@@ -20,7 +20,7 @@
 
   &__glow {
     position: absolute;
-    right: -10%; bottom: -40%;
+    inset-inline-end: -10%; bottom: -40%;
     width: 60%; height: 160%;
     background: radial-gradient(closest-side, rgba($accent, 0.2), transparent);
     pointer-events: none;
@@ -37,4 +37,10 @@
   &__title { margin-top: 14px; font-size: fluid(28, 52); }
   &__text { margin-top: 16px; color: $ink-2; font-size: fluid(15, 18); }
   &__actions { flex-shrink: 0; }
+}
+
+html[dir="rtl"] .cta__panel {
+  background:
+    radial-gradient(80% 140% at 100% 0%, rgba($accent, 0.16), transparent 55%),
+    $bg-3;
 }

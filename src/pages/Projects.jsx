@@ -20,25 +20,41 @@ export default function Projects() {
   const visible = loc(filtered.slice(0, count))
 
   const changeFilter = (id) => { setFilter(id); setCount(STEP) }
+  const crumbs = [{ label: loc({ uk: 'Проєкти', en: 'Projects', ru: 'Проекты', ar: 'المشاريع' }) }]
 
   return (
     <PageWrap>
-      <Seo title={loc({ uk: 'Проєкти', en: 'Projects', ru: 'Проекты' })} description={loc({ uk: 'Приватні резиденції та комерційні обʼєкти в ОАЕ та Європі — портфоліо студії The Wall Building.', en: 'Private residences and commercial spaces in the UAE and Europe — the The Wall Building portfolio.', ru: 'Частные резиденции и коммерческие объекты в ОАЭ и Европе — портфолио студии The Wall Building.' })} path="/projects" />
+      <Seo
+        title={loc({ uk: 'Проєкти', en: 'Projects', ru: 'Проекты', ar: 'معرض المشاريع' })}
+        description={loc({
+          uk: 'Приватні резиденції та комерційні обʼєкти в ОАЕ та Європі — портфоліо студії The Wall Building.',
+          en: 'Private residences and commercial spaces in the UAE and Europe — the The Wall Building portfolio.',
+          ru: 'Частные резиденции и коммерческие объекты в ОАЭ и Европе — портфолио студии The Wall Building.',
+          ar: 'معرض مشاريع الفلل الفاخرة والمساحات التجارية المنجزة في الإمارات العربية المتحدة وأوروبا بإدارة The Wall Building.',
+        })}
+        path="/projects"
+        crumbs={crumbs}
+      />
       <PageHero
-        kicker={loc({ uk: 'Портфоліо', en: 'Portfolio', ru: 'Портфолио' })}
-        title={loc({ uk: 'Проєкти, якими пишаємось', en: 'Projects we’re proud of', ru: 'Проекты, которыми гордимся' })}
-        text={loc({ uk: 'Приватні резиденції та комерційні обʼєкти в ОАЕ та Європі.', en: 'Private residences and commercial spaces in the UAE and across Europe.', ru: 'Частные резиденции и коммерческие объекты в ОАЭ и Европе.' })}
+        kicker={loc({ uk: 'Портфоліо', en: 'Portfolio', ru: 'Портфолио', ar: 'معرض الأعمال' })}
+        title={loc({ uk: 'Проєкти, якими пишаємось', en: 'Projects we’re proud of', ru: 'Проекты, которыми гордимся', ar: 'مشاريع نفخر بإنجازها' })}
+        text={loc({ uk: 'Приватні резиденції та комерційні обʼєкти в ОАЕ та Європі.', en: 'Private residences and commercial spaces in the UAE and across Europe.', ru: 'Частные резиденции и коммерческие объекты в ОАЭ и Европе.', ar: 'فلل سكنية خاصة ومساحات تجارية رائدة في الإمارات وأوروبا.' })}
         image="/img/hero-construction.jpg"
-        crumbs={[{ label: loc({ uk: 'Проєкти', en: 'Projects', ru: 'Проекты' }) }]}
+        crumbs={crumbs}
       />
 
       <section className="section">
         <div className="container">
           <div className="section__top">
             <SectionHead
-              kicker={loc({ uk: '700+ обʼєктів', en: '700+ projects', ru: '700+ объектов' })}
-              title={loc({ uk: 'Кожен проєкт — окрема історія', en: 'Every project is its own story', ru: 'Каждый проект — отдельная история' })}
-              lead={loc({ uk: 'Від приватних резиденцій до штаб-квартир: ми відповідаємо за результат на кожному метрі.', en: 'From private residences to headquarters: we’re accountable for every metre.', ru: 'От частных резиденций до штаб-квартир: мы отвечаем за результат на каждом метре.' })}
+              kicker={loc({ uk: '700+ обʼєктів', en: '700+ projects', ru: '700+ объектов', ar: 'أكثر من 700 مشروع' })}
+              title={loc({ uk: 'Кожен проєкт — окрема історія', en: 'Every project is its own story', ru: 'Каждый проект — отдельная история', ar: 'كل مشروع يحمل بصمته الهندسية الخاصة' })}
+              lead={loc({
+                uk: 'Від приватних резиденцій до штаб-квартир: ми відповідаємо за результат на кожному метрі.',
+                en: 'From private residences to headquarters: we’re accountable for every metre.',
+                ru: 'От частных резиденций до штаб-квартир: мы отвечаем за результат на каждом метре.',
+                ar: 'من القصور الخاصة إلى المقار الإدارية الكبرى؛ نضمن جودة التنفيذ في كل متر مربع.',
+              })}
             />
           </div>
 
@@ -63,7 +79,7 @@ export default function Projects() {
           {count < filtered.length && (
             <div className="load-more">
               <button className="btn btn--outline btn--lg" onClick={() => setCount((c) => c + STEP)}>
-                {loc({ uk: 'Показати ще', en: 'Show more', ru: 'Показать ещё' })}
+                {loc({ uk: 'Показати ще', en: 'Show more', ru: 'Показать ещё', ar: 'عرض المزيد' })}
               </button>
             </div>
           )}

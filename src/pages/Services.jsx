@@ -7,34 +7,77 @@ import FAQ from '../components/FAQ'
 import CTA from '../components/CTA'
 import Seo from '../components/Seo'
 import Reveal from '../components/Reveal'
-import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
 import { services } from '../data/services'
 import { buildFaqJsonLd } from '../data/faq'
 
 const formats = [
-  { n: '01', title: { uk: 'Окрема послуга', en: 'A single service', ru: 'Отдельная услуга' }, text: { uk: 'Беремо лише потрібний етап — наприклад, технагляд чи дизайн інтерʼєру.', en: 'We take just the stage you need — say, supervision or interior design.', ru: 'Берём только нужный этап — например, технадзор или дизайн интерьера.' } },
-  { n: '02', title: { uk: 'Комплекс під ключ', en: 'Full turnkey', ru: 'Комплекс под ключ' }, text: { uk: 'Повний цикл від проєкту до ключів з одним центром відповідальності.', en: 'The full cycle from project to keys, with one point of responsibility.', ru: 'Полный цикл от проекта до ключей с одним центром ответственности.' } },
-  { n: '03', title: { uk: 'Супровід та сервіс', en: 'Support & service', ru: 'Сопровождение и сервис' }, text: { uk: 'Гарантійне обслуговування, доукомплектація та авторський нагляд.', en: 'Warranty service, finishing touches and designer supervision.', ru: 'Гарантийное обслуживание, доукомплектация и авторский надзор.' } },
+  {
+    n: '01',
+    title: { uk: 'Окрема послуга', en: 'A single service', ru: 'Отдельная услуга', ar: 'خدمة متخصصة مستقلة' },
+    text: {
+      uk: 'Беремо лише потрібний етап — наприклад, технагляд чи дизайн інтерʼєру.',
+      en: 'We take just the stage you need — say, supervision or interior design.',
+      ru: 'Берём только нужный этап — например, технадзор или дизайн интерьера.',
+      ar: 'ننفذ المرحلة التي تحتاجونها فقط، مثل الإشراف الفني المستقل أو التصميم الداخلي أو التوريد.',
+    },
+  },
+  {
+    n: '02',
+    title: { uk: 'Комплекс під ключ', en: 'Full turnkey', ru: 'Комплекс под ключ', ar: 'التنفيذ الشامل على المفتاح' },
+    text: {
+      uk: 'Повний цикл від проєкту до ключів з одним центром відповідальності.',
+      en: 'The full cycle from project to keys, with one point of responsibility.',
+      ru: 'Полный цикл от проекта до ключей с одним центром ответственности.',
+      ar: 'إدارة وتنفيذ المشروع كاملاً من التخطيط الهندسي حتى تسليم المفاتيح عبر مسؤولية موحدة.',
+    },
+  },
+  {
+    n: '03',
+    title: { uk: 'Супровід та сервіс', en: 'Support & service', ru: 'Сопровождение и сервис', ar: 'الدعم وخدمة ما بعد التسليم' },
+    text: {
+      uk: 'Гарантійне обслуговування, доукомплектація та авторський нагляд.',
+      en: 'Warranty service, finishing touches and designer supervision.',
+      ru: 'Гарантийное обслуживание, доукомплектация и авторский надзор.',
+      ar: 'الصيانة الضمانية واستكمال التأثيث والإشراف الميداني للمصمم بعد التسليم.',
+    },
+  },
 ]
 
 export default function Services() {
-  const { i18n } = useTranslation()
-  const { loc } = useLocale()
+  const { lang, loc } = useLocale()
+  const crumbs = [{ label: loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги', ar: 'الخدمات' }) }]
+
   return (
     <PageWrap>
       <Seo
-        title={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги' })}
-        description={loc({ uk: 'Повний цикл — від ідеї до ключів: управління, будівництво, дизайн, інженерія, технагляд, меблі та комплектація обʼєктів.', en: 'The full cycle — from idea to keys: management, construction, design, engineering, supervision, furniture and FF&E procurement.', ru: 'Полный цикл — от идеи до ключей: управление, строительство, дизайн, инженерия, технадзор, мебель и комплектация объектов.' })}
+        title={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги', ar: 'الخدمات الهندسية والبناء' })}
+        description={loc({
+          uk: 'Повний цикл — від ідеї до ключів: управління, будівництво, дизайн, інженерія, технагляд, меблі та комплектація обʼєктів.',
+          en: 'The full cycle — from idea to keys: management, construction, design, engineering, supervision, furniture and FF&E procurement.',
+          ru: 'Полный цикл — от идеи до ключей: управление, строительство, дизайн, инженерия, технадзор, мебель и комплектация объектов.',
+          ar: 'خدمات البناء والتصميم المتكاملة على المفتاح في دبي: إدارة المشاريع، البناء، التصميم الداخلي، الأنظمة الهندسية، الإشراف، الأثاث وتوريد المشاريع (FF&E).',
+        })}
         path="/services"
-        jsonLd={buildFaqJsonLd(i18n.language)}
+        crumbs={crumbs}
+        jsonLd={buildFaqJsonLd(lang)}
       />
       <PageHero
-        kicker={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги' })}
-        title={loc({ uk: 'Повний цикл — від ідеї до ключів', en: 'The full cycle — from idea to keys', ru: 'Полный цикл — от идеи до ключей' })}
-        text={loc({ uk: 'Сім напрямів, які можна замовити окремо або як комплекс під ключ.', en: 'Seven services you can order on their own or as a full turnkey package.', ru: 'Семь направлений, которые можно заказать отдельно или как комплекс под ключ.' })}
+        kicker={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги', ar: 'خدماتنا' })}
+        title={loc({
+          uk: 'Повний цикл — від ідеї до ключів',
+          en: 'The full cycle — from idea to keys',
+          ru: 'Полный цикл — от идеи до ключей',
+          ar: 'دورة متكاملة من الفكرة حتى تسليم المفاتيح',
+        })}
+        text={loc({
+          uk: 'Сім напрямів, які можна замовити окремо або як комплекс під ключ.',
+          en: 'Seven services you can order on their own or as a full turnkey package.',
+          ru: 'Семь направлений, которые можно заказать отдельно или как комплекс под ключ.',
+          ar: 'سبعة تخصصات مترابطة يمكنكم طلب كل منها بشكل مستقل أو كباقة تنفيذ شاملة على المفتاح.',
+        })}
         image="/img/hero-build.jpg"
-        crumbs={[{ label: loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги' }) }]}
+        crumbs={crumbs}
       />
 
       <section className="section">
@@ -48,7 +91,10 @@ export default function Services() {
       {/* Formats of cooperation */}
       <section className="section section--alt">
         <div className="container">
-          <SectionHead kicker={loc({ uk: 'Формати співпраці', en: 'Ways to work with us', ru: 'Форматы сотрудничества' })} title={loc({ uk: 'Як з нами працювати', en: 'How to work with us', ru: 'Как с нами работать' })} />
+          <SectionHead
+            kicker={loc({ uk: 'Формати співпраці', en: 'Ways to work with us', ru: 'Форматы сотрудничества', ar: 'صيغ التعاون' })}
+            title={loc({ uk: 'Як з нами працювати', en: 'How to work with us', ru: 'Как с нами работать', ar: 'آليات العمل المتاحة' })}
+          />
           <ul className="formats">
             {formats.map((f, i) => (
               <Reveal as="li" className="format-card" key={f.n} delay={(i % 3) * 0.08}>

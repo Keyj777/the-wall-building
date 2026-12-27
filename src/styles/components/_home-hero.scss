@@ -16,34 +16,37 @@
     padding-bottom: calc(clamp(108px, 14svh, 132px) + env(safe-area-inset-bottom));
   }
 
-  @include mq-down(md) {
-    align-items: center;
+  @media (max-width: 767px) and (orientation: portrait) {
+    height: 100dvh;
+    min-height: 100svh;
+    align-items: stretch;
     padding-top: calc(70px + env(safe-area-inset-top));
-    padding-bottom: calc(clamp(52px, 8svh, 88px) + env(safe-area-inset-bottom));
+    padding-bottom: calc(clamp(12svh, 15dvh, 17dvh) + env(safe-area-inset-bottom));
 
     @at-root body.cookie-open .home-hero {
-      padding-bottom: calc(clamp(112px, 18svh, 140px) + env(safe-area-inset-bottom));
+      padding-bottom: calc(clamp(116px, 16svh, 148px) + env(safe-area-inset-bottom));
     }
 
     @media (max-height: 620px) {
-      padding-top: calc(62px + env(safe-area-inset-top));
-      .home-hero__kicker { padding: 5px 12px; font-size: 0.6rem; }
-      .home-hero__title { margin-top: 8px; }
-      .home-hero__text { margin-top: 8px; font-size: 0.8rem; line-height: 1.38; }
-      .home-hero__actions { margin-top: 12px; }
+      padding-top: calc(68px + env(safe-area-inset-top));
+      padding-bottom: calc(clamp(68px, 13.5svh, 90px) + env(safe-area-inset-bottom));
+      .home-hero__kicker { padding: 4px 10px; }
+      .home-hero__title { margin-top: 6px; line-height: 1.03; }
+      .home-hero__text { margin-top: 6px; line-height: 1.32; }
     }
 
     @at-root body.cookie-open .home-hero {
-      @media (max-width: 767px) and (max-height: 620px) {
-        padding-bottom: calc(164px + env(safe-area-inset-bottom));
+      @media (max-width: 767px) and (orientation: portrait) and (max-height: 620px) {
+        padding-bottom: calc(146px + env(safe-area-inset-bottom));
       }
     }
+  }
 
-    @media (orientation: landscape) and (max-height: 520px) {
-      min-height: 100svh;
-      padding-top: calc(68px + env(safe-area-inset-top));
-      padding-bottom: 36px;
-    }
+  @media (max-width: 767px) and (orientation: landscape) {
+    align-items: center;
+    min-height: 100svh;
+    padding-top: calc(68px + env(safe-area-inset-top));
+    padding-bottom: 36px;
   }
 
   &__media { position: absolute; inset: 0; z-index: -2; will-change: transform; }
@@ -94,12 +97,46 @@
         linear-gradient(180deg, rgba($bg, 0.22) 0%, transparent 11%),
         linear-gradient(180deg, transparent 30%, rgba($bg, 0.34) 55%, rgba($bg, 0.56) 100%);
     }
+    @media (max-width: 767px) and (orientation: portrait) {
+      background:
+        linear-gradient(180deg, rgba($bg, 0.3) 0%, rgba($bg, 0.14) 36%, transparent 48%),
+        linear-gradient(180deg, transparent 74%, rgba($bg, 0.48) 100%);
+    }
   }
 
   &__inner {
     position: relative;
     width: 100%;
     @media (max-width: 359px) { padding-inline: 14px; }
+
+    @media (max-width: 767px) and (orientation: portrait) {
+      display: grid;
+      grid-template-rows: minmax(0, calc(44dvh - 70px - env(safe-area-inset-top))) minmax(0, 1fr) auto;
+      min-height: 100%;
+
+      @media (max-height: 620px) {
+        grid-template-rows: minmax(0, calc(44.5dvh - 68px - env(safe-area-inset-top))) minmax(0, 1fr) auto;
+      }
+    }
+  }
+
+  // Keep Desktop/Tablet/Mobile Landscape flow identical; group copy inside sky zone on Mobile Portrait.
+  &__copy {
+    display: contents;
+
+    @media (max-width: 767px) and (orientation: portrait) {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      grid-row: 1;
+      min-height: 0;
+
+      @media (max-height: 690px) {
+        justify-content: flex-start;
+        padding-top: clamp(2px, 0.8svh, 6px);
+      }
+    }
   }
 
   &__kicker {
@@ -153,6 +190,12 @@
     gap: clamp(10px, 1.8vw, 14px);
     justify-content: center;
 
+    @media (max-width: 767px) and (orientation: portrait) {
+      grid-row: 3;
+      align-self: end;
+      margin-top: 0;
+    }
+
     @include mq-down(md) {
       justify-content: flex-start;
 
@@ -182,7 +225,7 @@
 
   &__scroll {
     position: absolute;
-    right: calc(clamp(20px, 5vw, 64px) + env(safe-area-inset-right));
+    inset-inline-end: calc(clamp(20px, 5vw, 64px) + env(safe-area-inset-right));
     bottom: fluid(64, 110);
     display: inline-flex;
     flex-direction: column;
@@ -202,6 +245,59 @@
     }
     @include mq-down(lg) { display: none; }
     @at-root body.cookie-open .home-hero__scroll { opacity: 0; pointer-events: none; }
+  }
+}
+
+html[dir="rtl"] .home-hero__overlay {
+  @include mq(md) {
+    background:
+      linear-gradient(180deg, rgba($bg, 0.22) 0%, transparent 10%),
+      linear-gradient(180deg, transparent 88%, rgba($bg, 0.72) 100%),
+      radial-gradient(60% 48% at 70% 72%, rgba($bg, 0.48) 0%, rgba($bg, 0.24) 46%, transparent 76%);
+  }
+}
+
+html[lang="ar"] .home-hero {
+  &__kicker {
+    letter-spacing: 0;
+    text-transform: none;
+    font-size: clamp(0.68rem, 0.6rem + 0.28vw, 0.84rem);
+  }
+
+  &__title {
+    line-height: 1.24;
+    letter-spacing: 0;
+    font-size: clamp(1.36rem, 0.86rem + 2.75vw, 4.35rem);
+
+    @media (max-width: 767px) and (orientation: portrait) {
+      line-height: 1.2;
+      font-size: clamp(1.32rem, 0.88rem + 2.6vw, 1.95rem);
+    }
+
+    @media (max-width: 767px) and (orientation: portrait) and (max-height: 620px) {
+      font-size: clamp(1.2rem, 0.86rem + 2.2vw, 1.55rem);
+      line-height: 1.16;
+    }
+  }
+
+  &__line {
+    padding-block: 0.08em 0.16em;
+  }
+
+  &__text {
+    line-height: 1.58;
+
+    @media (max-width: 767px) and (orientation: portrait) and (max-height: 620px) {
+      line-height: 1.42;
+      font-size: clamp(0.78rem, 0.72rem + 0.25vw, 0.9rem);
+    }
+  }
+
+  &__scroll {
+    letter-spacing: 0;
+    text-transform: none;
+    writing-mode: horizontal-tb;
+    font-size: 0.78rem;
   }
 }
 

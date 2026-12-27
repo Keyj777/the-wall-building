@@ -1,13 +1,22 @@
+import { useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { localize } from '../lib/localize'
+import { buildLocalePath, extractLocaleRoute, i18nToUrlLang, normalizeI18nLang } from '../lib/locale'
 
 /**
- * Current language + a `loc()` resolver that localizes any value or structure
- * containing { uk, en } leaves. Use for content that lives in data files /
- * inline page copy (the UI chrome stays in i18n via useTranslation/t).
+ * Current language, RTL flag, `loc()` leaf resolver, and prefix-preserving `lp(path)` builder.
  */
 export default function useLocale() {
   const { i18n } = useTranslation()
-  const lang = i18n.language?.startsWith('en') ? 'en' : i18n.language?.startsWith('ru') ? 'ru' : 'uk'
-  return { lang, loc: (node) => localize(node, lang) }
+  const { pathname } = useLocation()
+  const lang = normalizeI18nLang(i18n.language)
+  const { prefix } = extractLocaleRoute(pathname)
+
+  return {
+    lang,
+    urlLang: prefix || i18nToUrlLang(lang),
+    isRtl: lang === 'ar',
+    loc: (node) => localize(node, lang),
+    lp: (to) => buildLocalePath(to, prefix),
+  }
 }

@@ -1,13 +1,19 @@
-import { useEffect, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { useEffect, useRef, useState } from 'react'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { scrollToTop } from '../hooks/useLenis'
-import { contact } from '../data/site'
+import { contact, getWhatsappUrl } from '../data/site'
+import useLocale from '../hooks/useLocale'
 
 /**
- * Fixed quick-contact dock: a contact button expands into Telegram and WhatsApp.
- * A scroll-to-top button appears separately above it after scrolling down.
+ * Unified floating action dock (Scroll-to-top + Quick contact).
+ * Stays pinned in the bottom-right corner across LTR and RTL locales.
  */
 export default function FloatingDock() {
+  const { t } = useTranslation()
+  const { lang } = useLocale()
+  const reduced = useReducedMotion()
+  const dockRef = useRef(null)
   const [showTop, setShowTop] = useState(false)
   const [open, setOpen] = useState(false)
 
@@ -18,44 +24,108 @@ export default function FloatingDock() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  const socialUrl = (label, fallback) => contact.socials.find((s) => s.label === label)?.href || fallback
+  useEffect(() => {
+    if (!open) return
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') setOpen(false)
+    }
+    const onPointerDown = (e) => {
+      if (dockRef.current && !dockRef.current.contains(e.target)) setOpen(false)
+    }
+    window.addEventListener('keydown', onKeyDown)
+    document.addEventListener('pointerdown', onPointerDown)
+    return () => {
+      window.removeEventListener('keydown', onKeyDown)
+      document.removeEventListener('pointerdown', onPointerDown)
+    }
+  }, [open])
+
+  const tgUrl = contact.socials.find((s) => s.label === 'Telegram')?.href || 'https://t.me/The_Wall_Building'
+  const waUrl = getWhatsappUrl(lang)
+
+  const topMotion = reduced
+    ? { initial: { opacity: 1, y: 0 }, animate: { opacity: 1, y: 0 }, exit: { opacity: 0, y: 0 }, transition: { duration: 0 } }
+    : { initial: { opacity: 0, y: 8 }, animate: { opacity: 1, y: 0 }, exit: { opacity: 0, y: 8 }, transition: { duration: 0.3, ease: [0.4, 0, 0.2, 1] } }
+
+  const menuMotion = reduced
+    ? { initial: { opacity: 1, x: 0 }, animate: { opacity: 1, x: 0 }, exit: { opacity: 0, x: 0 }, transition: { duration: 0 } }
+    : { initial: { opacity: 0, x: 8 }, animate: { opacity: 1, x: 0 }, exit: { opacity: 0, x: 8 }, transition: { duration: 0.24, ease: [0.4, 0, 0.2, 1] } }
 
   return (
-    <div className="dock" aria-label="Швидкий звʼязок">
+    <div ref={dockRef} className="dock" aria-label={t('labels.quickContact')}>
       <AnimatePresence>
         {showTop && (
-          <motion.button
-            className="dock__btn dock__btn--top"
-            onClick={() => scrollToTop(false)}
-            aria-label="Догори"
-            initial={{ opacity: 0, scale: 0.6 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.6 }}
-          >
-            ↑
-          </motion.button>
+          <motion.div className="dock__top-wrap" {...topMotion}>
+            <button
+              type="button"
+              className="dock__btn dock__btn--top"
+              onClick={() => scrollToTop(false)}
+              aria-label={t('footer.backToTop')}
+            >
+              <svg className="dock__icon" viewBox="0 0 22 22" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path
+                  d="M11 16.5V5.5M6.5 10L11 5.5L15.5 10"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </button>
+          </motion.div>
         )}
       </AnimatePresence>
 
       <div className="dock__menu">
         <AnimatePresence>
           {open && (
-            <motion.div
-              className="dock__menu-items"
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: 10 }}
-              transition={{ duration: 0.18 }}
-            >
-              <a className="dock__btn dock__btn--tg" href={socialUrl('Telegram', 'https://t.me/The_Wall_Building')} target="_blank" rel="noopener noreferrer" aria-label="Telegram">
-                <svg className="dock__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M21.5 3.5 2.6 10.9c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.9.9.9.4 0 .6-.2.9-.5l2.1-2 4.4 3.2c.8.5 1.4.2 1.6-.7l3-14c.3-1.2-.4-1.7-1.4-1.4Zm-3.3 3.4-8 7.3-.3 3.4-1.5-4.8 8.6-6.5c.4-.3.8.1.4.4l-6.9 6.3 2.6 8-1.9-1.4Z" fill="currentColor" />
+            <motion.div className="dock__menu-items" {...menuMotion}>
+              <a
+                className="dock__btn dock__btn--tg"
+                href={tgUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Telegram"
+              >
+                <svg className="dock__icon" viewBox="0 0 22 22" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path
+                    d="M19.25 3.75L2.75 10.25L8.35 12.35L15.95 6.25L10.55 13.35L14.75 16.5L19.25 3.75Z"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M8.35 12.35L9.7 16.8L11.85 14.5"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
                 </svg>
               </a>
-              <a className="dock__btn dock__btn--wa" href={socialUrl('WhatsApp', 'https://wa.me/971585320771')} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-                <svg className="dock__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.1L2.5 21.5l5.1-1.3A9.4 9.4 0 1 0 12 2.5Zm0 1.9a7.5 7.5 0 0 1 6.5 11.2 7.5 7.5 0 0 1-11 2.7l-.3-.2-3 .8.8-2.9-.2-.3A7.5 7.5 0 0 1 12 4.4Z" fill="currentColor" />
-                  <path d="M9 7.4c-.2-.5-.4-.5-.7-.5h-.5c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6 0 1.5 1.1 3 1.3 3.2.2.2 2.1 3.3 5.2 4.5 2.6 1 3.1.8 3.7.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4-.3-.2-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C9.9 9.5 9.3 8 9 7.4Z" fill="currentColor" />
+              <a
+                className="dock__btn dock__btn--wa"
+                href={waUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
+                <svg className="dock__icon" viewBox="0 0 22 22" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path
+                    d="M11 3.25A7.75 7.75 0 0 0 4.32 14.9L3.25 18.75L7.2 17.72A7.75 7.75 0 1 0 11 3.25Z"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M8.6 8.2C8.8 8 9.1 8.05 9.25 8.3L9.9 9.45C10.02 9.67 9.98 9.93 9.8 10.1L9.4 10.5C9.95 11.4 10.65 12.1 11.55 12.65L11.95 12.25C12.12 12.07 12.38 12.03 12.6 12.15L13.75 12.8C14 12.95 14.05 13.25 13.85 13.45L13.55 13.75C13.1 14.2 12.4 14.37 11.75 14.17C9.9 13.62 8.35 12.07 7.8 10.22C7.6 9.57 7.77 8.87 8.22 8.42L8.6 8.2Z"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
                 </svg>
               </a>
             </motion.div>
@@ -63,24 +133,36 @@ export default function FloatingDock() {
         </AnimatePresence>
 
         <button
+          type="button"
           className={`dock__btn dock__btn--contact${open ? ' dock__btn--contact-open' : ''}`}
           onClick={() => setOpen((v) => !v)}
-          aria-label={open ? 'Закрити меню звʼязку' : 'Відкрити меню звʼязку'}
+          aria-label={open ? t('labels.closeContactMenu') : t('labels.openContactMenu')}
           aria-expanded={open}
         >
           {open ? (
-            <svg className="dock__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <svg className="dock__icon" viewBox="0 0 22 22" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="M6.5 6.5L15.5 15.5M15.5 6.5L6.5 15.5"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
             </svg>
           ) : (
-            <svg className="dock__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 20.5l1.5-5.1A8.5 8.5 0 1 1 21 11.5Z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
-              <circle cx="9" cy="11.5" r="1.1" fill="currentColor" />
-              <circle cx="12.5" cy="11.5" r="1.1" fill="currentColor" />
-              <circle cx="16" cy="11.5" r="1.1" fill="currentColor" />
+            <svg className="dock__icon" viewBox="0 0 22 22" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="M4.9 14.41A8 6.75 0 1 1 7.95 16.42L3.35 17.85Z"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              <circle cx="8.1" cy="10.25" r="0.9" fill="currentColor" />
+              <circle cx="11.1" cy="10.25" r="0.9" fill="currentColor" />
+              <circle cx="14.1" cy="10.25" r="0.9" fill="currentColor" />
             </svg>
           )}
-          <span className="dock__pulse" aria-hidden="true" />
         </button>
       </div>
     </div>

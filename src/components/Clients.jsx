@@ -5,7 +5,7 @@ export default function Clients() {
   const { t } = useTranslation()
   const track = [...clients, ...clients]
   return (
-    <section className="clients section" aria-label="Clients">
+    <section className="clients section" aria-label={t('labels.clientsAria')}>
       <div className="container">
         <p className="clients__caption">{t('labels.trusted')}</p>
       </div>

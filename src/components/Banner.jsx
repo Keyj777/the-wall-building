@@ -1,11 +1,13 @@
 import { Link } from 'react-router-dom'
 import Reveal from './Reveal'
 import Magnetic from './Magnetic'
+import useLocale from '../hooks/useLocale'
 
 /**
  * Reusable accent panel with a heading and a button (careers, promos, etc.).
  */
 export default function Banner({ kicker, title, text, btn, to = '/contacts' }) {
+  const { lp } = useLocale()
   return (
     <section className="cta section">
       <div className="container">
@@ -18,7 +20,7 @@ export default function Banner({ kicker, title, text, btn, to = '/contacts' }) {
           </div>
           <Reveal className="cta__actions" delay={0.15}>
             <Magnetic>
-              <Link className="btn btn--accent btn--lg" to={to}>{btn}</Link>
+              <Link className="btn btn--accent btn--lg" to={lp(to)}>{btn}</Link>
             </Magnetic>
           </Reveal>
         </div>

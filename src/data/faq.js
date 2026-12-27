@@ -13,6 +13,7 @@ export const faq = [
       ru: 'Сколько стоит строительство или ремонт под ключ?',
       en: 'How much does turnkey construction or renovation cost?',
       uk: 'Скільки коштує будівництво або ремонт під ключ?',
+      ar: 'كم تبلغ تكلفة البناء أو التجديد تسليم على المفتاح؟',
     },
     paragraphs: {
       ru: [
@@ -27,6 +28,10 @@ export const faq = [
         ['Вартість залежить від площі обʼєкта, складності проєкту, обраних матеріалів і рівня оздоблення. Ми готуємо індивідуальний деталізований кошторис з урахуванням ваших побажань і бюджету.'],
         ['Для попередньої оцінки вартості ви можете скористатися нашим ', { text: 'онлайн-калькулятором', to: '/estimate' }, '.'],
       ],
+      ar: [
+        ['تعتمد التكلفة على مساحة العقار، ومدى تعقيد الأعمال المعمارية والهندسية، والمواد المختارة ومستوى التشطيبات. نُعدّ لكم مقايسة تفصيلية ومخصصة بالكامل وفق متطلباتكم وميزانيتكم.'],
+        ['وللحصول على تقدير مبدئي سريع للتكلفة، يمكنكم استخدام ', { text: 'حاسبة التكلفة التقديرية عبر الإنترنت', to: '/estimate' }, '.'],
+      ],
     },
   },
   {
@@ -35,6 +40,7 @@ export const faq = [
       ru: 'Какие услуги вы предоставляете?',
       en: 'What services do you provide?',
       uk: 'Які послуги ви надаєте?',
+      ar: 'ما هي الخدمات التي تقدمونها في The Wall Building؟',
     },
     paragraphs: {
       ru: [
@@ -82,6 +88,21 @@ export const faq = [
           ' та фінальної здачі обʼєкта.',
         ],
       ],
+      ar: [
+        [
+          'نقدم ',
+          { text: 'مشاريع متكاملة الخدمات', to: '/services' },
+          ' — بدءاً من إعداد التصور المعماري و',
+          { text: 'التصميم الداخلي', to: '/services/interior-design' },
+          '، مروراً بأعمال ',
+          { text: 'البناء والتجديد الشامل', to: '/services/turnkey-construction' },
+          ' و',
+          { text: 'الأنظمة الهندسية والمنازل الذكية', to: '/services/engineering' },
+          '، وصولاً إلى ',
+          { text: 'تصنيع وتوريد الأثاث', to: '/services/furniture' },
+          ' والتسليم النهائي على المفتاح.',
+        ],
+      ],
     },
   },
   {
@@ -90,6 +111,7 @@ export const faq = [
       ru: 'Можно ли заказать отдельную услугу?',
       en: 'Can I order a single service?',
       uk: 'Чи можна замовити окрему послугу?',
+      ar: 'هل يمكن التعاقد على خدمة واحدة فقط بشكل منفصل؟',
     },
     paragraphs: {
       ru: [
@@ -101,6 +123,9 @@ export const faq = [
       uk: [
         ['Так. Ви можете замовити як комплексну реалізацію проєкту, так і окремі послуги — включно з проєктуванням, дизайном інтерʼєру, ремонтом, меблюванням та управлінням будівельними роботами.'],
       ],
+      ar: [
+        ['نعم، بكل تأكيد. يمكنكم طلب التنفيذ المتكامل على المفتاح أو التعاقد على خدمة محددة فقط، مثل التصميم الداخلي أو الإشراف الهندسي المستقل أو التجديد أو التأثيث وتوريد المواد.'],
+      ],
     },
   },
   {
@@ -109,6 +134,7 @@ export const faq = [
       ru: 'Работаете ли вы за пределами Дубая?',
       en: 'Do you work outside Dubai?',
       uk: 'Чи працюєте ви за межами Дубая?',
+      ar: 'هل تنفذون مشاريع خارج إمارة دبي؟',
     },
     paragraphs: {
       ru: [
@@ -120,12 +146,16 @@ export const faq = [
       uk: [
         ['Так. THE WALL BUILDING реалізує проєкти в Обʼєднаних Арабських Еміратах та Європі. Ми працюємо з приватною та комерційною нерухомістю, включно з квартирами, віллами, пентхаусами, заміськими резиденціями та комерційними просторами.'],
       ],
+      ar: [
+        ['نعم، تنفذ شركة THE WALL BUILDING مشاريعها في جميع أنحاء دولة الإمارات العربية المتحدة وفي عدة دول أوروبية، وتشمل العقارات السكنية الفاخرة من فلل وبنتهاوس وشقق، إلى جانب المكاتب والمساحات التجارية.'],
+      ],
     },
     geography: {
       heading: {
         ru: 'География нашей работы',
         en: 'Our geography',
         uk: 'Географія нашої роботи',
+        ar: 'نطاق عملنا الجغرافي',
       },
       countries: [
         {
@@ -134,15 +164,16 @@ export const faq = [
             ru: 'Объединённые Арабские Эмираты',
             en: 'United Arab Emirates',
             uk: 'Обʼєднані Арабські Емірати',
+            ar: 'الإمارات العربية المتحدة',
           },
           cities: [
-            { name: { ru: 'Дубай', en: 'Dubai', uk: 'Дубай' } },
-            { name: { ru: 'Абу-Даби', en: 'Abu Dhabi', uk: 'Абу-Дабі' } },
-            { name: { ru: 'Шарджа', en: 'Sharjah', uk: 'Шарджа' } },
-            { name: { ru: 'Рас-эль-Хайма', en: 'Ras Al Khaimah', uk: 'Рас-ель-Хайма' } },
-            { name: { ru: 'Аджман', en: 'Ajman', uk: 'Аджман' } },
-            { name: { ru: 'Фуджейра', en: 'Fujairah', uk: 'Фуджейра' } },
-            { name: { ru: 'Умм-эль-Кайвайн', en: 'Umm Al Quwain', uk: 'Умм-ель-Кайвайн' } },
+            { name: { ru: 'Дубай', en: 'Dubai', uk: 'Дубай', ar: 'دبي' } },
+            { name: { ru: 'Абу-Даби', en: 'Abu Dhabi', uk: 'Абу-Дабі', ar: 'أبوظبي' } },
+            { name: { ru: 'Шарджа', en: 'Sharjah', uk: 'Шарджа', ar: 'الشارقة' } },
+            { name: { ru: 'Рас-эль-Хайма', en: 'Ras Al Khaimah', uk: 'Рас-ель-Хайма', ar: 'رأس الخيمة' } },
+            { name: { ru: 'Аджман', en: 'Ajman', uk: 'Аджман', ar: 'عجمان' } },
+            { name: { ru: 'Фуджейра', en: 'Fujairah', uk: 'Фуджейра', ar: 'الفجيرة' } },
+            { name: { ru: 'Умм-эль-Кайвайн', en: 'Umm Al Quwain', uk: 'Умм-ель-Кайвайн', ar: 'أم القيوين' } },
           ],
         },
         {
@@ -151,13 +182,14 @@ export const faq = [
             ru: 'Испания',
             en: 'Spain',
             uk: 'Іспанія',
+            ar: 'إسبانيا',
           },
           cities: [
-            { name: { ru: 'Марбелья', en: 'Marbella', uk: 'Марбелья' }, districts: 'Golden Mile, Sierra Blanca, Nueva Andalucía, Puerto Banús' },
-            { name: { ru: 'Бенахавис', en: 'Benahavís', uk: 'Бенахавіс' }, districts: 'La Zagaleta, El Madroñal' },
-            { name: { ru: 'Эстепона', en: 'Estepona', uk: 'Естепона' }, districts: 'New Golden Mile' },
-            { name: { ru: 'Сотогранде', en: 'Sotogrande', uk: 'Сотогранде' } },
-            { name: { ru: 'Малага', en: 'Málaga', uk: 'Малага' } },
+            { name: { ru: 'Марбелья', en: 'Marbella', uk: 'Марбелья', ar: 'ماربيا' }, districts: 'Golden Mile, Sierra Blanca, Nueva Andalucía, Puerto Banús' },
+            { name: { ru: 'Бенахавис', en: 'Benahavís', uk: 'Бенахавіс', ar: 'بينهافيس' }, districts: 'La Zagaleta, El Madroñal' },
+            { name: { ru: 'Эстепона', en: 'Estepona', uk: 'Естепона', ar: 'إيستيبونا' }, districts: 'New Golden Mile' },
+            { name: { ru: 'Сотогранде', en: 'Sotogrande', uk: 'Сотогранде', ar: 'سوتوغراند' } },
+            { name: { ru: 'Малага', en: 'Málaga', uk: 'Малага', ar: 'ملقة' } },
           ],
         },
         {
@@ -167,18 +199,19 @@ export const faq = [
             ru: 'Швейцария',
             en: 'Switzerland',
             uk: 'Швейцарія',
+            ar: 'سويسرا',
           },
           cities: [
-            { name: { ru: 'Цюрих', en: 'Zurich', uk: 'Цюрих' }, districts: 'Zürichberg, Küsnacht, Zollikon' },
-            { name: { ru: 'Женева', en: 'Geneva', uk: 'Женева' }, districts: 'Cologny, Vandœuvres, Collonge-Bellerive' },
-            { name: { ru: 'Лозанна', en: 'Lausanne', uk: 'Лозанна' }, districts: 'Ouchy, Pully, Lutry' },
-            { name: { ru: 'Лугано', en: 'Lugano', uk: 'Лугано' }, districts: 'Castagnola, Collina d’Oro, Paradiso' },
-            { name: { ru: 'Монтрё', en: 'Montreux', uk: 'Монтре' }, districts: 'Montreux, Clarens' },
-            { name: { ru: 'Санкт-Мориц', en: 'St. Moritz', uk: 'Санкт-Моріц' }, districts: 'St. Moritz, Suvretta' },
-            { name: { ru: 'Гштад', en: 'Gstaad', uk: 'Гштад' }, districts: 'Gstaad, Saanen' },
-            { name: { ru: 'Вербье', en: 'Verbier', uk: 'Вербʼє' } },
-            { name: { ru: 'Церматт', en: 'Zermatt', uk: 'Церматт' } },
-            { name: { ru: 'Люцерн', en: 'Lucerne', uk: 'Люцерн' }, districts: 'Meggen, Weggis' },
+            { name: { ru: 'Цюрих', en: 'Zurich', uk: 'Цюрих', ar: 'زيورخ' }, districts: 'Zürichberg, Küsnacht, Zollikon' },
+            { name: { ru: 'Женева', en: 'Geneva', uk: 'Женева', ar: 'جنيف' }, districts: 'Cologny, Vandœuvres, Collonge-Bellerive' },
+            { name: { ru: 'Лозанна', en: 'Lausanne', uk: 'Лозанна', ar: 'لوزان' }, districts: 'Ouchy, Pully, Lutry' },
+            { name: { ru: 'Лугано', en: 'Lugano', uk: 'Лугано', ar: 'لوغانو' }, districts: 'Castagnola, Collina d’Oro, Paradiso' },
+            { name: { ru: 'Монтрё', en: 'Montreux', uk: 'Монтре', ar: 'مونترو' }, districts: 'Montreux, Clarens' },
+            { name: { ru: 'Санкт-Мориц', en: 'St. Moritz', uk: 'Санкт-Моріц', ar: 'سانت موريتز' }, districts: 'St. Moritz, Suvretta' },
+            { name: { ru: 'Гштад', en: 'Gstaad', uk: 'Гштад', ar: 'غشتاد' }, districts: 'Gstaad, Saanen' },
+            { name: { ru: 'Вербье', en: 'Verbier', uk: 'Вербʼє', ar: 'فيربييه' } },
+            { name: { ru: 'Церматт', en: 'Zermatt', uk: 'Церматт', ar: 'زيرمات' } },
+            { name: { ru: 'Люцерн', en: 'Lucerne', uk: 'Люцерн', ar: 'لوسيرن' }, districts: 'Meggen, Weggis' },
           ],
         },
         {
@@ -187,9 +220,10 @@ export const faq = [
             ru: 'Чехия',
             en: 'Czech Republic',
             uk: 'Чехія',
+            ar: 'جمهورية التشيك',
           },
           cities: [
-            { name: { ru: 'Прага', en: 'Prague', uk: 'Прага' } },
+            { name: { ru: 'Прага', en: 'Prague', uk: 'Прага', ar: 'براغ' } },
           ],
         },
         {
@@ -198,12 +232,13 @@ export const faq = [
             ru: 'Польша',
             en: 'Poland',
             uk: 'Польща',
+            ar: 'بولندا',
           },
           cities: [
-            { name: { ru: 'Варшава', en: 'Warsaw', uk: 'Варшава' } },
-            { name: { ru: 'Краков', en: 'Kraków', uk: 'Краків' } },
-            { name: { ru: 'Вроцлав', en: 'Wrocław', uk: 'Вроцлав' } },
-            { name: { ru: 'Гданьск', en: 'Gdańsk', uk: 'Гданськ' } },
+            { name: { ru: 'Варшава', en: 'Warsaw', uk: 'Варшава', ar: 'وارسو' } },
+            { name: { ru: 'Краков', en: 'Kraków', uk: 'Краків', ar: 'كراكوف' } },
+            { name: { ru: 'Вроцлав', en: 'Wrocław', uk: 'Вроцлав', ar: 'فروتسواف' } },
+            { name: { ru: 'Гданьск', en: 'Gdańsk', uk: 'Гданськ', ar: 'غدانسك' } },
           ],
         },
       ],
@@ -211,6 +246,7 @@ export const faq = [
         ru: 'Возможность реализации проектов в других странах и городах рассматривается индивидуально.',
         en: 'Projects in other countries and cities are considered on an individual basis.',
         uk: 'Можливість реалізації проєктів в інших країнах і містах розглядається індивідуально.',
+        ar: 'تُدرس إمكانية تنفيذ المشاريع في دول ومدن أخرى بشكل فردي وفق طبيعة المشروع.',
       },
     },
   },
@@ -220,6 +256,7 @@ export const faq = [
       ru: 'Сколько времени занимает реализация проекта?',
       en: 'How long does a project take to complete?',
       uk: 'Скільки часу займає реалізація проєкту?',
+      ar: 'كم تستغرق مدة تنفيذ المشروع وتسليمه؟',
     },
     paragraphs: {
       ru: [
@@ -234,6 +271,10 @@ export const faq = [
         ['Терміни залежать від масштабу обʼєкта, складності технічних рішень, необхідних погоджень і строків постачання матеріалів.'],
         ['Перед початком робіт ми формуємо детальний календарний графік з основними етапами реалізації проєкту.'],
       ],
+      ar: [
+        ['تعتمد المدة الزمنية على مساحة العقار، وتعقيد المتطلبات الهندسية، والموافقات الرسمية المطلوبة، ومواعيد توريد المواد من المصانع.'],
+        ['قبل مباشرة العمل نضع جدولاً زمنياً تفصيلياً يوضح كافة المراحل الرئيسية وتواريخ الاستلام المرحلي.'],
+      ],
     },
   },
   {
@@ -242,6 +283,7 @@ export const faq = [
       ru: 'Предоставляете ли вы гарантию на выполненные работы?',
       en: 'Do you provide a warranty on completed works?',
       uk: 'Чи надаєте ви гарантію на виконані роботи?',
+      ar: 'هل تقدمون ضماناً على الأعمال المنفذة؟',
     },
     paragraphs: {
       ru: [
@@ -253,6 +295,9 @@ export const faq = [
       uk: [
         ['Так. Гарантійні зобовʼязання, строки та умови обслуговування фіксуються в договорі й залежать від категорії виконаних робіт, встановленого обладнання та використаних матеріалів.'],
       ],
+      ar: [
+        ['نعم. يتم توثيق التزامات الضمان ومدد التغطية وشروط الصيانة وخدمة ما بعد البيع بوضوح في العقد الرسمي، تبعاً لطبيعة الأعمال الإنشائية والأجهزة والمواد المركبة.'],
+      ],
     },
   },
   {
@@ -261,6 +306,7 @@ export const faq = [
       ru: 'Можно ли реализовать проект дистанционно?',
       en: 'Can a project be managed remotely?',
       uk: 'Чи можна реалізувати проєкт дистанційно?',
+      ar: 'هل يمكن متابعة وتنفيذ المشروع عن بُعد إذا كنت خارج الدولة؟',
     },
     paragraphs: {
       ru: [
@@ -275,6 +321,10 @@ export const faq = [
         ['Так. Ви можете перебувати в будь-якій точці світу.'],
         ['Ми організовуємо дистанційне погодження проєктних рішень, надаємо фото- та відеозвіти, контролюємо виконання робіт і інформуємо вас про перебіг реалізації проєкту на кожному етапі.'],
       ],
+      ar: [
+        ['نعم، يمكنكم إدارة المشروع وتنفيذه بسلاسة من أي مكان في العالم.'],
+        ['ننظم اعتماد المخططات والعينات عن بُعد، ونزودكم بتقارير دورية بالصور والفيديو وجولات ميدانية مباشرة لمتابعة كل مرحلة من مراحل التنفيذ خطوة بخطوة.'],
+      ],
     },
   },
   {
@@ -283,6 +333,7 @@ export const faq = [
       ru: 'Работаете ли вы с готовыми дизайн-проектами?',
       en: 'Do you work with existing design projects?',
       uk: 'Чи працюєте ви з готовими дизайн-проєктами?',
+      ar: 'هل تنفذون مشاريع وفق تصاميم جاهزة أعدّها مكتب تصميم آخر؟',
     },
     paragraphs: {
       ru: [
@@ -297,6 +348,10 @@ export const faq = [
         ['Так. Ми реалізуємо проєкти, розроблені сторонніми архітекторами та дизайнерами.'],
         ['Перед початком робіт наші спеціалісти вивчають технічну документацію, оцінюють можливість реалізації рішень і за потреби пропонують варіанти оптимізації бюджету та будівельних процесів.'],
       ],
+      ar: [
+        ['نعم، نقوم بتنفيذ المشاريع المصممة من قِبل مكاتب معمارية أو استوديوهات تصميم خارجية بكل دقة.'],
+        ['قبل البدء يراجع مهندسونا الرسومات الفنية بالكامل للتحقق من القابلية التنفيذية والتنسيق الهندسي واقتراح حلول تحسّن التكلفة وكفاءة التنفيذ عند الحاجة.'],
+      ],
     },
   },
   {
@@ -305,6 +360,7 @@ export const faq = [
       ru: 'Помогаете ли вы с согласованиями и разрешениями?',
       en: 'Do you assist with approvals and permits?',
       uk: 'Чи допомагаєте ви з погодженнями та дозволами?',
+      ar: 'هل تساعدون في استخراج الموافقات والتصاريح الهندسية الرسمية؟',
     },
     paragraphs: {
       ru: [
@@ -319,6 +375,10 @@ export const faq = [
         ['Так. Ми супроводжуємо процес підготовки необхідної технічної документації та отримання погоджень із забудовниками, керуючими компаніями й профільними інстанціями в межах проєкту.'],
         ['Обсяг супроводу визначається індивідуально з урахуванням розташування обʼєкта та місцевих вимог.'],
       ],
+      ar: [
+        ['نعم. نواكب إعداد الملفات الفنية واستخراج التصاريح والموافقات المطلوبة من المطورين الرئيسيين وإدارات المباني والجهات التنظيمية المعنية ضمن نطاق المشروع.'],
+        ['ويُحدد نطاق هذا الدعم لكل مشروع تبعاً لموقع العقار واللوائح المحلية المعتمدة.'],
+      ],
     },
   },
   {
@@ -327,6 +387,7 @@ export const faq = [
       ru: 'Занимаетесь ли вы подбором и поставкой мебели?',
       en: 'Do you handle furniture sourcing and supply?',
       uk: 'Чи займаєтесь ви підбором і постачанням меблів?',
+      ar: 'هل تتولون اختيار وتوريد الأثاث ومواد التشطيب والإضاءة؟',
     },
     paragraphs: {
       ru: [
@@ -336,13 +397,18 @@ export const faq = [
       ],
       en: [
         ['Yes. We deliver complete FF&E procurement — sourcing furniture, lighting, sanitaryware, architectural finishes, hardware, and interior decor.'],
-        ['With direct access to European factories and suppliers, we arrange bespoke purchasing terms and preferred pricing on luxury brands via our ', { text: 'Brands & Materials', to: '/services/procurement' }, ' procurement service.'],
+        ['With direct access to European factories and suppliers, we arrange bespoke purchasing terms and preferred pricing on luxury brands via our ', { text: 'Brands & Materials', to: '/services/procurement' }, ' procurement program.'],
         ['We oversee every step from product specification and approval to logistics, ', { text: 'custom furniture installation', to: '/services/furniture' }, ', and final styling.'],
       ],
       uk: [
         ['Так. Ми надаємо послуги повної комплектації обʼєктів меблями, освітленням, сантехнікою, оздоблювальними матеріалами, фурнітурою та предметами інтерʼєру.'],
         ['Завдяки доступу до європейських фабрик і постачальників ми можемо запропонувати індивідуальні умови закупівлі та спеціальні ціни на продукцію преміальних брендів у напрямі ', { text: 'Brands & Materials', to: '/services/procurement' }, '.'],
         ['Ми супроводжуємо процес від підбору та погодження продукції до організації постачання, ', { text: 'встановлення меблів', to: '/services/furniture' }, ' та фінальної комплектації обʼєкта.'],
+      ],
+      ar: [
+        ['نعم، نوفر خدمة تأثيث وتجهيز متكاملة (FF&E) تشمل الأثاث، والإضاءة المعمارية، والأدوات الصحية، ومواد التشطيب، والإكسسوارات، وقطع الديكور.'],
+        ['وبفضل شبكتنا المباشرة مع المصانع والموردين الأوروبيين، نتيح شروط شراء تفضيلية على أرقى الدور العالمية ضمن برنامج ', { text: 'العلامات والمواد (Brands & Materials)', to: '/services/procurement' }, '.'],
+        ['ونشرف على المسار كاملاً من المواصفات والاعتماد وحتى الشحن والتخليص الجمركي و', { text: 'تركيب الأثاث', to: '/services/furniture' }, ' والتنسيق النهائي بالموقع.'],
       ],
     },
   },
@@ -352,6 +418,7 @@ export const faq = [
       ru: 'Как контролируется бюджет проекта?',
       en: 'How is the project budget controlled?',
       uk: 'Як контролюється бюджет проєкту?',
+      ar: 'كيف يتم ضبط ميزانية المشروع والرقابة على التكاليف؟',
     },
     paragraphs: {
       ru: [
@@ -366,6 +433,10 @@ export const faq = [
         ['Перед початком реалізації ми готуємо деталізований кошторис із розбивкою за категоріями робіт, матеріалів і обладнання.'],
         ['Усі додаткові роботи та зміни бюджету попередньо погоджуються із замовником. Такий підхід дозволяє зберігати прозорість витрат протягом усього проєкту.'],
       ],
+      ar: [
+        ['نُعد قبل انطلاق التنفيذ ميزانية تفصيلية مفنّدة تغطي كافة بنود الأعمال الإنشائية والمواد والتجهيزات الميكانيكية.'],
+        ['ولا يتم تنفيذ أي أعمال إضافية أو تعديلات مالية إلا بعد موافقة المالك المسبقة، مما يضمن وضوحاً مالياً تاماً من البداية حتى التسليم.'],
+      ],
     },
   },
   {
@@ -374,6 +445,7 @@ export const faq = [
       ru: 'С чего начать сотрудничество?',
       en: 'How do we get started?',
       uk: 'З чого почати співпрацю?',
+      ar: 'من أين نبدأ خطوات التعاون لتنفيذ مشروعنا؟',
     },
     paragraphs: {
       ru: [
@@ -388,12 +460,17 @@ export const faq = [
         ['Залиште ', { text: 'заявку на сайті', to: '/contacts' }, ' або звʼяжіться з нами через ', { text: 'WhatsApp', href: 'https://wa.me/971585320771' }, '.'],
         ['Ми обговоримо ваш проєкт, розташування обʼєкта, побажання, орієнтовний бюджет і терміни реалізації, після чого визначимо подальші етапи співпраці та підготуємо індивідуальну пропозицію.'],
       ],
+      ar: [
+        ['أرسلوا ', { text: 'طلباً عبر الموقع', to: '/contacts' }, ' أو تواصلوا معنا مباشرة عبر ', { text: 'واتساب (WhatsApp)', href: 'https://wa.me/971585320771' }, '.'],
+        ['سنناقش معكم تفاصيل العقار وموقعه وتطلعاتكم والميزانية التقديرية والجدول الزمني، ثم نحدد خطة العمل ونقدم لكم عرضاً فنياً ومالياً مخصصاً.'],
+      ],
     },
   },
 ]
 
 const resolveLocale = (lang) => {
   const code = String(lang || 'uk').toLowerCase()
+  if (code.startsWith('ar')) return 'ar'
   if (code.startsWith('en')) return 'en'
   if (code.startsWith('ru')) return 'ru'
   return 'uk'
@@ -405,38 +482,47 @@ const paragraphsToText = (paragraphs = []) =>
     .join(' ')
 
 const itemToPlainAnswer = (item, lng) => {
-  const paragraphsText = paragraphsToText(item.paragraphs[lng] || item.paragraphs.uk)
-  if (!item.geography) return paragraphsText
+  if (Array.isArray(item.paragraphs?.[lng]) || Array.isArray(item.paragraphs?.uk)) {
+    const paragraphsText = paragraphsToText(item.paragraphs[lng] || item.paragraphs.uk)
+    if (!item.geography) return paragraphsText
 
-  const geo = item.geography
-  const heading = geo.heading[lng] || geo.heading.uk
-  const countriesText = geo.countries
-    .map((c) => {
-      const countryName = c.name[lng] || c.name.uk
-      const citiesText = c.cities
-        .map((city) => {
-          const cityName = city.name[lng] || city.name.uk
-          return city.districts ? `${cityName} (${city.districts})` : cityName
-        })
-        .join(', ')
-      return `${countryName}: ${citiesText}`
-    })
-    .join('; ')
-  const note = geo.note[lng] || geo.note.uk
+    const geo = item.geography
+    const heading = geo.heading[lng] || geo.heading.uk
+    const countriesText = geo.countries
+      .map((c) => {
+        const countryName = c.name[lng] || c.name.uk
+        const citiesText = c.cities
+          .map((city) => {
+            const cityName = city.name[lng] || city.name.uk
+            return city.districts ? `${cityName} (${city.districts})` : cityName
+          })
+          .join(lng === 'ar' ? '، ' : ', ')
+        return `${countryName}: ${citiesText}`
+      })
+      .join(lng === 'ar' ? '؛ ' : '; ')
+    const note = geo.note[lng] || geo.note.uk
 
-  return `${paragraphsText} ${heading}: ${countriesText}. ${note}`
+    return `${paragraphsText} ${heading}: ${countriesText}. ${note}`
+  }
+
+  // Supports simple { q, a } custom FAQ items passed by BrandDetail.
+  if (item.a && typeof item.a === 'object') {
+    return item.a[lng] || item.a.en || item.a.uk || ''
+  }
+  return ''
 }
 
 /**
- * Generates Schema.org FAQPage node matching the exact visible FAQ items for the given language.
+ * Generates Schema.org FAQPage node matching visible FAQ items for the given language.
  */
-export const buildFaqPageNode = (lang) => {
+export const buildFaqPageNode = (lang, items = faq) => {
   const lng = resolveLocale(lang)
   return {
     '@type': 'FAQPage',
-    mainEntity: faq.map((item) => ({
+    inLanguage: lng,
+    mainEntity: items.map((item) => ({
       '@type': 'Question',
-      name: item.q[lng] || item.q.uk,
+      name: item.q?.[lng] || item.q?.uk || '',
       acceptedAnswer: {
         '@type': 'Answer',
         text: itemToPlainAnswer(item, lng),
@@ -445,7 +531,7 @@ export const buildFaqPageNode = (lang) => {
   }
 }
 
-export const buildFaqJsonLd = (lang) => ({
+export const buildFaqJsonLd = (lang, items = faq) => ({
   '@context': 'https://schema.org',
-  ...buildFaqPageNode(lang),
+  ...buildFaqPageNode(lang, items),
 })

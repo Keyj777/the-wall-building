@@ -32,10 +32,27 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  min-width: 44px;
+  min-height: 44px;
+  padding-block: 9px;
+  margin-block: -9px;
   font-weight: 600;
   color: $ink;
+  touch-action: manipulation;
   transition: gap $dur $ease-out, color $dur $ease-soft;
 
-  span { color: $accent; transition: transform $dur $ease-out; }
-  &:hover { color: $accent; span { transform: translateX(5px); } }
+  span {
+    display: inline-block;
+    color: $accent;
+    transition: transform $dur $ease-out;
+  }
+  &:hover {
+    color: $accent;
+    span { transform: translateX(5px); }
+  }
+}
+
+html[dir="rtl"] .link-arrow {
+  span { transform: scaleX(-1); }
+  &:hover span { transform: translateX(-5px) scaleX(-1); }
 }

@@ -1,13 +1,15 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import useLocale from '../hooks/useLocale'
 import Reveal from './Reveal'
 import Img from './Img'
 
 export default function ServiceCard({ service, index = 0 }) {
   const { t } = useTranslation()
+  const { lp } = useLocale()
   return (
     <Reveal as="li" className="service-card" delay={(index % 3) * 0.08}>
-      <Link className="service-card__link" to={`/services/${service.slug}`}>
+      <Link className="service-card__link" to={lp(`/services/${service.slug}`)}>
         <div className="service-card__media">
           <Img
             className="service-card__img"

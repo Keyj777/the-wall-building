@@ -1,0 +1,134 @@
+import { renderToString } from 'react-dom/server'
+import { Route, Routes } from 'react-router-dom'
+import { StaticRouter } from 'react-router-dom/server'
+import { HelmetProvider } from 'react-helmet-async'
+import { MotionConfig } from 'framer-motion'
+import i18n from './i18n'
+import Layout from './layout/Layout'
+import ErrorBoundary from './components/ErrorBoundary'
+import BlueprintGrid from './components/BlueprintGrid'
+import Grain from './components/Grain'
+import FloatingDock from './components/FloatingDock'
+import Home from './pages/Home'
+import About from './pages/About'
+import Services from './pages/Services'
+import ServiceDetail from './pages/ServiceDetail'
+import Projects from './pages/Projects'
+import ProjectDetail from './pages/ProjectDetail'
+import Team from './pages/Team'
+import Journal from './pages/Journal'
+import JournalPost from './pages/JournalPost'
+import Estimate from './pages/Estimate'
+import Guarantees from './pages/Guarantees'
+import Contacts from './pages/Contacts'
+import Legal from './pages/Legal'
+import NotFound from './pages/NotFound'
+import { services } from './data/services'
+import { projects } from './data/projects'
+import { posts } from './data/journal'
+import { URL_LANGS, URL_TO_I18N, buildLocalePath, syncDocumentLocale } from './lib/locale'
+
+function renderInnerRoutes() {
+  return (
+    <>
+      <Route index element={<Home />} />
+      <Route path="about" element={<About />} />
+      <Route path="services" element={<Services />} />
+      <Route path="services/:slug" element={<ServiceDetail />} />
+      <Route path="projects" element={<Projects />} />
+      <Route path="projects/:slug" element={<ProjectDetail />} />
+      <Route path="team" element={<Team />} />
+      <Route path="journal" element={<Journal />} />
+      <Route path="journal/:slug" element={<JournalPost />} />
+      <Route path="estimate" element={<Estimate />} />
+      <Route path="guarantees" element={<Guarantees />} />
+      <Route path="contacts" element={<Contacts />} />
+      <Route path="privacy" element={<Legal kind="privacy" />} />
+      <Route path="cookies" element={<Legal kind="cookies" />} />
+      <Route path="*" element={<NotFound />} />
+    </>
+  )
+}
+
+export function getPrerenderRoutes() {
+  const baseRoutes = [
+    { path: '/', priority: '1.0' },
+    { path: '/about', priority: '0.8' },
+    { path: '/services', priority: '0.8' },
+    ...services.map((s) => ({ path: `/services/${s.slug}`, priority: '0.7' })),
+    { path: '/projects', priority: '0.8' },
+    ...projects.map((p) => ({ path: `/projects/${p.slug}`, priority: '0.6' })),
+    { path: '/team', priority: '0.7' },
+    { path: '/journal', priority: '0.7' },
+    ...posts.map((p) => ({ path: `/journal/${p.slug}`, priority: '0.6' })),
+    { path: '/estimate', priority: '0.8' },
+    { path: '/guarantees', priority: '0.6' },
+    { path: '/contacts', priority: '0.7' },
+    { path: '/privacy', priority: '0.4' },
+    { path: '/cookies', priority: '0.4' },
+  ]
+
+  const targets = []
+
+  // Root URL & unprefixed routes (default English preview on root link; keeps existing URLs working directly)
+  for (const r of baseRoutes) {
+    targets.push({
+      url: r.path,
+      basePath: r.path,
+      prefix: null,
+      i18nLang: 'en',
+      priority: r.priority,
+      inSitemap: r.path === '/',
+    })
+  }
+
+  // All 4 indexable language trees (/ua, /ru, /en, /ar)
+  for (const prefix of URL_LANGS) {
+    const i18nLang = URL_TO_I18N[prefix]
+    for (const r of baseRoutes) {
+      targets.push({
+        url: buildLocalePath(r.path, prefix),
+        basePath: r.path,
+        prefix,
+        i18nLang,
+        priority: r.priority,
+        inSitemap: true,
+      })
+    }
+  }
+
+  return { baseRoutes, targets }
+}
+
+export async function render(url, i18nLang = 'en') {
+  if (i18n.language !== i18nLang) {
+    await i18n.changeLanguage(i18nLang)
+  }
+  syncDocumentLocale(i18nLang)
+
+  const helmetContext = {}
+  const skipText = i18n.t('labels.skipToContent', { lng: i18nLang })
+
+  const appHtml = renderToString(
+    <HelmetProvider context={helmetContext}>
+      <MotionConfig reducedMotion="always">
+        <StaticRouter location={url}>
+          <BlueprintGrid />
+          <Grain />
+          <a className="skip-link" href="#main">{skipText}</a>
+          <Layout>
+            <ErrorBoundary>
+              <Routes>
+                <Route path="/:lang">{renderInnerRoutes()}</Route>
+                <Route path="/">{renderInnerRoutes()}</Route>
+              </Routes>
+            </ErrorBoundary>
+          </Layout>
+          <FloatingDock />
+        </StaticRouter>
+      </MotionConfig>
+    </HelmetProvider>,
+  )
+
+  return { appHtml, helmet: helmetContext.helmet }
+}

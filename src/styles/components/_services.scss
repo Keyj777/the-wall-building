@@ -70,7 +70,10 @@
     font-size: 0.9rem;
     color: $accent;
   }
-  &__arrow { transition: transform $dur $ease-out; }
+  &__arrow {
+    display: inline-block;
+    transition: transform $dur $ease-out;
+  }
 
   &__link:hover {
     transform: translateY(-6px);
@@ -81,4 +84,19 @@
   }
 
   &--mini .service-card__link { min-height: 280px; }
+  &--mini .service-card__shade {
+    background: linear-gradient(
+      180deg,
+      rgba($bg, 0.08) 0%,
+      rgba($bg, 0.25) 26%,
+      rgba($bg, 0.68) 54%,
+      rgba($bg, 0.92) 80%,
+      rgba($bg, 0.97) 100%
+    );
+  }
+}
+
+html[dir="rtl"] .service-card {
+  &__arrow { transform: scaleX(-1); }
+  &__link:hover &__arrow { transform: translateX(-5px) scaleX(-1); }
 }

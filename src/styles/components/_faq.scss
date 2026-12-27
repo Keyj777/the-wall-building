@@ -124,7 +124,7 @@
   justify-content: space-between;
   gap: 20px;
   padding: 22px 0;
-  text-align: left;
+  text-align: start;
   font-family: $font-display;
   font-size: fluid(17, 22);
   font-weight: 500;
@@ -413,7 +413,42 @@
   .faq__more-panel,
   .faq__more-arrow,
   .faq__cta-arrow,
-  .faq__link {
+    .faq__link {
     transition-duration: 0.001ms !important;
+  }
+}
+
+html[dir="rtl"] {
+  .faq__cta {
+    background:
+      radial-gradient(90% 130% at 100% 0%, rgba($accent, 0.1), transparent 60%),
+      $bg-2;
+  }
+
+  .faq__cta-arrow {
+    transform: scaleX(-1);
+  }
+
+  .faq__cta-btn:hover .faq__cta-arrow {
+    transform: translate(-2px, -2px) scaleX(-1);
+  }
+}
+
+html[lang="ar"] {
+  .faq__q {
+    line-height: 1.45;
+  }
+
+  .faq__cta-title {
+    line-height: 1.38;
+  }
+
+  .faq__geo-title {
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .faq__geo-name {
+    letter-spacing: 0;
   }
 }

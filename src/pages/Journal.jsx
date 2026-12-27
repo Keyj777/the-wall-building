@@ -12,19 +12,35 @@ import { posts, journalCategories } from '../data/journal'
 
 export default function Journal() {
   const { t } = useTranslation()
-  const { loc } = useLocale()
+  const { loc, lp } = useLocale()
   const [cat, setCat] = useState('all')
   const visible = loc(posts.filter((p) => cat === 'all' || p.cat === cat))
+  const crumbs = [{ label: t('nav.journal') }]
 
   return (
     <PageWrap>
-      <Seo title={loc({ uk: 'Журнал', en: 'Journal', ru: 'Журнал' })} description={loc({ uk: 'Думки та інсайти про будівництво, дизайн і управління проєктами від студії The Wall Building.', en: 'Thoughts and insights on construction, design and project management from The Wall Building.', ru: 'Мысли и инсайты о строительстве, дизайне и управлении проектами от студии The Wall Building.' })} path="/journal" />
+      <Seo
+        title={loc({ uk: 'Журнал', en: 'Journal', ru: 'Журнал', ar: 'المجلة الهندسية' })}
+        description={loc({
+          uk: 'Думки та інсайти про будівництво, дизайн і управління проєктами від студії The Wall Building.',
+          en: 'Thoughts and insights on construction, design and project management from The Wall Building.',
+          ru: 'Мысли и инсайты о строительстве, дизайне и управлении проектами от студии The Wall Building.',
+          ar: 'مقالات ورؤى هندسية حول البناء الفاخر والتصميم الداخلي وإدارة المشاريع من فريق The Wall Building.',
+        })}
+        path="/journal"
+        crumbs={crumbs}
+      />
       <PageHero
         kicker={t('sections.journalKicker')}
-        title={loc({ uk: 'Думки та інсайти', en: 'Thoughts & insights', ru: 'Мысли и инсайты' })}
-        text={loc({ uk: 'Як ми будуємо, проєктуємо та контролюємо якість — без води, по суті.', en: 'How we build, design and control quality — no fluff, straight to the point.', ru: 'Как мы строим, проектируем и контролируем качество — без воды, по существу.' })}
+        title={loc({ uk: 'Думки та інсайти', en: 'Thoughts & insights', ru: 'Мысли и инсайты', ar: 'رؤى ومقالات هندسية' })}
+        text={loc({
+          uk: 'Як ми будуємо, проєктуємо та контролюємо якість — без води, по суті.',
+          en: 'How we build, design and control quality — no fluff, straight to the point.',
+          ru: 'Как мы строим, проектируем и контролируем качество — без воды, по существу.',
+          ar: 'كيف نخطط ونبني ونضبط الجودة في المشاريع الفاخرة — بوضوح وواقعية هندسية.',
+        })}
         image="/img/int-3.jpg"
-        crumbs={[{ label: t('nav.journal') }]}
+        crumbs={crumbs}
       />
 
       <section className="section">
@@ -48,12 +64,12 @@ export default function Journal() {
                   className="post-card"
                   key={p.slug}
                   layout
-                  initial={{ opacity: 0, scale: 0.96 }}
+                  initial={typeof window === 'undefined' ? false : { opacity: 0, scale: 0.96 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.96 }}
                   transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
                 >
-                  <Link className="post-card__link" to={`/journal/${p.slug}`}>
+                  <Link className="post-card__link" to={lp(`/journal/${p.slug}`)}>
                     <div className="post-card__media">
                       <Img className="post-card__img" src={p.cover} alt={p.title} sizes="(min-width:1024px) 33vw, (min-width:480px) 50vw, 100vw" />
                     </div>

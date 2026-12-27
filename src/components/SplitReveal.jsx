@@ -10,7 +10,7 @@ export default function SplitReveal({ text, as = 'h2', className, delay = 0 }) {
   return (
     <Tag
       className={className}
-      initial="hidden"
+      initial={typeof window === 'undefined' ? false : 'hidden'}
       whileInView="show"
       viewport={{ once: true, margin: '-60px' }}
       transition={{ staggerChildren: 0.06, delayChildren: delay }}

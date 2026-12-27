@@ -52,3 +52,78 @@ p { text-wrap: pretty; }
 
   &--center &__lead { margin-inline: auto; }
 }
+
+// ── Arabic Typography & RTL Readability ─────────────────────────
+html[lang="ar"],
+html[dir="rtl"] {
+  --twb-font-ar: 'IBM Plex Sans Arabic', 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--twb-font-ar);
+
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: var(--twb-font-ar);
+  }
+
+  h1, h2, h3, h4,
+  .section-head__title,
+  .page-hero__title,
+  .cta__title,
+  .footer__col-title,
+  .stat__value,
+  .service-card__index,
+  .detail__price-value,
+  .guarantee__num,
+  .faq__q,
+  .faq__cta-title,
+  .faq__geo-name,
+  .footer__cta,
+  .next-project__link,
+  .header__link {
+    font-family: var(--twb-font-ar);
+  }
+
+  h1, h2, h3 {
+    line-height: 1.24;
+    letter-spacing: 0;
+  }
+
+  // Arabic script joins characters continuously; non-zero tracking breaks glyphs.
+  .section-head__kicker,
+  .page-hero__kicker,
+  .cta__kicker,
+  .footer__col-title,
+  .faq__geo-title,
+  .project-card__tag,
+  .post-card__meta,
+  .clients__caption,
+  .detail__price-label,
+  .facts__label,
+  .case__label,
+  .package__note,
+  .ba-block__label,
+  .share__label,
+  .estimate__result-label,
+  .guarantee__unit,
+  .next-project__label,
+  .brand-card__cat,
+  .brand-card__origin,
+  .collection-card__focus,
+  .loader__tagline,
+  .form__label {
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .section-head__title { line-height: 1.22; }
+  .section-head__lead { line-height: 1.68; }
+
+  [dir="ltr"],
+  .lang-toggle,
+  .header__logo,
+  .footer__logo {
+    font-family: $font-body;
+  }
+}

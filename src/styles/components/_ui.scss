@@ -66,6 +66,10 @@
   }
 }
 
+html[dir="rtl"] .loader__bar-fill {
+  transform-origin: right;
+}
+
 // ── Ambient blueprint grid ──────────────────────────────────────
 .grid-bg {
   position: fixed;
@@ -142,13 +146,20 @@
 // ── Language toggle ─────────────────────────────────────────────
 .lang-toggle {
   display: inline-flex;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 2px;
+  direction: ltr;
+  unicode-bidi: isolate;
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.04em;
-  color: $ink;
+  color: rgba($ink, 0.72);
+  white-space: nowrap;
+  flex-shrink: 0;
+
   &__opt {
+    position: relative;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -156,21 +167,67 @@
     min-height: 44px;
     background: none;
     border: none;
-    padding: 0 4px;
+    padding: 0 11px;
+    margin-inline: -5px;
     font: inherit;
     letter-spacing: inherit;
     color: inherit;
+    white-space: nowrap;
     cursor: pointer;
     touch-action: manipulation;
     transition: color $dur $ease-soft, transform $dur $ease-out;
-    &:hover { color: $accent; transform: scale(1.1); }
-    &--active { color: $ink; }
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset-inline: 11px;
+      bottom: 10px;
+      height: 1.5px;
+      border-radius: 2px;
+      background: $accent-2;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.28s $ease-out;
+    }
+
+    &:hover { color: $accent; transform: scale(1.06); }
+    &--active {
+      color: $accent-2;
+      &::after { transform: scaleX(1); }
+    }
   }
+
   &__sep {
-    color: rgba($ink, 0.3);
-    @media (max-width: 399px) { display: none; }
+    color: rgba($ink, 0.28);
+    user-select: none;
+    pointer-events: none;
+    line-height: 1;
   }
-  @media (max-width: 399px) { gap: 0; font-size: 0.74rem; }
+
+  @media (max-width: 479px) {
+    gap: 0;
+    font-size: 0.72rem;
+    letter-spacing: 0.02em;
+    &__opt {
+      min-width: 44px;
+      padding: 0 11px;
+      margin-inline: -7.5px;
+      &::after { inset-inline: 11px; bottom: 11px; }
+    }
+    &__sep { font-size: 0.68em; opacity: 0.75; }
+  }
+
+  @media (max-width: 359px) {
+    font-size: 0.68rem;
+    letter-spacing: 0;
+    &__opt {
+      min-width: 44px;
+      padding: 0 11px;
+      margin-inline: -8.5px;
+      &::after { inset-inline: 11px; bottom: 12px; }
+    }
+    &__sep { font-size: 0.62em; }
+  }
 }
 
 // ── Cookie banner ───────────────────────────────────────────────
@@ -220,7 +277,7 @@
 // ── Skip link & route fallback ──────────────────────────────────
 .skip-link {
   position: fixed;
-  top: -60px; left: 16px;
+  top: -60px; inset-inline-start: 16px;
   z-index: 10000;
   padding: 12px 20px;
   border-radius: 0 0 12px 12px;
@@ -235,3 +292,7 @@
 // ── Split-text reveal ───────────────────────────────────────────
 .split__word { display: inline-block; overflow: hidden; vertical-align: top; }
 .split__inner { display: inline-block; will-change: transform; }
+
+html[lang="ar"] .split__word {
+  padding-bottom: 0.16em;
+}

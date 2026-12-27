@@ -3,11 +3,13 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { brand, nav, contact } from '../data/site'
 import { asset } from '../lib/asset'
+import useLocale from '../hooks/useLocale'
 import LanguageToggle from './LanguageToggle'
 import useFocusTrap from '../hooks/useFocusTrap'
 
 export default function Header() {
   const { t } = useTranslation()
+  const { lp } = useLocale()
   const { pathname } = useLocation()
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
@@ -43,8 +45,9 @@ export default function Header() {
     <header className={`header${scrolled ? ' header--scrolled' : ''}${open ? ' header--open' : ''}`}>
       <div className="header__inner container">
         <Link
-          to="/"
+          to={lp('/')}
           className="header__logo"
+          dir="ltr"
           aria-label={`${brand.name} — ${t('nav.home')}`}
           onClick={() => setOpen(false)}
         >
@@ -62,12 +65,12 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav ref={navRef} className={`header__nav${open ? ' header__nav--open' : ''}`} aria-label="Main navigation">
+        <nav ref={navRef} className={`header__nav${open ? ' header__nav--open' : ''}`} aria-label={t('labels.mainNav')}>
           <ul className="header__list">
             {nav.map((item) => (
               <li key={item.to} className="header__item">
                 <NavLink
-                  to={item.to}
+                  to={lp(item.to)}
                   className={({ isActive }) => `header__link${isActive ? ' header__link--active' : ''}`}
                   onClick={() => setOpen(false)}
                 >
@@ -76,7 +79,7 @@ export default function Header() {
               </li>
             ))}
           </ul>
-          <a className="header__nav-phone" href={`tel:${contact.phone.replace(/\s/g, '')}`}>
+          <a className="header__nav-phone" href={`tel:${contact.phone.replace(/\s/g, '')}`} dir="ltr">
             {contact.phone}
           </a>
         </nav>
@@ -85,7 +88,7 @@ export default function Header() {
           <LanguageToggle className="header__lang" />
           <button
             className={`burger${open ? ' burger--active' : ''}`}
-            aria-label="Меню"
+            aria-label={t('labels.menu')}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
           >

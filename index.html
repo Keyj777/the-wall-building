@@ -41,7 +41,7 @@
 
     <link data-rh="true" rel="canonical" href="https://thewallbuilding.com/" />
     <script>
-      if (location.pathname === '/' || location.pathname === '/index.html') {
+      if (/^(?:\/(?:ua|ru|en|ar))?\/?(?:index\.html)?$/i.test(location.pathname)) {
         [
           { media: '(max-width: 767px) and (orientation: portrait)', type: 'image/jpeg', href: '/img/hero-palm-villa-mobile-9x16-v2.jpg' },
           { media: '(min-width: 768px) and (max-width: 1199px) and (orientation: portrait)', type: 'image/jpeg', href: '/img/hero-palm-villa-tablet-3x4-v2.jpg' },

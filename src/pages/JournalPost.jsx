@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 import PageWrap from '../components/PageWrap'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
-import Seo from '../components/Seo'
+import Seo, { orgJsonLdNode } from '../components/Seo'
 import Share from '../components/Share'
 import ReadingProgress from '../components/ReadingProgress'
 import CTA from '../components/CTA'
@@ -12,14 +12,15 @@ import { getPost, posts } from '../data/journal'
 
 export default function JournalPost() {
   const { t } = useTranslation()
-  const { loc } = useLocale()
+  const { lang, loc, lp } = useLocale()
   const { slug } = useParams()
   const raw = getPost(slug)
-  if (!raw) return <Navigate to="/journal" replace />
+  if (!raw) return <Navigate to={lp('/journal')} replace />
 
   const post = loc(raw)
   const idx = posts.findIndex((p) => p.slug === slug)
   const next = loc(posts[(idx + 1) % posts.length])
+  const crumbs = [{ label: t('nav.journal'), to: '/journal' }, { label: post.title }]
 
   return (
     <PageWrap>
@@ -29,13 +30,15 @@ export default function JournalPost() {
         description={post.excerpt}
         path={`/journal/${post.slug}`}
         image={post.cover}
+        crumbs={crumbs}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'Article',
+          inLanguage: lang,
           headline: post.title,
           datePublished: post.date,
           image: post.cover,
-          author: { '@type': 'Organization', name: 'The Wall Building' },
+          author: orgJsonLdNode,
         }}
       />
       <PageHero
@@ -43,7 +46,7 @@ export default function JournalPost() {
         title={post.title}
         text={post.excerpt}
         image={post.cover}
-        crumbs={[{ label: t('nav.journal'), to: '/journal' }, { label: post.title }]}
+        crumbs={crumbs}
       />
 
       <section className="section">
@@ -56,7 +59,7 @@ export default function JournalPost() {
 
           <div className="article__next">
             <span className="next-project__label">{t('sections.allPosts')}</span>
-            <Link className="next-project__link" to={`/journal/${next.slug}`}>
+            <Link className="next-project__link" to={lp(`/journal/${next.slug}`)}>
               {next.title} <span aria-hidden="true">→</span>
             </Link>
           </div>

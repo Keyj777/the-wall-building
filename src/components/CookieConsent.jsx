@@ -2,10 +2,12 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
+import useLocale from '../hooks/useLocale'
 import { initAnalytics } from '../lib/analytics'
 
 export default function CookieConsent() {
   const { t } = useTranslation()
+  const { lp } = useLocale()
   const [show, setShow] = useState(false)
 
   useEffect(() => {
@@ -40,7 +42,7 @@ export default function CookieConsent() {
         >
           <p className="cookie__text">
             {t('cookie.text')}{' '}
-            <Link className="cookie__more" to="/cookies">{t('cookie.more')}</Link>
+            <Link className="cookie__more" to={lp('/cookies')}>{t('cookie.more')}</Link>
           </p>
           <div className="cookie__actions">
             <button className="btn btn--outline cookie__btn" onClick={() => decide(false)}>

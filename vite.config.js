@@ -16,4 +16,7 @@ export default defineConfig({
       scss: { quietDeps: true },
     },
   },
+  ssr: {
+    noExternal: ['react-helmet-async'],
+  },
 })

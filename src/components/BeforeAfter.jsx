@@ -3,6 +3,7 @@ import { asset } from '../lib/asset'
 
 /**
  * Draggable before/after image comparison slider.
+ * Spatial coordinates keep `dir="ltr"` cleanly inside RTL layouts so wiping photos stays intuitive.
  */
 export default function BeforeAfter({ before, after, labelBefore = 'До', labelAfter = 'Після' }) {
   const ref = useRef(null)
@@ -25,6 +26,7 @@ export default function BeforeAfter({ before, after, labelBefore = 'До', label
   return (
     <div
       className="ba"
+      dir="ltr"
       ref={ref}
       onMouseDown={(e) => { onDown(); setFromClient(e.clientX) }}
       onMouseMove={onMove}

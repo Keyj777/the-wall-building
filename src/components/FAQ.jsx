@@ -5,16 +5,16 @@ import SectionHead from './SectionHead'
 import CountryFlag from './CountryFlag'
 import useLocale from '../hooks/useLocale'
 import { faq } from '../data/faq'
-import { contact } from '../data/site'
+import { getWhatsappUrl } from '../data/site'
 
 const INITIAL_VISIBLE_COUNT = 6
 
-function renderSegments(parts) {
+function renderSegments(parts, lp) {
   return parts.map((part, idx) => {
     if (typeof part === 'string') return part
     if (part.to) {
       return (
-        <Link className="faq__link" key={`${part.to}-${idx}`} to={part.to}>
+        <Link className="faq__link" key={`${part.to}-${idx}`} to={lp(part.to)}>
           {part.text}
         </Link>
       )
@@ -33,17 +33,18 @@ function renderSegments(parts) {
   })
 }
 
-export default function FAQ() {
-  const { t, i18n } = useTranslation()
-  const { loc } = useLocale()
+export default function FAQ({ items: customItems, kicker, title, altBg = false } = {}) {
+  const { t } = useTranslation()
+  const { lang, loc, lp } = useLocale()
   const [open, setOpen] = useState(0)
   const [showAll, setShowAll] = useState(false)
 
-  const lang = i18n.language?.startsWith('en') ? 'en' : i18n.language?.startsWith('ru') ? 'ru' : 'uk'
-  const whatsappHref = contact.socials.find((s) => s.label === 'WhatsApp')?.href || 'https://wa.me/971585320771'
+  const items = customItems || faq
+  const hasCollapsibleExtra = !customItems && items.length > INITIAL_VISIBLE_COUNT
+  const whatsappHref = getWhatsappUrl(lang)
 
-  const primaryItems = faq.slice(0, INITIAL_VISIBLE_COUNT)
-  const extraItems = faq.slice(INITIAL_VISIBLE_COUNT)
+  const primaryItems = hasCollapsibleExtra ? items.slice(0, INITIAL_VISIBLE_COUNT) : items
+  const extraItems = hasCollapsibleExtra ? items.slice(INITIAL_VISIBLE_COUNT) : []
 
   const toggleItem = (index) => {
     setOpen((prev) => (prev === index ? -1 : index))
@@ -61,12 +62,14 @@ export default function FAQ() {
 
   const renderItem = (item, index) => {
     const isOpen = open === index
-    const paragraphs = item.paragraphs[lang] || item.paragraphs.uk
-    const panelId = `faq-answer-${item.id}`
-    const btnId = `faq-question-${item.id}`
+    const paragraphs = item.paragraphs ? (item.paragraphs[lang] || item.paragraphs.en || item.paragraphs.uk) : null
+    const simpleAnswer = !paragraphs && item.a ? loc(item.a) : null
+    const itemId = item.id || `custom-${index}`
+    const panelId = `faq-answer-${itemId}`
+    const btnId = `faq-question-${itemId}`
 
     return (
-      <li className={`faq__item${isOpen ? ' faq__item--open' : ''}`} key={item.id}>
+      <li className={`faq__item${isOpen ? ' faq__item--open' : ''}`} key={itemId}>
         <h3 className="faq__heading">
           <button
             type="button"
@@ -90,11 +93,13 @@ export default function FAQ() {
         >
           <div className="faq__panel-inner">
             <div className="faq__a">
-              {paragraphs.map((parts, pIdx) => (
-                <p className="faq__p" key={pIdx}>
-                  {renderSegments(parts)}
-                </p>
-              ))}
+              {paragraphs &&
+                paragraphs.map((parts, pIdx) => (
+                  <p className="faq__p" key={pIdx}>
+                    {renderSegments(parts, lp)}
+                  </p>
+                ))}
+              {simpleAnswer && <p className="faq__p">{simpleAnswer}</p>}
 
               {item.geography && (
                 <div className="faq__geo">
@@ -115,7 +120,10 @@ export default function FAQ() {
                             <li className="faq__geo-city" key={city.name.en}>
                               <span className="faq__geo-city-name">{loc(city.name)}</span>
                               {city.districts && (
-                                <span className="faq__geo-districts"> — {city.districts}</span>
+                                <span className="faq__geo-districts">
+                                  {' — '}
+                                  <bdi dir="ltr">{city.districts}</bdi>
+                                </span>
                               )}
                             </li>
                           ))}
@@ -134,11 +142,14 @@ export default function FAQ() {
   }
 
   return (
-    <section className="section faq" id="faq">
+    <section className={`section${altBg ? ' section--alt' : ''} faq`} id={customItems ? undefined : 'faq'}>
       <div className="container faq__wrap">
         <div className="faq__aside">
           <div className="faq__head">
-            <SectionHead kicker={t('sections.faqKicker')} title={t('sections.faqTitle')} />
+            <SectionHead
+              kicker={kicker || t('sections.faqKicker')}
+              title={title || t('sections.faqTitle')}
+            />
           </div>
 
           <aside className="faq__cta" aria-label={t('faq.ctaTitle')}>
@@ -161,46 +172,50 @@ export default function FAQ() {
             {primaryItems.map((item, idx) => renderItem(item, idx))}
           </ul>
 
-          {/* Extra 6 questions remain in the DOM at initial load for SEO/crawlability while visually collapsed */}
-          <div
-            id="faq-extra-panel"
-            className={`faq__more-panel${showAll ? ' faq__more-panel--open' : ''}`}
-            aria-hidden={!showAll}
-          >
-            <div className="faq__more-inner">
-              <ul className="faq__list faq__list--extra">
-                {extraItems.map((item, idx) => renderItem(item, INITIAL_VISIBLE_COUNT + idx))}
-              </ul>
-            </div>
-          </div>
-
-          <div className="faq__controls">
-            <button
-              type="button"
-              className={`btn btn--outline faq__more${showAll ? ' faq__more--open' : ''}`}
-              onClick={toggleShowAll}
-              aria-expanded={showAll}
-              aria-controls="faq-extra-panel"
-            >
-              <span>{showAll ? t('faq.collapse') : t('faq.showAll')}</span>
-              <svg
-                className="faq__more-arrow"
-                viewBox="0 0 16 16"
-                width="16"
-                height="16"
-                fill="none"
-                aria-hidden="true"
+          {hasCollapsibleExtra && (
+            <>
+              {/* Extra 6 questions remain in the DOM at initial load for SEO/crawlability while visually collapsed */}
+              <div
+                id="faq-extra-panel"
+                className={`faq__more-panel${showAll ? ' faq__more-panel--open' : ''}`}
+                aria-hidden={!showAll}
               >
-                <path
-                  d="M3.5 6.25 8 10.75l4.5-4.5"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </button>
-          </div>
+                <div className="faq__more-inner">
+                  <ul className="faq__list faq__list--extra">
+                    {extraItems.map((item, idx) => renderItem(item, INITIAL_VISIBLE_COUNT + idx))}
+                  </ul>
+                </div>
+              </div>
+
+              <div className="faq__controls">
+                <button
+                  type="button"
+                  className={`btn btn--outline faq__more${showAll ? ' faq__more--open' : ''}`}
+                  onClick={toggleShowAll}
+                  aria-expanded={showAll}
+                  aria-controls="faq-extra-panel"
+                >
+                  <span>{showAll ? t('faq.collapse') : t('faq.showAll')}</span>
+                  <svg
+                    className="faq__more-arrow"
+                    viewBox="0 0 16 16"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M3.5 6.25 8 10.75l4.5-4.5"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </>
+          )}
         </div>
       </div>
     </section>
