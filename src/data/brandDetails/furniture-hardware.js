@@ -1,4 +1,6 @@
-// Detailed 4-language editorial data for Furniture Hardware published brands (Stage 1: Grass)
+// Detailed 4-language editorial data for Furniture Hardware published brands (Stage 1: Grass; Stage 3: Salice..Sugatsune)
+import batchFh3a from './batches/fh-3a.js'
+
 const brandsMap = {
   grass: {
     id: 'brand-grass',
@@ -244,4 +246,4 @@ const brandsMap = {
   },
 }
 
-export default brandsMap
+export default { ...brandsMap, ...batchFh3a }

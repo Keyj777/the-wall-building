@@ -1,4 +1,7 @@
-// Detailed 4-language editorial data for Ultra Luxury published brands (Stage 1: Armani/Casa)
+// Detailed 4-language editorial data for Ultra Luxury published brands (Stage 1: Armani/Casa; Stage 3: Bentley Home..Rugiano)
+import batchUl3a from './batches/ul-3a.js'
+import batchUl3b from './batches/ul-3b.js'
+
 const brandsMap = {
   'armani-casa': {
     id: 'brand-armani-casa',
@@ -242,6 +245,8 @@ const brandsMap = {
       },
     ],
   },
+  ...batchUl3a,
+  ...batchUl3b,
 }
 
 export default brandsMap

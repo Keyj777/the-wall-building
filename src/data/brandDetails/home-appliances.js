@@ -1,4 +1,6 @@
-// Detailed 4-language editorial data for Home Appliances published brands (Stage 1: Gaggenau)
+// Detailed 4-language editorial data for Home Appliances published brands (Stage 1: Gaggenau; Stage 3: Miele..Liebherr)
+import batchHa3a from './batches/ha-3a.js'
+
 const brandsMap = {
   gaggenau: {
     id: 'brand-gaggenau',
@@ -242,6 +244,7 @@ const brandsMap = {
       },
     ],
   },
+  ...batchHa3a,
 }
 
 export default brandsMap

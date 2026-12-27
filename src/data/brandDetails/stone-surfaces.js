@@ -1,4 +1,7 @@
-// Detailed 4-language editorial data for Stone & Surfaces published brands (Stage 1: Cosentino, Antolini)
+// Detailed 4-language editorial data for Stone & Surfaces published brands (Stage 1: Cosentino..Antolini; Stage 3: Dekton..Technistone)
+import batchSt3a from './batches/st-3a.js'
+import batchSt3b from './batches/st-3b.js'
+
 const brandsMap = {
   cosentino: {
     id: 'brand-cosentino',
@@ -487,4 +490,4 @@ const brandsMap = {
   },
 }
 
-export default brandsMap
+export default { ...brandsMap, ...batchSt3a, ...batchSt3b }

@@ -1,4 +1,7 @@
-// Detailed 4-language editorial data for Sanitaryware published brands (Stage 1: Dornbracht, AXOR, TOTO)
+// Detailed 4-language editorial data for Sanitaryware published brands (Stage 1: Dornbracht..TOTO; Stage 3: Hansgrohe..CEA)
+import batchSn3a from './batches/sn-3a.js'
+import batchSn3b from './batches/sn-3b.js'
+
 const brandsMap = {
   dornbracht: {
     id: 'brand-dornbracht',
@@ -730,4 +733,4 @@ const brandsMap = {
   },
 }
 
-export default brandsMap
+export default { ...brandsMap, ...batchSn3a, ...batchSn3b }

@@ -1,4 +1,6 @@
-// Detailed 4-language editorial data for Dressing Systems & Partitions published brands (Stage 1: Rimadesio)
+// Detailed 4-language editorial data for Dressing Systems & Partitions published brands (Stage 1: Rimadesio; Stage 3: Lema..Pianca)
+import batchDs3a from './batches/ds-3a.js'
+
 const brandsMap = {
   rimadesio: {
     id: 'brand-rimadesio',
@@ -242,6 +244,7 @@ const brandsMap = {
       },
     ],
   },
+  ...batchDs3a,
 }
 
 export default brandsMap
