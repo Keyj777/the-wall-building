@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
-import { scrollToTop } from '../hooks/useLenis'
 import { brand, contact } from '../data/site'
 import { asset } from '../lib/asset'
 import SocialIcon from './SocialIcon'
@@ -286,7 +285,7 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Bottom legal, copyright & back-to-top panel */}
+      {/* Bottom legal & copyright panel */}
       <div className="container footer__bottom-wrap">
         <div className="footer__divider" aria-hidden="true" />
         <div className="footer__bottom">
@@ -302,17 +301,6 @@ export default function Footer() {
               <span className="footer__legal-sep" aria-hidden="true">|</span>
               <Link className="footer__legal-link" to="/cookies">{t('footer.cookies')}</Link>
             </nav>
-
-            <button
-              type="button"
-              className="footer__top-btn"
-              onClick={() => scrollToTop(false)}
-              aria-label={t('footer.backToTop')}
-            >
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M12 18V6M6 11l6-6 6 6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </button>
           </div>
         </div>
       </div>

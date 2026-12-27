@@ -448,7 +448,7 @@
     transition: transform 0.26s $ease-out;
   }
 
-  // ── Bottom Bar (Copyright | Legal | Back to top) ──────────────────────
+  // ── Bottom Bar (Copyright | Legal) ─────────────────────────────────────
   &__bottom-wrap {
     margin-top: 30px;
     @include mq(md) { margin-top: 44px; }
@@ -559,38 +559,5 @@
 
     @media (max-width: 359px) { display: none; }
     @include mq(md) { display: none; }
-  }
-
-  &__top-btn {
-    width: 44px;
-    height: 44px;
-    min-width: 44px;
-    min-height: 44px;
-    flex-shrink: 0;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    border: 1px solid rgba($accent, 0.62);
-    background: rgba($ink, 0.02);
-    color: $ink;
-    touch-action: manipulation;
-    transition: border-color 0.28s $ease-soft, background 0.28s $ease-soft, color 0.28s $ease-soft, box-shadow 0.28s $ease-soft;
-
-    svg {
-      width: 17px;
-      height: 17px;
-      display: block;
-      transition: transform 0.26s $ease-out;
-    }
-
-    &:hover,
-    &:focus-visible {
-      border-color: $accent-2;
-      background: rgba($accent, 0.14);
-      color: $accent-2;
-      box-shadow: 0 0 16px rgba($accent, 0.18);
-
-      svg { transform: translateY(-2px); }
-    }
   }
 }

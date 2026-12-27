@@ -1,58 +1,45 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
+import { scrollToTop } from '../hooks/useLenis'
 import { contact } from '../data/site'
 
 /**
- * Fixed quick-contact dock expanding into Telegram and WhatsApp.
- * Smoothly yields when the Footer enters the viewport so it never overlaps
- * Footer CTAs, legal links, or the Footer back-to-top button (avoiding duplicate
- * back-to-top buttons).
+ * Fixed quick-contact dock: a contact button expands into Telegram and WhatsApp.
+ * A scroll-to-top button appears separately above it after scrolling down.
  */
 export default function FloatingDock() {
+  const [showTop, setShowTop] = useState(false)
   const [open, setOpen] = useState(false)
-  const [overFooter, setOverFooter] = useState(false)
 
   useEffect(() => {
-    const checkFooterOverlap = () => {
-      const footer = document.querySelector('footer.footer')
-      if (!footer) {
-        setOverFooter(false)
-        return
-      }
-      const rect = footer.getBoundingClientRect()
-      const hidden = rect.top < window.innerHeight - 12
-      setOverFooter(hidden)
-      if (hidden) setOpen(false)
-    }
-
-    checkFooterOverlap()
-    window.addEventListener('scroll', checkFooterOverlap, { passive: true })
-    window.addEventListener('resize', checkFooterOverlap, { passive: true })
-
-    const observer = typeof IntersectionObserver !== 'undefined'
-      ? new IntersectionObserver(checkFooterOverlap, { threshold: [0, 0.05] })
-      : null
-    const footerEl = document.querySelector('footer.footer')
-    if (observer && footerEl) observer.observe(footerEl)
-
-    return () => {
-      window.removeEventListener('scroll', checkFooterOverlap)
-      window.removeEventListener('resize', checkFooterOverlap)
-      if (observer) observer.disconnect()
-    }
+    const onScroll = () => setShowTop(window.scrollY > 700)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
   const socialUrl = (label, fallback) => contact.socials.find((s) => s.label === label)?.href || fallback
 
   return (
-    <div
-      className={`dock${overFooter ? ' dock--over-footer' : ''}`}
-      aria-label="Швидкий звʼязок"
-      aria-hidden={overFooter || undefined}
-    >
+    <div className="dock" aria-label="Швидкий звʼязок">
+      <AnimatePresence>
+        {showTop && (
+          <motion.button
+            className="dock__btn dock__btn--top"
+            onClick={() => scrollToTop(false)}
+            aria-label="Догори"
+            initial={{ opacity: 0, scale: 0.6 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.6 }}
+          >
+            ↑
+          </motion.button>
+        )}
+      </AnimatePresence>
+
       <div className="dock__menu">
         <AnimatePresence>
-          {open && !overFooter && (
+          {open && (
             <motion.div
               className="dock__menu-items"
               initial={{ opacity: 0, y: 10 }}
@@ -78,7 +65,6 @@ export default function FloatingDock() {
         <button
           className={`dock__btn dock__btn--contact${open ? ' dock__btn--contact-open' : ''}`}
           onClick={() => setOpen((v) => !v)}
-          tabIndex={overFooter ? -1 : undefined}
           aria-label={open ? 'Закрити меню звʼязку' : 'Відкрити меню звʼязку'}
           aria-expanded={open}
         >
