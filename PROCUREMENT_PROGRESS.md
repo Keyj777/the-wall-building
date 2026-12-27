@@ -47,4 +47,28 @@ Production (`main` / VPS `31.131.24.253`): untouched (per pre-release hold until
   - Verified Playwright Chromium (`1440` & `390`) across `/ru/brands`, `/ar/brands`, `/ua/brands/knoll`, `/ua/procurement/designer-furniture`, `/ru/brands/hansgrohe`, `/ru/brands/dekton`, `/ar/brands/visionnaire`, `/en/brands/miele`, `/en/brands/sub-zero`, `/ru/brands/lema`, `/en/brands/v-zug`: `100` catalog cards, `0` horizontal overflow, `0` console/network errors.
 
 ### Stage 4 — Complete 196 Manufacturers (`100 -> 196`, +96 brands, `draft = 0`)
-- Status: **In Progress**
+- Status: **Completed, Verified & Committed**
+- Published Count: **196 / 196** (`0` drafts remaining across all `25` categories)
+- Newly Added Brands (`96`, codes `101`–`196`):
+  - Home Appliances completion (`home-appliances`, `101`–`103`): `siemens`, `bosch`, `fisher-paykel`
+  - Tiles & Porcelain (`tiles-porcelain`, `104`–`113`): `marazzi`, `atlas-concorde`, `florim`, `mutina`, `bisazza`, `sicis`, `emilceramica`, `porcelanosa`, `aparici`, `laminam`
+  - Parquet & Flooring (`parquet-flooring`, `114`–`121`): `kahrs`, `boen`, `listone-giordano`, `bauwerk`, `coswick`, `wood-bee`, `admonter`, `mafi`
+  - Doors & Partitions (`doors-partitions`, `122`–`127`): `lualdi`, `barausse`, `garofoli`, `adl`, `eclisse`, `scrigno`
+  - Door Hardware (`door-hardware`, `128`–`134`): `olivari`, `fsb`, `colombo-design`, `valli`, `d-line`, `dormakaba`, `assa-abloy`
+  - Windows & Facade Systems (`windows-facades`, `135`–`143`): `schuco`, `reynaers`, `technal`, `aluprof`, `cortizo`, `jansen`, `vitrocsa`, `sky-frame`, `minimal-windows`
+  - Outdoor Furniture (`outdoor-furniture`, `144`–`152`): `kettal`, `roda`, `tribu`, `dedon`, `paola-lenti`, `talenti`, `royal-botania`, `ethimo`, `gandia-blasco`
+  - Smart Home (`smart-home`, `153`–`157`): `crestron`, `control4`, `savant`, `gira`, `jung`
+  - Electrical & Wiring (`electrical`, `158`–`161`): `schneider-electric`, `abb`, `legrand`, `bticino`
+  - HVAC & Ventilation (`hvac`, `162`–`166`): `daikin`, `mitsubishi-electric`, `carrier`, `trane`, `lg`
+  - Plumbing & Water Systems (`plumbing-water`, `167`–`171`): `geberit`, `rehau`, `viega`, `uponor`, `tece`
+  - Construction Materials (`construction-materials`, `172`–`176`): `knauf`, `sika`, `mapei`, `saint-gobain`, `weber`
+  - Decorative Coatings (`decorative-coatings`, `177`–`180`): `oikos`, `novacolor`, `san-marco`, `giorgio-graesan`
+  - Wallpaper & Textiles (`wallpaper-textiles`, `181`–`186`): `dedar`, `elitis`, `rubelli`, `zoffany`, `pierre-frey`, `arte`
+  - Pools & SPA (`pools-spa`, `187`–`191`): `jacuzzi`, `astralpool`, `hayward`, `pentair`, `klafs`
+  - Audio & Home Cinema (`audio-home-cinema`, `192`–`196`): `bang-olufsen`, `bowers-wilkins`, `sonos`, `bose`, `focal`
+- Build & Verification:
+  - Fixed schema uniformity across Waves 4B/4C/4D (`materialsAndTech.specs`, `applications.spaces`) and guarded optional `.intro` paragraphs in `BrandDetail.jsx`.
+  - `node scripts/sync-catalog-index.mjs` -> `196` published brands verified (`0` duplicates, full 4-lang integrity).
+  - `npm run build` -> Vite client `3.64s`, SSR `1.62s`, `1290` prerendered HTML pages (`258` `/ar/*` RTL), `1033` sitemap URLs (`uk`, `ru`, `en`, `ar-AE`, `x-default`).
+  - Verified all **`892` direction pages** (`8/8` core, `100/100` categories, `784/784` brand pages with `__TWB_BRAND__`, canonical, H1, mutual hreflang).
+  - Zero production deployment (`main` / VPS `31.131.24.253` untouched pending approval).

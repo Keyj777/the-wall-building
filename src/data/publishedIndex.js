@@ -9737,5 +9737,9474 @@ export const publishedCatalogIndex = [
       "lipky-residence"
     ],
     "detailModule": "home-appliances"
+  },
+  {
+    "id": "brand-siemens",
+    "slug": "siemens",
+    "code": "101",
+    "name": "Siemens",
+    "aliases": [
+      "Siemens",
+      "Siemens Home",
+      "Сименс",
+      "Сіменс",
+      "سيمنس"
+    ],
+    "publicationStatus": "published",
+    "category": "home-appliances",
+    "categories": [
+      "home-appliances",
+      "kitchens"
+    ],
+    "founded": "1847",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Мюнхен, Німеччина · Засновано в 1847 р. (побутові системи BSH)",
+      "en": "Munich, Germany · Founded 1847",
+      "ru": "Мюнхен, Германия · Основано в 1847 г.",
+      "ar": "ميونخ، ألمانيا · تأسست عام 1847"
+    },
+    "leadTime": {
+      "uk": "4–10 тижнів (німецька серія studioLine iQ700 у Дубай під мережу 230V/50Hz)",
+      "en": "4–10 weeks studioLine iQ700 UAE-spec delivery",
+      "ru": "4–10 недель (премиум-серия studioLine iQ700 230V в Дубай)",
+      "ar": "4–10 أسابيع لتوريد أجهزة studioLine iQ700 بمواصفة دبي"
+    },
+    "categoryLabel": {
+      "uk": "Побутова техніка",
+      "en": "Home Appliances",
+      "ru": "Бытовая техника",
+      "ar": "الأجهزة المنزلية المدمجة"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · studioLine iQ700",
+      "en": "Germany · studioLine iQ700 BlackSteel Ovens & FullSteam",
+      "ru": "Германия · Флагманская встройка studioLine iQ700 blackSteel",
+      "ar": "ألمانيا · أفران البخار والمايكروويف iQ700 بلون blackSteel"
+    },
+    "summary": {
+      "uk": "Вбудовуємо виключно ексклюзивну дизайнерську лінію studioLine (iQ700) у чорному склі й брашованому blackSteel: духові шафи з мікрохвилями varioSpeed, індукцію з…",
+      "en": "Installing Siemens flagship studioLine iQ700 appliances in brushed blackSteel across modern show kitchens featuring varioSpeed microwave ovens and active…",
+      "ru": "Комплектуем шоу-кухни дизайнерской линейкой studioLine iQ700 (с матовой чёрной сталью blackSteel), совмещённой вытяжной индукцией и автоматическим распознаванием…",
+      "ar": "تركيب خط studioLine iQ700 المميز بلون الفولاذ الأسود مع أفران السرعة المزدوجة varioSpeed ومواقد الحث المزودة بشفاط مدمج لمطابخ دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "studioLine iQ700 (вбудовані духовки, пароварки і СВЧ)",
+        "inductionAir Plus & iQ700 flexInduction (варильні системи)",
+        "Посудомийні iQ700 Zeolith® та винні/холодильні колони iQ700"
+      ],
+      "en": [
+        "studioLine iQ700 BlackSteel Ovens & FullSteam",
+        "inductionAir Plus Downdraft Hobs & freeInduction",
+        "Zeolith® Glass-Safe Dishwashers & Modular Cooling"
+      ],
+      "ru": [
+        "Флагманская встройка studioLine iQ700 blackSteel",
+        "Варочные панели с вытяжкой inductionAir и flexInduction",
+        "Посудомойки с сушкой Zeolith® и встроенные холодильники hyperFresh"
+      ],
+      "ar": [
+        "أفران البخار والمايكروويف iQ700 بلون blackSteel",
+        "مواقد الحث بالشفاط المدمج inductionAir",
+        "غسالات الأطباق بتقنية Zeolith® وأبراج التبريد المدمجة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bosch",
+      "miele",
+      "gaggenau"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "home-appliances"
+  },
+  {
+    "id": "brand-bosch",
+    "slug": "bosch",
+    "code": "102",
+    "name": "Bosch",
+    "aliases": [
+      "Bosch",
+      "Bosch Home",
+      "Бош",
+      "بوش"
+    ],
+    "publicationStatus": "published",
+    "category": "home-appliances",
+    "categories": [
+      "home-appliances",
+      "kitchens"
+    ],
+    "founded": "1886",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Герлінген / Штутгарт / Мюнхен, Німеччина · Засновано в 1886 р.",
+      "en": "Gerlingen / Stuttgart / Munich, Germany · Founded 1886",
+      "ru": "Герлинген / Штутгарт / Мюнхен, Германия · Основано в 1886 г.",
+      "ar": "غيرلينغن / شتوتغارت، ألمانيا · تأسست عام 1886"
+    },
+    "leadTime": {
+      "uk": "4–8 тижнів (німецька флагманська серія Serie 8 Accent Line 230V/50Hz у Дубай)",
+      "en": "4–8 weeks German Serie 8 Accent Line delivery to Dubai",
+      "ru": "4–8 недель (премиум-серия Serie 8 Accent Line в Дубай)",
+      "ar": "4–8 أسابيع لتوريد أجهزة Serie 8 Accent Line الألمانية لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Побутова техніка",
+      "en": "Home Appliances",
+      "ru": "Бытовая техника",
+      "ar": "الأجهزة المنزلية المدمجة"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · Serie 8 Accent Line Carbon Black",
+      "en": "Germany · Serie 8 Accent Line Carbon Black",
+      "ru": "Германия · Премиум-линейка Serie 8 Accent Line Carbon Black",
+      "ar": "ألمانيا · مجموعة القمة Serie 8 Accent Line بلون Carbon Black"
+    },
+    "summary": {
+      "uk": "Закриваємо як парадні сучасні кухні нової чорної серії Serie 8 Accent Line (із цифровим кільцем Digital Control Ring), так і високоресурсні технічні кухні…",
+      "en": "Equipping matte black contemporary kitchens with Serie 8 Accent Line Carbon Black digital control rings alongside rugged heavy-duty back kitchens and i-DOS villa…",
+      "ru": "Комплектуем и стильные тёмные кухни новой линейкой Accent Line с сенсорным кольцом на стекле, и надёжные рабочие кухни и постирочные блоки на крупных виллах Дубая.",
+      "ar": "تجهيز المطابخ العصرية الداكنة بأفران Accent Line ذات الحلقة الرقمية، بالإضافة لمطابخ الخدمة الخلفية وغرف الغسيل المجهزة بتقنية الجرعات التلقائية i-DOS."
+    },
+    "productTypes": {
+      "uk": [
+        "Serie 8 Accent Line Carbon Black (флагманська чорна естетика)",
+        "Індукція з витяжкою venting cooktop & 90-см газові поверхні",
+        "Пральні Serie 8 i-DOS / ActiveOxygen та PerfectDry Zeolith"
+      ],
+      "en": [
+        "Serie 8 Accent Line Carbon Black (Digital Control Ring)",
+        "Venting Induction Cooktops & Dual-Wok Gas Hobs",
+        "i-DOS Auto-Dosing Laundries & PerfectDry Dishwashers"
+      ],
+      "ru": [
+        "Премиум-линейка Serie 8 Accent Line Carbon Black",
+        "Индукция со встроенной вытяжкой и мощные Wok-горелки 90 см",
+        "Прачечные комплексы Serie 8 i-DOS и посудомойки PerfectDry"
+      ],
+      "ar": [
+        "مجموعة القمة Serie 8 Accent Line بلون Carbon Black",
+        "مواقد الحث بالشفاط المدمج ومواقد الغاز Wok (90 سم)",
+        "غسالات Serie 8 i-DOS الذكية وغسالات الأطباق PerfectDry"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "siemens",
+      "miele",
+      "v-zug"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "lipky-residence",
+      "marbella-villa"
+    ],
+    "detailModule": "home-appliances"
+  },
+  {
+    "id": "brand-fisher-paykel",
+    "slug": "fisher-paykel",
+    "code": "103",
+    "name": "Fisher & Paykel",
+    "aliases": [
+      "Fisher & Paykel",
+      "Fisher Paykel",
+      "Фишер энд Пейкел",
+      "Фішер Пейкел",
+      "فيشر آند بايكل"
+    ],
+    "publicationStatus": "published",
+    "category": "home-appliances",
+    "categories": [
+      "home-appliances",
+      "kitchens"
+    ],
+    "founded": "1934",
+    "country": {
+      "uk": "Нова Зеландія",
+      "en": "New Zealand",
+      "ru": "Новая Зеландия",
+      "ar": "نيوزيلندا"
+    },
+    "origin": {
+      "uk": "Окленд, Нова Зеландія · Засновано в 1934 р.",
+      "en": "Auckland, New Zealand · Founded 1934",
+      "ru": "Окленд, Новая Зеландия · Основано в 1934 г.",
+      "ar": "أوكلاند، نيوزيلندا · تأسست عام 1934"
+    },
+    "leadTime": {
+      "uk": "8–14 тижнів (колонне охолодження, винні шафи й висувні DishDrawer 230V/50Hz)",
+      "en": "8–14 weeks 230V/50Hz DishDrawer & Integrated Column UAE delivery",
+      "ru": "8–14 недель (DishDrawer, колонны Series 11 / ActiveSmart 230V в Дубай)",
+      "ar": "8–14 أسبوعاً لتوريد غسالات DishDrawer والأعمدة المدمجة 230 فولت لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Побутова техніка",
+      "en": "Home Appliances",
+      "ru": "Бытовая техника",
+      "ar": "الأجهزة المنزلية المدمجة"
+    },
+    "cardMeta": {
+      "uk": "Нова Зеландія · DishDrawer™ Single & Double Integrated",
+      "en": "New Zealand · Single & Double DishDrawer™ Integrated Washers",
+      "ru": "Новая Зеландия · Выдвижные посудомойки Single / Double DishDrawer™",
+      "ar": "نيوزيلندا · غسالات الصحون بالدرج المستقل DishDrawer™"
+    },
+    "summary": {
+      "uk": "Інтегруємо унікальні ергономічні модулі з Нової Зеландії, що не мають аналогів у Європі: подвійні висувні посудомийки-шухляди DishDrawer™ (без відкидної дверцяти…",
+      "en": "Embedding globally unmatched ergonomic drawer modules cleanly across Dubai villas—including split-cycle Integrated Double DishDrawer™ washers and 5-mode…",
+      "ru": "Устанавливаем уникальную эргономику на базе 230V/50Hz: посудомоечные выдвижные ящики DishDrawer™ (две независимые камеры без откидной дверцы) и 5-режимный…",
+      "ar": "تثبيت وحدات الأدراج الفريدة عالمياً بمواصفة 230 فولت/50 هرتز لدبي: غسالات الصحون المنزلقة DishDrawer™ ذات الدرجين المستقلين وأدراج CoolDrawer™ الخماسية الاستخدام."
+    },
+    "productTypes": {
+      "uk": [
+        "DishDrawer™ Single & Double Integrated (посудомийки-шухляди)",
+        "CoolDrawer™ Multi-Temperature & Integrated Columns (серія 9/11)",
+        "Series 9/11 Minimal & Companion Kitchens (бежеві/чорні/сірі фасади)"
+      ],
+      "en": [
+        "Single & Double DishDrawer™ Integrated Washers",
+        "CoolDrawer™ 5-Mode Chillers & Series 11 Columns",
+        "Minimal Matte Grey & Black Integrated Oven Suites"
+      ],
+      "ru": [
+        "Выдвижные посудомойки Single / Double DishDrawer™",
+        "Мультитемпературный ящик CoolDrawer™ и колонны Series 11",
+        "Встраиваемая линейка Series 9 / 11 в сером стекле Minimal"
+      ],
+      "ar": [
+        "غسالات الصحون بالدرج المستقل DishDrawer™",
+        "أدراج CoolDrawer™ خماسية التبريد وأبراج Series 11",
+        "أفران وتجهيزات Minimal المطفية باللون الرمادي أو الأسود"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "miele",
+      "sub-zero",
+      "v-zug"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "custom-furniture"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "marbella-villa"
+    ],
+    "detailModule": "home-appliances"
+  },
+  {
+    "id": "brand-florim",
+    "slug": "florim",
+    "code": "104",
+    "name": "Florim",
+    "aliases": [
+      "Florim",
+      "Floor Gres",
+      "Rex",
+      "Флорим",
+      "Флор Грес",
+      "فلوريم"
+    ],
+    "publicationStatus": "published",
+    "category": "tiles-porcelain",
+    "categories": [
+      "tiles-porcelain",
+      "stone-surfaces"
+    ],
+    "founded": "1962",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Фйорано-Моденезе (Модена), Італія · Засновано в 1962 р. (Floor Gres)",
+      "en": "Fiorano Modenese (Modena), Italy · Founded 1962",
+      "ru": "Фьорано-Моденезе (Модена), Италия · Основано в 1962 г.",
+      "ar": "فيورانو مودينيزي (مودينا)، إيطاليا · تأسست عام 1962"
+    },
+    "leadTime": {
+      "uk": "6–12 тижнів (великоформатні слэби Magnum Oversize 160×320 см і Florim Stone)",
+      "en": "6–12 weeks Magnum Oversize slab sourcing & UAE shipping",
+      "ru": "6–12 недель (слэбы 160×320 см Magnum Oversize и Florim Stone в Дубай)",
+      "ar": "6–12 أسبوعاً لتوريد ألواح Magnum Oversize العملاقة إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Плитка та керамограніт",
+      "en": "Tiles & Porcelain",
+      "ru": "Плитка и керамогранит",
+      "ar": "البلاط والبورسلان فائق المقاس"
+    },
+    "cardMeta": {
+      "uk": "Італія · Magnum Oversize 160×320 / 120×280 см",
+      "en": "Italy · Magnum Oversize 6 mm Monolithic Slabs",
+      "ru": "Италия · Мега-слэбы Magnum Oversize",
+      "ar": "إيطاليا · ألواح Magnum Oversize العملاقة بارتفاع 320 سم"
+    },
+    "summary": {
+      "uk": "Постачаємо й монтуємо бездоганні безшовні стіни, підлоги та кухонні острови з пресованого слэб-керамограніту Magnum Oversize (6/12/20 мм) на основі…",
+      "en": "Supplying and vacuum-installing Italian 160×320 cm Magnum Oversize slabs across double-height Dubai villa foyers, open-book shower wet walls and continuous 12 mm…",
+      "ru": "Закрываем бесшовные двусветные холлы, душевые и фасады вилл плитами 160×320 см: организуем раскладку «бабочкой» Bookmatch, гидрорезку, доставку в А-стойках и…",
+      "ar": "توريد وتركيب ألواح 160×320 سم من Florim لبهو الفلل والحمامات بدون فواصل مرئية، مع تنسيق عروق Bookmatch المفتوحة والقص المائي الدقيق في دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Magnum Oversize 160×320 / 120×280 см (Floor Gres & Rex)",
+        "Florim Stone 12 & 20 мм (стільниці та облицювання меблів)",
+        "Sensi, Stones&More 2.0 & Stontech (архітектурна комплектація обʼєкта)"
+      ],
+      "en": [
+        "Magnum Oversize 6 mm Monolithic Slabs (Rex / Floor Gres)",
+        "Florim Stone 12 / 20 mm Countertops & Vanity Tops",
+        "Sensi Matteo Thun & Stones&More Integrated Project Palettes"
+      ],
+      "ru": [
+        "Мега-слэбы Magnum Oversize (до 160×320×0,6 см)",
+        "Коллекция Florim Stone 12 и 20 мм для кухонь и островов",
+        "Архитектурные серии Sensi (Matteo Thun), Étoile и Stontech"
+      ],
+      "ar": [
+        "ألواح Magnum Oversize العملاقة بارتفاع 320 سم",
+        "ألواح Florim Stone 12 و20 ملم لأسطح المطابخ",
+        "مجموعات Sensi وStones&More 2.0 المعمارية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "atlas-concorde",
+      "laminam",
+      "fiandre"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "lipky-residence"
+    ],
+    "detailModule": "tiles-porcelain"
+  },
+  {
+    "id": "brand-atlas-concorde",
+    "slug": "atlas-concorde",
+    "code": "105",
+    "name": "Atlas Concorde",
+    "aliases": [
+      "Atlas Concorde",
+      "Atlas Plan",
+      "Атлас Конкорд",
+      "أطلس كونكورد"
+    ],
+    "publicationStatus": "published",
+    "category": "tiles-porcelain",
+    "categories": [
+      "tiles-porcelain",
+      "stone-surfaces"
+    ],
+    "founded": "1969",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Фйорано-Моденезе (Модена), Італія · Засновано в 1969 р.",
+      "en": "Fiorano Modenese (Modena), Italy · Founded 1969",
+      "ru": "Фьорано-Моденезе (Модена), Италия · Основано в 1969 г.",
+      "ar": "فيورانو مودينيزي (مودينا)، إيطاليا · تأسست عام 1969"
+    },
+    "leadTime": {
+      "uk": "5–10 тижнів (колекції Marvel, Atlas Plan 162×324 см і 3D-стіни у Дубай)",
+      "en": "5–10 weeks Marvel, Atlas Plan slab & UAE delivery",
+      "ru": "5–10 недель (Marvel, Atlas Plan 162×324 см и плитка для вилл ОАЭ)",
+      "ar": "5–10 أسابيع لتوريد مجموعات Marvel وألواح Atlas Plan لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Плитка та керамограніт",
+      "en": "Tiles & Porcelain",
+      "ru": "Плитка и керамогранит",
+      "ar": "البلاط والبورسلان فائق المقاس"
+    },
+    "cardMeta": {
+      "uk": "Італія · Marvel Series",
+      "en": "Italy · Marvel Heritage & Marvel Travertine",
+      "ru": "Италия · Культовая линейка Marvel",
+      "ar": "إيطاليا · مجموعات الرخام والترافرتين الرائدة Marvel"
+    },
+    "summary": {
+      "uk": "Закриваємо єдиною італійською системою весь цикл вілли в Дубаї: підлоги та стіни серій Marvel (Travertine, Gala, Diva), великі стільниці 162×324 см Atlas Plan і…",
+      "en": "Specifying cohesive indoor/outdoor estate finishes spanning iconic Marvel marble/travertine collections, sculpted 3D Wall Design bathroom highlights and massive…",
+      "ru": "Комплектуем виллы Дубая в единой палитре от интерьеров Marvel (Travertine, Gala, Meraviglia) и кухонных слэбов Atlas Plan 162×324 до уличных 20-мм плит на лаги у…",
+      "ar": "تغطية شاملة لمشاريع دبي بتناغم من أرضيات وحوائط سلسلة Marvel إلى جدران 3D Wall، وأسطح المطابخ من ألواح Atlas Plan وبلاط المسابح الخارجي بسماكة 20 ملم."
+    },
+    "productTypes": {
+      "uk": [
+        "Marvel Series (Travertine, Gala, Meraviglia, Diva)",
+        "Atlas Plan (162×324 см · спечені слэби під кухні й столи)",
+        "3D Wall Design & Boost Mineral/Balance + Outdoor Lastra 20 mm"
+      ],
+      "en": [
+        "Marvel Heritage & Marvel Travertine (HBA Collaboration)",
+        "Atlas Plan 162×324 cm Monolithic Kitchen & Table Slabs",
+        "3D Wall Sculpted Reliefs, Boost Architectural & 20 mm Pools"
+      ],
+      "ru": [
+        "Культовая линейка Marvel (Travertine, Gala, Shine, Meraviglia)",
+        "Слэбы Atlas Plan 162×324 см (12/20 мм) для столешниц и островов",
+        "3D-рельефные стены, серия Boost (микробетон) и террасы 20 мм"
+      ],
+      "ar": [
+        "مجموعات الرخام والترافرتين الرائدة Marvel",
+        "ألواح Atlas Plan العملاقة (162×324 سم) لطاولات وجزر المطبخ",
+        "بلاط الحوائط المجسم 3D Wall وبلاط الحدائق 20 ملم"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "florim",
+      "marazzi",
+      "fiandre"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "marbella-villa",
+      "lipky-residence"
+    ],
+    "detailModule": "tiles-porcelain"
+  },
+  {
+    "id": "brand-porcelanosa",
+    "slug": "porcelanosa",
+    "code": "106",
+    "name": "Porcelanosa",
+    "aliases": [
+      "Porcelanosa",
+      "Porcelanosa Grupo",
+      "XTONE",
+      "Krion",
+      "Порселаноса",
+      "بورسلينوسا"
+    ],
+    "publicationStatus": "published",
+    "category": "tiles-porcelain",
+    "categories": [
+      "tiles-porcelain",
+      "sanitaryware"
+    ],
+    "founded": "1973",
+    "country": {
+      "uk": "Іспанія",
+      "en": "Spain",
+      "ru": "Испания",
+      "ar": "إسبانيا"
+    },
+    "origin": {
+      "uk": "Віла-Реаль (Кастельйон), Іспанія · Засновано в 1973 р.",
+      "en": "Vila-real (Castellón), Spain · Founded 1973",
+      "ru": "Вильярреал (Кастельон), Испания · Основано в 1973 г.",
+      "ar": "فيلا ريال (كاستيلون)، إسبانيا · تأسست عام 1973"
+    },
+    "leadTime": {
+      "uk": "6–12 тижнів (кераміка Porcelanosa, слэби XTONE, акрил Krion і ванни Noken)",
+      "en": "6–12 weeks Vila-real tile, XTONE, Krion & Noken UAE delivery",
+      "ru": "6–12 недель (плитка, слэбы XTONE, Krion и сантехника Noken в Дубай)",
+      "ar": "6–12 أسبوعاً لتوريد منتجات Porcelanosa وXTONE وKrion وNoken لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Плитка та керамограніт",
+      "en": "Tiles & Porcelain",
+      "ru": "Плитка и керамогранит",
+      "ar": "البلاط والبورسلان فائق المقاس"
+    },
+    "cardMeta": {
+      "uk": "Іспанія · XTONE & HIGHKER",
+      "en": "Spain · XTONE Large-Format Porcelain & HIGHKER Collections",
+      "ru": "Испания · Слэбы XTONE и серии HIGHKER",
+      "ar": "إسبانيا · ألواح XTONE الضخمة ومجموعات البلاط المعماري HIGHKER"
+    },
+    "summary": {
+      "uk": "Інтегруємо всі 7 брендів концерну Porcelanosa Grupo у єдину віллу в Дубаї: ректифіковану плитку й деревʼяний PAR-KER, спечені слэби XTONE, безшовно-литі…",
+      "en": "Sourcing full-estate coordination smoothly across Porcelanosa Grupo disciplines—spanning PAR-KER timber ceramics, jumbo XTONE porcelain walls, seamlessly molded…",
+      "ru": "Собираем в Дубае комплексные интерьеры на базе концерна Porcelanosa: от бесшовно-склеенного белого акрила Krion® и крупного камня XTONE до износостойкого…",
+      "ar": "توفير منظومة علامات المجموعة السبع تحت سقف واحد: البورسلان الخشبي PAR-KER، وألواح XTONE، ومغاسل Krion الملساء بدون فواصل، وأدوات Noken الصحية."
+    },
+    "productTypes": {
+      "uk": [
+        "XTONE & HIGHKER (великий спечений формат і керамограніт)",
+        "Krion® Solid Surface & K-Life 1100 (безшовний акриловий камінь)",
+        "PAR-KER & Noken Oxo / Finish Studio (керамодерево й змішувачі)"
+      ],
+      "en": [
+        "XTONE Large-Format Porcelain & HIGHKER Collections",
+        "Krion® K-Life Seamless Solid-Surface Basins & Tops",
+        "PAR-KER Outdoor Ceramic Timber & Noken Bathroom Brassware"
+      ],
+      "ru": [
+        "Слэбы XTONE (120×270 / 160×320 см) и серии HIGHKER",
+        "Литой камень Krion® Lux (раковины без швов и подсветка)",
+        "Неубиваемое керамодерево PAR-KER и сантехника Noken"
+      ],
+      "ar": [
+        "ألواح XTONE الضخمة ومجموعات البلاط المعماري HIGHKER",
+        "أسطح ومغاسل Krion® المصبوبة بدون فواصل",
+        "البورسلان الخشبي PAR-KER وأطقم Noken الصحية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "florim",
+      "atlas-concorde",
+      "gessi"
+    ],
+    "relatedServices": [
+      "procurement",
+      "turnkey-construction",
+      "interior-design"
+    ],
+    "relatedProjects": [
+      "marbella-villa",
+      "dubai-palm-jumeirah",
+      "lipky-residence"
+    ],
+    "detailModule": "tiles-porcelain"
+  },
+  {
+    "id": "brand-marazzi",
+    "slug": "marazzi",
+    "code": "107",
+    "name": "Marazzi",
+    "aliases": [
+      "Marazzi",
+      "Марацци",
+      "Марацці",
+      "ماراتزي"
+    ],
+    "publicationStatus": "published",
+    "category": "tiles-porcelain",
+    "categories": [
+      "tiles-porcelain",
+      "stone-surfaces"
+    ],
+    "founded": "1935",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Сассуоло (Модена), Італія · Засновано в 1935 р.",
+      "en": "Sassuolo (Modena), Italy · Founded 1935",
+      "ru": "Сассуоло (Модена), Италия · Основано в 1935 г.",
+      "ar": "ساسولو (مودينا)، إيطاليا · تأسست عام 1935"
+    },
+    "leadTime": {
+      "uk": "5–10 тижнів (Grande slabs, крафтова лінія Crogiolo й технологічний StepWise)",
+      "en": "5–10 weeks Sassuolo Grande, Crogiolo & UAE supply",
+      "ru": "5–10 недель (слэбы Grande, ремесленная коллекция Crogiolo и StepWise)",
+      "ar": "5–10 أسابيع لتوريد ألواح Grande وتصاميم Crogiolo الإيطالية لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Плитка та керамограніт",
+      "en": "Tiles & Porcelain",
+      "ru": "Плитка и керамогранит",
+      "ar": "البلاط والبورسلان فائق المقاس"
+    },
+    "cardMeta": {
+      "uk": "Італія · Grande Series",
+      "en": "Italy · Grande Architectural Slabs",
+      "ru": "Италия · Мега-слэбы Grande",
+      "ar": "إيطاليا · ألواح Grande العملاقة للصالات والمطابخ"
+    },
+    "summary": {
+      "uk": "Поєднуємо в одномій резиденції масштаби суцільного формату Grande 160×320 см (із технологією Puro Marazzi антибактеріальної чистоти) та глибоку крафтову глазур…",
+      "en": "Pairing sweeping architectural Grande 160×320 cm Puro surfaces seamlessly beside jewel-glazed artisanal Crogiolo accent walls and StepWise soft slip-proof…",
+      "ru": "Сочетаем в одном доме масштабные слэбы Grande и тактильный шик ручной глянцевой глазури Crogiolo (Lume / Confetto) для гостевых санузлов, фартуков и баров,…",
+      "ar": "دمج ألواح Grande العملاقة في الصالات مع جماليات التزجيج الحرفي لمجموعات Crogiolo في الحمامات والمطابخ، مدعومةً بأرضيات StepWise الآمنة بدبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Grande Series (Marble / Stone / Resin / Wood Look 160×320)",
+        "Crogiolo (Lume, Confetto, Rice, Memoria, Zellige)",
+        "Mystone, Vero & StepWise Series (камінь, дерево та антиковзання)"
+      ],
+      "en": [
+        "Grande Architectural Slabs (120×278 & 162×324 cm)",
+        "Crogiolo Boutique Glazed Collection (Lume / Rice / Zellige)",
+        "Mystone & Vero StepWise Indoor-Outdoor Surfaces"
+      ],
+      "ru": [
+        "Мега-слэбы Grande (мрамор, камень, металл и терраццо)",
+        "Крафтовая линия Crogiolo (Lume, Rice, Zellige, Confetto)",
+        "Архитектурные коллекции Mystone / Vero с гладким антискольжением StepWise"
+      ],
+      "ar": [
+        "ألواح Grande العملاقة للصالات والمطابخ",
+        "مجموعة الخزف الحرفي Crogiolo Lume وZellige",
+        "سلاسل Mystone وVero المانعة للانزلاق بتقنية StepWise"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "atlas-concorde",
+      "mutina",
+      "florim"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "marbella-villa",
+      "dubai-palm-jumeirah",
+      "skyline-penthouse"
+    ],
+    "detailModule": "tiles-porcelain"
+  },
+  {
+    "id": "brand-laminam",
+    "slug": "laminam",
+    "code": "108",
+    "name": "Laminam",
+    "aliases": [
+      "Laminam",
+      "Ламинам",
+      "Ламінам",
+      "لامينام"
+    ],
+    "publicationStatus": "published",
+    "category": "tiles-porcelain",
+    "categories": [
+      "tiles-porcelain",
+      "stone-surfaces"
+    ],
+    "founded": "2001",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Фйорано-Моденезе (Модена), Італія · Засновано в 2001 р.",
+      "en": "Fiorano Modenese (Modena), Italy · Founded 2001",
+      "ru": "Фьорано-Моденезе (Модена), Италия · Основано в 2001 г.",
+      "ar": "فيورانو مودينيزي (مودينا)، إيطاليا · تأسست عام 2001"
+    },
+    "leadTime": {
+      "uk": "6–12 тижнів (ультратонкі плити 3+/5 мм I Naturali і товсті 12/20 мм стільниці)",
+      "en": "6–12 weeks Fiorano Modenese slab production & UAE shipping",
+      "ru": "6–12 недель (ультратонкий 3+/5 мм для дверей/фасадов и слэбы 12/20 мм)",
+      "ar": "6–12 أسبوعاً لتوريد ألواح Laminam النحيفة 3+/5 ملم والسميكة 12/20 ملم لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Плитка та керамограніт",
+      "en": "Tiles & Porcelain",
+      "ru": "Плитка и керамогранит",
+      "ar": "البلاط والبورسلان فائق المقاس"
+    },
+    "cardMeta": {
+      "uk": "Італія · I Naturali & Calce",
+      "en": "Italy · I Naturali Stone & Calce Trowel Finishes",
+      "ru": "Италия · Линейки I Naturali и Calce",
+      "ar": "إيطاليا · مجموعتا I Naturali الحجرية وCalce الجيرية المطفيّة"
+    },
+    "summary": {
+      "uk": "Облицьовуємо приховані міжкімнатні двері, кухонні фасади й зовнішні утеплені фасади вілл ультратонкими армованими слэбами Laminam 3+ та 5 мм, а острови й сходи…",
+      "en": "Wrapping concealed flush villa doors, cabinet islands and exterior facades effortlessly using ultra-light fiberglass-backed 3+ / 5 mm skins alongside monolithic…",
+      "ru": "Зашиваем потайные двери, кастомные шкафы и вентфасады вилл лёгкими армированными листами 3+ и 5 мм (Laminam I Naturali / Ossido / Filo) с переходом в монолитную…",
+      "ar": "تغليف الأبواب المخفية والخزائن والمصاعد بشرائح Laminam الخفيفة المقوّاة بالألياف (3+ و5 ملم)، مع تنفيذ الأسطح والسلالم بسماكة 12 و20 ملم بدبي."
+    },
+    "productTypes": {
+      "uk": [
+        "I Naturali & Calce (природний камінь, травертин та архітектурне вапно)",
+        "Ossido, Oxide, Filo & IN-SIDE (метал, шовк та обʼємний наскрізний край)",
+        "Laminam 3+ (сітка скловолокна) & twO 2 мм (надлегке архітектурне полотно)"
+      ],
+      "en": [
+        "I Naturali Stone & Calce Trowel Finishes (3+ to 20 mm)",
+        "Ossido Oxidized Metals, Filo Weaves & IN-SIDE Full-Body Stone",
+        "Laminam 3+ Fiberglass-Backed & Ultra-Thin Architectural Skins"
+      ],
+      "ru": [
+        "Линейки I Naturali (мрамор, оникс, кварцит) и Calce (известняк)",
+        "Металлизированные серии Ossido / Filo и сквозная масса IN-SIDE",
+        "Армированные листы Laminam 3+ / twO 2 мм для мебели и кабин"
+      ],
+      "ar": [
+        "مجموعتا I Naturali الحجرية وCalce الجيرية المطفيّة",
+        "معادن Ossido وFilo وتقنية السماكة الموحدة IN-SIDE",
+        "الشرائح الهندسية المقوّاة بالألياف Laminam 3+ للأثاث والأبواب"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "dekton",
+      "florim",
+      "neolith"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "zurich-loft"
+    ],
+    "detailModule": "tiles-porcelain"
+  },
+  {
+    "id": "brand-mirage",
+    "slug": "mirage",
+    "code": "109",
+    "name": "Mirage",
+    "aliases": [
+      "Mirage",
+      "Mirage Ceramics",
+      "Мираж",
+      "Міраж",
+      "ميراج"
+    ],
+    "publicationStatus": "published",
+    "category": "tiles-porcelain",
+    "categories": [
+      "tiles-porcelain",
+      "stone-surfaces"
+    ],
+    "founded": "1973",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Павулло-нель-Фріньяно (Модена), Італія · Засновано в 1973 р.",
+      "en": "Pavullo nel Frignano (Modena), Italy · Founded 1973",
+      "ru": "Павулло-нель-Фриньяно (Модена), Италия · Основано в 1973 г.",
+      "ar": "بافولو نيل فرينيانو (مودينا)، إيطاليا · تأسست عام 1973"
+    },
+    "leadTime": {
+      "uk": "5–10 тижнів (EVO_2/E™ 20-мм вуличні системи, Norr і Elysian у Дубай)",
+      "en": "5–10 weeks EVO_2/E 20 mm pavers & Modena indoor-outdoor delivery",
+      "ru": "5–10 недель (система EVO_2/E 20 мм, Norr и Elysian в ОАЭ)",
+      "ar": "5–10 أسابيع لتوريد أنظمة الحدائق الخارجية EVO_2/E™ 20 ملم وبلاط مودينا لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Плитка та керамограніт",
+      "en": "Tiles & Porcelain",
+      "ru": "Плитка и керамогранит",
+      "ar": "البلاط والبورسلان فائق المقاس"
+    },
+    "cardMeta": {
+      "uk": "Італія · EVO_2/E™ System",
+      "en": "Italy · EVO_2/E™ 20 / 30 mm Outdoor & Pool Special Elements",
+      "ru": "Италия · Уличная система EVO_2/E™ 20 / 30 мм и детали бассейнов",
+      "ar": "إيطاليا · منظومة EVO_2/E™ الخارجية 20 و30 ملم وملحقات المسابح"
+    },
+    "summary": {
+      "uk": "Реалізуємо ландшафти, переливні басейни та безшовні переходи «дім — сад» на базі запатентованої 20/30-мм системи EVO_2/E™ (включаючи готові зливні решітки,…",
+      "en": "Delivering infinity pool perimeters, anti-slip barefoot sun decks and vehicle-rated driveway pavers using original Mirage EVO_2/E™ 20 mm and 30 mm systems paired…",
+      "ru": "Оснащаем ландшафты и бассейны Дубая флагманской уличной системой EVO_2/E™ (20 и 30 мм под заезд авто), собирая идеальные переливы, угловые бортики и решетки в…",
+      "ar": "تجهيز حدائق الفلل ومحيط المسابح بأنظمة EVO_2/E™ الأصلية بسماكة 20 و30 ملم (تتحمل السيارات)، شاملاً حواف المسابح وشبكات التصريف المنحوتة من نفس البلاط."
+    },
+    "productTypes": {
+      "uk": [
+        "EVO_2/E™ System (20 і 30 мм + спецдеталі басейнів)",
+        "Norr & Stones 2.0 (італійське порфірове каміння й Ceppo di Gré)",
+        "Elysian, Noon & Jewels (натуральний камінь, дерево і великий мармур)"
+      ],
+      "en": [
+        "EVO_2/E™ 20 / 30 mm Outdoor & Pool Special Elements",
+        "Norr Ceppo Stones & Stones 2.0 Indoor-Outdoor Suites",
+        "Elysian Travertines, Jewels Slabs & Noon Timber"
+      ],
+      "ru": [
+        "Уличная система EVO_2/E™ 20 / 30 мм и детали бассейнов",
+        "Коллекции Norr (камень Ceppo) и Stones 2.0",
+        "Архитектурные серии Elysian (камень), Jewels (120×278) и Noon"
+      ],
+      "ar": [
+        "منظومة EVO_2/E™ الخارجية 20 و30 ملم وملحقات المسابح",
+        "مجموعة Norr الحجرية العريقة وStones 2.0",
+        "سلاسل Elysian وJewels الرخامية والأخشاب الخارجية Noon"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "atlas-concorde",
+      "florim",
+      "porcelanosa"
+    ],
+    "relatedServices": [
+      "procurement",
+      "turnkey-construction",
+      "interior-design"
+    ],
+    "relatedProjects": [
+      "marbella-villa",
+      "dubai-palm-jumeirah",
+      "lipky-residence"
+    ],
+    "detailModule": "tiles-porcelain"
+  },
+  {
+    "id": "brand-mutina",
+    "slug": "mutina",
+    "code": "110",
+    "name": "Mutina",
+    "aliases": [
+      "Mutina",
+      "Мутина",
+      "Мутіна",
+      "موتينا"
+    ],
+    "publicationStatus": "published",
+    "category": "tiles-porcelain",
+    "categories": [
+      "tiles-porcelain",
+      "designer-furniture"
+    ],
+    "founded": "2005",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Фйорано-Моденезе (Модена), Італія · Засновано в 2005/2006 р.",
+      "en": "Fiorano Modenese (Modena), Italy · Founded 2005",
+      "ru": "Фьорано-Моденезе (Модена), Италия · Основано в 2005 г.",
+      "ar": "فيورانو مودينيزي (مودينا)، إيطاليا · تأسست عام 2005"
+    },
+    "leadTime": {
+      "uk": "8–14 тижнів (авторські рельєфи й колекції Patricia Urquiola, Bouroullec, Konstantin Grcic)",
+      "en": "8–14 weeks designer ceramic editions from Fiorano",
+      "ru": "8–14 недель (дизайнерские коллекции из Модены в Дубай)",
+      "ar": "8–14 أسبوعاً لتوريد إصدارات Mutina التصميمية الإيطالية لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Плитка та керамограніт",
+      "en": "Tiles & Porcelain",
+      "ru": "Плитка и керамогранит",
+      "ar": "البلاط والبورسلان فائق المقاس"
+    },
+    "cardMeta": {
+      "uk": "Італія · Rombini, Pico & Chymia",
+      "en": "Italy · Rombini 3D Triangles & Pico Clay Dots",
+      "ru": "Италия · Скульптурная графика Rombini и Pico",
+      "ar": "إيطاليا · أشكال Rombini البارزة ونقاط Pico بتوقيع الأخوين بوروليك"
+    },
+    "summary": {
+      "uk": "Втілюємо галерейні інтерʼєри Дубая на базі дизайнерських рельєфів Rombini, точкової глини Pico, брутальних перегородок Bloc і теплих колекцій Patricia Urquiola…",
+      "en": "Bringing architectural ceramic relief seamlessly into Dubai galleries via Bouroullec Rombini ridges, extruded clay Bloc screens and Patricia Urquiola’s tactile…",
+      "ru": "Создаём галерейные акцентные стены, камины и мастер-ванные с рельефами Rombini, сквозными керамическими блоками Bloc и плиткой Urquiola с ювелирной затиркой.",
+      "ar": "إبداع جدران بارزة وقواطع خزفية ومواقد فنية بدبي باستخدام مجموعات Rombini وBloc وTierras مع تنفيذ دقيق للفواصل يبرز عمق الضوء والظل."
+    },
+    "productTypes": {
+      "uk": [
+        "Rombini, Pico & Chymia (геометрія Буруллеков та Мішеля)",
+        "Déchirer, Azulej, Tierras & Mattonelle Margherita (Patricia Urquiola)",
+        "Celosia, Bloc & Brac (архітектурні керамічні перегородки для саду й світла)"
+      ],
+      "en": [
+        "Rombini 3D Triangles & Pico Clay Dots (Bouroullec)",
+        "Déchirer, Tierras & Azulej Series by Patricia Urquiola",
+        "Celosia & Brac Extruded Architectural Louver Bricks"
+      ],
+      "ru": [
+        "Скульптурная графика Rombini и Pico (братья Буруллек)",
+        "Легендарные серии Патрисии Уркиолы: Déchirer, Tierras и Azulej",
+        "Сквозные архитектурные ширмы Celosia и Brac для террас и залов"
+      ],
+      "ar": [
+        "أشكال Rombini البارزة ونقاط Pico بتوقيع الأخوين بوروليك",
+        "تشكيلات باتريشيا أوركيولا: Déchirer وTierras وAzulej",
+        "القوالب والكتل الخزفية المعمارية Celosia وBrac"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "marazzi",
+      "refin",
+      "oikos"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "marbella-villa",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "tiles-porcelain"
+  },
+  {
+    "id": "brand-refin",
+    "slug": "refin",
+    "code": "111",
+    "name": "Refin",
+    "aliases": [
+      "Refin",
+      "Ceramiche Refin",
+      "Рефин",
+      "Рефін",
+      "ريفين"
+    ],
+    "publicationStatus": "published",
+    "category": "tiles-porcelain",
+    "categories": [
+      "tiles-porcelain",
+      "stone-surfaces"
+    ],
+    "founded": "1962",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Сальватерра / Казальгранде (Реджо-Емілія), Італія · Засновано в 1962 р.",
+      "en": "Salvaterra / Casalgrande (Reggio Emilia), Italy · Founded 1962",
+      "ru": "Сальватерра / Казальгранде (Реджо-Эмилия), Италия · Основано в 1962 г.",
+      "ar": "كازالغراندي (ريدجو إميليا)، إيطاليا · تأسست عام 1962"
+    },
+    "leadTime": {
+      "uk": "5–10 тижнів (колекції Kasai, Prestigio, Beat і великі формати 120×278 см)",
+      "en": "5–10 weeks Emilia-Romagna manufacture & UAE delivery",
+      "ru": "5–10 недель (Kasai / Prestigio / Cerasarda и слэбы 120×278 см в Дубай)",
+      "ar": "5–10 أسابيع لتوريد مجموعات Refin الإيطالية والألواح الكبيرة لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Плитка та керамограніт",
+      "en": "Tiles & Porcelain",
+      "ru": "Плитка и керамогранит",
+      "ar": "البلاط والبورسلان فائق المقاس"
+    },
+    "cardMeta": {
+      "uk": "Італія · Kasai Carta & Canaletto",
+      "en": "Italy · Kasai Carta & Canaletto Charred Timber Ceramics",
+      "ru": "Италия · Японский «обожжённый» кедр Kasai Carta и ребристый Canaletto",
+      "ar": "إيطاليا · مجموعتا الأخشاب الخزفية Kasai Carta وCanaletto"
+    },
+    "summary": {
+      "uk": "Застосовуємо креативні серії DesignTaleStudio від Ceramiche Refin на віллах Дубая — від унікального керамічного обпаленого кедра Kasai Carta для спа/саун до…",
+      "en": "Implementing Ceramiche Refin DesignTaleStudio collections seamlessly across UAE villas—bridging charred timber Kasai Carta wet spa walls beside monumental…",
+      "ru": "Интегрируем коллекции студии DesignTaleStudio: от японского «обожжённого кедра» Kasai Carta во влажных спа-зонах до тёплого мрамора Prestigio и 20-мм уличного…",
+      "ar": "توظيف مجموعات DesignTaleStudio الإبداعية في دبي: من ألواح Kasai المستوحاة من الأرز المحروق لحمامات السبا إلى رخام Prestigio وبلاط الحدائق 20 ملم."
+    },
+    "productTypes": {
+      "uk": [
+        "Kasai Carta & Canaletto (арт-дерево в стилі Shou Sugi Ban)",
+        "Prestigio & Cortina / Onyx (благородна палітра мармуру й каменю)",
+        "Out 2.0 (20 мм) & Upside / Namib (ландшафтні та велнес-зони)"
+      ],
+      "en": [
+        "Kasai Carta & Canaletto Charred Timber Ceramics",
+        "Prestigio Calacatta & Alpine Limestone Collections",
+        "Out 2.0 Exterior 20 mm & Tactile Wellness Suites"
+      ],
+      "ru": [
+        "Японский «обожжённый» кедр Kasai Carta и ребристый Canaletto",
+        "Линейка элитного мрамора Prestigio и камня Beat / Suber",
+        "Террасная серия Out 2.0 (20 мм) и песочный камень Namib"
+      ],
+      "ar": [
+        "مجموعتا الأخشاب الخزفية Kasai Carta وCanaletto",
+        "مجموعة الرخام النقي Prestigio والأحجار المعمارية Beat",
+        "بلاط Out 2.0 بسمك 20 ملم للخارج ومجموعة Namib الصحراوية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "atlas-concorde",
+      "mutina",
+      "marazzi"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "dubai-palm-jumeirah",
+      "lipky-residence"
+    ],
+    "detailModule": "tiles-porcelain"
+  },
+  {
+    "id": "brand-fiandre",
+    "slug": "fiandre",
+    "code": "112",
+    "name": "Fiandre",
+    "aliases": [
+      "Fiandre",
+      "GranitiFiandre",
+      "Фиандре",
+      "Фіандре",
+      "فياندري"
+    ],
+    "publicationStatus": "published",
+    "category": "tiles-porcelain",
+    "categories": [
+      "tiles-porcelain",
+      "stone-surfaces"
+    ],
+    "founded": "1961",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Кастелларано (Реджо-Емілія), Італія · Засновано в 1961 р.",
+      "en": "Castellarano (Reggio Emilia), Italy · Founded 1961",
+      "ru": "Кастелларано (Реджо-Эмилия), Италия · Основано в 1961 г.",
+      "ar": "كاستيلارانو (ريدجو إميليا)، إيطاليا · تأسست عام 1961"
+    },
+    "leadTime": {
+      "uk": "6–12 тижнів (Marmi Maximum 300×150, Active Surfaces® і приховані сенсори Hypertouch)",
+      "en": "6–12 weeks Maximum 300×150, Active & Hypertouch supply to Dubai",
+      "ru": "6–12 недель (слэбы Maximum, фотокатализ Active и сенсоры Hypertouch в Дубай)",
+      "ar": "6–12 أسبوعاً لتوريد ألواح Maximum وتقنية Active وHypertouch لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Плитка та керамограніт",
+      "en": "Tiles & Porcelain",
+      "ru": "Плитка и керамогранит",
+      "ar": "البلاط والبورسلان فائق المقاس"
+    },
+    "cardMeta": {
+      "uk": "Італія · Marmi Maximum & Pietre Maximum",
+      "en": "Italy · Marmi & Pietre Maximum Architectural Slabs",
+      "ru": "Италия · Мега-слэбы Marmi Maximum и Pietre Maximum 300×150×0,6 см",
+      "ar": "إيطاليا · ألواح الرخام والأحجار الضخمة Maximum مقاس 300×150 سم"
+    },
+    "summary": {
+      "uk": "Впроваджуємо проривні технології концерну Iris Ceramica Group у Дубаї: гігантський мармур Maximum 300×150 см, фотокаталітичні стіни Active Surfaces® (знищують…",
+      "en": "Deploying flagship Castellarano ceramic innovations cleanly across Dubai smart villas—including capacitive under-slab Hypertouch room switches integrated into…",
+      "ru": "Реализуем в Дубае хай-тек интерьеры Iris Ceramica / Fiandre: от слэбов Marmi Maximum до скрытой сенсорной системы Hypertouch (выключатели прямо под слоем камня,…",
+      "ar": "توظيف أحدث ابتكارات Fiandre الإيطالية في فلل دبي: ألواح الرخام الضخمة Maximum، والأسطح ذاتية التعقيم Active، وتقنية Hypertouch التي تحوّل سطح الحجر نفسه إلى…"
+    },
+    "productTypes": {
+      "uk": [
+        "Marmi Maximum & Pietre Maximum (300×150 см · 6 мм)",
+        "Hypertouch® Capacitive Technology (вимикачі прямо в камʼяній стіні)",
+        "Active Surfaces® & SapienStone Coordination (еко-активне покриття)"
+      ],
+      "en": [
+        "Marmi & Pietre Maximum Architectural Slabs (300×150 cm)",
+        "Hypertouch® Under-Slab KNX Capacitive Switch Surfaces",
+        "ISO-Certified Active Surfaces® Photocatalytic Ceramic Health Line"
+      ],
+      "ru": [
+        "Мега-слэбы Marmi Maximum и Pietre Maximum 300×150×0,6 см",
+        "Интеллектуальная система Hypertouch® (скрытые сенсоры в камне)",
+        "Антибактериальные и очищающие воздух покрытия Active Surfaces®"
+      ],
+      "ar": [
+        "ألواح الرخام والأحجار الضخمة Maximum مقاس 300×150 سم",
+        "تقنية Hypertouch® لتحويل الألواح الحجرية إلى مفاتيح ذكية",
+        "الأسطح المنقية للهواء والمضادة للميكروبات Active Surfaces®"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "florim",
+      "laminam",
+      "atlas-concorde"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "tiles-porcelain"
+  },
+  {
+    "id": "brand-rak-ceramics",
+    "slug": "rak-ceramics",
+    "code": "113",
+    "name": "RAK Ceramics",
+    "aliases": [
+      "RAK Ceramics",
+      "RAK",
+      "РАК Керамикс",
+      "راک سيراميك",
+      "سيراميك رأس الخيمة"
+    ],
+    "publicationStatus": "published",
+    "category": "tiles-porcelain",
+    "categories": [
+      "tiles-porcelain",
+      "sanitaryware"
+    ],
+    "founded": "1989",
+    "country": {
+      "uk": "ОАЕ",
+      "en": "UAE",
+      "ru": "ОАЭ",
+      "ar": "الإمارات العربية المتحدة"
+    },
+    "origin": {
+      "uk": "Рас-ель-Хайма, ОАЕ · Засновано в 1989 р.",
+      "en": "Ras Al Khaimah, UAE · Founded 1989",
+      "ru": "Рас-эль-Хайма, ОАЭ · Основано в 1989 г.",
+      "ar": "رأس الخيمة، الإمارات · تأسست عام 1989"
+    },
+    "leadTime": {
+      "uk": "2–5 тижнів (пряме оперативне постачання з Рас-ель-Хайми у Дубай без морського фрахту)",
+      "en": "2–5 weeks direct UAE manufacture & Dubai site delivery",
+      "ru": "2–5 недель (прямая быстрая отгрузка с заводов в Рас-эль-Хайме в Дубай)",
+      "ar": "2–5 أسابيع للتوصيل السريع المباشر من مصانع رأس الخيمة إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Плитка та керамограніт",
+      "en": "Tiles & Porcelain",
+      "ru": "Плитка и керамогранит",
+      "ar": "البلاط والبورسلان فائق المقاس"
+    },
+    "cardMeta": {
+      "uk": "ОАЕ · Maximus Mega Slabs & RAK Slim",
+      "en": "UAE · Maximus Mega Slabs & Slim Line",
+      "ru": "ОАЭ · Мега-слэбы Maximus / RAK Slim",
+      "ar": "الإمارات العربية المتحدة · ألواح Maximus العملاقة"
+    },
+    "summary": {
+      "uk": "Закриваємо проєкти в стислі строки (без 3-місячного морського очікування з Європи!) на базі вищих архітектурних лінійок ОАЕ: мега-слэбів Maximus (до 135×305 см),…",
+      "en": "Delivering agile Dubai schedules free of long overseas shipping delays using UAE-crafted Maximus 135×305 cm Mega Slabs, RAK Slim 6 mm wall facades and Patrick…",
+      "ru": "Оперативно комплектуем объекты в Дубае за 2–5 недель (без ожидания контейнеров из Европы) на базе элитных серий: слэбы Maximus 135×305, сантехника RAK-Cloud /…",
+      "ar": "تلبية المشاريع المستعجلة بدبي خلال 2–5 أسابيع دون انتظار الشحن البحري الأوروبي؛ بألواح Maximus مقاس 135×305 سم وتجهيزات RAK-Cloud وRAK-Valet العالمية."
+    },
+    "productTypes": {
+      "uk": [
+        "Maximus Mega Slabs (135×305, 120×260, 120×120 см) & RAK Slim",
+        "RAK-Cloud, RAK-Valet & RAK-Variant (дизайн-сантехніка та змішувачі KLUDI)",
+        "Outdoor 20 мм & Wood / Concrete Architectural (ландшафти й гаражі)"
+      ],
+      "en": [
+        "Maximus Mega Slabs (135×305 & 120×260 cm) & Slim Line",
+        "RAK-Cloud, RAK-Valet & Modular Bathroom Suites (with KLUDI Brassware)",
+        "UAE-Grade 20 mm Outdoor Pavers & Architectural Stone"
+      ],
+      "ru": [
+        "Мега-слэбы Maximus (135×305 и 120×260 см) / RAK Slim",
+        "Дизайнерская сантехника RAK-Cloud / Valet и смесители KLUDI",
+        "Террасная плита 20 мм и коммерческие серии под камень/бетон"
+      ],
+      "ar": [
+        "ألواح Maximus العملاقة (135×305 و120×260 سم)",
+        "الأطقم الصحية المبتكرة RAK-Cloud وRAK-Valet مع خلاطات KLUDI",
+        "بلاط الحدائق 20 ملم والأحجار المعمارية المصممة لمناخ الخليج"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "atlas-concorde",
+      "porcelanosa",
+      "duravit"
+    ],
+    "relatedServices": [
+      "procurement",
+      "turnkey-construction",
+      "engineering-systems"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "marbella-villa"
+    ],
+    "detailModule": "tiles-porcelain"
+  },
+  {
+    "id": "brand-listone-giordano",
+    "slug": "listone-giordano",
+    "code": "114",
+    "name": "Listone Giordano",
+    "aliases": [
+      "Listone Giordano",
+      "Листоне Джордано",
+      "Лістоне Джордано",
+      "ليستوني جيوردانو"
+    ],
+    "publicationStatus": "published",
+    "category": "parquet-flooring",
+    "categories": [
+      "parquet-flooring",
+      "designer-furniture"
+    ],
+    "founded": "1984",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Міральдуоло-ді-Торджано (Перуджа / Умбрія), Італія · Сімейне дерево Margaritelli з 1870 р., винахід 1984 р.",
+      "en": "Torgiano (Perugia / Umbria), Italy · Margaritelli Timber 1870, Patented 1984",
+      "ru": "Торджано (Перуджа / Умбрия), Италия · Династия с 1870 г., патент 1984 г.",
+      "ar": "تورجانو (بيروجيا، إيطاليا) · جذور منذ 1870 وبراءة اختراع 1984"
+    },
+    "leadTime": {
+      "uk": "8–14 тижнів (французький бургундський дуб на морській фанері берези в Перуджі)",
+      "en": "8–14 weeks Perugia multi-layer marine birch parquet supply",
+      "ru": "8–14 недель (паркет из Умбрии на морской берёзовой фанере в Дубай)",
+      "ar": "8–14 أسبوعاً لتوريد باركيه Listone Giordano الإيطالي لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Паркет і підлогові покриття",
+      "en": "Parquet & Flooring",
+      "ru": "Паркет и напольные покрытия",
+      "ar": "الباركيه والأرضيات الخشبية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Classica & Atelier",
+      "en": "Italy · Classica Straight Plank & French Burgundy Chevron",
+      "ru": "Италия · Классические длинные доски Classica / Atelier и ёлка Chevron",
+      "ar": "إيطاليا · ألواح Classica وAtelier والشيفرون الفرنسي من البلوط البورغندي"
+    },
+    "summary": {
+      "uk": "Постачаємо й укладаємо запатентовану італійську систему Classica на морській поперечно-шаровій фанері берези та дизайнерський арт-паркет Патрісії Уркіоли…",
+      "en": "Delivering Perugia’s original multi-layer French burgundy oak engineered strictly onto marine birch sub-layers—bridging quiet Classica bedrooms seamlessly with…",
+      "ru": "Поставляем и укладываем в Дубае эталонную доску на многослойной влагостойкой берёзе: от спокойных длинных полотен Classica и Chevron до авторской мозаики…",
+      "ar": "توريد وتثبيت أرقى ألواح البلوط الفرنسي المصنّعة على طبقات البتولا البحرية، من تصاميم Classica والشيفرون الهادئة إلى لوحات Biscuit وMedoc المبتكرة بدبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Classica & Atelier (французький дуб, Chevron 45° і Herringbone)",
+        "Natural Genius (Biscuit — Urquiola, Medoc — De Lucchi, Slide)",
+        "Undici, Perigal & Outdoor Marine Decking Systems"
+      ],
+      "en": [
+        "Classica Straight Plank & French Burgundy Chevron",
+        "Natural Genius Designer Series (Biscuit / Medoc / Slide)",
+        "Architectural Metal-Inlaid & Coastal Outdoor Decks"
+      ],
+      "ru": [
+        "Классические длинные доски Classica / Atelier и ёлка Chevron",
+        "Авторская линейка Natural Genius (Urquiola, De Lucchi, Lago)",
+        "Коллекции со вставками металла/камня (Undici) и уличное дерево"
+      ],
+      "ar": [
+        "ألواح Classica وAtelier والشيفرون الفرنسي من البلوط البورغندي",
+        "تشكيلة المصممين Natural Genius (Biscuit وMedoc وSlide)",
+        "أخشاب مطعمة بالمعدن وألواح الحدائق الساحلية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bauwerk",
+      "cp-parquet",
+      "berti"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "lipky-residence",
+      "zurich-loft",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "parquet-flooring"
+  },
+  {
+    "id": "brand-bauwerk",
+    "slug": "bauwerk",
+    "code": "115",
+    "name": "Bauwerk",
+    "aliases": [
+      "Bauwerk",
+      "Bauwerk Parkett",
+      "Бауверк",
+      "باورك"
+    ],
+    "publicationStatus": "published",
+    "category": "parquet-flooring",
+    "categories": [
+      "parquet-flooring"
+    ],
+    "founded": "1944",
+    "country": {
+      "uk": "Швейцарія",
+      "en": "Switzerland",
+      "ru": "Швейцария",
+      "ar": "سويسرا"
+    },
+    "origin": {
+      "uk": "Санкт-Маргретен (Санкт-Галлен), Швейцарія · Історія з 1935/1944 р.",
+      "en": "St. Margrethen (St. Gallen), Switzerland · Founded 1944",
+      "ru": "Санкт-Маргретен, Швейцария · Основано в 1944 г. (патент 1935 г.)",
+      "ar": "سانت مارغريتن، سويسرا · تأسست عام 1944"
+    },
+    "leadTime": {
+      "uk": "6–12 тижнів (швейцарська еко-сертифікована дошка Formpark / Villapark / B-Protect®)",
+      "en": "6–12 weeks St. Margrethen healthy-living oak supply to Dubai",
+      "ru": "6–12 недель (швейцарский паркет Formpark / B-Protect® в Дубай)",
+      "ar": "6–12 أسبوعاً لتوريد الباركيه السويسري الصحي Bauwerk لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Паркет і підлогові покриття",
+      "en": "Parquet & Flooring",
+      "ru": "Паркет и напольные покрытия",
+      "ar": "الباركيه والأرضيات الخشبية"
+    },
+    "cardMeta": {
+      "uk": "Швейцарія · Formpark, Formpark Quadrato & Rombico",
+      "en": "Switzerland · Formpark Geometric Modular System",
+      "ru": "Швейцария · Дизайнерская геометрия Formpark",
+      "ar": "سويسرا · المجموعة الهندسية المعيارية Formpark"
+    },
+    "summary": {
+      "uk": "Укладаємо в дитячих, спальних зонах і медитаційних студіях Дубая 100% нетоксичний паркет із Санкт-Маргретена (сертифікація Sentinel Haus для чистого повітря),…",
+      "en": "Installing Switzerland’s 100% zero-emission Cradle-to-Cradle oak floors—bridging modular Stephan Hürlemann Formpark geometries and scratch-resilient B-Protect®…",
+      "ru": "Монтируем в детских и мастер-спальнях Дубая эталонно чистый швейцарский паркет без вредных испарений (Sentinel Haus / Cradle to Cradle), включая геометрию…",
+      "ar": "تركيب أرضيات الباركيه السويسرية الخالية تماماً من المركبات العضوية المتطايرة داخل أجنحة النوم وغرف الأطفال بدبي، مع تشكيلات Formpark وطلاء B-Protect® غير المرئي."
+    },
+    "productTypes": {
+      "uk": [
+        "Formpark, Formpark Quadrato & Rombico (авторська геометрія)",
+        "Villapark & Casapark (широка дошка із захистом B-Protect®)",
+        "Cleverpark 1250 & Studiopark (двічі пресована стабільність для вілл)"
+      ],
+      "en": [
+        "Formpark Geometric Modular System (Hürlemann Design)",
+        "Villapark & Casapark Wide Planks with B-Protect® Shield",
+        "Cleverpark 1250 & Monopark Acoustic-Bonded Precision"
+      ],
+      "ru": [
+        "Дизайнерская геометрия Formpark (Stephan Hürlemann)",
+        "Широкая доска Villapark и Casapark с технологией B-Protect®",
+        "Серии Cleverpark и Monopark (сверхстабильная швейцарская сборка)"
+      ],
+      "ar": [
+        "المجموعة الهندسية المعيارية Formpark (من ستيفان هورليمان)",
+        "الألواح العريضة Villapark وCasapark بحماية B-Protect®",
+        "مجموعتا Cleverpark وMonopark عاليتا الثبات والهدوء"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "listone-giordano",
+      "mafi",
+      "kahrs"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "lipky-residence",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "parquet-flooring"
+  },
+  {
+    "id": "brand-mafi",
+    "slug": "mafi",
+    "code": "116",
+    "name": "mafi",
+    "aliases": [
+      "mafi",
+      "mafi Naturholzboden",
+      "Мафи",
+      "مافي"
+    ],
+    "publicationStatus": "published",
+    "category": "parquet-flooring",
+    "categories": [
+      "parquet-flooring",
+      "decorative-coatings"
+    ],
+    "founded": "1919",
+    "country": {
+      "uk": "Австрія",
+      "en": "Austria",
+      "ru": "Австрия",
+      "ar": "النمسا"
+    },
+    "origin": {
+      "uk": "Шнегаттерн (Верхня Австрія), Австрія · Традиції 1919 р., Naturholzboden 1992 р.",
+      "en": "Schneegattern, Austria · Sawmill 1919, Brand 1992",
+      "ru": "Шнегаттерн, Австрия · Лесопилка с 1919 г., марка с 1992 г.",
+      "ar": "شنيغاترن، النمسا · منذ عام 1919، وإطلاق العلامة 1992"
+    },
+    "leadTime": {
+      "uk": "8–14 тижнів (широкі дошки до 300 мм × 5 м і термомодифікований дуб Vulcano з Австрії)",
+      "en": "8–14 weeks Austrian symmetrical 3-layer Vulcano & Carving oak supply",
+      "ru": "8–14 недель (доски до 300 мм шириной, термодуб Vulcano и Carving из Австрии)",
+      "ar": "8–14 أسبوعاً لتوريد أخشاب mafi النمساوية المعالجة حرارياً إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Паркет і підлогові покриття",
+      "en": "Parquet & Flooring",
+      "ru": "Паркет и напольные покрытия",
+      "ar": "الباركيه والأرضيات الخشبية"
+    },
+    "cardMeta": {
+      "uk": "Австрія · Vulcano & Thermo Ash/Oak",
+      "en": "Austria · Vulcano Thermal-Modified Wide Planks",
+      "ru": "Австрия · Термодерево Vulcano шириной до 30 см",
+      "ar": "النمسا · أخشاب Vulcano المعالجة حرارياً بعرض يصل إلى 30 سم"
+    },
+    "summary": {
+      "uk": "Привозимо з Австрії унікальні широкі монументальні полотна (до 300 мм × 4–5 м!), термооброблені колекції Vulcano без хімічних морилок та 3D-гравірування Carving,…",
+      "en": "Delivering monumental up-to-5-meter wide Austrian planks in heat-treated Vulcano tones—crafted cleanly with identical wood species front and back eliminating…",
+      "ru": "Укладываем в Дубае австрийские гигантские доски до 30 см шириной и 5 м длиной в термообработке Vulcano (без химии, тон задаётся запеканием) и с 3D-резьбой…",
+      "ar": "توريد ألواح نمساوية عريضة حتى 30 سم وأطوال تصل لـ 5 أمتار بتقنية Vulcano الحرارية الخالية من الأصباغ الكيميائية لتمنح ملمساً حياً ودافئاً في فلل دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Vulcano & Thermo Ash/Oak (безхімічний термодуб та широка дошка)",
+        "Carving, Fresco & Diamond / ZigZag (арт-рельєф та стінні панно)",
+        "Tiger Oak, Silver Oak & Коріальні формати з бездоганним сучком"
+      ],
+      "en": [
+        "Vulcano Thermal-Modified Wide Planks (Oak / Ash / Larch)",
+        "Carving Embossed Wood, Fresco & Architectural Wall Planks",
+        "Tiger Oak, Domino End-Grain & Brushed White-Oiled Planks"
+      ],
+      "ru": [
+        "Термодерево Vulcano (дуб, ясень, лиственница) шириной до 30 см",
+        "Рельефные полы и стены Carving / Fresco с ручной выборкой сучков",
+        "Выразительный Tiger Oak, торец Domino и белёные масла"
+      ],
+      "ar": [
+        "أخشاب Vulcano المعالجة حرارياً بعرض يصل إلى 30 سم",
+        "أرضيات وجدران Carving وFresco المنحوتة بتأثيرات ثلاثية الأبعاد",
+        "أخشاب Tiger Oak المكثفة ومربعات Domino للتحمل العالي"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "listone-giordano",
+      "bauwerk",
+      "cp-parquet"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "lipky-residence",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "parquet-flooring"
+  },
+  {
+    "id": "brand-kahrs",
+    "slug": "kahrs",
+    "code": "117",
+    "name": "Kährs",
+    "aliases": [
+      "Kährs",
+      "Kahrs",
+      "Черс",
+      "Керс",
+      "Карс",
+      "كارز"
+    ],
+    "publicationStatus": "published",
+    "category": "parquet-flooring",
+    "categories": [
+      "parquet-flooring"
+    ],
+    "founded": "1857",
+    "country": {
+      "uk": "Швеція",
+      "en": "Sweden",
+      "ru": "Швеция",
+      "ar": "السويد"
+    },
+    "origin": {
+      "uk": "Нібро (Смоланд), Швеція · Засновано в 1857 р., патент багатошарової дошки 1941 р.",
+      "en": "Nybro (Småland), Sweden · Founded 1857 (Engineered Patent 1941)",
+      "ru": "Нюбру, Швеция · Основано в 1857 г. (первый патент многослойки 1941 г.)",
+      "ar": "نيبرو (سمالاند)، السويد · تأسست عام 1857 وبراءة الاختراع عام 1941"
+    },
+    "leadTime": {
+      "uk": "6–12 тижнів (скандинавський 3-шаровий дуб/ясен Grande, Luxury Tiles та Woodloc® 5S)",
+      "en": "6–12 weeks Nybro Swedish 3-layer oak & Woodloc® 5S supply",
+      "ru": "6–12 недель (шведский паркет Grande / Supreme / Nouveau из Нюбру в Дубай)",
+      "ar": "6–12 أسبوعاً لتوريد الباركيه السويدي الأصلي Kährs لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Паркет і підлогові покриття",
+      "en": "Parquet & Flooring",
+      "ru": "Паркет и напольные покрытия",
+      "ar": "الباركيه والأرضيات الخشبية"
+    },
+    "cardMeta": {
+      "uk": "Швеція · Grande & Classic Nouveau / Supreme",
+      "en": "Sweden · Kährs Grande & Supreme Architectural Planks",
+      "ru": "Швеция · Флагманская серия Grande и Nouveau",
+      "ar": "السويد · الألواح العريضة Grande ومجموعات Supreme"
+    },
+    "summary": {
+      "uk": "Комплектуємо скандинавською точністю приватні будинки й апартаменти Дубая: широкі дошки Grande (до 2800×260 мм), тихі екстраматові тони Nouveau / Capital і…",
+      "en": "Equipping serene bedrooms and high-traffic family suites in Dubai with Nybro’s 15 mm Grande wide boards, smoked Capital oak finishes and slim 7 mm real-wood Life…",
+      "ru": "Поставляем и монтируем в Дубае весь спектр из Нюбру: широкую доску Grande (до 2,8 м), дымчатые скандинавские серии Nouveau/Capital и ультратонкое живое дерево…",
+      "ar": "توريد وتثبيت أخشاب Kährs من السويد لدبي: الألواح العريضة Grande (حتى 2.8 م)، ودرجات البلوط الدافئة، وفئة Kährs Life بسمك 7 ملم للتجديد السريع."
+    },
+    "productTypes": {
+      "uk": [
+        "Grande & Classic Nouveau / Supreme (широкі дошки 15 мм із дуба і горіха)",
+        "Capital & European Renaissance (селекційний чистий дуб і ручна ялинка)",
+        "Kährs Life & Lux (реальний дуб 7 мм + 100% ультраматовий лак на лак-базі)"
+      ],
+      "en": [
+        "Kährs Grande (260×2800 mm) & Supreme Architectural Planks",
+        "Capital Grade Select Planks & Atelier Herringbone Suites",
+        "Kährs Life 7 mm Real-Oak Ultra-Tough Renovation Collection"
+      ],
+      "ru": [
+        "Флагманская серия Grande (260×2800 мм) и Nouveau",
+        "Селекционная линейка Capital (без сучков) и французская/английская ёлочка",
+        "Сверхпрочная тонкая натуральная доска Kährs Life (7 мм под любые двери)"
+      ],
+      "ar": [
+        "الألواح العريضة Grande (26×280 سم) ومجموعات Supreme",
+        "فئة Capital النقية الخالية من العقد وتشكيلات الشيفرون والهيرنغبون",
+        "أخشاب Kährs Life (7 ملم) المخصصة للتجديد السريع والتحمل العالي"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bauwerk",
+      "boen",
+      "listone-giordano"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "lipky-residence",
+      "zurich-loft"
+    ],
+    "detailModule": "parquet-flooring"
+  },
+  {
+    "id": "brand-boen",
+    "slug": "boen",
+    "code": "118",
+    "name": "BOEN",
+    "aliases": [
+      "BOEN",
+      "Boen",
+      "Боен",
+      "بوين"
+    ],
+    "publicationStatus": "published",
+    "category": "parquet-flooring",
+    "categories": [
+      "parquet-flooring"
+    ],
+    "founded": "1641",
+    "country": {
+      "uk": "Норвегія",
+      "en": "Norway",
+      "ru": "Норвегия",
+      "ar": "النرويج"
+    },
+    "origin": {
+      "uk": "Крістіансанн, Норвегія (у групі Bauwerk Boen Group) · Лісопилка з 1641 р.",
+      "en": "Kristiansand, Norway (Bauwerk Boen Group) · Roots 1641",
+      "ru": "Кристиансанн, Норвегия · Лесные истоки с 1641 г.",
+      "ar": "كريستيانساند، النرويج · جذور الغابات منذ عام 1641"
+    },
+    "leadTime": {
+      "uk": "6–12 тижнів (норвезькі широкі дошки Chalet/Castle, 5G Click і ялинка Prestige)",
+      "en": "6–12 weeks European Chalet, Castle Plank & 5G supply to Dubai",
+      "ru": "6–12 недель (широкая доска Chalet/Castle, Prestige и 5G в Дубай)",
+      "ar": "6–12 أسبوعاً لتوريد ألواح BOEN الأوروبية العريضة لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Паркет і підлогові покриття",
+      "en": "Parquet & Flooring",
+      "ru": "Паркет и напольные покрытия",
+      "ar": "الباركيه والأرضيات الخشبية"
+    },
+    "cardMeta": {
+      "uk": "Норвегія · Chalet, Chaletino & Castle Plank",
+      "en": "Norway · Chalet, Chaletino & Castle",
+      "ru": "Норвегия · Монументальная широкая доска Chalet / Chaletino / Castle",
+      "ar": "النرويج · الألواح فائقة العرض Chalet وChaletino وCastle"
+    },
+    "summary": {
+      "uk": "Комплектуємо вілли та просторі пентхауси Дубая монументальною широкою дошкою Castle (209 мм) та екстраширокою Chalet/Chaletino (до 300–395 мм × 4 м!) із фінішем…",
+      "en": "Furnishing expansive UAE estates with majestic 209 mm Castle and 300–395 mm Chalet/Chaletino wide European oak planks protected natively in raw-look Live Pure…",
+      "ru": "Укладываем в Дубае монументальные полотна Castle (209 мм) и гигантскую доску Chalet шириной 300–395 мм в сверхматовом «живом» лаке Live Pure без блеска и сложных…",
+      "ar": "تركيب ألواح Castle (20.9 سم) وChalet الفائقة الاتساع (حتى 39.5 سم عرضاً) في قصور دبي بطلاء Live Pure الذي يحاكي الخشب الطازج الخالي من اللمعان."
+    },
+    "productTypes": {
+      "uk": [
+        "Chalet, Chaletino & Castle Plank (екстраширокі формати 209–395 мм)",
+        "Live Pure Collection (невидиме матове покриття з УФ-захистом)",
+        "Herringbone Click & Prestige (англійська й модульна ялинка + 5G Click)"
+      ],
+      "en": [
+        "Chalet (Up to 395 mm), Chaletino (300 mm) & Castle (209 mm)",
+        "Live Pure Architectural Raw-Look Protective Oak",
+        "Prestige Herringbone & 5G Click Precision Joinery"
+      ],
+      "ru": [
+        "Монументальная широкая доска Chalet / Chaletino / Castle",
+        "Коллекция в суперматовом защитном щите Live Pure",
+        "Английская ёлочка Herringbone и замковая доска 5G Click"
+      ],
+      "ar": [
+        "الألواح فائقة العرض Chalet وChaletino وCastle",
+        "سلسلة الحماية غير المرئية Live Pure المطفية",
+        "تشكيلة الهيرنغبون Prestige ونظام التعشيق السريع 5G"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bauwerk",
+      "kahrs",
+      "listone-giordano"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "lipky-residence"
+    ],
+    "detailModule": "parquet-flooring"
+  },
+  {
+    "id": "brand-berti",
+    "slug": "berti",
+    "code": "119",
+    "name": "Berti",
+    "aliases": [
+      "Berti",
+      "Berti Pavimenti Legno",
+      "Берти",
+      "Берті",
+      "بيرتي"
+    ],
+    "publicationStatus": "published",
+    "category": "parquet-flooring",
+    "categories": [
+      "parquet-flooring",
+      "ultra-luxury"
+    ],
+    "founded": "1929",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Вілла-дель-Конте (Падуя / Венето), Італія · Засновано в 1929 р.",
+      "en": "Villa del Conte (Padua / Veneto), Italy · Founded 1929",
+      "ru": "Вилла-дель-Конте (Падуя / Венето), Италия · Основано в 1929 г.",
+      "ar": "فيلا ديل كونتي (بادوفا، إيطاليا) · تأسست عام 1929"
+    },
+    "leadTime": {
+      "uk": "10–18 тижнів (лазерне маркетрі Berti Studio, палацові квадрати й Diesel Living)",
+      "en": "10–18 weeks Padua laser marquetry & inlaid villa floors",
+      "ru": "10–18 недель (индивидуальные лазерные интарсии Berti Studio в Падуе)",
+      "ar": "10–18 أسبوعاً لتصنيع تطعيمات الليزر والأرضيات الملكية في بادوفا"
+    },
+    "categoryLabel": {
+      "uk": "Паркет і підлогові покриття",
+      "en": "Parquet & Flooring",
+      "ru": "Паркет и напольные покрытия",
+      "ar": "الباركيه والأرضيات الخشبية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Berti Studio & Intarsi Laser",
+      "en": "Italy · Berti Studio Bespoke Laser Marquetry & Palace Carpets",
+      "ru": "Италия · Художественная коллекция Berti Studio",
+      "ar": "إيطاليا · مجموعة Berti Studio للقص بالليزر وتطعيمات القصور"
+    },
+    "summary": {
+      "uk": "Реалізуємо найскладніші художні підлоги Дубая з фабрикою Berti Pavimenti Legno: кастомні палацові килими з цінних порід деревини, вставки з латуні, срібла й…",
+      "en": "Delivering monumental Padua wood artistry across Gulf palaces and penthouses—bespoke brass-and-mother-of-pearl Berti Studio laser marquetry inlays alongside…",
+      "ru": "Оснащаем залы и библиотеки резиденций Дубая шедеврами Berti Studio: модульными щитами с латунью/перламутром/камнем и высокой точностью лазерного маркетри под…",
+      "ar": "تجهيز القصور والمجالس الفاخرة بدبي بتصاميم Berti Studio الفنية المقطوعة بالليزر مع تطعيمات النحاس والرخام وعرق اللؤلؤ بدقة 0.1 ملم."
+    },
+    "productTypes": {
+      "uk": [
+        "Berti Studio & Intarsi Laser (палацове лазерне маркетрі на замовлення)",
+        "Quadrotte & Executive / Essentials (модульні геометричні квадрати)",
+        "Diesel Living with Berti (дизайнерські принти й модулі)"
+      ],
+      "en": [
+        "Berti Studio Bespoke Laser Marquetry & Palace Carpets",
+        "Quadrotte Geometric Square Modules (Contemporary Classic)",
+        "Diesel Living with Berti (Camouflage & Industrial Oak)"
+      ],
+      "ru": [
+        "Художественная коллекция Berti Studio (лазерный раскрой с металлом)",
+        "Модульные квадраты Quadrotte и современные узоры (Executive)",
+        "Коллаборация Diesel Living with Berti"
+      ],
+      "ar": [
+        "مجموعة Berti Studio للقص بالليزر وتطعيمات القصور",
+        "الألواح الهندسية المربعة Quadrotte للمكاتب والصالات",
+        "تشكيلة Diesel Living مع Berti المعاصرة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "listone-giordano",
+      "cp-parquet",
+      "visionnaire"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "marbella-villa",
+      "lipky-residence"
+    ],
+    "detailModule": "parquet-flooring"
+  },
+  {
+    "id": "brand-cp-parquet",
+    "slug": "cp-parquet",
+    "code": "120",
+    "name": "CP Parquet",
+    "aliases": [
+      "CP Parquet",
+      "Casa CP",
+      "Antico Asolo",
+      "СиПи Паркет",
+      "СР Паркет",
+      "سي بي باركيه"
+    ],
+    "publicationStatus": "published",
+    "category": "parquet-flooring",
+    "categories": [
+      "parquet-flooring"
+    ],
+    "founded": "1982",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Пʼєве-дель-Граппа / Креспано (Тревізо, Венето), Італія · Коріння 1962 р., бренд 1982 р.",
+      "en": "Pieve del Grappa (Treviso, Veneto), Italy · Timber roots 1962, CP Parquet 1982",
+      "ru": "Пьеве-дель-Граппа (Тревизо, Венето), Италия · Основано в 1962 / 1982 г.",
+      "ar": "بييفي ديل غرابا (تريفيزو)، إيطاليا · جذور 1962 وتأسيس 1982"
+    },
+    "leadTime": {
+      "uk": "8–14 тижнів (колекції Antico Asolo, вигнута ялинка Spina Ellisse й Monica Armani)",
+      "en": "8–14 weeks Treviso artisanal oak & curved Spina Ellisse delivery",
+      "ru": "8–14 недель (серии Antico Asolo, овальная ёлка Spina Ellisse в Дубай)",
+      "ar": "8–14 أسبوعاً لتوريد أخشاب CP Parquet الإيطالية الفاخرة لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Паркет і підлогові покриття",
+      "en": "Parquet & Flooring",
+      "ru": "Паркет и напольные покрытия",
+      "ar": "الباركيه والأرضيات الخشبية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Antico Asolo",
+      "en": "Italy · Antico Asolo 3-Ply European Walnut, Elm & Craft Oak",
+      "ru": "Италия · Флагман Antico Asolo",
+      "ar": "إيطاليا · المجموعة الرائدة Antico Asolo من الجوز والدردار والبلوط الثلاثي"
+    },
+    "summary": {
+      "uk": "Вносимо живу витонченість венеційської традиції деревообробки: широкі тришарові плити Antico Asolo у теплих горіхах/дубах, авторську радіусну ялинку Spina…",
+      "en": "Introducing tactile Treviso artistry to Dubai residences through thick 3-ply Antico Asolo European walnut and brushed oak boards, graceful curved Spina Ellisse…",
+      "ru": "Комплектуем залы и мастер-спальни Дубая коллекциями из Тревизо: благородным американским/европейским орехом Antico Asolo, изогнутой ёлкой Spina Ellisse и…",
+      "ar": "إثراء قصور ومساكن دبي بحرفية تريفيزو الإيطالية: ألواح الجوز والبلوط الدافئة Antico Asolo، والتموج المنحني Spina Ellisse، وتصاميم مونيكا أرماني المبتكرة."
+    },
+    "productTypes": {
+      "uk": [
+        "Antico Asolo (3-шаровий шляхетний вʼяз Olmo, горіх і дуб 15/16 мм)",
+        "Spina Ellisse & Libera Mentis (криволінійна ялинка й дизайн-паркет)",
+        "Alto Traffico & Преміум-сходи / буазері на стіну (в одному тоні)"
+      ],
+      "en": [
+        "Antico Asolo 3-Ply European Walnut, Elm & Craft Oak",
+        "Spina Ellisse Curved Herringbone & Floor Landscape (Armani)",
+        "Alto Traffico High-Wear Commercial & Coordinated Stair Systems"
+      ],
+      "ru": [
+        "Флагман Antico Asolo (итальянский вяз, орех и дуб 3 слоя)",
+        "Изогнутая ёлочка Spina Ellisse и Floor Landscape (Monica Armani)",
+        "Износостойкая серия Alto Traffico и ступени лестниц в едином цвете"
+      ],
+      "ar": [
+        "المجموعة الرائدة Antico Asolo من الجوز والدردار والبلوط الثلاثي",
+        "التصميم المنحني Spina Ellisse ومجموعة Floor Landscape لمونيكا أرماني",
+        "سلسلة Alto Traffico شديدة التحمل وتكامل السلالم والخشب الجداري"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "listone-giordano",
+      "berti",
+      "mafi"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "lipky-residence",
+      "marbella-villa",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "parquet-flooring"
+  },
+  {
+    "id": "brand-tarkett",
+    "slug": "tarkett",
+    "code": "121",
+    "name": "Tarkett",
+    "aliases": [
+      "Tarkett",
+      "Таркетт",
+      "Таркет",
+      "تاركيت"
+    ],
+    "publicationStatus": "published",
+    "category": "parquet-flooring",
+    "categories": [
+      "parquet-flooring",
+      "construction-materials"
+    ],
+    "founded": "1886",
+    "country": {
+      "uk": "Франція / Швеція",
+      "en": "France / Sweden",
+      "ru": "Франция / Швеция",
+      "ar": "فرنسا / السويد"
+    },
+    "origin": {
+      "uk": "Ла-Дефанс / Париж, Франція (шведське коріння 1886 р.) · Корпорація 1886 / 1997 рр.",
+      "en": "La Défense (Paris), France · Roots 1886, Modern Group 1997",
+      "ru": "Ла-Дефанс (Париж), Франция · Основано в 1886 / 1997 г.",
+      "ar": "لا ديفانس (باريس)، فرنسا · جذور منذ 1886 والمجموعة 1997"
+    },
+    "leadTime": {
+      "uk": "4–8 тижнів (паркетна дошка Heritage / Noble, італійсько-шведські вініли iD Inspiration та лінолеум)",
+      "en": "4–8 weeks Noble hardwood, iD Inspiration LVT & acoustic UAE supply",
+      "ru": "4–8 недель (паркет Noble/Heritage, акустический LVT iD Inspiration и спорт-полы в ОАЭ)",
+      "ar": "4–8 أسابيع لتوريد باركيه Noble وأرضيات iD Inspiration والرياضة لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Паркет і підлогові покриття",
+      "en": "Parquet & Flooring",
+      "ru": "Паркет и напольные покрытия",
+      "ar": "الباركيه والأرضيات الخشبية"
+    },
+    "cardMeta": {
+      "uk": "Франція / Швеція · Noble & Heritage",
+      "en": "France / Sweden · Noble Basketweave & Heritage Swedish Engineered Oak",
+      "ru": "Франция / Швеция · Шведский паркет Noble и линейка Heritage",
+      "ar": "فرنسا / السويد · الباركيه السويدي Noble بنمط الضفيرة وسلسلة Heritage"
+    },
+    "summary": {
+      "uk": "Закриваємо в ОАЕ як класичний інтерʼєрний паркет (модульна ялинка й візерункове плетіння Noble/Heritage виробництва Швеції), так і технічно складні зони вілли:…",
+      "en": "Covering specialized residential performance zones across Dubai—pairing classic Swedish-milled Noble Basketweave hardwood upstairs effortlessly alongside…",
+      "ru": "Закрываем как верхний паркет (классическое шведское плетение Noble и линейку Heritage), так и специализированные зоны виллы: домашние спортзалы (Omnisports),…",
+      "ar": "تغطية شاملة لمختلف مناطق الفيلا بدبي: باركيه Noble السويدي الأنيق لأجنحة النوم، وأرضيات iD Inspiration المعزولة صوتياً للصالات الرياضية المنزلية وغرف السينما…"
+    },
+    "productTypes": {
+      "uk": [
+        "Noble & Heritage (шведський художній паркет «кошикове плетіння» і рустик)",
+        "iD Inspiration 55/70 & Click Solid (дизайн-модуль LVT без фталатів, 19 дБ тиша)",
+        "Desso AirMaster® & Veneto Linoleum / Omnisports (чисте повітря + домашній спорт)"
+      ],
+      "en": [
+        "Noble Basketweave & Heritage Swedish Engineered Oak",
+        "iD Inspiration High-Traffic Phthalate-Free & Acoustic Modular Surfaces",
+        "Desso AirMaster® Dust-Trap Carpeting & Villa Fitness Floors"
+      ],
+      "ru": [
+        "Шведский паркет Noble (плетёнка Basketweave) и линейка Heritage",
+        "Акустический дизайн-винил iD Inspiration (ноль фталатов, тишина 19 дБ)",
+        "Ковровая плитка Desso AirMaster® (ловит пыль!) и полы для фитнеса Omnisports"
+      ],
+      "ar": [
+        "الباركيه السويدي Noble بنمط الضفيرة وسلسلة Heritage",
+        "أرضيات iD Inspiration الهادئة (19 ديسيبل) والخالية من الفثالات",
+        "سجاد Desso AirMaster® الماص للغبار وأرضيات اللياقة المنزلية Omnisports"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "kahrs",
+      "boen",
+      "knauf"
+    ],
+    "relatedServices": [
+      "procurement",
+      "turnkey-construction",
+      "interior-design"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "lipky-residence"
+    ],
+    "detailModule": "parquet-flooring"
+  },
+  {
+    "id": "brand-lualdi",
+    "slug": "lualdi",
+    "code": "122",
+    "name": "Lualdi",
+    "aliases": [
+      "Lualdi",
+      "Lualdi Porte",
+      "Луалди",
+      "Луальді",
+      "لوالدي"
+    ],
+    "publicationStatus": "published",
+    "category": "doors-partitions",
+    "categories": [
+      "doors-partitions"
+    ],
+    "founded": "1860",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Маркалло-кон-Казоне (Мілан), Італія · Засновано в 1860 р.",
+      "en": "Marcallo con Casone (Milan), Italy · Founded 1860",
+      "ru": "Маркалло-кон-Казоне (Милан), Италия · Основано в 1860 г.",
+      "ar": "ماركالو كون كازوني (ميلانو)، إيطاليا · تأسست عام 1860"
+    },
+    "leadTime": {
+      "uk": "10–14 тижнів (міланське замовлення прихованих і скляних дверей у висоті до 3,5 м)",
+      "en": "10–14 weeks bespoke Milan flush & glass system production",
+      "ru": "10–14 недель (изготовление на фабрике под проёмы Дубая до 3,5 м)",
+      "ar": "10–14 أسبوعاً لتصنيع وتوريد الأبواب الإيطالية بمقاسات مخصصة حتى 3.5 م"
+    },
+    "categoryLabel": {
+      "uk": "Двері та перегородки",
+      "en": "Doors & Partitions",
+      "ru": "Двери и перегородки",
+      "ar": "الأبواب والقواطع المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Rasomuro 55s & LCD",
+      "en": "Italy · Rasomuro 55s Flush & LCD Concealed",
+      "ru": "Италия · Скрытые двери Rasomuro 55s",
+      "ar": "إيطاليا · أبواب Rasomuro 55s المخفية"
+    },
+    "summary": {
+      "uk": "Встановлюємо італійські полотна висотою до 3,5 метра у площину зі стіною (Rasomuro 55s), скляні розсувні перегородки L7 від Piero Lissoni та комбіновані системи…",
+      "en": "Integrating Italian ceiling-height Rasomuro 55s coplanar doors, Piero Lissoni L7 aluminum-glass partitions and wood-woven Koan screens seamlessly into Dubai…",
+      "ru": "Монтируем культовые двери-невидимки Rasomuro 55s вровень со стеной, стеклянные перегородки L7 от Piero Lissoni и панели буазери высотой под потолок.",
+      "ar": "ننفذ أبواب Rasomuro 55s المستوية مع الجدار بارتفاع كامل، وفواصل L7 الزجاجية المؤطرة بالألمنيوم من تصميم Piero Lissoni لفلل وبنتهاوس دبي."
+    },
+    "productTypes": {
+      "uk": [
+        "Rasomuro 55s & LCD (прихований монтаж)",
+        "L7 & L7 Plus (алюміній і загартоване скло)",
+        "Koan & Wall-Boiserie (розсувні рейки і панелі)"
+      ],
+      "en": [
+        "Rasomuro 55s Flush & LCD Concealed",
+        "L7 & L7 Plus Sliding/Pivot by Piero Lissoni",
+        "Koan Sliding Screens & Seamless Boiserie"
+      ],
+      "ru": [
+        "Скрытые двери Rasomuro 55s (55 мм)",
+        "Перегородки L7 от Пьеро Лиссони",
+        "Перегородки Koan и стеновые панели-буазери"
+      ],
+      "ar": [
+        "أبواب Rasomuro 55s المخفية",
+        "فواصل L7 الزجاجية والأبواب المحورية",
+        "قواطع Koan وألواح الجدران المتصلة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "barausse",
+      "adl",
+      "garofoli"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "doors-partitions"
+  },
+  {
+    "id": "brand-barausse",
+    "slug": "barausse",
+    "code": "123",
+    "name": "Barausse",
+    "aliases": [
+      "Barausse",
+      "Barausse Doors",
+      "Барауссе",
+      "باراوسي"
+    ],
+    "publicationStatus": "published",
+    "category": "doors-partitions",
+    "categories": [
+      "doors-partitions"
+    ],
+    "founded": "1967",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Монтічелло-Конте-Отто (Віченца), Італія · Засновано в 1967 р.",
+      "en": "Monticello Conte Otto (Vicenza), Italy · Founded 1967",
+      "ru": "Монтичелло-Конте-Отто (Виченца), Италия · Основано в 1967 г.",
+      "ar": "مونتيتشيلو كونتي أوتو (فيتشنزا)، إيطاليا · تأسست عام 1967"
+    },
+    "leadTime": {
+      "uk": "9–13 тижнів (виробництво полотен Secret, Continuity буазері і вогнестійких серій у Віченці)",
+      "en": "9–13 weeks bespoke Vicenza doors, boiserie & fire-rated builds",
+      "ru": "9–13 недель (изготовление дверей Secret, буазери и EI-серий в Виченце)",
+      "ar": "9–13 أسبوعاً للتصنيع والتوريد من فيتشنزا لمقاسات المشاريع"
+    },
+    "categoryLabel": {
+      "uk": "Двері та перегородки",
+      "en": "Doors & Partitions",
+      "ru": "Двери и перегородки",
+      "ar": "الأبواب والقواطع المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Secret & Secret You",
+      "en": "Italy · Secret Flush & Aluminum-Framed Pull/Push Doors",
+      "ru": "Италия · Скрытая система Secret",
+      "ar": "إيطاليا · أنظمة Secret المخفية باتجاه سحب ودفع مستوي"
+    },
+    "summary": {
+      "uk": "Впроваджуємо інженерні двері з Віченци в резиденції Дубая: компланарний прихований короб Secret зі зворотною четвертю, неперервні деревʼяні панелі Continuity та…",
+      "en": "Engineering total Italian interior continuity across Dubai villas and branded residences through Barausse Secret flush portals, matched Continuity boiserie walls…",
+      "ru": "Сочетаем скрытые двери Secret (прямого и реверсивного открывания) с тотальными панелями буазери Continuity, тиснёным шпоном, кожей и противопожарными входами.",
+      "ar": "نربط الجدران بالأبواب عبر نظام Secret المخفي وألواح Continuity الخشبية المتواصلة، إلى جانب أبواب Sofi المكسوة بالجلد والأبواب المقاومة للحريق."
+    },
+    "productTypes": {
+      "uk": [
+        "Secret & Secret You (приховані й компланарні двері)",
+        "Continuity Boiserie & Bellunato (стінові системи)",
+        "Sofi Leather, Glass & Fire-Rated EI 30/60"
+      ],
+      "en": [
+        "Secret Flush & Aluminum-Framed Pull/Push Doors",
+        "Continuity Timber Boiserie & Vertical Ribbed Cladding",
+        "Sofi Leather-Clad Doors & EI/UL Certified Entry Leaves"
+      ],
+      "ru": [
+        "Скрытая система Secret (прямое и реверсивное открывание)",
+        "Стеновые буазери Continuity и шпонированные рейки",
+        "Кожаные полотна Sofi и сертифицированные входные EI 60"
+      ],
+      "ar": [
+        "أنظمة Secret المخفية باتجاه سحب ودفع مستوي",
+        "تجليد الجدران Continuity والشرائح الخشبية",
+        "أبواب Sofi الجلدية وأبواب الحريق المعتمدة EI 60"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "lualdi",
+      "garofoli",
+      "adl"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "doors-partitions"
+  },
+  {
+    "id": "brand-garofoli",
+    "slug": "garofoli",
+    "code": "124",
+    "name": "Garofoli",
+    "aliases": [
+      "Garofoli",
+      "Gruppo Garofoli",
+      "Гарофоли",
+      "Гарофолі",
+      "غاروفولي"
+    ],
+    "publicationStatus": "published",
+    "category": "doors-partitions",
+    "categories": [
+      "doors-partitions",
+      "dressing-systems"
+    ],
+    "founded": "1968",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Кастельфідардо (Анкона), Італія · Засновано в 1968 р.",
+      "en": "Castelfidardo (Ancona), Italy · Founded 1968",
+      "ru": "Кастельфидардо (Анкона), Италия · Основано в 1968 г.",
+      "ar": "كاستيلفيداردو (أنكونا)، إيطاليا · تأسست عام 1968"
+    },
+    "leadTime": {
+      "uk": "8–12 тижнів (комплексна програма Filomuro, Miraquadra, гардеробних і паркету Garofoli)",
+      "en": "8–12 weeks integrated Filomuro doors, Miraquadra & boiserie delivery",
+      "ru": "8–12 недель (комплексная поставка дверей Filomuro, классики, буазери и паркета)",
+      "ar": "8–12 أسبوعاً لتوريد مجموعة Garofoli المتكاملة من الأبواب والتجليد والباركيه"
+    },
+    "categoryLabel": {
+      "uk": "Двері та перегородки",
+      "en": "Doors & Partitions",
+      "ru": "Двери и перегородки",
+      "ar": "الأبواب والقواطع المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Filomuro & Gabilia",
+      "en": "Italy · Filomuro Concealed & Gabilia Coplanar Series",
+      "ru": "Италия · Скрытые системы Filomuro и гладкая линия Gabilia",
+      "ar": "إيطاليا · أبواب Filomuro المخفية وتصاميم Gabilia الحديثة"
+    },
+    "summary": {
+      "uk": "Впроваджуємо комплексну програму Garofoli Total Look для вілл: від невидимих дверей Filomuro і шляхетної неокласики Miraquadra до гардеробних Miria та…",
+      "en": "Realizing unified Garofoli Total Look architecture across Dubai villas: pairing trimless Filomuro portals, timeless Miraquadra neoclassic doors, Miria fitted…",
+      "ru": "Реализуем концепцию Total Look от Garofoli в Дубае: от безрамочных дверей Filomuro и благородной неоклассики Miraquadra до перегородок Bisystem и шкафов Miria в…",
+      "ar": "تنفيذ منظومة Garofoli Total Look في قصور وفلل دبي: أبواب Filomuro المخفية، وتصاميم Miraquadra الراقية، وخزائن Miria وأرضيات البلوط بنفس الصبغة الإيطالية."
+    },
+    "productTypes": {
+      "uk": [
+        "Filomuro & Gabilia (приховані двері в рівень зі стіною)",
+        "Miraquadra & Classica 110L (сучасна класика і масив)",
+        "Bisystem & Miria (перегородки, буазері й гардеробні)"
+      ],
+      "en": [
+        "Filomuro Concealed & Gabilia Coplanar Series",
+        "Miraquadra & 110L Solid Wood Architectural Line",
+        "Bisystem Glass Walls, Miria Wardrobes & Total Look"
+      ],
+      "ru": [
+        "Скрытые системы Filomuro и гладкая линия Gabilia",
+        "Неоклассика Miraquadra и благородный массив Classica",
+        "Перегородки Bisystem, гардеробы Miria и буазери"
+      ],
+      "ar": [
+        "أبواب Filomuro المخفية وتصاميم Gabilia الحديثة",
+        "أبواب Miraquadra النيوكلاسيكية والخشب الصلب الفاخر",
+        "قواطع Bisystem الزجاجية وخزائن Miria المتكاملة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "lualdi",
+      "barausse",
+      "adl"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "custom-furniture"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "zurich-loft"
+    ],
+    "detailModule": "doors-partitions"
+  },
+  {
+    "id": "brand-adl",
+    "slug": "adl",
+    "code": "125",
+    "name": "ADL",
+    "aliases": [
+      "ADL",
+      "ADL Design",
+      "АДЛ",
+      "اي دي ال"
+    ],
+    "publicationStatus": "published",
+    "category": "doors-partitions",
+    "categories": [
+      "doors-partitions"
+    ],
+    "founded": "2004",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Віченца (Пʼємонт / Венето), Італія · Засновано в 2004 р.",
+      "en": "Vicenza, Italy · Founded 2004 by Massimo Luca",
+      "ru": "Виченца, Италия · Основано в 2004 г. Массимо Лука",
+      "ar": "فيتشنزا، إيطاليا · تأسست عام 2004"
+    },
+    "leadTime": {
+      "uk": "10–14 тижнів (високі інженерні полотна, поворотні Pivot і системи Mitica з Венето)",
+      "en": "10–14 weeks architectural Vicenza pivot & sliding partition delivery",
+      "ru": "10–14 недель (изготовление перегородок и поворотных дверей в Виченце)",
+      "ar": "10–14 أسبوعاً لتصنيع أنظمة ADL المعمارية وتوريدها لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Двері та перегородки",
+      "en": "Doors & Partitions",
+      "ru": "Двери и перегородки",
+      "ar": "الأبواب والقواطع المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Mitica & Quadra",
+      "en": "Italy · Mitica, Quadra & Syncro Ceiling-Track Dividers",
+      "ru": "Италия · Перегородки Mitica и Quadra без нижнего рельса",
+      "ar": "إيطاليا · قواطع Mitica و Quadra المنزلقة دون سكة أرضية"
+    },
+    "summary": {
+      "uk": "Проєктуємо кінетичне зонування для просторих резиденцій за допомогою запатентованих італійських механізмів ADL: надлегкі алюмінієві перегородки Mitica без…",
+      "en": "Engineering kinetic interior openness across Dubai penthouses via ADL patented overhead glides: featherweight Mitica walls, Grande Officina steel-mesh portals…",
+      "ru": "Проектируем трансформацию пространства с помощью ADL: от ультралёгких перегородок Mitica без нижних порогов до витражей с металлической тканью и дверей Pivot на…",
+      "ar": "ننفذ حلول تقسيم الفراغات الحديثة بأنظمة ADL الإيطالية الحاصلة على براءات اختراع: قواطع Mitica، وإطارات Grande Officina، وأبواب Pivot المحورية بارتفاع السقف."
+    },
+    "productTypes": {
+      "uk": [
+        "Mitica & Quadra (архітектурні розсувні перегородки)",
+        "Grande Officina & Materia (індустріальна сітка й патинування)",
+        "Archi & Levante Pivot (масштабні поворотні портали)"
+      ],
+      "en": [
+        "Mitica, Quadra & Syncro Ceiling-Track Dividers",
+        "Grande Officina Grid & Materia Textured Glass",
+        "Archi & Levante Floor-to-Ceiling Pivot Portals"
+      ],
+      "ru": [
+        "Перегородки Mitica и Quadra без нижнего рельса",
+        "Grande Officina (индустриальная раскладка) и фактуры Materia",
+        "Поворотные двери-порталы Pivot до 3,4 метров"
+      ],
+      "ar": [
+        "قواطع Mitica و Quadra المنزلقة دون سكة أرضية",
+        "إطارات Grande Officina وزجاج الشبك المعدني Materia",
+        "أبواب Pivot المحورية بارتفاع السقف الكامل"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "lualdi",
+      "barausse",
+      "eclisse"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "technical-supervision"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "zurich-loft",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "doors-partitions"
+  },
+  {
+    "id": "brand-eclisse",
+    "slug": "eclisse",
+    "code": "126",
+    "name": "Eclisse",
+    "aliases": [
+      "Eclisse",
+      "Эклиссе",
+      "Екліссе",
+      "إكليس"
+    ],
+    "publicationStatus": "published",
+    "category": "doors-partitions",
+    "categories": [
+      "doors-partitions"
+    ],
+    "founded": "1989",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Пʼєве-ді-Соліго (Тревізо), Італія · Засновано в 1989 р.",
+      "en": "Pieve di Soligo (Treviso), Italy · Founded 1989",
+      "ru": "Пьеве-ди-Солиго (Тревизо), Италия · Основано в 1989 г.",
+      "ar": "بييفي دي سوليغو (تريفيزو)، إيطاليا · تأسست عام 1989"
+    },
+    "leadTime": {
+      "uk": "5–8 тижнів (поставка касет для прихованого зсуву у стіну Syntesis, Luce і ECLISSE 40)",
+      "en": "5–8 weeks Italian pocket frame & Syntesis flush casing dispatch",
+      "ru": "5–8 недель (поставка встроенных пеналов-кассет Eclisse и ECLISSE 40)",
+      "ar": "5–8 أسابيع لتوريد أنظمة الهياكل المنزلقة داخل الجدار من إيطاليا"
+    },
+    "categoryLabel": {
+      "uk": "Двері та перегородки",
+      "en": "Doors & Partitions",
+      "ru": "Двери и перегородки",
+      "ar": "الأبواب والقواطع المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Syntesis Line & Syntesis Luce",
+      "en": "Italy · Syntesis Flush & Luce Electrical-Ready Pockets",
+      "ru": "Италия · Скрытый пенал Syntesis без наличников и с электрикой Luce",
+      "ar": "إيطاليا · هيكل Syntesis المخفي وفئة Luce المجهزة بالكهرباء"
+    },
+    "summary": {
+      "uk": "Закладаємо жорсткі запатентовані італійські касети Eclisse в газоблок та подвійний гіпсокартон на стадії стін, даючи дверям можливість зникати прямо всередині…",
+      "en": "Embedding Italian Eclisse pocket door frames right inside masonry blockwork and drywall partitions so architectural leaves vanish completely inside the wall —…",
+      "ru": "Встраиваем стальные пеналы Eclisse прямо в стены вилл и апартаментов Дубая: двери полностью уезжают внутрь перегородки, экономя квадратные метры, а система Luce…",
+      "ar": "ندمج إطارات Eclisse المعدنية داخل الجدران لتنزلق الأبواب وتختفي تماماً دون أخذ مساحة للفتح، بما في ذلك نظام Luce الذي يسمح بتثبيت مفاتيح الإضاءة مباشرة على جسم…"
+    },
+    "productTypes": {
+      "uk": [
+        "Syntesis Line & Syntesis Luce (пенали без лиштви)",
+        "Syntesis Battente & Mimetic (приховані розпашні коробки)",
+        "Telescopica & Estensione (подвійні каскадні розсуви)"
+      ],
+      "en": [
+        "Syntesis Flush & Luce Electrical-Ready Pockets",
+        "Syntesis Flush Hinged & Inclined Portal Series",
+        "Telescopic Cascade & Double Synchro Pocket Frames"
+      ],
+      "ru": [
+        "Скрытый пенал Syntesis без наличников и с электрикой Luce",
+        "Скрытые распашные короба Syntesis Battente",
+        "Двойные и каскадные пеналы для широких проёмов"
+      ],
+      "ar": [
+        "هيكل Syntesis المخفي وفئة Luce المجهزة بالكهرباء",
+        "حلوق Syntesis المفصلية المخفية والمنحدرة",
+        "هياكل التلسكوب والفتح المزدوج المتزامن"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "scrigno",
+      "lualdi",
+      "adl"
+    ],
+    "relatedServices": [
+      "procurement",
+      "turnkey-construction",
+      "technical-supervision"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "skyline-penthouse"
+    ],
+    "detailModule": "doors-partitions"
+  },
+  {
+    "id": "brand-scrigno",
+    "slug": "scrigno",
+    "code": "127",
+    "name": "Scrigno",
+    "aliases": [
+      "Scrigno",
+      "Скриньо",
+      "Скріньо",
+      "سكرينيو"
+    ],
+    "publicationStatus": "published",
+    "category": "doors-partitions",
+    "categories": [
+      "doors-partitions"
+    ],
+    "founded": "1989",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Сантарканджело-ді-Романья (Ріміні), Італія · Засновано в 1989 р.",
+      "en": "Santarcangelo di Romagna (Rimini), Italy · Founded 1989",
+      "ru": "Сантарканджело-ди-Романья (Римини), Италия · Основано в 1989 г.",
+      "ar": "سانتاركانجيلو دي رومانيا (ريميني)، إيطاليا · تأسست عام 1989"
+    },
+    "leadTime": {
+      "uk": "6–9 тижнів (поставка систем Essential, Granluce каскаду та алюмінієвих рішень)",
+      "en": "6–9 weeks Essential frame-free pocket & Granluce cascade delivery",
+      "ru": "6–9 недель (поставка пеналов Essential, Granluce и распашных систем)",
+      "ar": "6–9 أسابيع لتوريد أنظمة Scrigno الإيطالية بدون برواز بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Двері та перегородки",
+      "en": "Doors & Partitions",
+      "ru": "Двери и перегородки",
+      "ar": "الأبواب والقواطع المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Essential & Essential Dual",
+      "en": "Italy · Essential® Flush Pocket & Dual Swing Integration",
+      "ru": "Италия · Линейка Essential® и Essential Trial",
+      "ar": "إيطاليا · أنظمة Essential® المخفية والفتح المتزامن المزدوج"
+    },
+    "summary": {
+      "uk": "Встановлюємо рішення легенди з Ріміні, чия назва стала в Італії синонімом дверного пенала: ультрачисті системи Essential без декоративних лиштв, каскадні…",
+      "en": "Integrating original Italian Scrigno engineering — founder of the modern pocket revolution — spanning Essential trimless zero-frame apertures, Granluce…",
+      "ru": "Монтируем эталонные решения из Римини — марки, подарившей миру саму культуру скрытых кассет: от ультрачистых проёмов Essential до каскадных двойных проходов…",
+      "ar": "تأسيس وتركيب أنظمة Scrigno الإيطالية التي أسست مفهوم الأبواب المنزلقة المخفية، بدءاً من فتحات Essential الخالية من الإطارات وحتى فواصل Granluce العريضة."
+    },
+    "productTypes": {
+      "uk": [
+        "Essential & Essential Dual (абсолютний безлиштвений контур)",
+        "Granluce & Orbitale (широкі каскадні та вигнуті системи)",
+        "Essential Battente & Security Doors (потайні розпашні/броньовані)"
+      ],
+      "en": [
+        "Essential® Flush Pocket & Dual Swing Integration",
+        "Granluce Dual Cascade & Orbitale Curved Pockets",
+        "Essential Flush Hinged & Archè Flush Armored Portals"
+      ],
+      "ru": [
+        "Линейка Essential® (нулевой наличник) и Essential Trial",
+        "Каскадный пенал Granluce и радиусные двери Orbitale",
+        "Распашные двери Essential Battente и входные сейфовые модели"
+      ],
+      "ar": [
+        "أنظمة Essential® المخفية والفتح المتزامن المزدوج",
+        "أنظمة Granluce التلسكوبية والأبواب المنحنية Orbitale",
+        "أبواب Essential المفصلية المخفية وأبواب الأمان المستوية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "eclisse",
+      "lualdi",
+      "adl"
+    ],
+    "relatedServices": [
+      "procurement",
+      "turnkey-construction",
+      "technical-supervision"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "doors-partitions"
+  },
+  {
+    "id": "brand-olivari",
+    "slug": "olivari",
+    "code": "128",
+    "name": "Olivari",
+    "aliases": [
+      "Olivari",
+      "Olivari Maniglie",
+      "Оливари",
+      "Оліварі",
+      "أوليفاري"
+    ],
+    "publicationStatus": "published",
+    "category": "door-hardware",
+    "categories": [
+      "door-hardware",
+      "doors-partitions"
+    ],
+    "founded": "1911",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Боргоманеро (Новара), Італія · Засновано в 1911 р.",
+      "en": "Borgomanero (Novara), Italy · Founded 1911",
+      "ru": "Боргоманеро (Новара), Италия · Основано в 1911 г.",
+      "ar": "بورغومانيرو (نوفارا)، إيطاليا · تأسست عام 1911"
+    },
+    "leadTime": {
+      "uk": "4–8 тижнів (оригінальна латунна фурнітура з PVD-покриттям Superfinish® з Італії)",
+      "en": "4–8 weeks Italian forged brass & Superfinish® PVD hardware supply",
+      "ru": "4–8 недель (поставка латунных ручек с 30-летним PVD Superfinish® из Италии)",
+      "ar": "4–8 أسابيع لتوريد مقابض النحاس الإيطالي بطلاء PVD المقاوم للرطوبة بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Дверна фурнітура",
+      "en": "Door Hardware",
+      "ru": "Дверная фурнитура",
+      "ar": "إكسسوارات الأبواب والأقفال"
+    },
+    "cardMeta": {
+      "uk": "Італія · Lama, Conca & Chevron",
+      "en": "Italy · Lama & Architectural Icons",
+      "ru": "Италия · Иконы дизайна: Lama, Chevron, Conca",
+      "ar": "إيطاليا · أيقونات التصميم العالمية: Lama و Conca و Chevron"
+    },
+    "summary": {
+      "uk": "Довершуємо архітектуру дверей проєкту підписаними формами Olivari: від культової Lama роботи Gio Ponti до ексклюзивної товщини розеток 2 мм та запатентованого…",
+      "en": "Finishing villa doors and hidden portals with Olivari’s architectural icons — from Gio Ponti’s 1954 Lama to Piero Lissoni’s razor-flat rosettes clad in…",
+      "ru": "Ставим на двери в Дубае живую классику дизайна XX–XXI веков от Джо Понти, Рем Колхаса и Патриции Уркиолы на тонких розетках 2–5 мм в сверхстойком покрытии PVD…",
+      "ar": "نُكمّل أبواب الفلل بتصاميم Olivari المعمارية الموقعة من عمالقة مثل Gio Ponti و Piero Lissoni على وردات فائقة النحافة مع طلاء PVD المقاوم لأجواء الخليج."
+    },
+    "productTypes": {
+      "uk": [
+        "Lama, Conca & Chevron (класика світового дизайну)",
+        "Link, Dolce Vita & Ultrathin Rosette 2 mm (розетка-невидимка)",
+        "Superfinish® Brass / Anthracite / Satin Bronze (PVD палітра)"
+      ],
+      "en": [
+        "Lama (Gio Ponti) & Architectural Icons (Zaha Hadid)",
+        "Low & TotalFlush 2 mm Rosettes (Piero Lissoni / Studio Nendo)",
+        "Superfinish® Anthracite, Satin Brass & Biocote® Antimicrobial"
+      ],
+      "ru": [
+        "Иконы дизайна: Lama (Джо Понти), Chevron, Conca",
+        "Ультратонкие розетки Low (5 мм) и Total/Flush (2 мм)",
+        "Покрытия PVD Superfinish® (антрацит, матовая латунь, медь)"
+      ],
+      "ar": [
+        "أيقونات التصميم العالمية: Lama و Conca و Chevron",
+        "المقابض ذات الوردات فائقة النحافة بسمك 2 مم",
+        "تشطيبات Superfinish® PVD (النحاس المطفي والأنثراسيت والبرونز)"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "fsb",
+      "colombo-design",
+      "valli"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "door-hardware"
+  },
+  {
+    "id": "brand-fsb",
+    "slug": "fsb",
+    "code": "129",
+    "name": "FSB",
+    "aliases": [
+      "FSB",
+      "Franz Schneider Brakel",
+      "ФСБ",
+      "اف اس بي"
+    ],
+    "publicationStatus": "published",
+    "category": "door-hardware",
+    "categories": [
+      "door-hardware"
+    ],
+    "founded": "1881",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Бракель (Північний Рейн-Вестфалія), Німеччина · Засновано в 1881 р.",
+      "en": "Brakel, Germany · Founded 1881",
+      "ru": "Бракель, Германия · Основано в 1881 г.",
+      "ar": "براكيل، ألمانيا · تأسست عام 1881"
+    },
+    "leadTime": {
+      "uk": "5–9 тижнів (німецька архітектурна фурнітура з неіржавіючої сталі й бронзи EN 1906)",
+      "en": "5–9 weeks German Brakel stainless & heavy bronze EN 1906 supply",
+      "ru": "5–9 недель (поставка немецкой фурнитуры из нержавейки 316 и бронзы из Бракеля)",
+      "ar": "5–9 أسابيع لتوريد مقابض FSB الألمانية المصنعة من الستانلس ستيل والبرونز لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Дверна фурнітура",
+      "en": "Door Hardware",
+      "ru": "Дверная фурнитура",
+      "ar": "إكسسوارات الأبواب والأقفال"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · FSB 1076, 1144 & 1267",
+      "en": "Germany · FSB 1076, 1144 & 1267",
+      "ru": "Германия · Модели FSB 1076, 1144 и 1267",
+      "ar": "ألمانيا · أيقونات FSB 1076 و 1144 و 1267 المعمارية"
+    },
+    "summary": {
+      "uk": "Оснащуємо важкі вхідні двері, вілли та приватні резиденції в ОАЕ німецькими ручками FSB із підшипниковою системою AGL Grade 4, створеними у співпраці з Норманом…",
+      "en": "Outfitting monumental villa entries and crisp modern suites with German FSB levers co-created by Norman Foster, David Chipperfield and Jasper Morrison on…",
+      "ru": "Устанавливаем в Дубае неубиваемую немецкую фурнитуру FSB: ручки из матовой стали 316, литого алюминия или живой патинированной бронзы на силовых подшипниках AGL…",
+      "ar": "نجهز مداخل الفلل والأجنحة الفاخرة في دبي بمقابض FSB الألمانية المصممة بالتعاون مع نورمان فوستر وديفيد تشيبرفيلد مع محاور التحمل العالي AGL."
+    },
+    "productTypes": {
+      "uk": [
+        "FSB 1076, 1144 & 1267 (класика архітектурного модернізму)",
+        "Flush-Fitted 1731 / Rosette-Free Plug-in (безрозетковий мінімалізм)",
+        "Architectural Bronze 7625 & C34/C35 Anodized Alu + M100 Access"
+      ],
+      "en": [
+        "FSB 1076 (Foster), 1144 (Morrison) & 1267 (Mies Heritage)",
+        "Rosette-Free Architectural Levers & Flush Round Trims",
+        "Living Bronze, Dark Anodized Aluminum & M100 Access Control"
+      ],
+      "ru": [
+        "Модели FSB 1076 (Фостер), 1144 (Моррисон) и 1267 (Мис ван дер Роэ)",
+        "Безрозетковые решения FSB (монтаж прямо на полотно без диска)",
+        "Живая патинированная бронза и умный доступ M100"
+      ],
+      "ar": [
+        "أيقونات FSB 1076 (فوستر) و 1144 و 1267 المعمارية",
+        "مقابض FSB الغاطسة وبدون وردة خارجية بارزة",
+        "البرونز المعماري الحي ونظام الدخول الذكي M100"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "olivari",
+      "d-line",
+      "valli"
+    ],
+    "relatedServices": [
+      "procurement",
+      "turnkey-construction",
+      "technical-supervision"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "skyline-penthouse",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "door-hardware"
+  },
+  {
+    "id": "brand-colombo-design",
+    "slug": "colombo-design",
+    "code": "130",
+    "name": "Colombo Design",
+    "aliases": [
+      "Colombo",
+      "Colombo Design",
+      "Коломбо Дизайн",
+      "كولومبو ديزاين"
+    ],
+    "publicationStatus": "published",
+    "category": "door-hardware",
+    "categories": [
+      "door-hardware"
+    ],
+    "founded": "1990",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Терно-дʼІзола (Бергамо), Італія · Засновано в 1990 р.",
+      "en": "Terno d’Isola (Bergamo), Italy · Founded 1990",
+      "ru": "Терно-д’Изола (Бергамо), Италия · Основано в 1990 г.",
+      "ar": "تيرنو ديزولا (بيرغامو)، إيطاليا · تأسست عام 1990"
+    },
+    "leadTime": {
+      "uk": "3–6 тижнів (екологічна фурнітура PVD Green Made із 30-річною гарантією)",
+      "en": "3–6 weeks Bergamo forged brass & Green Made PVD supply",
+      "ru": "3–6 недель (быстрая поставка из Бергамо: Roboquattro, Mood, HPS PVD)",
+      "ar": "3–6 أسابيع لتوريد مقابض Colombo الإيطالية بتقنية HPS PVD لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Дверна фурнітура",
+      "en": "Door Hardware",
+      "ru": "Дверная фурнитура",
+      "ar": "إكسسوارات الأبواب والأقفال"
+    },
+    "cardMeta": {
+      "uk": "Італія · Roboquattro, Mach & Robot",
+      "en": "Italy · Roboquattro, Mach & Taipan Architectural Geometry",
+      "ru": "Италия · Культовая геометрия: Roboquattro, Mach, Robot",
+      "ar": "إيطاليا · المقابض الهندسية: Roboquattro و Mach و Taipan"
+    },
+    "summary": {
+      "uk": "Обираємо для інтенсивної експлуатації в резиденціях і апартаментах Дубая перевірені хіти Colombo Design — гостру архітектурну геометрію Roboquattro, кольорові…",
+      "en": "Equipping modern Dubai residences and boutique developments with signature Colombo Design forms — crisp Roboquattro geometry, playful Mood anodized palettes and…",
+      "ru": "Комплектуем апартаменты и виллы Дубая проверенными бестселлерами из Бергамо: угловатая геометрия Roboquattro, 12 оттенков Mood, ультраплоские 6 мм розетки и…",
+      "ar": "نجهز الوحدات السكنية بتصاميم Colombo Design المبتكرة من بيرغامو: هندسة Roboquattro الجريئة، ألوان Mood المتعددة، ووردات رفيعة بسمك 6 مم مع حماية HPS PVD لمدة 30…"
+    },
+    "productTypes": {
+      "uk": [
+        "Roboquattro, Mach & Robot (архітектурна прямокутна геометрія)",
+        "Mood Collection (палітра з 12 унікальних кольорів і тонів)",
+        "HPS PVD & Antibacterial (30-річний захист та іони срібла)"
+      ],
+      "en": [
+        "Roboquattro, Mach & Taipan Architectural Geometry",
+        "Mood Collection by Studio Colombo (12 Architectural Shades)",
+        "HPS PVD 30-Year Brass & Antimicrobial Surfaces"
+      ],
+      "ru": [
+        "Культовая геометрия: Roboquattro, Mach, Robot",
+        "Цветная дизайнерская линия Mood (12 оттенков)",
+        "Покрытия HPS PVD (30 лет гарантии) + антибактериальный слой"
+      ],
+      "ar": [
+        "المقابض الهندسية: Roboquattro و Mach و Taipan",
+        "مجموعة Mood ذات الـ 12 لوناً معمارياً",
+        "طلاء HPS PVD لمدة 30 عاماً والأسطح المضادة للبكتيريا"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "olivari",
+      "valli",
+      "fsb"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "door-hardware"
+  },
+  {
+    "id": "brand-valli",
+    "slug": "valli",
+    "code": "131",
+    "name": "Valli",
+    "aliases": [
+      "Valli",
+      "Valli&Valli",
+      "Valli & Valli",
+      "Fusital",
+      "Валли",
+      "فالي"
+    ],
+    "publicationStatus": "published",
+    "category": "door-hardware",
+    "categories": [
+      "door-hardware"
+    ],
+    "founded": "1934",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Ренате (Монца і Бріанца), Італія · Засновано в 1934 р. (група ASSA ABLOY)",
+      "en": "Renate (Milan), Italy · Founded 1934 (ASSA ABLOY Group)",
+      "ru": "Ренате (Милан), Италия · Основано в 1934 г. (ASSA ABLOY)",
+      "ar": "ريناتي (ميلانو)، إيطاليا · تأسست عام 1934"
+    },
+    "leadTime": {
+      "uk": "5–10 тижнів (колекції Valli та авторська преміум-лінія Fusital від архітекторів світу)",
+      "en": "5–10 weeks Valli & Fusital bespoke Milan designer brass supply",
+      "ru": "5–10 недель (поставка авторских ручек Fusital / Valli из Брианцы, Италия)",
+      "ar": "5–10 أسابيع لتوريد مقابض Valli ومجموعة Fusital الإيطالية الفاخرة بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Дверна фурнітура",
+      "en": "Door Hardware",
+      "ru": "Дверная фурнитура",
+      "ar": "إكسسوارات الأبواب والأقفال"
+    },
+    "cardMeta": {
+      "uk": "Італія · Fusital Signatures",
+      "en": "Italy · Fusital Collector Editions",
+      "ru": "Италия · Иконы Fusital: Zaha Hadid H356, Citterio, Norman Foster",
+      "ar": "إيطاليا · إصدارات Fusital النحتية"
+    },
+    "summary": {
+      "uk": "Встановлюємо в знакових резиденціях Дубая ручки заснованого у 1934 році бренду Valli та його високої дизайнерської лінії Fusital, створеної під егідою Frank…",
+      "en": "Placing 90 years of Italian heritage onto villa doors through Valli’s prestigious Fusital collection — limited architectural brass forms penned by Frank Gehry,…",
+      "ru": "Оснащаем флагманские резиденции Дубая ручками Valli и высокой линии Fusital (созданной при участии Захи Хадид, Фрэнка Гери, Антонио Читтерио и Ренцо Пиано) с…",
+      "ar": "نرتقي بمقابض الأبواب في دبي عبر تصاميم Valli الإيطالية وسلسلة Fusital الحصرية التي أبدعها فرانك جيري وزها حديد ورينزو بيانو."
+    },
+    "productTypes": {
+      "uk": [
+        "Fusital Signatures (H356 Zaha Hadid, H317 Foster, H354 Citterio)",
+        "Valli Slim Rosette 5 mm & Flush Trim (лаконічні лінії)",
+        "PVD Brushed / Nikrall & Biocote® Antimicrobial Protection"
+      ],
+      "en": [
+        "Fusital Collector Editions (Zaha Hadid, Foster, Citterio, Gehry)",
+        "Valli Slim 5 mm Rosettes & Recessed Concealed Trims",
+        "PVD Bronze, Matte Gold, Nikrall Chrome & Silver-Ion BioCote®"
+      ],
+      "ru": [
+        "Иконы Fusital: Zaha Hadid H356, Citterio, Norman Foster",
+        "Утончённые розетки Valli (5 мм) и квадратные минимал-серии",
+        "Финиши PVD (тёмная бронза, светлое золото) и BioCote®"
+      ],
+      "ar": [
+        "إصدارات Fusital النحتية (زها حديد، فوستر، شيتيريو)",
+        "وردات Valli النحيفة 5 مم والتصاميم المعاصرة المسطحة",
+        "تشطيبات PVD (برونز، ذهب مطفي، كروم نيكرال) وحماية BioCote®"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "olivari",
+      "colombo-design",
+      "fsb"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "door-hardware"
+  },
+  {
+    "id": "brand-d-line",
+    "slug": "d-line",
+    "code": "132",
+    "name": "d line",
+    "aliases": [
+      "d line",
+      "d-line",
+      "dline",
+      "д лайн",
+      "دي لاين"
+    ],
+    "publicationStatus": "published",
+    "category": "door-hardware",
+    "categories": [
+      "door-hardware",
+      "sanitaryware"
+    ],
+    "founded": "1971",
+    "country": {
+      "uk": "Данія",
+      "en": "Denmark",
+      "ru": "Дания",
+      "ar": "الدنمارك"
+    },
+    "origin": {
+      "uk": "Копенгаген, Данія · Засновано в 1971 р. (дизайн Кнуда Гольсхера)",
+      "en": "Copenhagen, Denmark · Founded 1971 by Knud Holscher",
+      "ru": "Копенгаген, Дания · Основано в 1971 г. Кнудом Хольсхером",
+      "ar": "كوبنهاغن، الدنمارك · تأسست عام 1971"
+    },
+    "leadTime": {
+      "uk": "6–10 тижнів (данська архітектурна фурнітура з морської сталі AISI 316 і латуні)",
+      "en": "6–10 weeks Copenhagen AISI 316 marine steel & PVD hardware supply",
+      "ru": "6–10 недель (поставка датской фурнитуры и аксессуаров из морской стали 316)",
+      "ar": "6–10 أسابيع لتوريد إكسسوارات ومقابض d line الدنماركية من الفولاذ البحري 316 لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Дверна фурнітура",
+      "en": "Door Hardware",
+      "ru": "Дверная фурнитура",
+      "ar": "إكسسوارات الأبواب والأقفال"
+    },
+    "cardMeta": {
+      "uk": "Данія · Knud Holscher Original",
+      "en": "Denmark · Knud Holscher Icon Series",
+      "ru": "Дания · Культовая классика Кнуда Хольсхера",
+      "ar": "الدنمارك · مجموعة كنود هولشر الأيقونية"
+    },
+    "summary": {
+      "uk": "Захищаємо прибережні вілли на Palm Jumeirah та сучасні лофти фурнітурою d line роботи Кнуда Гольсхера й Бʼярке Інгельса: ідеально рівні вигини зі сталі AISI…",
+      "en": "Armoring beachfront Palm Jumeirah residences and crisp architectural towers with d line hardware penned by Knud Holscher and Bjarke Ingels — non-corrosive AISI…",
+      "ru": "Оснащаем приморские резиденции и современные объекты Дубая эталонной датской фурнитурой d line (от Кнуда Хольсхера и BIG): ручки-трубки, штанги и аксессуары для…",
+      "ar": "نجهز الفلل الشاطئية في نخلة جميرا والأبراج المعاصرة بإكسسوارات d line المصممة على يد كنود هولشر و BIG من الفولاذ البحري الصامد AISI 316L."
+    },
+    "productTypes": {
+      "uk": [
+        "Knud Holscher Original (L-ручка, U-ручка і довгі вхідні скоби)",
+        "QTOO & Asia / Minimalist Bathware (аксесуари санвузлів в єдиному стилі)",
+        "PVD Brushed Brass / Charcoal / BIG Handle Collection"
+      ],
+      "en": [
+        "Knud Holscher Icon Series (14 / 16 / 19 mm Tubular Levers)",
+        "QTOO Modular Bath Faucets & Architectural Wall Accessories",
+        "PVD Satin Gold/Charcoal & BIG (Bjarke Ingels) Handles"
+      ],
+      "ru": [
+        "Культовая классика Кнуда Хольсхера (сечения 14 / 16 / 19 мм)",
+        "Коллекция ванной комнаты (крючки, держатели, ёршики и смесители QTOO)",
+        "Линия BIG (Бьярке Ингельс) и покрытия PVD (латунь, графит)"
+      ],
+      "ar": [
+        "مجموعة كنود هولشر الأيقونية (أقطار 14 و 16 و 19 مم)",
+        "تجهيزات الحمامات وخلاطات QTOO المتطابقة في التصميم",
+        "مجموعة BIG (بياركي إنجلز) وتشطيبات PVD الذهبية والداكنة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "fsb",
+      "olivari",
+      "valli"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "dubai-palm-jumeirah",
+      "skyline-penthouse"
+    ],
+    "detailModule": "door-hardware"
+  },
+  {
+    "id": "brand-dormakaba",
+    "slug": "dormakaba",
+    "code": "133",
+    "name": "dormakaba",
+    "aliases": [
+      "dormakaba",
+      "Dorma",
+      "Kaba",
+      "Дормакаба",
+      "Дорма",
+      "دورماكابا"
+    ],
+    "publicationStatus": "published",
+    "category": "door-hardware",
+    "categories": [
+      "door-hardware",
+      "doors-partitions"
+    ],
+    "founded": "2015",
+    "country": {
+      "uk": "Швейцарія",
+      "en": "Switzerland",
+      "ru": "Швейцария",
+      "ar": "سويسرا"
+    },
+    "origin": {
+      "uk": "Рюмланг (Цюрих), Швейцарія · Злиття 2015 р. (Dorma 1908 + Kaba 1862)",
+      "en": "Rümlang (Zurich), Switzerland · Merged 2015 (1862 / 1908)",
+      "ru": "Рюмланг (Цюрих), Швейцария · Слияние 2015 г. (Kaba 1862 + Dorma 1908)",
+      "ar": "روملانغ (زيورخ)، سويسرا · اندماج 2015 (جذور منذ 1862 / 1908)"
+    },
+    "leadTime": {
+      "uk": "4–8 тижнів (приховані доводчики ITS 96, автоматика й системи доступу в Дубаї)",
+      "en": "4–8 weeks Swiss-German concealed ITS 96 closers & access supply",
+      "ru": "4–8 недель (поставка скрытых доводчиков ITS 96, петлей-рельсов MUTO и замков)",
+      "ar": "4–8 أسابيع لتوريد أنظمة الإغلاق المخفية ITS 96 والتحكم بالدخول بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Дверна фурнітура",
+      "en": "Door Hardware",
+      "ru": "Дверная фурнитура",
+      "ar": "إكسسوارات الأبواب والأقفال"
+    },
+    "cardMeta": {
+      "uk": "Швейцарія · ITS 96",
+      "en": "Switzerland · ITS 96 Completely Concealed Cam-Action Closer",
+      "ru": "Швейцария · Скрытый доводчик ITS 96",
+      "ar": "سويسرا · المغلق المخفي تماماً ITS 96 بتقنية Cam-Action"
+    },
+    "summary": {
+      "uk": "Інтегруємо невидимі технології руху дверей, що поєднують понад 150 років німецької та швейцарської точності: врізні доводчики ITS 96 (від 40 мм дверного…",
+      "en": "Embedding invisible architectural motion borne from over 150 years of Swiss-German engineering: completely concealed ITS 96 cam closers inside the door edge,…",
+      "ru": "Оснащаем элитные объекты незаметной механикой высшего класса: полностью утопленный в верхний торец двери доводчик ITS 96, бесступенчатая лёгкость Cam-Action (TS…",
+      "ar": "ندمج تقنيات الحركة الصامتة من إرث سويسري ألماني يمتد لـ 150 عاماً: مغلقات ITS 96 المخفية تماماً داخل حافة الباب، ونظام TS 93 المرن، وسكك MUTO للأبواب الزجاجية."
+    },
+    "productTypes": {
+      "uk": [
+        "ITS 96 (повністю прихований кулачковий доводчик у полотно)",
+        "MUTO & Agile (розсувні скляні системи без автоматики і з DORMOTION)",
+        "TS 93 Cam-Action & ED 100/250 + Exivo / Saffire Smart Access"
+      ],
+      "en": [
+        "ITS 96 Completely Concealed Cam-Action Closer",
+        "MUTO Premium Manual Sliding Glass & Dormotion Dampeners",
+        "TS 93 Designer Track Closer & Exivo/Kaba Digital Access"
+      ],
+      "ru": [
+        "Скрытый доводчик ITS 96 (полностью внутри полотна)",
+        "Системы для безрамного стекла MUTO с плавным доводчиком DORMOTION",
+        "Серия TS 93 (Contur Design) и автоматизация/контроль доступа Exivo"
+      ],
+      "ar": [
+        "المغلق المخفي تماماً ITS 96 بتقنية Cam-Action",
+        "أنظمة MUTO للأبواب الزجاجية المنزلقة مع مخمد Dormotion",
+        "مغلقات TS 93 المصممة وأنظمة الأتمتة والدخول الذكي Exivo"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "assa-abloy",
+      "fsb",
+      "adl"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "technical-supervision"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "zurich-loft",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "door-hardware"
+  },
+  {
+    "id": "brand-assa-abloy",
+    "slug": "assa-abloy",
+    "code": "134",
+    "name": "ASSA ABLOY",
+    "aliases": [
+      "ASSA ABLOY",
+      "Abloy",
+      "Асса Аблой",
+      "Аблой",
+      "اسا ابلوي"
+    ],
+    "publicationStatus": "published",
+    "category": "door-hardware",
+    "categories": [
+      "door-hardware",
+      "smart-home"
+    ],
+    "founded": "1994",
+    "country": {
+      "uk": "Швеція",
+      "en": "Sweden",
+      "ru": "Швеция",
+      "ar": "السويد"
+    },
+    "origin": {
+      "uk": "Стокгольм, Швеція / Фінляндія · Обʼєднання 1994 р. (ASSA 1881 + Abloy 1907)",
+      "en": "Stockholm, Sweden · Founded 1994 (roots 1881 & 1907)",
+      "ru": "Стокгольм, Швеция · Объединение 1994 г. (ASSA 1881 и Abloy 1907)",
+      "ar": "ستوكهولم، السويد · تأسست 1994 (جذور منذ 1881 و 1907)"
+    },
+    "leadTime": {
+      "uk": "5–9 тижнів (майстер-системи циліндрів Abloy PROTEC2, електронні замки та доводчики)",
+      "en": "5–9 weeks bespoke Abloy PROTEC2 master-keying & smart locks",
+      "ru": "5–9 недель (расчёт и сборка мастер-систем Abloy PROTEC2, электрозащёлок и замков)",
+      "ar": "5–9 أسابيع لبرمجة وتوريد أنظمة المفاتيح الماستر Abloy PROTEC2 والأقفال الذكية بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Дверна фурнітура",
+      "en": "Door Hardware",
+      "ru": "Дверная фурнитура",
+      "ar": "إكسسوارات الأبواب والأقفال"
+    },
+    "cardMeta": {
+      "uk": "Швеція · Abloy PROTEC2 & CLIQ™",
+      "en": "Sweden · Abloy PROTEC2® Rotating-Disc & CLIQ™ Hybrid Electromechanical Keys",
+      "ru": "Швеция · Мастер-системы на базе Abloy PROTEC2 и умного ключа CLIQ™",
+      "ar": "السويد · أنظمة المفاتيح الماستر Abloy PROTEC2 وتقنية CLIQ™ الهجينة"
+    },
+    "summary": {
+      "uk": "Проєктуємо ієрархію безпеки резиденцій без важких звʼязок ключів: запатентовані дискові циліндри Abloy PROTEC2 без пружин (несприйнятливі до піску та відмичок),…",
+      "en": "Engineering uncluttered estate security without heavy key rings: virtually unpickable, spring-free Abloy PROTEC2 rotating disc cylinders unaffected by desert…",
+      "ru": "Избавляем владельцев вилл от огромных связок ключей: строим пирамиду доступа (один мастер-ключ хозяина открывает всё, а ключ персонала/охраны — только техзоны)…",
+      "ar": "نصمم منظومة أمان هرمية للقصور دون تكدس المفاتيح: مفتاح واحد للمالك يفتح كافة الأجنحة ومفاتيح محددة للصيانة والموظفين، بالاعتماد على أسطوانات Abloy PROTEC2…"
+    },
+    "productTypes": {
+      "uk": [
+        "Abloy PROTEC2 & CLIQ™ (дискові циліндри та ієрархічні майстер-системи)",
+        "EL460 / EL560 / Моторизовані електромеханічні замки",
+        "High-Security Escutcheons, Yale Linus / Access & ANSI/EN Cases"
+      ],
+      "en": [
+        "Abloy PROTEC2® Rotating-Disc & CLIQ™ Hybrid Electromechanical Keys",
+        "Abloy Motorized High-Security Electric Locks (Crestron / KNX Ready)",
+        "Armored Lock Cases, Security Escutcheons & Smart Residence Access"
+      ],
+      "ru": [
+        "Мастер-системы на базе Abloy PROTEC2 и умного ключа CLIQ™",
+        "Моторизованные электромеханические замки для входных порталов",
+        "Врезные корпуса повышенной взломостойкости и умный доступ в номера/виллы"
+      ],
+      "ar": [
+        "أنظمة المفاتيح الماستر Abloy PROTEC2 وتقنية CLIQ™ الهجينة",
+        "الأقفال الكهروميكانيكية المزودة بمحرك والتكامل مع المنزل الذكي",
+        "أجسام الأقفال المحصنة ومجموعة التحكم الذكي للمساكن"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "dormakaba",
+      "fsb",
+      "olivari"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "door-hardware"
+  },
+  {
+    "id": "brand-schuco",
+    "slug": "schuco",
+    "code": "135",
+    "name": "Schüco",
+    "aliases": [
+      "Schuco",
+      "Schüco",
+      "Шуко",
+      "شوكو"
+    ],
+    "publicationStatus": "published",
+    "category": "windows-facades",
+    "categories": [
+      "windows-facades"
+    ],
+    "founded": "1951",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Білефельд, Німеччина · Засновано в 1951 р.",
+      "en": "Bielefeld, Germany · Founded 1951",
+      "ru": "Билефельд, Германия · Основано в 1951 г.",
+      "ar": "بيلفيلد، ألمانيا · تأسست عام 1951"
+    },
+    "leadTime": {
+      "uk": "8–14 тижнів (німецьке профілювання Schüco ASE 67 PD, AWS 90, фасади FWS та монтаж під вітрове навантаження ОАЕ)",
+      "en": "8–14 weeks Schüco ASE 67 PD Panorama & Gulf thermal fabrication",
+      "ru": "8–14 недель (профиль Schüco с термомостом под солнце и ветер Дубая)",
+      "ar": "8–14 أسبوعاً لتصنيع أنظمة Schüco الألمانية بعزل حراري ومقاومة رياح دبي"
+    },
+    "categoryLabel": {
+      "uk": "Віконні та фасадні системи",
+      "en": "Windows & Facade Systems",
+      "ru": "Оконные и фасадные системы",
+      "ar": "أنظمة النوافذ والواجهات الزجاجية"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · ASE 67 PD & ASS 77 PD.HI",
+      "en": "Germany · ASE 67 PD Panorama Design & Automated ASS 77 PD.SI Sliders",
+      "ru": "Германия · Панорамные порталы Schüco ASE 67 PD",
+      "ar": "ألمانيا · أنظمة السحب البانورامية ASE 67 PD المخفية الإطار"
+    },
+    "summary": {
+      "uk": "Склімо вілли в ОАЕ сертифікованими німецькими профілями Schüco з урахуванням жорсткого вітрового навантаження, піщаних бурь та сонячної радіації: панорамний ASE…",
+      "en": "Engineering complete Gulf villa envelopes with certified German Schüco profiles calibrated for desert heat, coastal gusts and solar radiation: ultra-slim 31 mm…",
+      "ru": "Проектируем и монтируем остекление вилл Дубая на системах Schüco: панорамные раздвижные стены ASE 67 PD с безбарьерным порогом, высокогерметичные окна AWS от…",
+      "ar": "ننفذ واجهات الفلل في دبي بأنظمة Schüco الألمانية المقاومة للحرارة العالية والرياح والغبار: أبواب ASE 67 PD البانورامية بعتبة مسطحة تماماً ونوافذ AWS المعزولة."
+    },
+    "productTypes": {
+      "uk": [
+        "ASE 67 PD & ASS 77 PD.HI (панорамний безрамний розсув)",
+        "AWS 90 SI+ / AWS 75 BS.HI (вікна високої тиші й теплоізоляції)",
+        "FWS 50 / FWS 60 та Двері AD UP (вітражні фасади й вхідні портали)"
+      ],
+      "en": [
+        "ASE 67 PD Panorama Design & Automated ASS 77 PD.SI Sliders",
+        "AWS 90 SI+ Thermal & AWS 75 BlockSystem Concealed-Sash Windows",
+        "FWS 50 / 60 Curtain Walling & AD UP High-Traffic Entry Doors"
+      ],
+      "ru": [
+        "Панорамные порталы Schüco ASE 67 PD (скрытая рама в полу и стене)",
+        "Энергоэффективные окна AWS 90 / AWS 75 со скрытой створкой (BS)",
+        "Стоечно-ригельные фасады FWS 50/60 и входные двери AD UP 75/90"
+      ],
+      "ar": [
+        "أنظمة السحب البانورامية ASE 67 PD المخفية الإطار",
+        "نوافذ AWS 90 و AWS 75 ذات الضلفة المخفية والعزل العالي",
+        "الواجهات الزجاجية الهيكلية FWS 50/60 وبوابات الدخول AD UP"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "reynaers",
+      "sky-frame",
+      "technal"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "zurich-loft"
+    ],
+    "detailModule": "windows-facades"
+  },
+  {
+    "id": "brand-reynaers",
+    "slug": "reynaers",
+    "code": "136",
+    "name": "Reynaers",
+    "aliases": [
+      "Reynaers",
+      "Reynaers Aluminium",
+      "Рейнарс",
+      "رينرز"
+    ],
+    "publicationStatus": "published",
+    "category": "windows-facades",
+    "categories": [
+      "windows-facades"
+    ],
+    "founded": "1965",
+    "country": {
+      "uk": "Бельгія",
+      "en": "Belgium",
+      "ru": "Бельгия",
+      "ar": "بلجيكا"
+    },
+    "origin": {
+      "uk": "Дюффель (Антверпен), Бельгія · Засновано в 1965 р.",
+      "en": "Duffel (Antwerp), Belgium · Founded 1965",
+      "ru": "Дюффель (Антверпен), Бельгия · Основано в 1965 г.",
+      "ar": "دوفيل (أنتويرب)، بلجيكا · تأسست عام 1965"
+    },
+    "leadTime": {
+      "uk": "8–12 тижнів (ультратонкі моторизовані розсуви Hi-Finity, MasterPatio, SlimLine 38 з Бельгії)",
+      "en": "8–12 weeks Belgian Hi-Finity motorized sliders & MasterLine supply",
+      "ru": "8–12 недель (системы Hi-Finity 26 мм, MasterPatio и сталь-лук SlimLine 38)",
+      "ar": "8–12 أسبوعاً لتوريد أنظمة Reynaers البلجيكية النحيفة Hi-Finity بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Віконні та фасадні системи",
+      "en": "Windows & Facade Systems",
+      "ru": "Оконные и фасадные системы",
+      "ar": "أنظمة النوافذ والواجهات الزجاجية"
+    },
+    "cardMeta": {
+      "uk": "Бельгія · Hi-Finity",
+      "en": "Belgium · Hi-Finity Motorized 26 mm Glass Walls & Open Corners",
+      "ru": "Бельгия · Флагман Hi-Finity",
+      "ar": "بلجيكا · نظام Hi-Finity"
+    },
+    "summary": {
+      "uk": "Реалізуємо масштабні безколонні виходи на тераси в ОАЕ через фірмові системи з Дюффеля: ультратонка моторизована розсувка Hi-Finity до 4 м заввишки (з кутом, що…",
+      "en": "Opening sweeping column-free indoor-outdoor spaces in Dubai via Antwerp’s Hi-Finity motorized 4 m glass walls (including open-corner configurations!),…",
+      "ru": "Создаём «исчезающие» стены до 4 метров высоты на базе Reynaers Hi-Finity — со скрытым электроприводом створок по 750 кг, открытым безрамным углом 90° и…",
+      "ar": "ننفذ فتحات معمارية بلا أعمدة في دبي عبر نظام Hi-Finity الآلي حتى ارتفاع 4 أمتار وقدرة حمل 750 كجم للضلفة مع خيار الزاوية المفتوحة كلياً 90 درجة."
+    },
+    "productTypes": {
+      "uk": [
+        "Hi-Finity (ультратонкі панорами 26 мм і відкритий кут)",
+        "MasterPatio & MasterLine 8 / 10 (теплі підйомно-розсувні системи)",
+        "SlimLine 38 (сталевий витончений переплет Steel-Look)"
+      ],
+      "en": [
+        "Hi-Finity Motorized 26 mm Glass Walls & Open Corners",
+        "MasterPatio Lift-Slide & MasterLine 8/10 High-Insulation Windows",
+        "SlimLine 38 Ferro Steel-Look Windows & Interior/Exterior Portals"
+      ],
+      "ru": [
+        "Флагман Hi-Finity (стойка 26 мм, открытый угол и электропривод)",
+        "Тёплая система MasterPatio и окна MasterLine 8/10",
+        "Архитектурный минимал-профиль SlimLine 38 (эстетика кованой стали)"
+      ],
+      "ar": [
+        "نظام Hi-Finity (فاصل 26 مم، زوايا مفتوحة، وأتمتة كاملة)",
+        "أنظمة الرفع والسحب MasterPatio ونوافذ MasterLine 8/10 المعزولة",
+        "نظام SlimLine 38 بمظهر الفولاذ المعماري النحيف"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "schuco",
+      "sky-frame",
+      "vitrocsa"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "zurich-loft"
+    ],
+    "detailModule": "windows-facades"
+  },
+  {
+    "id": "brand-technal",
+    "slug": "technal",
+    "code": "137",
+    "name": "Technal",
+    "aliases": [
+      "Technal",
+      "Текналь",
+      "Технал",
+      "تكنال"
+    ],
+    "publicationStatus": "published",
+    "category": "windows-facades",
+    "categories": [
+      "windows-facades"
+    ],
+    "founded": "1960",
+    "country": {
+      "uk": "Франція",
+      "en": "France",
+      "ru": "Франция",
+      "ar": "فرنسا"
+    },
+    "origin": {
+      "uk": "Тулуза, Франція · Засновано в 1960 р. (Hydro Group)",
+      "en": "Toulouse, France · Founded 1960 (Hydro Building Systems)",
+      "ru": "Тулуза, Франция · Основано в 1960 г.",
+      "ar": "تولوز، فرنسا · تأسست عام 1960"
+    },
+    "leadTime": {
+      "uk": "7–12 тижнів (французька передова екструзія ARTLINE XL 26 мм, Lumeal, SOLEAL у Дубаї)",
+      "en": "7–12 weeks French Hydro-aluminum ARTLINE XL & Lumeal glazing supply",
+      "ru": "7–12 недель (французские панорамы ARTLINE XL, скрытые рамы Lumeal и SOLEAL)",
+      "ar": "7–12 أسبوعاً لتوريد أنظمة Technal الفرنسية العازلة ومقاطع ARTLINE XL لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Віконні та фасадні системи",
+      "en": "Windows & Facade Systems",
+      "ru": "Оконные и фасадные системы",
+      "ar": "أنظمة النوافذ والواجهات الزجاجية"
+    },
+    "cardMeta": {
+      "uk": "Франція · ARTLINE XL",
+      "en": "France · ARTLINE XL Minimalist Sliders",
+      "ru": "Франция · Флагман ARTLINE XL",
+      "ar": "فرنسا · أبواب ARTLINE XL البانورامية"
+    },
+    "summary": {
+      "uk": "Інтегруємо у клімат ОАЕ бездоганну французьку школу скління з Тулузи (концерн Hydro): рекордні по висоті розсуви ARTLINE XL із 26 мм імпостом (до 4,5 м),…",
+      "en": "Translating Toulouse precision (backed by Hydro’s low-carbon metallurgy) into Dubai desert villas via 4.5 m ARTLINE XL panorama walls with crisp 26 mm stiles,…",
+      "ru": "Внедряем французские системы от инженеров из Тулузы (входит в гигант Hydro): сверхвысокие порталы ARTLINE XL (до 4,5 метров при переплёте 26 мм), серию со…",
+      "ar": "ننفذ واجهات الفلل في دبي بتقنية تولوز الفرنسية (تحت مظلة مجموعة Hydro): أبواب ARTLINE XL بارتفاع يصل إلى 4.5 أمتار وبفاصل 26 مم، ونظام Lumeal المخفي من سبائك…"
+    },
+    "productTypes": {
+      "uk": [
+        "ARTLINE XL (ультратонкі панорамні розсуви до 4,5 м заввишки)",
+        "LUMEAL & LUMEAL XXL (розсувні двері з прихованою стулкою та безпечним провітрюванням)",
+        "SOLEAL Next Windows & GEODE Facades (екологічні вікна та вітражі)"
+      ],
+      "en": [
+        "ARTLINE XL Minimalist Sliders (4.5 m Height / 26 mm Interlock)",
+        "Lumeal & Lumeal XXL Concealed-Sash Thermal Sliders",
+        "SOLEAL Next Concealed Casements & GEODE High-Rise Facade Grid"
+      ],
+      "ru": [
+        "Флагман ARTLINE XL (высота 4,5 м, видимый стык 26 мм, вес 500–1200 кг)",
+        "Раздвижная система Lumeal со скрытой створкой (класс тишины 39 dB)",
+        "Эко-окна SOLEAL Next (Hydro CIRCAL) и витражные фасады GEODE"
+      ],
+      "ar": [
+        "أبواب ARTLINE XL البانورامية (ارتفاع حتى 4.5 م وفاصل 26 مم)",
+        "نظام Lumeal XXL المنزلق ذو الضلفة المخفية والعزل الصوتي",
+        "نوافذ SOLEAL Next المستدامة وواجهات GEODE الزجاجية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "reynaers",
+      "schuco",
+      "minimal-windows"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "zurich-loft"
+    ],
+    "detailModule": "windows-facades"
+  },
+  {
+    "id": "brand-aluprof",
+    "slug": "aluprof",
+    "code": "138",
+    "name": "Aluprof",
+    "aliases": [
+      "Aluprof",
+      "Алупроф",
+      "الوبروف"
+    ],
+    "publicationStatus": "published",
+    "category": "windows-facades",
+    "categories": [
+      "windows-facades"
+    ],
+    "founded": "1951",
+    "country": {
+      "uk": "Польща",
+      "en": "Poland",
+      "ru": "Польша",
+      "ar": "بولندا"
+    },
+    "origin": {
+      "uk": "Бєльсько-Бяла, Польща · Засновано в 1951 р. (сучасний бренд 2006 р., Grupa Kęty)",
+      "en": "Bielsko-Biała, Poland · Founded 1951 / Aluprof 2006",
+      "ru": "Бельско-Бяла, Польша · Основано в 1951 г. (Aluprof с 2006 г.)",
+      "ar": "بيلسكو بياوا، بولندا · تأسست 1951 / الوبروف 2006"
+    },
+    "leadTime": {
+      "uk": "6–10 тижнів (високоефективні панорами MB-Skyline Type R 4м, MB-SR50N і MB-86N із Європи)",
+      "en": "6–10 weeks European MB-Skyline Type R & thermal facade delivery",
+      "ru": "6–10 недель (поставка европейских порталов MB-Skyline 4м, фасадов MB-SR50N)",
+      "ar": "6–10 أسابيع لتوريد أنظمة Aluprof الأوروبية MB-Skyline والواجهات لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Віконні та фасадні системи",
+      "en": "Windows & Facade Systems",
+      "ru": "Оконные и фасадные системы",
+      "ar": "أنظمة النوافذ والواجهات الزجاجية"
+    },
+    "cardMeta": {
+      "uk": "Польща · MB-Skyline Type R",
+      "en": "Poland · MB-Skyline Type R Concealed-Frame 25 mm Panorama Sliders",
+      "ru": "Польша · Флагман MB-Skyline Type R",
+      "ar": "بولندا · أبواب MB-Skyline Type R البانورامية"
+    },
+    "summary": {
+      "uk": "Застосовуємо рішення одного з провідних екструзійних заводів Європи — Grupa Kęty / Aluprof — для високого скління вілл в ОАЕ: моторизовані розсувні стіни…",
+      "en": "Delivering monumental European facade engineering from Poland’s Aluprof Group into Dubai residential developments: 4-meter MB-Skyline Type R concealed-frame 25…",
+      "ru": "Оснащаем виллы и коммерческие здания Дубая системами крупнейшего европейского концерна Aluprof: безрамочный портал MB-Skyline Type R высотой 4 м (стойка всего 25…",
+      "ar": "ننفذ واجهات الفلل في دبي بأنظمة Aluprof الأوروبية: أبواب MB-Skyline Type R المخفية بارتفاع 4 أمتار وفاصل 25 مم، وواجهات MB-SR50N المعتمدة لأقصى كفاءة حرارية."
+    },
+    "productTypes": {
+      "uk": [
+        "MB-Skyline Type R (прихована рама, 25 мм перетин і до 4 м заввишки)",
+        "MB-SR50N HI+ & MB-SR60N (пасивні вітражні й атріумні фасади)",
+        "MB-86N / MB-104 Passive & MB-78EI (теплі вікна та вогнестійкі блоки)"
+      ],
+      "en": [
+        "MB-Skyline Type R Concealed-Frame 25 mm Panorama Sliders",
+        "MB-SR50N HI+ Mullion-Transom & Passive Structural Curtain Walls",
+        "MB-86N SI Thermal Windows, MB-104 Passive & MB-78EI Fire Partitions"
+      ],
+      "ru": [
+        "Флагман MB-Skyline Type R (высота 4 м, стойка 25 мм, моторизация 1200 кг)",
+        "Высокоизолированные фасады MB-SR50N HI+ (Passive House) и структурка EF",
+        "Тёплые окна MB-86N, входные двери MB-104 и огнестойкие перегородки MB-78EI"
+      ],
+      "ar": [
+        "أبواب MB-Skyline Type R البانورامية (ارتفاع 4 م، فاصل 25 مم)",
+        "واجهات MB-SR50N HI+ الهيكلية المعتمدة لأعلى عزل حراري",
+        "نوافذ MB-86N المعزولة، أنظمة MB-104 السلبية، وفواصل الحريق MB-78EI"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "schuco",
+      "cortizo",
+      "reynaers"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "dubai-palm-jumeirah",
+      "skyline-penthouse"
+    ],
+    "detailModule": "windows-facades"
+  },
+  {
+    "id": "brand-cortizo",
+    "slug": "cortizo",
+    "code": "139",
+    "name": "Cortizo",
+    "aliases": [
+      "Cortizo",
+      "Кортизо",
+      "Кортізо",
+      "كورتيزو"
+    ],
+    "publicationStatus": "published",
+    "category": "windows-facades",
+    "categories": [
+      "windows-facades"
+    ],
+    "founded": "1972",
+    "country": {
+      "uk": "Іспанія",
+      "en": "Spain",
+      "ru": "Испания",
+      "ar": "إسبانيا"
+    },
+    "origin": {
+      "uk": "Падрон (Галісія), Іспанія · Засновано в 1972 р.",
+      "en": "Padrón (Galicia), Spain · Founded 1972",
+      "ru": "Падрон (Галисия), Испания · Основано в 1972 г.",
+      "ar": "بادرون (غاليسيا)، إسبانيا · تأسست عام 1972"
+    },
+    "leadTime": {
+      "uk": "7–11 тижнів (хітова іспанська система COR Vision / COR Vision Plus 20–25 мм і 4 м висоти)",
+      "en": "7–11 weeks Spanish COR Vision / Plus 25 mm & architectural glazing supply",
+      "ru": "7–11 недель (испанские минимал-порталы COR Vision Plus 25 мм высотой до 4 м)",
+      "ar": "7–11 أسبوعاً لتوريد أنظمة Cortizo الإسبانية البانورامية COR Vision لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Віконні та фасадні системи",
+      "en": "Windows & Facade Systems",
+      "ru": "Оконные и фасадные системы",
+      "ar": "أنظمة النوافذ والواجهات الزجاجية"
+    },
+    "cardMeta": {
+      "uk": "Іспанія · COR Vision & COR Vision Plus",
+      "en": "Spain · COR Vision & Motorized COR Vision Plus",
+      "ru": "Испания · Хиты COR Vision и COR Vision Plus",
+      "ar": "إسبانيا · أبواب COR Vision و COR Vision Plus"
+    },
+    "summary": {
+      "uk": "Приносимо перевірену на віллах Марбельї та Балеарів сонячну архітектуру Галісії в ОАЕ: рекордно вузькі 20-міліметрові профілі COR Vision і моторизовану версію…",
+      "en": "Bringing Marbella & Mediterranean sun-belt engineering directly into Dubai villas: Cortizo’s landmark 20 mm COR Vision sliders and 4 m motorized COR Vision Plus…",
+      "ru": "Переносим эталон курортных вилл Марбельи в Дубай: устанавливаем сверхтонкую раздвижку COR Vision (видимый стык всего 20 мм!) и мощную COR Vision Plus до 4 метров…",
+      "ar": "ننقل خبرة الفلل المتوسطية في ماربيا إلى دبي عبر أنظمة Cortizo: أبواب COR Vision بفاصل وسطي 20 مم فقط، ونظام COR Vision Plus بارتفاع 4 أمتار وخيار إخفاء الضلفة في…"
+    },
+    "productTypes": {
+      "uk": [
+        "COR Vision & COR Vision Plus (94% скла, стик 20 / 25 мм)",
+        "COR 80 Hidden Sash & COR 70 Industrial (тихі вікна й сталь-ефект)",
+        "TP 52 Facade & Millennium Plus Doors (атріумні вітражі й вхідні двері)"
+      ],
+      "en": [
+        "COR Vision (20 mm) & Motorized COR Vision Plus (25 mm / 4 m)",
+        "COR 80 Hidden Sash Acoustic Windows & Heritage Steel-Look Lines",
+        "TP 52 Aluminum Curtain Walls & Millennium 80 Entrance Portals"
+      ],
+      "ru": [
+        "Хиты COR Vision (20 мм) и COR Vision Plus (до 4 м высоты)",
+        "Окна со скрытой створкой COR 80 и винтажный профиль COR 70 Industrial",
+        "Витражный фасад TP 52 и мощные входные двери Millennium Plus"
+      ],
+      "ar": [
+        "أبواب COR Vision (فاصل 20 مم) و COR Vision Plus (ارتفاع 4 أمتار)",
+        "نوافذ COR 80 ذات الضلفة المخفية وإطارات COR 70 الكلاسيكية",
+        "واجهات TP 52 الزجاجية وبوابات الدخول القوية Millennium Plus"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "aluprof",
+      "minimal-windows",
+      "reynaers"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "marbella-villa",
+      "dubai-palm-jumeirah",
+      "skyline-penthouse"
+    ],
+    "detailModule": "windows-facades"
+  },
+  {
+    "id": "brand-jansen",
+    "slug": "jansen",
+    "code": "140",
+    "name": "Jansen",
+    "aliases": [
+      "Jansen",
+      "Jansen Steel Systems",
+      "Янсен",
+      "جانسن"
+    ],
+    "publicationStatus": "published",
+    "category": "windows-facades",
+    "categories": [
+      "windows-facades",
+      "doors-partitions"
+    ],
+    "founded": "1923",
+    "country": {
+      "uk": "Швейцарія",
+      "en": "Switzerland",
+      "ru": "Швейцария",
+      "ar": "سويسرا"
+    },
+    "origin": {
+      "uk": "Оберрієт (Санкт-Галлен), Швейцарія · Засновано в 1923 р.",
+      "en": "Oberriet (St. Gallen), Switzerland · Founded 1923",
+      "ru": "Оберриет (Санкт-Галлен), Швейцария · Основано в 1923 г.",
+      "ar": "أوبيريت (سانت غالن)، سويسرا · تأسست عام 1923"
+    },
+    "leadTime": {
+      "uk": "10–14 тижнів (швейцарські сталеві системи Janisol Arte 2.0, фасад VISS і гальванозахист)",
+      "en": "10–14 weeks Swiss Janisol steel & VISS structural facade supply",
+      "ru": "10–14 недель (поставка и сборка швейцарской стали Janisol Arte 2.0 и VISS)",
+      "ar": "10–14 أسبوعاً لتصنيع أنظمة الفولاذ السويسرية Janisol و VISS وتوريدها لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Віконні та фасадні системи",
+      "en": "Windows & Facade Systems",
+      "ru": "Оконные и фасадные системы",
+      "ar": "أنظمة النوافذ والواجهات الزجاجية"
+    },
+    "cardMeta": {
+      "uk": "Швейцарія · Janisol Arte 2.0 & Janisol 2 / 4",
+      "en": "Switzerland · Janisol Arte 2.0 Ultra-Slim & Architectural Thermal Steel",
+      "ru": "Швейцария · Сверхтонкий тёплый профиль Janisol Arte 2.0",
+      "ar": "سويسرا · نظام Janisol Arte 2.0 الفولاذي فائق النحافة مع العزل الحراري"
+    },
+    "summary": {
+      "uk": "Реалізуємо найсміливіші архітектурні прольоти вілл, лофтів та вхідних груп у ОАЕ за допомогою справжньої швейцарської сталі з термомостом із Оберрієта:…",
+      "en": "Enabling daring architectural elevations across Dubai estates through genuine thermally broken Swiss steel: ultra-slender 25–40 mm Janisol Arte 2.0 profiles,…",
+      "ru": "Воплощаем смелые прозрачные пролёты с бескомпромиссной жёсткостью настоящей швейцарской стали: сверхтонкий тёплый профиль Janisol Arte 2.0, гигантские входные…",
+      "ar": "نحقق أكبر الامتدادات الزجاجية بأقصى صلابة إنشائية عبر الفولاذ السويسري المعزول حرارياً: مقاطع Janisol Arte 2.0 فائقة النحافة، أبواب الدخول الضخمة، وواجهات VISS."
+    },
+    "productTypes": {
+      "uk": [
+        "Janisol Arte 2.0 & Janisol 2 / 4 (ультратонкі теплі вікна й двері)",
+        "VISS Facade Systems (великопрольотні сталеві атріумні стійки)",
+        "Jansen Economy / Fire EI30–120 & Anti-Intrusion / Bullet Resistance"
+      ],
+      "en": [
+        "Janisol Arte 2.0 Ultra-Slim (25–40 mm) & Architectural Thermal Steel",
+        "VISS Structural Steel Curtain Walls (Ultra-High Free Spans)",
+        "Janisol Fire EI 30–120 & Certified Bullet/Blast-Resistant Portals"
+      ],
+      "ru": [
+        "Сверхтонкий тёплый профиль Janisol Arte 2.0 (видимая грань 25 мм)",
+        "Большепролётные витражи и купола VISS (до 8–10 метров пролёта)",
+        "Пожарные витражи Janisol / Pyrostrom EI 30–120 и пулестойкость FB4/FB6"
+      ],
+      "ar": [
+        "نظام Janisol Arte 2.0 الفولاذي فائق النحافة مع العزل الحراري",
+        "واجهات VISS الفولاذية للأمتدادات الشاهقة والأسقف الزجاجية",
+        "الواجهات المقاومة للحريق حتى EI 120 وأنظمة التحصين الأمني FB4/FB6"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "schuco",
+      "reynaers",
+      "sky-frame"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "skyline-penthouse",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "windows-facades"
+  },
+  {
+    "id": "brand-vitrocsa",
+    "slug": "vitrocsa",
+    "code": "141",
+    "name": "Vitrocsa",
+    "aliases": [
+      "Vitrocsa",
+      "Витрокса",
+      "Вітрокса",
+      "فيتروكسا"
+    ],
+    "publicationStatus": "published",
+    "category": "windows-facades",
+    "categories": [
+      "windows-facades"
+    ],
+    "founded": "1992",
+    "country": {
+      "uk": "Швейцарія",
+      "en": "Switzerland",
+      "ru": "Швейцария",
+      "ar": "سويسرا"
+    },
+    "origin": {
+      "uk": "Івердон-ле-Бен (Во), Швейцарія · Засновано в 1992 р.",
+      "en": "Yverdon-les-Bains (Vaud), Switzerland · Founded 1992",
+      "ru": "Ивердон-ле-Бен, Швейцария · Основано в 1992 г.",
+      "ar": "إيفردون ليه بان، سويسرا · تأسست عام 1992"
+    },
+    "leadTime": {
+      "uk": "14–20 тижнів (кастомний швейцарський шедевр: TH+ 18 мм, Guillotine, Turnable Corner)",
+      "en": "14–20 weeks bespoke Swiss Yverdon invisible-frame engineering",
+      "ru": "14–20 недель (эксклюзивный швейцарский проект Vitrocsa TH+ 18 мм / Guillotine)",
+      "ar": "14–20 أسبوعاً للتصنيع السويسري الخاص لأنظمة Vitrocsa فائقة الرقة بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Віконні та фасадні системи",
+      "en": "Windows & Facade Systems",
+      "ru": "Оконные и фасадные системы",
+      "ar": "أنظمة النوافذ والواجهات الزجاجية"
+    },
+    "cardMeta": {
+      "uk": "Швейцарія · Vitrocsa TH+ & 3001",
+      "en": "Switzerland · TH+ Thermally Broken 18 mm & Invisible Wall",
+      "ru": "Швейцария · Эталонная Vitrocsa TH+",
+      "ar": "سويسرا · نظام Vitrocsa TH+ العازل"
+    },
+    "summary": {
+      "uk": "Реалізуємо найчистіші архітектурні прорізи світу на віллах Emirates Hills та Jumeirah Bay: система Vitrocsa TH+ із найтоншим 18-міліметровим вертикальним…",
+      "en": "Installing the world’s original invisible-frame Swiss benchmark across Dubai flagship estates: Vitrocsa TH+ featuring razor-thin 18 mm stiles, vertical…",
+      "ru": "Строим эталонное безрамное остекление мира для уникальных вилл Дубая: культовая Vitrocsa TH+ со стыком всего 18 мм (при массе полотна до 1000 кг!), вертикальные…",
+      "ar": "ننفذ أصفى واجهات زجاجية في العالم لقصور دبي: أنظمة Vitrocsa السويسرية الأصلية بفاصل 18 مم فقط (قدرة 1000 كجم)، والجدران الصاعدة رأسياً Guillotine، والزوايا الدوارة."
+    },
+    "productTypes": {
+      "uk": [
+        "Vitrocsa TH+ & 3001 (рекордний 18-міліметровий вертикальний стик)",
+        "Vitrocsa Guillotine & Vertical Drop (вертикальне розсування стін)",
+        "Turnable Corner & Pivot + Curved (поворотні кути й радіусне скло)"
+      ],
+      "en": [
+        "TH+ Thermally Broken 18 mm & Invisible Wall (Up to 18 m² Panes)",
+        "Guillotine Vertical Retractable & Counterweighted Glass Facades",
+        "Turnable Corner® Stacked Wall & Ultra-Minimal Curved/Pivot Glazing"
+      ],
+      "ru": [
+        "Эталонная Vitrocsa TH+ (18 мм видимого стыка и до 18 м² единого стекла)",
+        "Подъёмная система Guillotine (стена целиком опускается в подпол или уходит вверх)",
+        "Запатентованный поворотный угол Turnable Corner® и радиусные двери"
+      ],
+      "ar": [
+        "نظام Vitrocsa TH+ العازل (فاصل 18 مم وألواح تصل لـ 18 متراً مربعاً)",
+        "نظام Guillotine الرأسي (ارتفاع أو هبوط الجدار الزجاجي بالكامل)",
+        "تقنية Turnable Corner® والواجهات المنحنية والمحورية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "sky-frame",
+      "minimal-windows",
+      "reynaers"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "skyline-penthouse"
+    ],
+    "detailModule": "windows-facades"
+  },
+  {
+    "id": "brand-sky-frame",
+    "slug": "sky-frame",
+    "code": "142",
+    "name": "Sky-Frame",
+    "aliases": [
+      "Sky-Frame",
+      "Sky Frame",
+      "Скай-Фрейм",
+      "Скайфрейм",
+      "سكاي فريم"
+    ],
+    "publicationStatus": "published",
+    "category": "windows-facades",
+    "categories": [
+      "windows-facades"
+    ],
+    "founded": "2002",
+    "country": {
+      "uk": "Швейцарія",
+      "en": "Switzerland",
+      "ru": "Швейцария",
+      "ar": "سويسرا"
+    },
+    "origin": {
+      "uk": "Фрауенфельд (Тургау), Швейцарія · Засновано в 2002 р. (R&G 1993)",
+      "en": "Frauenfeld (Thurgau), Switzerland · Founded 2002",
+      "ru": "Фрауэнфельд, Швейцария · Основано в 2002 г. (корни 1993)",
+      "ar": "فراونفيلد، سويسرا · تأسست عام 2002"
+    },
+    "leadTime": {
+      "uk": "14–18 тижнів (оригінальна швейцарська інженерія Sky-Frame 2/3, Pivot, Slope та Fly)",
+      "en": "14–18 weeks original Swiss Frauenfeld Sky-Frame fabrication",
+      "ru": "14–18 недель (изготовление на заводе в Фрауэнфельде: Sky-Frame 2/3, Slope, Pivot)",
+      "ar": "14–18 أسبوعاً لتصنيع أنظمة Sky-Frame في سويسرا وتوريدها لمشاريع دبي"
+    },
+    "categoryLabel": {
+      "uk": "Віконні та фасадні системи",
+      "en": "Windows & Facade Systems",
+      "ru": "Оконные и фасадные системы",
+      "ar": "أنظمة النوافذ والواجهات الزجاجية"
+    },
+    "cardMeta": {
+      "uk": "Швейцарія · Sky-Frame 2 & Sky-Frame 3",
+      "en": "Switzerland · Sky-Frame 2 & Sky-Frame 3",
+      "ru": "Швейцария · Системы Sky-Frame 2 и Sky-Frame 3",
+      "ar": "سويسرا · أنظمة Sky-Frame 2 و Sky-Frame 3 عالية العزل الحراري والصوتي"
+    },
+    "summary": {
+      "uk": "Інтегруємо культову філософію швейцарської компанії R&G Metallbau із Фрауенфельда — “A view, not a window”: повна відсутність порогових канавок (мармур або…",
+      "en": "Realizing Frauenfeld’s world-renowned ethos \"A view, not a window\" inside Dubai estates: seamless floor-flush sliders requiring zero clumsy floor slots, curved…",
+      "ru": "Воплощаем культовый девиз из Фрауэнфельда «Вид, а не окно» на виллах Эмиратов: идеально ровный переход мрамора/дерева без выступающих рельсов, моторизация,…",
+      "ar": "نجسد فلسفة فراونفيلد السويسرية في مشاريع دبي: أبواب منزلقة بلا عتبة أرضية أو قنوات بارزة مع خيارات الزجاج المنحني Curve، النوافذ المائلة Slope، وشبكات الحماية…"
+    },
+    "productTypes": {
+      "uk": [
+        "Sky-Frame 2 & Sky-Frame 3 (елітний безрамний розсув і потрійний захист)",
+        "Pivot, Slope & Curve (авторські похилі, радіусні й поворотні рішення)",
+        "Sky-Frame Drive, Inline Fly Screen & Sunshade + Security Guard"
+      ],
+      "en": [
+        "Sky-Frame 2 (Double DGU) & Sky-Frame 3 (Maximum Solar/Acoustic)",
+        "Sky-Frame Pivot, Slope (Angled) & Curve (Radial Glass Bays)",
+        "Concealed Drive, Inline Fly Screen & Built-In Security Package"
+      ],
+      "ru": [
+        "Системы Sky-Frame 2 (двойной) и Sky-Frame 3 (экстремальная тишина и термозащита)",
+        "Уникальные модули: поворотный Pivot, наклонный Slope и радиус Curve",
+        "Привод Drive, скрытая антимоскитная сетка Fly и датчики Guard"
+      ],
+      "ar": [
+        "أنظمة Sky-Frame 2 و Sky-Frame 3 عالية العزل الحراري والصوتي",
+        "التصاميم المخصصة: الباب المحوري Pivot، المائل Slope، والمنحني Curve",
+        "الأتمتة المخفية Drive، شبكة Fly المنزلقة، وحساسات الحماية Guard"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "vitrocsa",
+      "minimal-windows",
+      "reynaers"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "zurich-loft"
+    ],
+    "detailModule": "windows-facades"
+  },
+  {
+    "id": "brand-minimal-windows",
+    "slug": "minimal-windows",
+    "code": "143",
+    "name": "minimal windows",
+    "aliases": [
+      "minimal windows",
+      "minimal windows 4+",
+      "Keller minimal windows",
+      "Keller AG",
+      "минимал виндоус",
+      "مينيمال ويندوز"
+    ],
+    "publicationStatus": "published",
+    "category": "windows-facades",
+    "categories": [
+      "windows-facades"
+    ],
+    "founded": "2007",
+    "country": {
+      "uk": "Люксембург",
+      "en": "Luxembourg",
+      "ru": "Люксембург",
+      "ar": "لوكسمبورغ"
+    },
+    "origin": {
+      "uk": "Труавʼєрж, Люксембург · Запущено в 2007 р. (Keller AG / AluK)",
+      "en": "Troisvierges, Luxembourg · Launched 2007 (Keller)",
+      "ru": "Труавьерж, Люксембург · Запущено в 2007 г. (Keller)",
+      "ar": "تروافيرج، لوكسمبورغ · أُطلقت عام 2007 (Keller)"
+    },
+    "leadTime": {
+      "uk": "12–16 тижнів (високоенергетична система minimal windows® 4+ з 21/26 мм стиком та висотою до 4,5–6 м)",
+      "en": "12–16 weeks Luxembourg minimal windows® 4+ ultra-thermal supply",
+      "ru": "12–16 недель (изготовление Keller minimal windows® / 4+ до 6 м с тёплым контуром)",
+      "ar": "12–16 أسبوعاً لتوريد أنظمة minimal windows® 4+ من لوكسمبورغ لمشاريع دبي"
+    },
+    "categoryLabel": {
+      "uk": "Віконні та фасадні системи",
+      "en": "Windows & Facade Systems",
+      "ru": "Оконные и фасадные системы",
+      "ar": "أنظمة النوافذ والواجهات الزجاجية"
+    },
+    "cardMeta": {
+      "uk": "Люксембург · minimal windows® Classic",
+      "en": "Luxembourg · minimal windows® Classic",
+      "ru": "Люксембург · Базовая система minimal windows®",
+      "ar": "لوكسمبورغ · الفئة القياسية minimal windows®"
+    },
+    "summary": {
+      "uk": "Реалізуємо наймасштабніші клімат-захищені прольоти вілл в ОАЕ на основі інженерії Keller із Люксембургу: елегантний 21 мм стик базової серії і надпотужна система…",
+      "en": "Engineering extreme thermal-defense glass facades through Luxembourg’s Keller innovation: razor-thin 21 mm sightlines in standard profiles and colossal 4.5–6 m…",
+      "ru": "Ставим на самые требовательные виллы и пентхаусы Дубая систему от Keller (Люксембург): тончайшее переплетение 21/26 мм, высота створок до 4,5–6 метров в серии…",
+      "ar": "ننفذ في دبي واجهات تجمع بين فائقة النحافة وقوة العزل القصوى من شركة Keller: فاصل 21 مم للفئة القياسية، وإصدار minimal windows® 4+ لارتفاعات 4.5–6 أمتار مع محركات…"
+    },
+    "productTypes": {
+      "uk": [
+        "minimal windows® Classic (21 мм стик, висота до 3,5–4 м)",
+        "minimal windows® 4+ (26 мм стик під 56 мм скло і 6 м висоту)",
+        "minimal windows® Pivot, Cornerless & High Security RC2/RC3"
+      ],
+      "en": [
+        "minimal windows® Classic (21 mm Interlock / Double Glazing)",
+        "minimal windows® 4+ (26 mm Sightline, 56 mm Glazing / 6 m Height)",
+        "Motorized Pivot Doors, Disappearing Pockets & Certified RC3 Protection"
+      ],
+      "ru": [
+        "Базовая система minimal windows® (стык 21 мм, рама в полу/стенах)",
+        "Усиленная серия minimal windows® 4+ (стекло до 56 мм, высота 4,5–6 м)",
+        "Поворотный Pivot, открытый угол без стойки и защита RC3"
+      ],
+      "ar": [
+        "الفئة القياسية minimal windows® (فاصل 21 مم وارتفاع حتى 4 م)",
+        "فئة minimal windows® 4+ القوية (زجاج 56 مم وارتفاع حتى 6 أمتار)",
+        "الأبواب المحورية Pivot، الزوايا المفتوحة، وحماية الأمن RC3"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "sky-frame",
+      "vitrocsa",
+      "cortizo"
+    ],
+    "relatedServices": [
+      "procurement",
+      "engineering-systems",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "skyline-penthouse"
+    ],
+    "detailModule": "windows-facades"
+  },
+  {
+    "id": "brand-kettal",
+    "slug": "kettal",
+    "code": "144",
+    "name": "Kettal",
+    "aliases": [
+      "Kettal",
+      "Кеттал",
+      "كيتال"
+    ],
+    "publicationStatus": "published",
+    "category": "outdoor-furniture",
+    "categories": [
+      "outdoor-furniture",
+      "premium-furniture"
+    ],
+    "founded": "1966",
+    "country": {
+      "uk": "Іспанія",
+      "en": "Spain",
+      "ru": "Испания",
+      "ar": "إسبانيا"
+    },
+    "origin": {
+      "uk": "Барселона, Іспанія · Засновано в 1966 р.",
+      "en": "Barcelona, Spain · Founded 1966",
+      "ru": "Барселона, Испания · Основано в 1966 г.",
+      "ar": "برشلونة، إسبانيا · تأسست عام 1966"
+    },
+    "leadTime": {
+      "uk": "8–12 тижнів (барселонська архітектурна тераса: Bitta, Vieques, біокліматичні перголи Pavilion H)",
+      "en": "8–12 weeks Barcelona outdoor seating & architectural Pavilion H supply",
+      "ru": "8–12 недель (уличная мебель Bitta, Cala и перголы Pavilion H из Барселоны)",
+      "ar": "8–12 أسبوعاً لتوريد أثاث Kettal ومظلات Pavilion H المعمارية من برشلونة إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Вуличні меблі",
+      "en": "Outdoor Furniture",
+      "ru": "Уличная мебель",
+      "ar": "الأثاث الخارجي والحدائق"
+    },
+    "cardMeta": {
+      "uk": "Іспанія · Bitta, Vieques & Riva",
+      "en": "Spain · Bitta, Vieques & Plumon Lounge Collections",
+      "ru": "Испания · Модульные диваны Bitta, Vieques и Band",
+      "ar": "إسبانيا · مجموعات الجلسات: Bitta و Vieques و Band"
+    },
+    "summary": {
+      "uk": "Створюємо тіньові лаунж-зони біля басейну та на дахах хмарочосів з іспанським лідером Kettal: плетені колекції Bitta і Cala, лаконічний алюміній Vieques від…",
+      "en": "Transforming waterfront terraces and sky-deck lounges across Dubai with Kettal’s Spanish craft: braided Bitta sofas, Doshi Levien’s sculpted Cala armchairs,…",
+      "ru": "Проектируем лаунж-зоны у бассейна и на крышах в ОАЭ на базе Kettal: от диванов Bitta и плетёных кресел Cala от Doshi Levien до алюминиевых биоклиматических…",
+      "ar": "نصمم مساحات المسبح والتراسات في دبي بمنتجات Kettal الإسبانية: أرائك Bitta، كراسي Cala، جلسات Vieques من تصميم باتريشيا أوركيولا، ومظلات Pavilion H المقاومة للشمس."
+    },
+    "productTypes": {
+      "uk": [
+        "Bitta, Vieques & Riva (модульні дивани та їдальні групи)",
+        "Cala, Mesh & Basket (скульптурні крісла-кокони й обідні сети)",
+        "Pavilion H & Landscape Pergolas (біокліматичні тіньові системи)"
+      ],
+      "en": [
+        "Bitta (Rodolfo Dordoni), Vieques & Plumon Lounge Collections",
+        "Cala High-Back Rope Chairs (Doshi Levien) & Mesh Daybeds",
+        "Pavilion H & Pergola V Architectural Motorized Outdoor Pavilions"
+      ],
+      "ru": [
+        "Модульные диваны Bitta (Дордони), Vieques (Уркиола) и Band",
+        "Скульптурные кресла Cala и кушетки Mesh (Patricia Urquiola)",
+        "Биоклиматические перголы и садовые павильоны Pavilion H"
+      ],
+      "ar": [
+        "مجموعات الجلسات: Bitta و Vieques و Band",
+        "كراسي Cala العالية الظهر وأسرّة الاسترخاء Mesh",
+        "المظلات المعمارية الذكية والأجنحة الخارجية Pavilion H"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "roda",
+      "tribu",
+      "gandia-blasco"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "marbella-villa",
+      "dubai-palm-jumeirah",
+      "skyline-penthouse"
+    ],
+    "detailModule": "outdoor-furniture"
+  },
+  {
+    "id": "brand-roda",
+    "slug": "roda",
+    "code": "145",
+    "name": "Roda",
+    "aliases": [
+      "Roda",
+      "Рода",
+      "رودا"
+    ],
+    "publicationStatus": "published",
+    "category": "outdoor-furniture",
+    "categories": [
+      "outdoor-furniture"
+    ],
+    "founded": "1991",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Гавірате (Варезе), Італія · Засновано в 1991 р.",
+      "en": "Gavirate (Varese), Italy · Founded 1991",
+      "ru": "Гавирате (Варезе), Италия · Основано в 1991 г.",
+      "ar": "غافيراتي (فاريزي)، إيطاليا · تأسست عام 1991"
+    },
+    "leadTime": {
+      "uk": "8–12 тижнів (італійська концепція In-and-Out: Network, Harp, Arena, тик FSC і ремені)",
+      "en": "8–12 weeks Varese Italian In-and-Out teak & cord outdoor furniture",
+      "ru": "8–12 недель (итальянские коллекции Network, Harp, Eden из Варезе)",
+      "ar": "8–12 أسبوعاً لتوريد أثاث Roda الإيطالي من خشب التيك والأحزمة المنسوجة لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Вуличні меблі",
+      "en": "Outdoor Furniture",
+      "ru": "Уличная мебель",
+      "ar": "الأثاث الخارجي والحدائق"
+    },
+    "cardMeta": {
+      "uk": "Італія · Network",
+      "en": "Italy · Network Architectural Teak & Polyester Belt Collection",
+      "ru": "Италия · Икона Network",
+      "ar": "إيطاليا · مجموعة Network الأيقونية من التيك والأحزمة"
+    },
+    "summary": {
+      "uk": "Поєднуємо криті патіо та панорамні сади вілл естетикою Родольфо Дордоні й Пʼєро Ліссоні для Roda: легендарна колекція Network з натурального тику з поліефірними…",
+      "en": "Dissolving indoor-outdoor room thresholds seamlessly with Roda’s Varese mastery: Rodolfo Dordoni’s signature teak-and-belt Network sofas, sculptural…",
+      "ru": "Стираем грань между гостиной и садом с мебелью от Пьеро Лиссони и Родольфо Дордони для Roda: культовый тик Network с ремнями, тонкая сталь со струнами Harp и…",
+      "ar": "ندمج أناقة الصالات الداخلية بالحدائق الإيطالية عبر إبداعات رودولفو دوردوني وبييرو ليسوني لـ Roda: مجموعات Network من التيك والأحزمة، وكراسي Harp ذات الخيوط المشتركة."
+    },
+    "productTypes": {
+      "uk": [
+        "Network (авторська класика Родольфо Дордоні з тику)",
+        "Harp & Orson (ручне натягнення трубчастих шнурів на сталі)",
+        "Eden, Arena & Spool + Камінь/Травертин (дивани й шезлонги)"
+      ],
+      "en": [
+        "Network Architectural Teak & Polyester Belt Collection (Dordoni)",
+        "Harp Tensioned Cord Dining/Lounge Chairs & Stainless Sunbeds",
+        "Eden, Double & Mist Modular Sofas + Travertine & Lava Stone Tables"
+      ],
+      "ru": [
+        "Икона Network (тик и плетёные ремни от Родольфо Дордони)",
+        "Шнуровые кресла Harp (сталь и ручная натяжка струн) и шезлонги Orson",
+        "Системы диванов Eden, Double, кровать Arena и столы из лавы/травертина"
+      ],
+      "ar": [
+        "مجموعة Network الأيقونية من التيك والأحزمة (دوردوني)",
+        "كراسي Harp المنسوجة يدوياً بالخيوط فوق الفولاذ وأسرّة Orson",
+        "أرائك Eden و Arena الدائرية وطاولات الحجر البركاني والترافرتين"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "kettal",
+      "tribu",
+      "paola-lenti"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "marbella-villa",
+      "skyline-penthouse"
+    ],
+    "detailModule": "outdoor-furniture"
+  },
+  {
+    "id": "brand-tribu",
+    "slug": "tribu",
+    "code": "146",
+    "name": "Tribù",
+    "aliases": [
+      "Tribu",
+      "Tribù",
+      "Трибу",
+      "تريبو"
+    ],
+    "publicationStatus": "published",
+    "category": "outdoor-furniture",
+    "categories": [
+      "outdoor-furniture"
+    ],
+    "founded": "1966",
+    "country": {
+      "uk": "Бельгія",
+      "en": "Belgium",
+      "ru": "Бельгия",
+      "ar": "بلجيكا"
+    },
+    "origin": {
+      "uk": "Білзен (Лімбург), Бельгія · Засновано в 1966 р. (сучасний бренд 1990-ті)",
+      "en": "Bilzen (Limburg), Belgium · Founded 1966",
+      "ru": "Билзен, Бельгия · Основано в 1966 г.",
+      "ar": "بيلزن، بلجيكا · تأسست عام 1966"
+    },
+    "leadTime": {
+      "uk": "8–13 тижнів (бельгійська колекція стриманої розкоші: Tosca, Senja, Mood, Natal Alu)",
+      "en": "8–13 weeks Belgian Tosca braided, Senja & Natal Alu luxury outdoor delivery",
+      "ru": "8–13 недель (поставка коллекций Tosca, Senja, Mood из Бельгии)",
+      "ar": "8–13 أسبوعاً لتوريد أثاث Tribù البلجيكي الفاخر (Tosca و Senja) لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Вуличні меблі",
+      "en": "Outdoor Furniture",
+      "ru": "Уличная мебель",
+      "ar": "الأثاث الخارجي والحدائق"
+    },
+    "cardMeta": {
+      "uk": "Бельгія · Tosca by Monica Armani",
+      "en": "Belgium · Tosca Sculpted Vertical Braid Series by Monica Armani",
+      "ru": "Бельгия · Культовая серия Tosca с объёмным плетением",
+      "ar": "بلجيكا · مجموعة Tosca الأيقونية بالضفائر المبطنة"
+    },
+    "summary": {
+      "uk": "Привносимо шляхетний фламандський спокій у ландшафти Дубая через родинний бренд Tribù: легендарне мʼяке набивне плетіння Tosca від Моніки Армані, дивани Senja на…",
+      "en": "Bringing Flemish architectural serenity into sunlit Dubai estates through family-run Tribù: Monica Armani’s padded Tosca mousse weave, ultra-plush modular Senja…",
+      "ru": "Наполняем сады и крыши Дубая утончённым фламандским комфортом: объёмное мягкое плетение Tosca (от Моники Армани), воздушные модули Senja на тонких опорах и…",
+      "ar": "نُضفي الهدوء المعماري البلجيكي على حدائق دبي عبر إبداعات Tribù: نسيج Tosca الفريد المبطن من تصميم مونيكا أرماني، وأرائك Senja الوثيرة، وخشب التيك الفاخر الخالي…"
+    },
+    "productTypes": {
+      "uk": [
+        "Tosca by Monica Armani (іконічне обʼємне плетіння)",
+        "Senja & Pure (низька модульна архітектура на базі тику й алюмінію)",
+        "Mood, Natal Alu & Branch (шнур Tricord та прибережний алюміній)"
+      ],
+      "en": [
+        "Tosca Sculpted Vertical Braid Series by Monica Armani",
+        "Senja Modular Platforms & Pure Plantation Teak Lounges",
+        "Mood Teak-Tricord, Natal Alu Marine Series & Branch Castings"
+      ],
+      "ru": [
+        "Культовая серия Tosca (дизайн Моники Армани) с объёмным плетением",
+        "Модульные диваны Senja и архитектура массива Pure",
+        "Коллекции Mood, Natal Alu (для морского берега) и столовая группа Branch"
+      ],
+      "ar": [
+        "مجموعة Tosca الأيقونية بالضفائر المبطنة (مونيكا أرماني)",
+        "أرائك Senja المعيارية ومجموعة Pure من التيك الصلب",
+        "مجموعات Mood و Natal Alu الساحلية وطاولات Branch المصبوبة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "roda",
+      "kettal",
+      "paola-lenti"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "skyline-penthouse"
+    ],
+    "detailModule": "outdoor-furniture"
+  },
+  {
+    "id": "brand-dedon",
+    "slug": "dedon",
+    "code": "147",
+    "name": "Dedon",
+    "aliases": [
+      "Dedon",
+      "Дедон",
+      "ديدون"
+    ],
+    "publicationStatus": "published",
+    "category": "outdoor-furniture",
+    "categories": [
+      "outdoor-furniture"
+    ],
+    "founded": "1990",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Люнебург, Німеччина · Засновано в 1990 р.",
+      "en": "Lüneburg, Germany · Founded 1990",
+      "ru": "Люнебург, Германия · Основано в 1990 г.",
+      "ar": "لونيبورغ، ألمانيا · تأسست عام 1990"
+    },
+    "leadTime": {
+      "uk": "6–11 тижнів (легендарне німецьке волокно DEDON Fiber: Orbit, Mbrace, Kida, Nestrest)",
+      "en": "6–11 weeks German-engineered DEDON Fiber Orbit & Mbrace supply",
+      "ru": "6–11 недель (легенды Orbit, Mbrace, Kida с неубиваемым волокном DEDON)",
+      "ar": "6–11 أسبوعاً لتوريد ألياف DEDON الألمانية المنسوجة (Orbit و Mbrace) لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Вуличні меблі",
+      "en": "Outdoor Furniture",
+      "ru": "Уличная мебель",
+      "ar": "الأثاث الخارجي والحدائق"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · Orbit XXL & Swingrest",
+      "en": "Germany · Orbit Rotating Loveseat Island & Iconic Swingrest Cocoons",
+      "ru": "Германия · Легендарный вращающийся остров Orbit с навесом и капсула Swingrest",
+      "ar": "ألمانيا · جزيرة الاسترخاء الدوارة Orbit وأرجوحة Swingrest المعلقة"
+    },
+    "summary": {
+      "uk": "Інтегруємо культові скульптури релаксу біля басейнів Дубая від німецького піонера Dedon: знаменитий острів Orbit, затишні крісла Mbrace від Себастьяна Геркнера і…",
+      "en": "Anchoring Dubai poolside decks and waterfront residences with Dedon’s iconic outdoor legends — Richard Frinier’s Orbit island, Sebastian Herkner’s Mbrace chairs…",
+      "ru": "Оснащаем террасы у бассейна в ОАЭ иконами индустрии от Dedon: культовым поворотным островом Orbit с навесом, глубокими креслами Mbrace и подвесными капсулами…",
+      "ar": "نُزيّن مسابح وحدائق دبي بأشهر تصاميم Dedon العالمية: جزيرة الاسترخاء الدوارة Orbit بمظلتها، وكراسي Mbrace المبتكرة، والمحفورة يدوياً بألياف DEDON الألمانية شديدة…"
+    },
+    "productTypes": {
+      "uk": [
+        "Orbit XXL & Swingrest (іконічний острів-кокон і підвісні крісла)",
+        "Mbrace by Sebastian Herkner & Dean (тривимірне відкрите плетіння й тик)",
+        "Kida, Tibbo & Brixx (легкість, модульні дивани і підвісна гойдалка)"
+      ],
+      "en": [
+        "Orbit Rotating Loveseat Island & Iconic Swingrest Cocoons",
+        "Mbrace Three-Axis Weave Dining/Wingchairs & Solid Teak Bases",
+        "Kida Open-Wire Swing, Tibbo Teak Dining & Brixx Upholstered Islands"
+      ],
+      "ru": [
+        "Легендарный вращающийся остров Orbit с навесом и капсула Swingrest",
+        "Коллекция Mbrace (Херкнер): глубокое трёхосное плетение и ножки из тика",
+        "Качели Kida, тиковая обеденная линия Tibbo и мягкие острова Brixx"
+      ],
+      "ar": [
+        "جزيرة الاسترخاء الدوارة Orbit وأرجوحة Swingrest المعلقة",
+        "مجموعة Mbrace المنسوجة ثلاثياً على قواعد خشب التيك الفاخر",
+        "أرجوحة Kida الخفيفة، طاولات Tibbo الخشبية، وجلسات Brixx الوثيرة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "kettal",
+      "paola-lenti",
+      "ethimo"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "marbella-villa",
+      "skyline-penthouse"
+    ],
+    "detailModule": "outdoor-furniture"
+  },
+  {
+    "id": "brand-paola-lenti",
+    "slug": "paola-lenti",
+    "code": "148",
+    "name": "Paola Lenti",
+    "aliases": [
+      "Paola Lenti",
+      "Паола Ленти",
+      "Паола Ленті",
+      "باولا لينتي"
+    ],
+    "publicationStatus": "published",
+    "category": "outdoor-furniture",
+    "categories": [
+      "outdoor-furniture",
+      "premium-furniture"
+    ],
+    "founded": "1994",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Меда (Монца і Бріанца), Італія · Засновано в 1994 р.",
+      "en": "Meda (Monza & Brianza), Italy · Founded 1994",
+      "ru": "Меда (Брианца), Италия · Основано в 1994 г.",
+      "ar": "ميدا (بريانزا)، إيطاليا · تأسست عام 1994"
+    },
+    "leadTime": {
+      "uk": "10–16 тижнів (колекційний шедевр кольору й нитки з Бріанци: Ami, Cove, Twiggy, килими Aqua)",
+      "en": "10–16 weeks Meda artisanal Rope/Twiggy textile outdoor couture supply",
+      "ru": "10–16 недель (штучное изготовление в Меде: Ami, Orlando, нить Rope/Twiggy)",
+      "ar": "10–16 أسبوعاً لتصنيع قطع Paola Lenti الحرفية في إيطاليا وتوريدها لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Вуличні меблі",
+      "en": "Outdoor Furniture",
+      "ru": "Уличная мебель",
+      "ar": "الأثاث الخارجي والحدائق"
+    },
+    "cardMeta": {
+      "uk": "Італія · Ami, Kilt & Filo",
+      "en": "Italy · Ami, Heron & Brio Hand-Woven Chair Icons",
+      "ru": "Италия · Культовые плетёные кресла и шезлонги Ami, Heron и Filo",
+      "ar": "إيطاليا · الكراسي المنسوجة الأيقونية Ami و Heron بألياف Rope و Twiggy"
+    },
+    "summary": {
+      "uk": "Перетворюємо прибережні вілли та палуби мегаяхт на колекційні галереї за допомогою ательє Paola Lenti з Меді: культові крісла-ланцюжки Ami, модульні острови…",
+      "en": "Turning oceanfront Dubai estates and superyacht sun-decks into gallery installations with Meda’s iconic textile atelier: sculpted Ami chairs, Cove modular…",
+      "ru": "Превращаем террасы вилл Дубая и палубы суперъяхт в выставочные арт-пространства высокой моды Paola Lenti: легендарные кресла Ami, глубокие диваны Cove/Orlando и…",
+      "ar": "نحول تراسات فلل دبي وأسطح اليخوت إلى معارض فنية عبر دار الأزياء النصيّة Paola Lenti: كراسي Ami الشهيرة، أرائك Cove، السجاد الخارجي، وألياف Rope و Twiggy المسجلة."
+    },
+    "productTypes": {
+      "uk": [
+        "Ami, Kilt & Filo (знакові плетені крісла зі шнура Rope і Twiggy)",
+        "Cove, Orlando, Sabi & Rams (острівні сонячні софи й лежаки)",
+        "Outdoor Rugs (Aqua / Shade / Zoe) та столи Sciara (лавова майоліка)"
+      ],
+      "en": [
+        "Ami, Heron & Brio Hand-Woven Chair Icons (Rope® & Twiggy®)",
+        "Cove, Orlando & Welcome Modular Outdoor Sofa Platforms",
+        "Couture Exterior Rugs & Hand-Glazed Lava Stone Tables (Sciara / Framed)"
+      ],
+      "ru": [
+        "Культовые плетёные кресла и шезлонги Ami, Heron и Filo (Rope/Twiggy)",
+        "Островные диваны Cove, Orlando и кушетки Rams для террас",
+        "Уличные ковры (Zoe, Aqua, Shade) и лавовые столики Sciara с росписью"
+      ],
+      "ar": [
+        "الكراسي المنسوجة الأيقونية Ami و Heron بألياف Rope و Twiggy",
+        "أرائك الجزر المعيارية Cove و Orlando للحدائق الفسيحة",
+        "السجاد الخارجي الفاخر (Aqua / Zoe) وطاولات الحجر البركاني Sciara"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "tribu",
+      "roda",
+      "kettal"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "marbella-villa"
+    ],
+    "detailModule": "outdoor-furniture"
+  },
+  {
+    "id": "brand-talenti",
+    "slug": "talenti",
+    "code": "149",
+    "name": "Talenti",
+    "aliases": [
+      "Talenti",
+      "Talenti Outdoor",
+      "Таленти",
+      "Таленті",
+      "تالينتي"
+    ],
+    "publicationStatus": "published",
+    "category": "outdoor-furniture",
+    "categories": [
+      "outdoor-furniture"
+    ],
+    "founded": "2004",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Амелія (Умбрія), Італія · Засновано в 2004 р.",
+      "en": "Amelia (Umbria), Italy · Founded 2004",
+      "ru": "Амелия (Умбрия), Италия · Основано в 2004 г.",
+      "ar": "أميليا (أومبريا)، إيطاليا · تأسست عام 2004"
+    },
+    "leadTime": {
+      "uk": "6–10 тижнів (колекції з Умбрії: Casilda від Рамона Естеве, Cleo, Venice, Argo)",
+      "en": "6–10 weeks Umbrian Casilda, Cleo & Venice luxury outdoor supply",
+      "ru": "6–10 недель (быстрая поставка из Умбрии: Casilda, Cleo, Argo и перголы)",
+      "ar": "6–10 أسابيع لتوريد مجموعات Talenti الإيطالية الفاخرة لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Вуличні меблі",
+      "en": "Outdoor Furniture",
+      "ru": "Уличная мебель",
+      "ar": "الأثاث الخارجي والحدائق"
+    },
+    "cardMeta": {
+      "uk": "Італія · Casilda by Ramón Esteve",
+      "en": "Italy · Casilda Architectural Stainless & Marble Lounge",
+      "ru": "Италия · Икона Casilda — тонкая сталь, ремни и травертин",
+      "ar": "إيطاليا · مجموعة Casilda المعمارية بالفولاذ والرخام"
+    },
+    "summary": {
+      "uk": "Обладнуємо тераси та палуби басейнів у ОАЕ стрімко зростаючою легендою з Умбрії: фірмові сталеві та золотисті пропорції Casilda (від Рамона Естеве), скульптурний…",
+      "en": "Styling sunlit Dubai terraces with Umbria’s standout design icon: Ramón Esteve’s razor-crisp stainless-and-marble Casilda salons, Marco Acerbis’ generous Cleo…",
+      "ru": "Создаём светские гостиные у воды в Дубае на базе хитов Умбрии: архитектурная серия Casilda (тонкая сталь, ремни и мрамор), деревянно-текстильная Cleo и невесомые…",
+      "ar": "نجهز المسابح والتراسات في دبي بأبرز تصاميم Talenti الإيطالية: أرائك Casilda ذات الإطارات المعدنية الرقيقة والرخام، ومجموعة Cleo الفخمة، وأسرّة Venice المريحة."
+    },
+    "productTypes": {
+      "uk": [
+        "Casilda by Ramón Esteve (архітектурна легкість сталі й ременів)",
+        "Cleo Teak / Cleo Alu & Venice (ширяючі тикові й текстильні острови)",
+        "Argo, Moon & Outdoor Kitchens / Pergolas (цілісні зони BBQ та релаксу)"
+      ],
+      "en": [
+        "Casilda Architectural Stainless & Marble Lounge (Ramón Esteve)",
+        "Cleo Teak/Alu Lounge & Venice Cantilevered Daybed Series",
+        "Argo Sled Sofas, Allure Dining & Modular Villa Outdoor Kitchens"
+      ],
+      "ru": [
+        "Икона Casilda (Рамон Эстеве) — тонкая сталь, ремни и травертин",
+        "Линейки Cleo (тик / алюминий) и плавающие модули Venice",
+        "Серии Argo, Moon и полноценные уличные кухни/барбекю Talenti"
+      ],
+      "ar": [
+        "مجموعة Casilda المعمارية (رامون إستيفي) بالفولاذ والرخام",
+        "سلسلة Cleo بالتيك والألمنيوم ومجموعة Venice الساحلية",
+        "أرائك Argo الدافئة، طاولات Allure، والمطابخ الخارجية المتكاملة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "roda",
+      "ethimo",
+      "kettal"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "marbella-villa",
+      "skyline-penthouse"
+    ],
+    "detailModule": "outdoor-furniture"
+  },
+  {
+    "id": "brand-royal-botania",
+    "slug": "royal-botania",
+    "code": "150",
+    "name": "Royal Botania",
+    "aliases": [
+      "Royal Botania",
+      "Роял Ботания",
+      "Роял Ботанія",
+      "رويال بوتانيا"
+    ],
+    "publicationStatus": "published",
+    "category": "outdoor-furniture",
+    "categories": [
+      "outdoor-furniture"
+    ],
+    "founded": "1992",
+    "country": {
+      "uk": "Бельгія",
+      "en": "Belgium",
+      "ru": "Бельгия",
+      "ar": "بلجيكا"
+    },
+    "origin": {
+      "uk": "Нейлен (Антверпен), Бельгія · Засновано в 1992 р.",
+      "en": "Nijlen (Antwerp), Belgium · Founded 1992",
+      "ru": "Нейлен (Антверпен), Бельгия · Основано в 1992 г.",
+      "ar": "نايلين (أنتويرب)، بلجيكا · تأسست عام 1992"
+    },
+    "leadTime": {
+      "uk": "7–12 тижнів (бельгійська прецизія: Ninix, Alura, Calix, електрополірована сталь 316L і тик)",
+      "en": "7–12 weeks Antwerp Ninix 316L stainless & Grade-A teak outdoor delivery",
+      "ru": "7–12 недель (бельгийские лежаки Ninix, кресла Alura и сталь 316L из Антверпена)",
+      "ar": "7–12 أسبوعاً لتوريد أثاث Royal Botania البلجيكي بالفولاذ 316L والتييك لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Вуличні меблі",
+      "en": "Outdoor Furniture",
+      "ru": "Уличная мебель",
+      "ar": "الأثاث الخارجي والحدائق"
+    },
+    "cardMeta": {
+      "uk": "Бельгія · Ninix & Calix",
+      "en": "Belgium · Ninix Architectural Sunbed Icon & Calix Modular Timber Platforms",
+      "ru": "Бельгия · Культовый шезлонг-икона Ninix и деревянные комплексы Calix",
+      "ar": "بلجيكا · سرير الاسترخاء الأيقوني Ninix ومنصات Calix الخشبية"
+    },
+    "summary": {
+      "uk": "Встановлюємо біля інфініті-басейнів Дубая бельгійську еталонну техніку засновників Кріса Ван Пуйвелде та Френка Бошмана: шезлонги Ninix із гідравлічною підніжкою…",
+      "en": "Equipping coastal Dubai infinity-pool decks with Antwerp’s precision craft: hydraulic-assisted Ninix loungers wrapped in cool Batyline® mesh, zero-weld cast…",
+      "ru": "Ставим у кромки воды в Дубае шедевры инженерной точности из Антверпена: шезлонги Ninix (на гидравлике с сеткой Batyline), литые кресла Alura и отполированную до…",
+      "ar": "نجهز حواف المسابح في دبي بدقة أنتويرب البلجيكية: كراسي الاسترخاء Ninix المزودة بمسند هيدروليكي ونسيج Batyline المبرد، وفولاذ 316L المصقول كهربائياً المقاوم…"
+    },
+    "productTypes": {
+      "uk": [
+        "Ninix & Calix (легендарний архітектурний шезлонг і лаунж-платформа)",
+        "Alura & Styletto (литий ергономічний алюміній + текстиль)",
+        "Mambo, Zidiz & Palma Parasols (модульні дивани та автоматичні парасолі)"
+      ],
+      "en": [
+        "Ninix Architectural Sunbed Icon & Calix Modular Timber Platforms",
+        "Alura Seamless Cast Aluminum & Styletto Lounge Suites",
+        "Mambo Curved Soft Islands, Zidiz Teak & Automatic Palma Umbrellas"
+      ],
+      "ru": [
+        "Культовый шезлонг-икона Ninix и деревянные комплексы Calix",
+        "Литые бесшовные кресла Alura и минимализм Styletto",
+        "Изогнутые диваны Mambo, тик Zidiz и авто-зонты Palma"
+      ],
+      "ar": [
+        "سرير الاسترخاء الأيقوني Ninix ومنصات Calix الخشبية",
+        "مجموعة Alura المصبوبة بدون لحامات و Styletto المعاصرة",
+        "أرائك Mambo المنحنية، مجموعة Zidiz، ومظلات Palma الآلية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "tribu",
+      "kettal",
+      "roda"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "marbella-villa",
+      "zurich-loft"
+    ],
+    "detailModule": "outdoor-furniture"
+  },
+  {
+    "id": "brand-ethimo",
+    "slug": "ethimo",
+    "code": "151",
+    "name": "Ethimo",
+    "aliases": [
+      "Ethimo",
+      "Этимо",
+      "Етімо",
+      "إيثيمو"
+    ],
+    "publicationStatus": "published",
+    "category": "outdoor-furniture",
+    "categories": [
+      "outdoor-furniture"
+    ],
+    "founded": "2009",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Віторкʼяно (Вітербо / Рим), Італія · Засновано в 2009 р.",
+      "en": "Vitorchiano (Rome/Viterbo), Italy · Founded 2009",
+      "ru": "Виторкьяно (Рим), Италия · Основано в 2009 г.",
+      "ar": "فيتوركيانو (روما)، إيطاليا · تأسست عام 2009"
+    },
+    "leadTime": {
+      "uk": "7–11 тижнів (середземноморська класика Риму: Swing, Esedra, Grand Life і плетений тик)",
+      "en": "7–11 weeks Roman outdoor elegance in Esedra, Swing & Grand Life teak",
+      "ru": "7–11 недель (итальянские коллекции Swing, Esedra, Grand Life из-под Рима)",
+      "ar": "7–11 أسبوعاً لتوريد مجموعات Ethimo الإيطالية الدافئة (Esedra و Swing) لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Вуличні меблі",
+      "en": "Outdoor Furniture",
+      "ru": "Уличная мебель",
+      "ar": "الأثاث الخارجي والحدائق"
+    },
+    "cardMeta": {
+      "uk": "Італія · Swing by Patrick Norguet",
+      "en": "Italy · Swing Collection by Patrick Norguet",
+      "ru": "Италия · Икона Swing: деревянные качели-беседки и кресла с навесом",
+      "ar": "إيطاليا · مجموعة Swing المعمارية: المظلات والأراجيح الخشبية"
+    },
+    "summary": {
+      "uk": "Створюємо гостинні оливкові сади та павільйони відпочинку на віллах Дубая разом із римською маркою Ethimo: легендарні архітектурні гойдалки й альтанки Swing…",
+      "en": "Infusing warm Roman garden warmth into Dubai estates via Ethimo: Patrick Norguet’s sculptural teak Swing awnings, Luca Nichetto’s enveloping Esedra seating…",
+      "ru": "Переносим атмосферу элитных римских вилл в сады Дубая с мебелью Ethimo: архитектурная коллекция Swing с теневыми перголами (Патрик Норге), уютный полукруг Esedra…",
+      "ar": "نجلب دفء الفلل الإيطالية إلى حدائق دبي عبر إبداعات Ethimo: أرجوحات ومظلات Swing من باتريك نورجيه، ومنحنيات Esedra المنسوجة، ومجموعة Grand Life الأنيقة."
+    },
+    "productTypes": {
+      "uk": [
+        "Swing by Patrick Norguet (альтанки, дивани-гойдалки і сонячні лежаки)",
+        "Esedra & Costes (природне «плетене гніздо» від Луки Нікетто)",
+        "Grand Life & Rafael + Kilt (світлі тикові лаунжі та теплі плетіння)"
+      ],
+      "en": [
+        "Swing Collection by Patrick Norguet (Teak Swing Pergolas & Lounges)",
+        "Esedra Sculpted Synthetic Wicker & Luca Nichetto Poolside Seating",
+        "Grand Life Pickled Teak (Christophe Pillet) & Rafael Asymmetric Loungers"
+      ],
+      "ru": [
+        "Икона Swing (Патрик Норге): деревянные качели-беседки и кресла с навесом",
+        "Коллекция Esedra (Лука Никетто): скульптурное полукруглое плетение",
+        "Grand Life (Кристоф Пийе), Rafael и утончённая серия Kilt"
+      ],
+      "ar": [
+        "مجموعة Swing المعمارية (باتريك نورجيه): المظلات والأراجيح الخشبية",
+        "مجموعة Esedra المنحنية المنسوجة (تصميم لوكا نيكيتو)",
+        "مجموعات Grand Life الفاتحة و Rafael غير المتناظرة و Kilt"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "roda",
+      "tribu",
+      "talenti"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "marbella-villa",
+      "skyline-penthouse"
+    ],
+    "detailModule": "outdoor-furniture"
+  },
+  {
+    "id": "brand-gandia-blasco",
+    "slug": "gandia-blasco",
+    "code": "152",
+    "name": "Gandia Blasco",
+    "aliases": [
+      "Gandia Blasco",
+      "Gandiablasco",
+      "Гандиа Бласко",
+      "Гандіа Бласко",
+      "غانديا بلاسكو"
+    ],
+    "publicationStatus": "published",
+    "category": "outdoor-furniture",
+    "categories": [
+      "outdoor-furniture"
+    ],
+    "founded": "1941",
+    "country": {
+      "uk": "Іспанія",
+      "en": "Spain",
+      "ru": "Испания",
+      "ar": "إسبانيا"
+    },
+    "origin": {
+      "uk": "Онтеньєнте (Валенсія), Іспанія · Засновано в 1941 р.",
+      "en": "Ontinyent (Valencia), Spain · Founded 1941",
+      "ru": "Онтеньенте (Валенсия), Испания · Основано в 1941 г.",
+      "ar": "أونتينينتي (فالنسيا)، إسبانيا · تأسست عام 1941"
+    },
+    "leadTime": {
+      "uk": "6–10 тижнів (ібіцька білосніжна архітектура алюмінію: Na Xemena, Solanas, Перголи)",
+      "en": "6–10 weeks Valencian architectural Na Xemena & Solanas aluminum delivery",
+      "ru": "6–10 недель (иконы Ибицы из Валенсии: Na Xemena, Solanas, модульные перголы)",
+      "ar": "6–10 أسابيع لتوريد أنظمة وجلسات Gandia Blasco من فالنسيا إلى دبي"
+    },
+    "categoryLabel": {
+      "uk": "Вуличні меблі",
+      "en": "Outdoor Furniture",
+      "ru": "Уличная мебель",
+      "ar": "الأثاث الخارجي والحدائق"
+    },
+    "cardMeta": {
+      "uk": "Іспанія · Na Xemena",
+      "en": "Spain · Na Xemena Iconic 1998 White/Sand Aluminum Lounges & Sunbeds",
+      "ru": "Испания · Культовая Na Xemena",
+      "ar": "إسبانيا · أيقونة Na Xemena المعمارية البيضاء منذ 1998"
+    },
+    "summary": {
+      "uk": "Наповнюємо сучасні білі вілли й терасні дахи Дубая кришталевою чистотою іспанської марки з Валенсії: вічна класика прямих алюмінієвих граней Na Xemena (1998 р.),…",
+      "en": "Bringing crisp Ibiza sunlight geometry into modern Dubai villas through Valencia’s Gandia Blasco: Ramon Esteve’s iconic 1998 Na Xemena square-profile loungers,…",
+      "ru": "Оформляем белоснежные модернистские виллы и видовые крыши Дубая культовой геометрией из Валенсии: икона минимализма Na Xemena, скруглённые диваны Solanas (с…",
+      "ar": "نمنح الفلل الحديثة وأسطح البنتهاوس في دبي صفاء الهندسة الإيبيزية عبر إبداعات Gandia Blasco: أيقونة Na Xemena، وأرائك Solanas مع أسطح Dekton، والأجنحة المعمارية…"
+    },
+    "productTypes": {
+      "uk": [
+        "Na Xemena (легендарні прямі форми 1998 року)",
+        "Solanas & Onssen (округлі лінії, камінь Dekton® та ремінний хром)",
+        "Pergolas Crystal / Sail & DNA (тіньові павільйони і ламелі)"
+      ],
+      "en": [
+        "Na Xemena Iconic 1998 White/Sand Aluminum Lounges & Sunbeds",
+        "Solanas Architectural Curves (with Dekton® Stone) & Onssen Steel",
+        "Crystal / Sail Architectural Pergolas & DNA Shaded Lounge Canopies"
+      ],
+      "ru": [
+        "Культовая Na Xemena (геометрический ибицкий минимализм 1998 года)",
+        "Коллекция Solanas (мягкие линии + столешницы Dekton®) и сталь Onssen",
+        "Архитектурные павильоны Pergolas / Daybeds и теневая коллекция DNA"
+      ],
+      "ar": [
+        "أيقونة Na Xemena المعمارية البيضاء منذ 1998",
+        "مجموعة Solanas المنحنية مع ألواح Dekton® ومجموعة Onssen",
+        "المظلات الهندسية Pergolas وأسرّة الظل DNA المستوحاة من القصب"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "kettal",
+      "royal-botania",
+      "tribu"
+    ],
+    "relatedServices": [
+      "procurement",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "marbella-villa",
+      "dubai-palm-jumeirah",
+      "skyline-penthouse"
+    ],
+    "detailModule": "outdoor-furniture"
+  },
+  {
+    "id": "brand-crestron",
+    "slug": "crestron",
+    "code": "153",
+    "name": "Crestron",
+    "aliases": [
+      "Crestron",
+      "Крестрон",
+      "كريسترون"
+    ],
+    "publicationStatus": "published",
+    "category": "smart-home",
+    "categories": [
+      "smart-home",
+      "audio-home-cinema"
+    ],
+    "founded": "1972",
+    "country": {
+      "uk": "США",
+      "en": "United States",
+      "ru": "США",
+      "ar": "الولايات المتحدة"
+    },
+    "origin": {
+      "uk": "Роклі (Нью-Джерсі), США · Засновано в 1972 р.",
+      "en": "Rockleigh (New Jersey), USA · Founded 1972",
+      "ru": "Рокли (Нью-Джерси), США · Основано в 1972 г.",
+      "ar": "روكلي (نيوجيرسي)، الولايات المتحدة · تأسست عام 1972"
+    },
+    "leadTime": {
+      "uk": "4–8 тижнів (процесори Crestron Home OS, панелі Horizon/Cameo, матриці DM NVX і шина KNX/DALI)",
+      "en": "4–8 weeks US/GCC Crestron Home OS processors, Horizon keypads & NVX rack gear",
+      "ru": "4–8 недель (процессоры Crestron Home OS, панели Horizon, свет DALI и видео DM NVX)",
+      "ar": "4–8 أسابيع لتوريد معالجات ولوحات Crestron Home OS الذكية وأنظمة الصوت والصورة بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Розумний дім",
+      "en": "Smart Home",
+      "ru": "Умный дом",
+      "ar": "المنزل الذكي والأتمتة"
+    },
+    "cardMeta": {
+      "uk": "США · Crestron Home® OS & 4-Series Processors",
+      "en": "United States · Crestron Home® OS 4-Series Enterprise Brain",
+      "ru": "США · Ядро Crestron Home® OS 4-й серии и сенсоры TS-770/1070",
+      "ar": "الولايات المتحدة · معالجات الجيل الرابع Crestron Home® وشاشات اللمس TS-1070"
+    },
+    "summary": {
+      "uk": "Обʼєднуємо освітлення DALI/DMX, потужний дубайський клімат, штори, охорону, басейн та мультирум 4K60 без затримок у єдиний мозок Crestron Home OS з елегантними…",
+      "en": "Unifying DALI lighting scenes, Dubai multi-zone HVAC chillers, motorized shading, pool wellness, security and uncompressed 4K60 DM NVX media into one…",
+      "ru": "Сводим свет DALI, кондиционирование, приводы штор, бассейны, домофонию и домашние кинотеатры в единую отказоустойчивую платформу Crestron Home с премиальными…",
+      "ar": "نوحد إضاءة DALI، تكييف الفيلا، الستائر الآلية، أنظمة الحماية، وتوزيع الصوت والصورة 4K60 عبر منظومة Crestron Home OS المتطورة مع مفاتيح Horizon المحفورة حسب الطلب."
+    },
+    "productTypes": {
+      "uk": [
+        "Crestron Home® OS & 4-Series Processors (CP4-R / DIN-AP4)",
+        "Horizon® & Cameo® / Palladiom-style Architectural Keypads",
+        "DM NVX® AV-over-IP & Crestron Lighting (DALI-2 / 0–10V / Фазовий диммінг)"
+      ],
+      "en": [
+        "Crestron Home® OS 4-Series (CP4-R / DIN-AP4-R) Enterprise Brain",
+        "Horizon® European / US Keypads & Custom-Engraved Metal Faceplates",
+        "DM NVX® Uncompressed 4K60 Media Distribution & DALI-2 / Phase Lighting"
+      ],
+      "ru": [
+        "Ядро Crestron Home® OS 4-й серии (CP4-R / DIN-AP4-R) и сенсоры TS-770/1070",
+        "Дизайнерские панели выключателей Horizon® (латунь, стекло, чёрный мат)",
+        "Видео/Аудио матрица DM NVX® 4K60 по сети 1GbE и свет DALI-2"
+      ],
+      "ar": [
+        "معالجات الجيل الرابع Crestron Home® وشاشات اللمس TS-1070",
+        "مفاتيح الإضاءة والمشاهد الفاخرة Horizon® القابلة للنقش بالليزر",
+        "توزيع الصوت والصورة 4K60 عبر DM NVX® وإدارة إضاءة DALI-2"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "control4",
+      "savant",
+      "gira"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "procurement",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "smart-home"
+  },
+  {
+    "id": "brand-control4",
+    "slug": "control4",
+    "code": "154",
+    "name": "Control4",
+    "aliases": [
+      "Control4",
+      "Контрол4",
+      "Контрол 4",
+      "كنترول 4"
+    ],
+    "publicationStatus": "published",
+    "category": "smart-home",
+    "categories": [
+      "smart-home",
+      "audio-home-cinema"
+    ],
+    "founded": "2003",
+    "country": {
+      "uk": "США",
+      "en": "United States",
+      "ru": "США",
+      "ar": "الولايات المتحدة"
+    },
+    "origin": {
+      "uk": "Ліхай (Юта), США · Засновано в 2003 р. (Snap One)",
+      "en": "Lehi (Utah), USA · Founded 2003 (Snap One)",
+      "ru": "Лихай (Юта), США · Основано в 2003 г.",
+      "ar": "ليهاي (يوتا)، الولايات المتحدة · تأسست عام 2003"
+    },
+    "leadTime": {
+      "uk": "3–6 тижнів (процесори CORE 3/5, металеві панелі Lux/Contemporary, звук Triad та Pakedge LAN)",
+      "en": "3–6 weeks fast UAE-ready Control4 CORE controllers & Lux keypads",
+      "ru": "3–6 недель (оперативная поставка CORE 5, панелей Lux и мультирума Triad)",
+      "ar": "3–6 أسابيع لتوريد معالجات CORE ومفاتيح Lux الفاخرة وأنظمة صوت Triad بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Розумний дім",
+      "en": "Smart Home",
+      "ru": "Умный дом",
+      "ar": "المنزل الذكي والأتمتة"
+    },
+    "cardMeta": {
+      "uk": "США · Control4 CORE 3 / CORE 5 & OS4 + Halo Touch Remotes",
+      "en": "United States · CORE 5/3 Controllers, Chime Video Intercom & Halo Touch Remotes",
+      "ru": "США · Контроллеры CORE 3/5, домофон Chime и металлические пульты Halo",
+      "ar": "الولايات المتحدة · معالجات CORE 3/5، أنتركوم Chime الذكي، وأجهزة التحكم Halo"
+    },
+    "summary": {
+      "uk": "Впроваджуємо наймасштабнішу відкриту екосистему сумісності в Дубаї: від швидких процесорів CORE і вишуканих металевих клавіш Lux/Contemporary до кристально…",
+      "en": "Deploying the residential smart industry’s widest interoperability hub across Dubai apartments and villas: lightning-fast CORE processors, flat metallic Lux…",
+      "ru": "Строим дружелюбную систему управления на базе Control4 OS: самая широкая поддержка сторонних устройств (15 000+ драйверов), новейшие металлические панели Lux,…",
+      "ar": "ننفذ منظومة Control4 الأكثر توافقاً في العالم لمشاريع دبي: معالجات CORE السريعة، مفاتيح Lux المعدنية النحيفة، أنظمة الصوت الاحترافية Triad، وأجهزة التحكم الأنيقة…"
+    },
+    "productTypes": {
+      "uk": [
+        "Control4 CORE 3 / CORE 5 & OS4 + Halo Touch Remotes",
+        "Control4 Lux™ & Contemporary Keypads (лінія архітектурної естетики)",
+        "Triad® Audio Matrix, Centralized Lighting & Pakedge / Araknis Networking"
+      ],
+      "en": [
+        "CORE 5/3 Controllers, Chime Video Intercom & Halo Touch Remotes",
+        "Lux™ & Contemporary Flush Keypads (Satin Brass / Obsidian / Black)",
+        "Triad® Custom Multi-Room Cinema Audio & Panelized Centralized Dimming"
+      ],
+      "ru": [
+        "Контроллеры CORE 3/5, домофон Chime и металлические пульты Halo",
+        "Дизайнерские панели Lux™ (брашированная латунь, титан, обсидиан)",
+        "Матричная акустика Triad®, центральные диммеры и бесшовный Wi-Fi Araknis"
+      ],
+      "ar": [
+        "معالجات CORE 3/5، أنتركوم Chime الذكي، وأجهزة التحكم Halo",
+        "لوحات مفاتيح Lux™ المعدنية والزجاجية الراقية بتشطيبات فاخرة",
+        "أنظمة صوتيات السينما والغرف Triad® مع الشبكات واللوحات المركزية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "crestron",
+      "savant",
+      "gira"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "procurement",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "smart-home"
+  },
+  {
+    "id": "brand-savant",
+    "slug": "savant",
+    "code": "155",
+    "name": "Savant",
+    "aliases": [
+      "Savant",
+      "Savant Systems",
+      "Савант",
+      "سافانت"
+    ],
+    "publicationStatus": "published",
+    "category": "smart-home",
+    "categories": [
+      "smart-home",
+      "electrical"
+    ],
+    "founded": "2005",
+    "country": {
+      "uk": "США",
+      "en": "United States",
+      "ru": "США",
+      "ar": "الولايات المتحدة"
+    },
+    "origin": {
+      "uk": "Хайанніс (Массачусетс), США · Засновано в 2005 р.",
+      "en": "Hyannis (Cape Cod / MA), USA · Founded 2005",
+      "ru": "Хайаннис (Массачусетс), США · Основано в 2005 г.",
+      "ar": "هيانيس (ماساتشوستس)، الولايات المتحدة · تأسست عام 2005"
+    },
+    "leadTime": {
+      "uk": "5–9 тижнів (екосистема Savant Pro на базі Apple: інтерфейс TrueImage, панелі Metropolitan, Savant Power)",
+      "en": "5–9 weeks US Savant Pro hosts, Metropolitan keypads & TrueImage UI",
+      "ru": "5–9 недель (поставка хабов Savant Pro, кнопок Metropolitan и энергии Savant Power)",
+      "ar": "5–9 أسابيع لتوريد أنظمة Savant الذكية المتوافقة مع Apple ولوحات Metropolitan بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Розумний дім",
+      "en": "Smart Home",
+      "ru": "Умный дом",
+      "ar": "المنزل الذكي والأتمتة"
+    },
+    "cardMeta": {
+      "uk": "США · Savant Pro App & TrueImage® + Pro Remote X2",
+      "en": "United States · Savant Pro App with TrueImage® Live Photo UI & CNC Pro Remote X2",
+      "ru": "США · Приложение Savant Pro и пульт Pro Remote X2",
+      "ar": "الولايات المتحدة · تطبيق Savant Pro بتقنية الصور الحية TrueImage® وجهاز التحكم X2"
+    },
+    "summary": {
+      "uk": "Даємо власникам вілл Дубая настільки елегантний і живий контроль над садибою, що користуватися ним приємно з першої секунди: справжні інтерактивні фото ваших…",
+      "en": "Delivering residential automation tailored natively around iOS precision across Dubai estates: touch real room photos inside TrueImage® to adjust ambient light…",
+      "ru": "Создаём самую интуитивную и красивую систему управления виллой: на экране iPad вы нажимаете прямо на реальную фотографию своей гостиной (технология TrueImage®),…",
+      "ar": "نمنح ملاك الفلل واجهة تحكم تفاعلية استثنائية عبر تقنية TrueImage®، حيث تضغط مباشرة على صورة غرفتك الحقيقية في الآيباد لضبط الإضاءة والستائر والصوتيات، مع لوحات…"
+    },
+    "productTypes": {
+      "uk": [
+        "Savant Pro App & TrueImage® + Pro Remote X2 (живе фотокерування)",
+        "Metropolitan & Echo Keypads (архітектурні латунні клавіші й вставки)",
+        "Savant Power® (розумний розподіл енергії), Daylight Mode & IP Audio"
+      ],
+      "en": [
+        "Savant Pro App with TrueImage® Live Photo UI & CNC Pro Remote X2",
+        "Metropolitan & Architectural Metallic Keypads (Custom Engraved)",
+        "Savant Power® Smart Load Modules, Circadian Lighting & IP Video/Audio"
+      ],
+      "ru": [
+        "Приложение Savant Pro (TrueImage® фото-интерфейс) и пульт Pro Remote X2",
+        "Дизайнерские панели выключателей Metropolitan (латунь, бронза, камень)",
+        "Щиты энергии Savant Power®, циркадный свет Daylight Mode и IP-медиа"
+      ],
+      "ar": [
+        "تطبيق Savant Pro بتقنية الصور الحية TrueImage® وجهاز التحكم X2",
+        "مفاتيح الإضاءة المعمارية الفاخرة Metropolitan المصنوعة من النحاس والزجاج",
+        "وحدات الطاقة الذكية Savant Power®، الإضاءة الحيوية Daylight Mode والصوتيات"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "crestron",
+      "control4",
+      "gira"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "procurement",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "marbella-villa"
+    ],
+    "detailModule": "smart-home"
+  },
+  {
+    "id": "brand-gira",
+    "slug": "gira",
+    "code": "156",
+    "name": "Gira",
+    "aliases": [
+      "Gira",
+      "Гира",
+      "Гіра",
+      "جيرا"
+    ],
+    "publicationStatus": "published",
+    "category": "smart-home",
+    "categories": [
+      "smart-home",
+      "electrical"
+    ],
+    "founded": "1905",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Радеформвальд (Північний Рейн-Вестфалія), Німеччина · Засновано в 1905 р.",
+      "en": "Radevormwald, Germany · Founded 1905",
+      "ru": "Радеформвальд, Германия · Основано в 1905 г.",
+      "ar": "رادفورمفالد، ألمانيا · تأسست عام 1905"
+    },
+    "leadTime": {
+      "uk": "4–8 тижнів (німецькі KNX сенсори Pushbutton 4, панель G1, Esprit скло/бронза та безрамковий E2)",
+      "en": "4–8 weeks German Gira G1 glass, Tastsensor 4 & Esprit KNX supply",
+      "ru": "4–8 недель (немецкий KNX: Gira G1, сенсоры 4, рамки Esprit и System 55)",
+      "ar": "4–8 أسابيع لتوريد أنظمة Gira الألمانية KNX، شاشات G1 وإطارات Esprit بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Розумний дім",
+      "en": "Smart Home",
+      "ru": "Умный дом",
+      "ar": "المنزل الذكي والأتمتة"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · Gira G1",
+      "en": "Germany · Gira G1 Frameless Glass Touch Center & Flush Door Intercom",
+      "ru": "Германия · Стеклянный сенсорный терминал Gira G1 и видеодомофония System 106",
+      "ar": "ألمانيا · لوحة التحكم الزجاجية Gira G1 ونظام الإنتركوم المعماري System 106"
+    },
+    "summary": {
+      "uk": "Реалізуємо найнадійнішу у світі децентралізовану архітектуру автоматизації KNX від німецького лідера Gira: культовий скляний дисплей Gira G1, металеві та скляні…",
+      "en": "Installing Germany’s iconic decentralized KNX estate standard on System 55 precision architecture: luminous glass Gira G1 touch hubs, laser-engraved Pushbutton…",
+      "ru": "Строим неубиваемый немецкий «умный дом» на открытом стандарте KNX (без привязки к одному мастеру и облаку): сенсорные экраны Gira G1, монолитные выключатели…",
+      "ar": "نبني أنظمة المنازل الذكية الموثوقة وفق المعيار المفتوح KNX من Gira: شاشات G1 الزجاجية الفائقة، مفاتيح Tastsensor 4 من البرونز والزجاج، وأفياش دبي المعتمدة BS 13A…"
+    },
+    "productTypes": {
+      "uk": [
+        "Gira G1 (монолітний настінний скляний пульт-центр і відеодомофон)",
+        "Tastsensor 4 (монолітні 1–4-клавішні KNX сенсори зі сталі, скла і бронзи)",
+        "Gira Esprit & Gira E2 Flat-Mount (рамки і британські розетки BS 13A System 55)"
+      ],
+      "en": [
+        "Gira G1 Frameless Glass Touch Center & Flush Door Intercom",
+        "Pushbutton Sensor 4 (Tastsensor 4) in Brushed Brass, Bronze & Stainless",
+        "Esprit (Glass/Bronze) & E2 Recessed-Flush Frames + System 55 BS 13A"
+      ],
+      "ru": [
+        "Стеклянный сенсорный терминал Gira G1 и видеодомофония System 106",
+        "Сенсоры Gira Pushbutton Sensor 4 (настоящая бронза, стекло, чёрный мат)",
+        "Рамки Esprit (стекло, бронза, нерж. сталь), плоский E2 и розетки BS (ОАЭ)"
+      ],
+      "ar": [
+        "لوحة التحكم الزجاجية Gira G1 ونظام الإنتركوم المعماري System 106",
+        "مفاتيح اللمس Tastsensor 4 من البرونز والزجاج والفولاذ الحقيقي",
+        "إطارات Esprit الزجاجية والبرونزية وتصميم E2 المسطح مع أفياش دبي"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "jung",
+      "schneider-electric",
+      "crestron"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "procurement",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "skyline-penthouse",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "smart-home"
+  },
+  {
+    "id": "brand-jung",
+    "slug": "jung",
+    "code": "157",
+    "name": "JUNG",
+    "aliases": [
+      "JUNG",
+      "Albrecht Jung",
+      "Юнг",
+      "джунг",
+      "جونغ"
+    ],
+    "publicationStatus": "published",
+    "category": "smart-home",
+    "categories": [
+      "smart-home",
+      "electrical"
+    ],
+    "founded": "1912",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Шальксмюле (Північний Рейн-Вестфалія), Німеччина · Засновано в 1912 р.",
+      "en": "Schalksmühle, Germany · Founded 1912",
+      "ru": "Шальксмюле, Германия · Основано в 1912 г.",
+      "ar": "شالكسيموله، ألمانيا · تأسست عام 1912"
+    },
+    "leadTime": {
+      "uk": "4–9 тижнів (німецька ікона LS 990, 63 кольори Ле Корбюзьє®, безрамковий LS ZERO і KNX F40/F50)",
+      "en": "4–9 weeks German LS 990, Les Couleurs® Le Corbusier & LS ZERO KNX supply",
+      "ru": "4–9 недель (поставка икон LS 990, 63 цветов Ле Корбюзье и KNX F40/F50 из Германии)",
+      "ar": "4–9 أسابيع لتوريد أنظمة JUNG الألمانية (LS 990 وألوان لو كوربوزييه و LS ZERO) بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Розумний дім",
+      "en": "Smart Home",
+      "ru": "Умный дом",
+      "ar": "المنزل الذكي والأتمتة"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · LS 990 Metal & Les Couleurs® Le Corbusier",
+      "en": "Germany · LS 990 Classic Brass, Dark Bronze & 63 Le Corbusier® Shades",
+      "ru": "Германия · Культовый LS 990",
+      "ar": "ألمانيا · سلسلة LS 990 من النحاس الكلاسيكي وألوان لو كوربوزييه الـ 63"
+    },
+    "summary": {
+      "uk": "Закладаємо вибір провідних архітекторів світу для інтерʼєрів Дубая: бездоганний квадрат LS 990 (з 1968 року) у справжній латуні, античній бронзі та матовому…",
+      "en": "Bringing the global architect’s gold-standard wall switch cleanly into Dubai interiors: Germany’s iconic 1968 LS 990 pure square in genuine brass and bronze, all…",
+      "ru": "Ставим на стены резиденций абсолютную икону дизайна — серию JUNG LS 990 (выпускается с 1968 года в настоящей латуни и металле) и уникальный безрамочный LS ZERO…",
+      "ar": "نُزيّن جدران دبي بأشهر مفتاح معماري منذ عام 1968: سلسلة LS 990 من النحاس والمعدن الأصلي، مع لوحة الـ 63 لوناً الحصرية من لو كوربوزييه وتقنية التركيب المستوي LS…"
+    },
+    "productTypes": {
+      "uk": [
+        "LS 990 Metal & Les Couleurs® Le Corbusier (ікона Баухауса)",
+        "LS ZERO (абсолютний безрамковий монтаж врівень зі стіною та меблями)",
+        "KNX F40 / F50 & LS TOUCH / Smart Control (сенсори та графічні клавіші)"
+      ],
+      "en": [
+        "LS 990 Classic Brass, Dark Bronze & 63 Le Corbusier® Shades",
+        "LS ZERO Plaster-Flush & Millwork-Flush Coplanar Integration",
+        "KNX F40/F50 Flush Sensors, LS TOUCH OLED & British BS Sockets"
+      ],
+      "ru": [
+        "Культовый LS 990 (металл, латунь Classic Brass и 63 цвета Ле Корбюзье®)",
+        "Система LS ZERO (монтаж строго заподлицо в штукатурку и мебельный шпон)",
+        "Умные кнопки KNX F40/F50, мини-экран LS TOUCH и британские розетки 13А (ОАЭ)"
+      ],
+      "ar": [
+        "سلسلة LS 990 من النحاس الكلاسيكي وألوان لو كوربوزييه الـ 63",
+        "تقنية LS ZERO للتركيب المستوي تماماً في الجدران والخزائن",
+        "مفاتيح KNX F40/F50 وشاشات LS TOUCH مع الأفياش البريطانية لدبي"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "gira",
+      "schneider-electric",
+      "abb"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "interior-design",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "skyline-penthouse",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "smart-home"
+  },
+  {
+    "id": "brand-schneider-electric",
+    "slug": "schneider-electric",
+    "code": "158",
+    "name": "Schneider Electric",
+    "aliases": [
+      "Schneider",
+      "Schneider Electric",
+      "Merten",
+      "Шнайдер Электрик",
+      "Шнайдер",
+      "شنايدر إلكتريك"
+    ],
+    "publicationStatus": "published",
+    "category": "electrical",
+    "categories": [
+      "electrical",
+      "smart-home"
+    ],
+    "founded": "1836",
+    "country": {
+      "uk": "Франція",
+      "en": "France",
+      "ru": "Франция",
+      "ar": "فرنسا"
+    },
+    "origin": {
+      "uk": "Рюей-Мальмезон (Париж), Франція · Засновано в 1836 р.",
+      "en": "Rueil-Malmaison (Paris), France · Founded 1836",
+      "ru": "Рюэй-Мальмезон (Париж), Франция · Основано в 1836 г.",
+      "ar": "روي مالميزون (باريس)، فرنسا · تأسست عام 1836"
+    },
+    "leadTime": {
+      "uk": "2–5 тижнів (розетки ОАЕ/DEWA: щити Acti 9/Resi9, вимикачі Merten D-Life, Unica Pro, SpaceLYnk KNX)",
+      "en": "2–5 weeks UAE DEWA-spec Acti 9 DBs, Merten D-Life & Unica Pro supply",
+      "ru": "2–5 недель (щиты Acti 9/DEWA, рамки Merten D-Life, Unica Pro и EVlink)",
+      "ar": "2–5 أسابيع لتوريد لوحات توزيع DEWA والمفاتيح المعمارية Merten D-Life بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Електрика та електроустановчі вироби",
+      "en": "Electrical & Wiring Devices",
+      "ru": "Электрика и электроустановочные изделия",
+      "ar": "الكهرباء والمفاتيح والمقابس المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Франція · Acti 9, Resi9 & PrismaSeT P",
+      "en": "France · Acti 9 iC60, Type-B RCCB, SPD Surge Arresters & PrismaSeT Distribution",
+      "ru": "Франция · Щиты Acti 9 iC60, УЗИП от скачков и распредшкафы PrismaSeT для ОАЭ",
+      "ar": "فرنسا · قواطع Acti 9 iC60 وأنظمة الحماية ولوحات PrismaSeT المعتمدة لدى DEWA"
+    },
+    "summary": {
+      "uk": "Забезпечуємо енергетичне серце кожної вілли в ОАЕ на базі французької платформи 1836 року: модульний захист Acti 9 і силові шафи Prisma (сертифіковані DEWA /…",
+      "en": "Powering villa electrical reliability across the Emirates via France’s 1836 engineering benchmark: Acti 9 circuit protection and Prisma boards built directly to…",
+      "ru": "Строим безопасное электроснабжение вилл Дубая: сертифицированные DEWA модули Acti 9 и шкафы Prisma, изящные выключатели Merten D-Life (камень, стекло, металл) и…",
+      "ar": "نؤسس القلب الكهربائي الآمن للفلل في الإمارات بمنتجات Schneider Electric: لوحات القواطع Acti 9 المطابقة لـ DEWA، إطارات Merten D-Life الفاخرة، وشواحن EVlink للسيارات."
+    },
+    "productTypes": {
+      "uk": [
+        "Acti 9, Resi9 & PrismaSeT P (щитова автоматика DEWA / ADDC)",
+        "Merten D-Life / System Design & Unica Pro / Miluz (BS 13A вимикачі й розетки)",
+        "SpaceLYnk / Wiser KNX, DALI та EVlink Pro AC (керування і зарядка EV)"
+      ],
+      "en": [
+        "Acti 9 iC60, Type-B RCCB, SPD Surge Arresters & PrismaSeT Distribution",
+        "Merten D-Life (Stone/Glass/Metal) & Unica Studio / BS 13A Dubai Trims",
+        "SpaceLYnk KNX Logic Controller & EVlink Pro Smart Villa EV Charging"
+      ],
+      "ru": [
+        "Щиты Acti 9 iC60, УЗИП от скачков и распредшкафы PrismaSeT для ОАЭ",
+        "Дизайн-электрофурнитура Merten D-Life (камень, стекло, никель) и Unica Pro BS",
+        "Контроллеры SpaceLYnk KNX / BMS и зарядные станции EVlink Pro 22 кВт"
+      ],
+      "ar": [
+        "قواطع Acti 9 iC60 وأنظمة الحماية ولوحات PrismaSeT المعتمدة لدى DEWA",
+        "مفاتيح Merten D-Life من الحجر والزجاج والمعدن وتشكيلة Unica المتوافقة مع دبي",
+        "وحدات تحكم SpaceLYnk KNX ومحطات شحن السيارات الكهربائية EVlink Pro 22kW"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "abb",
+      "legrand",
+      "gira"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "zurich-loft"
+    ],
+    "detailModule": "electrical"
+  },
+  {
+    "id": "brand-abb",
+    "slug": "abb",
+    "code": "159",
+    "name": "ABB",
+    "aliases": [
+      "ABB",
+      "Busch-Jaeger",
+      "АББ",
+      "Буш Егер",
+      "اي بي بي"
+    ],
+    "publicationStatus": "published",
+    "category": "electrical",
+    "categories": [
+      "electrical",
+      "smart-home"
+    ],
+    "founded": "1988",
+    "country": {
+      "uk": "Швейцарія",
+      "en": "Switzerland",
+      "ru": "Швейцария",
+      "ar": "سويسرا"
+    },
+    "origin": {
+      "uk": "Цюрих, Швейцарія · Засновано в 1988 р. (ASEA 1883 + BBC 1891)",
+      "en": "Zurich, Switzerland · Merged 1988 (roots 1883 / 1891)",
+      "ru": "Цюрих, Швейцария · Слияние 1988 г. (корни 1883 / 1891)",
+      "ar": "زيورخ، سويسرا · اندماج 1988 (جذور منذ 1883 / 1891)"
+    },
+    "leadTime": {
+      "uk": "3–7 тижнів (швейцарська силові щити System pro E / M compact, і-bus® KNX, Millenium і Terra EV)",
+      "en": "3–7 weeks Swiss ABB i-bus® KNX, Millenium stainless & Terra EV supply",
+      "ru": "3–7 недель (швейцарская автоматика i-bus® KNX, сталь Millenium и зарядки Terra EV)",
+      "ar": "3–7 أسابيع لتوريد أنظمة ABB السويسرية (i-bus® KNX ومفاتيح Millenium وشواحن Terra) بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Електрика та електроустановчі вироби",
+      "en": "Electrical & Wiring Devices",
+      "ru": "Электрика и электроустановочные изделия",
+      "ar": "الكهرباء والمفاتيح والمقابس المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Швейцарія · ABB i-bus® KNX & Tenton® / Tacteo®",
+      "en": "Switzerland · i-bus® KNX DIN Actuators, Weather Stations & Tacteo® Glass Sensors",
+      "ru": "Швейцария · Автоматика i-bus® KNX, диммеры DALI, метеостанция и стекло Tacteo®",
+      "ar": "سويسرا · وحدات i-bus® KNX المعمارية، محطات الطقس، وحساسات Tacteo® الزجاجية"
+    },
+    "summary": {
+      "uk": "Проєктуємо надстійкі енергосистеми вілл та пентхаусів із глобальним лідером із Цюриха: індустріально точна шина i-bus® KNX і DALI для DIN-щитів, розетки та…",
+      "en": "Engineering resilient residential power grids alongside Zurich’s global pioneer: industrial-grade i-bus® KNX and DALI switchgear in System pro M cabinets,…",
+      "ru": "Собираем безотказные распределительные центры вилл на базе концерна ABB: промышленные актуаторы i-bus® KNX, супертонкая серия металлических выключателей и…",
+      "ar": "نصمم البنية الكهربائية والتحكمية للفلل بمنظومات ABB السويسرية: وحدات i-bus® KNX الصناعية، سلسلة مفاتيح وأفياش Millenium المعدنية المخصصة لدبي، وشواحن السيارات…"
+    },
+    "productTypes": {
+      "uk": [
+        "ABB i-bus® KNX & Tenton® / Tacteo® (інженерний мозок вілли)",
+        "ABB Millenium & Zenit / Trevira (елегантна плоска фурнітура BS 13A)",
+        "System pro M compact®, OVR УЗІП & Terra AC Wallbox (DEWA + EV)"
+      ],
+      "en": [
+        "i-bus® KNX DIN Actuators, Weather Stations & Tacteo® Glass Sensors",
+        "ABB Millenium (4 mm Slim Brushed Steel / Antique Gold / Silk Black) BS Trims",
+        "System pro E Comfort Enclosures, OVR Surge & Terra AC/DC Fast Chargers"
+      ],
+      "ru": [
+        "Автоматика i-bus® KNX, диммеры DALI, метеостанция и стекло Tacteo®",
+        "Дизайнерская серия Millenium (матовая сталь, античное золото, чёрный шёлк) BS 13A",
+        "Силовые шкафы System pro E / pro M compact (DEWA) и зарядки Terra AC 22 кВт"
+      ],
+      "ar": [
+        "وحدات i-bus® KNX المعمارية، محطات الطقس، وحساسات Tacteo® الزجاجية",
+        "سلسلة Millenium فائقة النحافة (4 مم) من الفولاذ والذهب المطفي والأسود",
+        "لوحات System pro E المعتمدة، الحماية من الصواعق، وشواحن Terra EV"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "schneider-electric",
+      "gira",
+      "jung"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "dubai-palm-jumeirah",
+      "skyline-penthouse"
+    ],
+    "detailModule": "electrical"
+  },
+  {
+    "id": "brand-legrand",
+    "slug": "legrand",
+    "code": "160",
+    "name": "Legrand",
+    "aliases": [
+      "Legrand",
+      "Легранд",
+      "лігранд",
+      "ليجراند"
+    ],
+    "publicationStatus": "published",
+    "category": "electrical",
+    "categories": [
+      "electrical"
+    ],
+    "founded": "1865",
+    "country": {
+      "uk": "Франція",
+      "en": "France",
+      "ru": "Франция",
+      "ar": "فرنسا"
+    },
+    "origin": {
+      "uk": "Лімож (Нова Аквітанія), Франція · Засновано в 1865 р.",
+      "en": "Limoges, France · Founded 1865",
+      "ru": "Лимож, Франция · Основано в 1865 г.",
+      "ar": "ليموج، فرنسا · تأسست عام 1865"
+    },
+    "leadTime": {
+      "uk": "2–5 тижнів (французька серія під ОАЕ: Arteor BS 13A, DX³ щити, підпільні лючки та USB-C 65W)",
+      "en": "2–5 weeks French Arteor BS 13A UAE trims, DX³ DBs & floor boxes",
+      "ru": "2–5 недель (быстрая поставка в Дубай: Arteor BS, лючки в мрамор и щиты DX³)",
+      "ar": "2–5 أسابيع لتوريد أفياش ومفاتيح Legrand Arteor لدبي وعلب الأرضيات واللوحات DX³"
+    },
+    "categoryLabel": {
+      "uk": "Електрика та електроустановчі вироби",
+      "en": "Electrical & Wiring Devices",
+      "ru": "Электрика и электроустановочные изделия",
+      "ar": "الكهرباء والمفاتيح والمقابس المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Франція · Arteor™ UAE Edition",
+      "en": "France · Arteor™ British Standard BS 13A Luxury Switches, Mirror, Steel & Leather Plates",
+      "ru": "Франция · Флагман Arteor™: круглая/квадратная клавиша в металле, стекле и коже",
+      "ar": "فرنسا · مجموعة Arteor™ الفاخرة لمعيار BS 13A بالمعادن والزجاج والجلد"
+    },
+    "summary": {
+      "uk": "Комплектуємо вілли, представницькі офіси та пентхауси в ОАЕ світовим фаворитом з Ліможа: витончена британська лінійка Arteor у сталі, дзеркалі, дереві й шкірі (з…",
+      "en": "Outfitting Dubai residences and executive offices with Limoges’ global specialist: refined Arteor British 13A outlets wrapped in brushed metal, mirror or woven…",
+      "ru": "Оснащаем объекты Дубая бестселлерами из Лиможа: британская линейка Arteor в металле, стекле и коже, бесшовные скрытые напольные лючки под закладку мрамора для…",
+      "ar": "نجهز المشاريع في دبي بأفضل إصدارات Legrand الفرنسية: مجموعة Arteor الفاخرة بمعيار BS 13A بتشطيبات المعدن والزجاج والجلد، وعلب الأرضيات المخصصة للرخام، وقواطع…"
+    },
+    "productTypes": {
+      "uk": [
+        "Arteor™ UAE Edition (британські розетки, кругла клавіша й 20А/45А ізолятори)",
+        "Flush Marble Floor Boxes & Pop-Up Desk Blocks (лючки в підлогу і кухонні острови)",
+        "DX³ Modular DIN Switchgear, Practibox & Green’Up EV"
+      ],
+      "en": [
+        "Arteor™ British Standard BS 13A Luxury Switches, Mirror, Steel & Leather Plates",
+        "Flush Stone-Inlay Floor Outlet Boxes & Dampened Kitchen Counter Pop-Ups",
+        "DX³ Circuit Protection (DEWA), Practibox Flush Enclosures & Green’Up Charging"
+      ],
+      "ru": [
+        "Флагман Arteor™ (BS 13A): круглая/квадратная клавиша в металле, стекле и коже",
+        "Лючки в мраморный пол (под вклейку камня) и выдвижные блоки для островов/столов",
+        "Щитовое оборудование DX³ (УЗО, УЗИП, автоматы DEWA) и щиты Practibox S"
+      ],
+      "ar": [
+        "مجموعة Arteor™ الفاخرة لمعيار BS 13A بالمعادن والزجاج والجلد",
+        "علب توصيل الأرضيات الغاطسة للرخام والمقابس المنبثقة لطاولات المطبخ والمكتب",
+        "لوحات وقواطع DX³ المعتمدة وصناديق التوزيع Practibox وشواحن Green’Up"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bticino",
+      "schneider-electric",
+      "abb"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "procurement",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "marbella-villa"
+    ],
+    "detailModule": "electrical"
+  },
+  {
+    "id": "brand-bticino",
+    "slug": "bticino",
+    "code": "161",
+    "name": "BTicino",
+    "aliases": [
+      "BTicino",
+      "Bticino",
+      "Living Now",
+      "БТичино",
+      "Бтічіно",
+      "بتيتشينو"
+    ],
+    "publicationStatus": "published",
+    "category": "electrical",
+    "categories": [
+      "electrical",
+      "smart-home"
+    ],
+    "founded": "1936",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Варезе (Ломбардія), Італія · Засновано в 1936 р. (група Legrand)",
+      "en": "Varese (Lombardy), Italy · Founded 1936 (Legrand Group)",
+      "ru": "Варезе (Ломбардия), Италия · Основано в 1936 г. (Legrand Group)",
+      "ar": "فاريزي (لومبارديا)، إيطاليا · تأسست عام 1936"
+    },
+    "leadTime": {
+      "uk": "4–8 тижнів (революційна італійська серія Living Now, відеодомофон Classe 300EOS та термостат Smarther2)",
+      "en": "4–8 weeks Milanese Living Now flush plates, Classe 300EOS & Netatmo smart controls",
+      "ru": "4–8 недель (культовые плоские клавиши Living Now с британскими модулями и Netatmo)",
+      "ar": "4–8 أسابيع لتوريد سلسلة Living Now الإيطالية المسطحة ومنظومة Netatmo بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Електрика та електроустановчі вироби",
+      "en": "Electrical & Wiring Devices",
+      "ru": "Электрика и электроустановочные изделия",
+      "ar": "الكهرباء والمفاتيح والمقابس المعمارية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Living Now",
+      "en": "Italy · Living Now Full-Height Flush Plates",
+      "ru": "Италия · Икона Living Now",
+      "ar": "إيطاليا · أيقونة Living Now بالتغطية الكاملة والخشب والرخام والنحاس والأسود"
+    },
+    "summary": {
+      "uk": "Переосмислюємо стіновий вимикач як обʼєкт високого індустріального мистецтва з Ломбардії: запатентована серія Living Now, де клавіша займає 100% висоти пластини…",
+      "en": "Elevating wall switching straight into Milanese industrial art from Varese: the patented Living Now platform where floating rockers stretch edge-to-edge across…",
+      "ru": "Превращаем выключатель в объект миланского промдизайна: культовая серия Living Now, где клавиша занимает 100% площади от верха до низа (щели между кнопками…",
+      "ar": "نرتقي بمفتاح الحائط إلى مستوى الفنون الصناعية الإيطالية عبر سلسلة Living Now الحائزة على براءة اختراع: أزرار تمتد على كامل الارتفاع وتعود تلقائياً لاستواء تام،…"
+    },
+    "productTypes": {
+      "uk": [
+        "Living Now (плаваюча повнорозмірна клавіша + 16 оздоблень)",
+        "Living Now with Netatmo & MyHOME® (швидкий бездротовий або шиний розумний дім)",
+        "Classe 300EOS with Netatmo & BS 13A Outlets (домофонія й британські розетки)"
+      ],
+      "en": [
+        "Living Now Full-Height Flush Plates (Oak, Stone, Brass, Silk Black)",
+        "Living Now with Netatmo® Smart & MyHOME® Bus Automation + Smarther2",
+        "Classe 300EOS Vertical Touch Intercom + UK BS 13A Matched Socket Series"
+      ],
+      "ru": [
+        "Икона Living Now (плавающая клавиша в дубе, мраморе, золоте и чёрном матовом)",
+        "Умная версия Living Now with Netatmo® / MyHOME® и термостат Smarther2",
+        "Видеодомофон Classe 300EOS (со встроенной Alexa) и британские розетки ОАЭ BS 13A"
+      ],
+      "ar": [
+        "أيقونة Living Now بالتغطية الكاملة والخشب والرخام والنحاس والأسود",
+        "مجموعة Living Now الذكية بتقنية Netatmo® ومنظم الحرارة Smarther2",
+        "إنتركوم Classe 300EOS بشاشة لمس عمودية متناسق مع أفياش دبي BS 13A"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "legrand",
+      "jung",
+      "gira"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "engineering-systems",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "electrical"
+  },
+  {
+    "id": "brand-daikin",
+    "slug": "daikin",
+    "code": "162",
+    "name": "Daikin",
+    "aliases": [
+      "Daikin",
+      "VRV",
+      "Дайкин",
+      "Дайкін",
+      "دايكن"
+    ],
+    "publicationStatus": "published",
+    "category": "hvac",
+    "categories": [
+      "hvac",
+      "smart-home"
+    ],
+    "founded": "1924",
+    "country": {
+      "uk": "Японія",
+      "en": "Japan",
+      "ru": "Япония",
+      "ar": "اليابان"
+    },
+    "origin": {
+      "uk": "Осака, Японія · Засновано в 1924 р.",
+      "en": "Osaka, Japan · Founded 1924",
+      "ru": "Осака, Япония · Основано в 1924 г.",
+      "ar": "أوساكا، اليابان · تأسست عام 1924"
+    },
+    "leadTime": {
+      "uk": "2–6 тижнів (тропічні Т3 системи VRV для +52 °C, приховані канальні блоки FXMQ/FXSQ та очистка Streamer)",
+      "en": "2–6 weeks UAE-spec T3 tropicalized VRV systems & concealed ducts",
+      "ru": "2–6 недель (тропические системы VRV T3 на +52 °C и канальные блоки FXMQ в Дубай)",
+      "ar": "2–6 أسابيع لتوريد أنظمة Daikin VRV الاستوائية المقاومة لحرارة +52 في دبي"
+    },
+    "categoryLabel": {
+      "uk": "Кондиціонування та вентиляція",
+      "en": "HVAC & Ventilation",
+      "ru": "Кондиционирование и вентиляция",
+      "ar": "أنظمة التكييف والتهوية والفلترة"
+    },
+    "cardMeta": {
+      "uk": "Японія · VRV IV / VRV 5 & T3 Tropicalized",
+      "en": "Japan · Daikin VRV T3 Tropicalized Outdoor Units",
+      "ru": "Япония · Тропические наружные блоки Daikin VRV T3",
+      "ar": "اليابان · وحدات التبريد الخارجية المدارية Daikin VRV T3"
+    },
+    "summary": {
+      "uk": "Проєктуємо тихий, невидимий та енергоефективний клімат на віллах та пентхаусах ОАЕ з японським першопрохідцем 1924 року: інверторні мультизональні комплекси VRV…",
+      "en": "Engineering silent, draft-free interior wellness across Dubai heatwaves with Osaka’s 1924 inventor of VRV®: dedicated GCC T3 tropical inverters rated solidly up…",
+      "ru": "Создаём бесшумный незаметный климат на виллах Дубая на базе японского изобретателя VRV®: специальные тропические наружные блоки T3 (стабильная работа в +52 °C на…",
+      "ar": "نصمم تكييفاً صامتاً ومخفياً في فلل دبي عبر الرائد الياباني ومبتكر تقنية VRV®: وحدات خارجية استوائية T3 تتحمل حتى +52 درجة مئوية دون توقف، ووحدات مجاري هواء صامتة…"
+    },
+    "productTypes": {
+      "uk": [
+        "VRV IV / VRV 5 & T3 Tropicalized (інверторні мультизональні серця)",
+        "FXSQ / FXMQ / FDXM Concealed Ducts & VRV Chilled Hybrid",
+        "VAM / Modular Fresh Air FCU (FAHU) + Madoka / CoolMaster KNX"
+      ],
+      "en": [
+        "Daikin VRV T3 Tropicalized Outdoor Units (+52 °C Ambient & Heat Recovery)",
+        "FXSQ / FXMQ Low-Noise Concealed Ducted Units & Linear Slot Integration",
+        "FAHU Desert Sand/Humidity Pre-Treatment + Madoka & CoolMasterNet Smart Tie"
+      ],
+      "ru": [
+        "Тропические наружные блоки Daikin VRV T3 (+52 °C и антикор теплообменников)",
+        "Тонкие бесшумные канальные блоки FXSQ (245 мм) и высоконапорные FXMQ",
+        "Приточная очистка FAHU (свежий воздух без влаги/песка) и шлюз CoolMaster KNX"
+      ],
+      "ar": [
+        "وحدات التبريد الخارجية المدارية Daikin VRV T3 (تتحمل حتى +52 مئوية)",
+        "وحدات المجاري المخفية الصامتة FXSQ بارتفاع 245 مم و FXMQ عالية الدفع",
+        "وحدات الهواء النقي الفلتر FAHU + التحكم الذكي عبر Madoka و CoolMaster KNX"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "mitsubishi-electric",
+      "carrier",
+      "lg"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "marbella-villa"
+    ],
+    "detailModule": "hvac"
+  },
+  {
+    "id": "brand-mitsubishi-electric",
+    "slug": "mitsubishi-electric",
+    "code": "163",
+    "name": "Mitsubishi Electric",
+    "aliases": [
+      "Mitsubishi",
+      "Mitsubishi Electric",
+      "City Multi",
+      "Lossnay",
+      "Мицубиси Электрик",
+      "мітсубісі",
+      "ميتسوبيشي إلكتريك"
+    ],
+    "publicationStatus": "published",
+    "category": "hvac",
+    "categories": [
+      "hvac",
+      "smart-home"
+    ],
+    "founded": "1921",
+    "country": {
+      "uk": "Японія",
+      "en": "Japan",
+      "ru": "Япония",
+      "ar": "اليابان"
+    },
+    "origin": {
+      "uk": "Токіо, Японія · Засновано в 1921 р.",
+      "en": "Tokyo, Japan · Founded 1921",
+      "ru": "Токио, Япония · Основано в 1921 г.",
+      "ar": "طوكيو، اليابان · تأسست عام 1921"
+    },
+    "leadTime": {
+      "uk": "2–6 тижнів (японська VRF система City Multi R2, рекуператори Lossnay для ОАЕ і супертихі PEFY)",
+      "en": "2–6 weeks Japanese City Multi VRF, ultra-quiet PEFY & Lossnay ERV supply",
+      "ru": "2–6 недель (поставка систем City Multi R2/Y, рекуператоров Lossnay и блоков PEFY)",
+      "ar": "2–6 أسابيع لتوريد أنظمة Mitsubishi Electric City Multi ومعالجات الهواء Lossnay بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Кондиціонування та вентиляція",
+      "en": "HVAC & Ventilation",
+      "ru": "Кондиционирование и вентиляция",
+      "ar": "أنظمة التكييف والتهوية والفلترة"
+    },
+    "cardMeta": {
+      "uk": "Японія · City Multi Y & R2 Tropical VRF",
+      "en": "Japan · City Multi T3 Tropical VRF & 2-Pipe R2 Simultaneous Heat-Recovery",
+      "ru": "Япония · Системы City Multi T3",
+      "ar": "اليابان · منظومة City Multi T3 المدارية ونظام R2 ثنائي الأنابيب لاسترجاع الطاقة"
+    },
+    "summary": {
+      "uk": "Впроваджуємо збалансовані кліматичні рішення токійської інженерної школи 1921 року: мультизональні комплекси City Multi із 2-трубною технологією одночасного…",
+      "en": "Installing Tokyo’s century-proven quiet climate mastery across Emirates estates: unique 2-pipe simultaneous heat-recovery City Multi R2 VRF, whisper-rated 21 dB…",
+      "ru": "Проектируем элитный климат от токийского лидера с 1921 года: уникальную 2-трубную рекуперацию City Multi R2, рекордные по тишине канальные блоки PEFY для спален…",
+      "ar": "نصمم أنظمة تكييف وتهوية فائقة الهدوء من ميتسوبيشي اليابانية: منظومة City Multi R2 الثنائية الأنابيب، وحدات PEFY الأكثر هدوءاً لغرف النوم (من 21 ديسيبل)، ووحدات…"
+    },
+    "productTypes": {
+      "uk": [
+        "City Multi Y & R2 Tropical VRF (тропічна багатозональна інверторна система)",
+        "PEFY Ultra-Quiet Concealed Ducts & Zubadan / PUMY Mini-VRF",
+        "Lossnay LGH-RVX ERV & Plasma Quad Plus (очищення і вентиляція без вологості)"
+      ],
+      "en": [
+        "City Multi T3 Tropical VRF & 2-Pipe R2 Simultaneous Heat-Recovery",
+        "PEFY Whisper-Quiet Concealed Ducts (21 dB) & High-Static Villa Solutions",
+        "Lossnay LGH-RVX Enthalpy ERVs + Plasma Quad Plus Dust/Allergen Sterilization"
+      ],
+      "ru": [
+        "Системы City Multi T3 (Y и уникальная 2-трубная рекуперация R2)",
+        "Сверхтихие канальные блоки PEFY (от 21 дБ) и компактные PUMY для пентхаусов",
+        "Рекуператоры Lossnay LGH-RVX (осушение и теплообмен) + ионизация Plasma Quad"
+      ],
+      "ar": [
+        "منظومة City Multi T3 المدارية ونظام R2 ثنائي الأنابيب لاسترجاع الطاقة",
+        "وحدات السقف الصامتة PEFY (من 21 ديسيبل) وأنظمة PUMY للشقق الفاخرة",
+        "وحدات استرجاع الطاقة Lossnay وتقنية التعقيم Plasma Quad من الغبار والحساسية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "daikin",
+      "carrier",
+      "lg"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "dubai-palm-jumeirah",
+      "skyline-penthouse"
+    ],
+    "detailModule": "hvac"
+  },
+  {
+    "id": "brand-carrier",
+    "slug": "carrier",
+    "code": "164",
+    "name": "Carrier",
+    "aliases": [
+      "Carrier",
+      "Кэрриер",
+      "Керрієр",
+      "كاريير"
+    ],
+    "publicationStatus": "published",
+    "category": "hvac",
+    "categories": [
+      "hvac"
+    ],
+    "founded": "1915",
+    "country": {
+      "uk": "США",
+      "en": "United States",
+      "ru": "США",
+      "ar": "الولايات المتحدة"
+    },
+    "origin": {
+      "uk": "Палм-Біч-Гарденс (Флорида), США · Засновано в 1915 р. (винахід 1902 р.)",
+      "en": "Palm Beach Gardens (Florida), USA · Founded 1915 (invented 1902)",
+      "ru": "Палм-Бич-Гарденс (Флорида), США · Основано в 1915 г.",
+      "ar": "بالم بيتش غاردنز (فلوريدا)، الولايات المتحدة · تأسست عام 1915"
+    },
+    "leadTime": {
+      "uk": "3–8 тижнів (потужні чіллери AquaForce/AquaSnap, високонапірні фанкойли Chilled-Water FCU, XPower VRF у Дубаї)",
+      "en": "3–8 weeks UAE stock/order Carrier AquaSnap chillers, CW FCUs & XPower VRF",
+      "ru": "3–8 недель (чиллеры AquaSnap/AquaForce, чиллер-фанкойлы CW и XPower VRF в ОАЭ)",
+      "ar": "3–8 أسابيع لتوريد أنظمة التبريد بالماء Carrier AquaSnap وفان كويل CW في دبي"
+    },
+    "categoryLabel": {
+      "uk": "Кондиціонування та вентиляція",
+      "en": "HVAC & Ventilation",
+      "ru": "Кондиционирование и вентиляция",
+      "ar": "أنظمة التكييف والتهوية والفلترة"
+    },
+    "cardMeta": {
+      "uk": "США · EC/ECM Brushless Chilled-Water Fan Coils",
+      "en": "United States · Carrier 42NM / Brushless ECM Chilled-Water Fan Coils",
+      "ru": "США · Ультратихие фанкойлы Chilled Water",
+      "ar": "الولايات المتحدة · وحدات الفان كويل بالتبريد المائي Carrier 42NM بمحركات EC الصامتة"
+    },
+    "summary": {
+      "uk": "Проєктуємо та оновлюємо індустріальне серце прохолоди вілл і пентхаусів із винахідником кондиціонера 1902 року Віллісом Керрієром: безшумні ECM/EC-фанкойли для…",
+      "en": "Engineering rock-solid GCC thermal plants built upon Willis Carrier’s 1902 invention: whisper-quiet brushless EC chilled-water fan-coils tailored for Dubai…",
+      "ru": "Строим и модернизируем климат на базе техники изобретателя кондиционера Уиллиса Кэрриера: сверхтихие бесщёточные EC-фанкойлы для башен с центральным холодом…",
+      "ar": "ننفذ ونحدّث أنظمة التبريد بالاعتماد على مبتكر المكيفات عام 1902: وحدات فان كويل مزودة بمحركات EC فائقة الهدوء لأبراج التبريد المركزي في دبي، ومبردات AquaSnap…"
+    },
+    "productTypes": {
+      "uk": [
+        "EC/ECM Brushless Chilled-Water Fan Coils (42NM / High-Static CW)",
+        "AquaSnap® & AquaForce® 30XA / 30RBP (тропічні чіллери 50+ °C)",
+        "XPower T3 VRF, Fresh Air AHUs (39HQ) & PICV Belimo Controls"
+      ],
+      "en": [
+        "Carrier 42NM / Brushless ECM Chilled-Water Fan Coils (District Cooling Ready)",
+        "AquaSnap® Greenspeed Inverter & AquaForce® T3 Villa Chiller Plants",
+        "XPower Tropical VRF Systems & Custom Fresh-Air Handler Units (39HQ AHU)"
+      ],
+      "ru": [
+        "Ультратихие фанкойлы Chilled Water (серии 42NM с мотором EC)",
+        "Инверторные чиллеры AquaSnap® / AquaForce® в тропическом исполнении (+52 °C)",
+        "Системы XPower VRF (T3) и мощные приточные центральные машины AHU 39HQ"
+      ],
+      "ar": [
+        "وحدات الفان كويل بالتبريد المائي Carrier 42NM بمحركات EC الصامتة",
+        "مبردات المياه الاستوائية AquaSnap® و AquaForce® للفلل والقصور",
+        "أنظمة XPower VRF المدارية ووحدات معالجة الهواء النقي الكبرى AHU 39HQ"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "trane",
+      "daikin",
+      "mitsubishi-electric"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "hvac"
+  },
+  {
+    "id": "brand-trane",
+    "slug": "trane",
+    "code": "165",
+    "name": "Trane",
+    "aliases": [
+      "Trane",
+      "Трэйн",
+      "Трейн",
+      "ترين"
+    ],
+    "publicationStatus": "published",
+    "category": "hvac",
+    "categories": [
+      "hvac"
+    ],
+    "founded": "1913",
+    "country": {
+      "uk": "США",
+      "en": "United States",
+      "ru": "США",
+      "ar": "الولايات المتحدة"
+    },
+    "origin": {
+      "uk": "Ла-Кросс (Вісконсин) / Свордс, Ірландія · Засновано в 1913 р. (витоки 1885 р.)",
+      "en": "La Crosse (WI) USA / Swords (Ireland) · Founded 1913",
+      "ru": "Ла-Кросс (Висконсин), США / Ирландия · Основано в 1913 г.",
+      "ar": "لا كروس، الولايات المتحدة / أيرلندا · تأسست عام 1913"
+    },
+    "leadTime": {
+      "uk": "4–10 тижнів (комерційно-резиденційні чіллери Conquest, ультратихі фанкойли й автоматика Tracer BACnet)",
+      "en": "4–10 weeks GCC Trane Conquest chillers, quiet blowers & Tracer BMS",
+      "ru": "4–10 недель (поставка чиллеров Conquest, канальных блоков и автоматики Tracer)",
+      "ar": "4–10 أسابيع لتوريد مبردات Trane Conquest ووحدات التبريد المائي وأنظمة Tracer بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Кондиціонування та вентиляція",
+      "en": "HVAC & Ventilation",
+      "ru": "Кондиционирование и вентиляция",
+      "ar": "أنظمة التكييف والتهوية والفلترة"
+    },
+    "cardMeta": {
+      "uk": "США · Conquest™ & Sintesis™ Chiller Plants",
+      "en": "United States · Conquest™ High-Ambient Inverter Scroll & Sintesis™ Balance Chillers",
+      "ru": "США · Чиллерные станции Conquest™ и Sintesis™ для жары +52 °C",
+      "ar": "الولايات المتحدة · محطات التشيلر Conquest™ و Sintesis™ المخصصة للحرارة القصوى"
+    },
+    "summary": {
+      "uk": "Застосовуємо понад столітній інженерний ресурс американської школи 1913 року там, де надійність не допускає жодного компромісу: спеціально підготовлені до…",
+      "en": "Deploying heavy-duty century-tested US mechanical resilience wherever failure isn’t an option: desert-armored Trane Conquest/Sintesis inverter chillers, quiet…",
+      "ru": "Оснащаем крупные особняки, частные клиники и коммерческие штаб-квартиры промышленным стандартом Trane: мощные чиллеры для пустыни (Conquest/Sintesis), бесшумные…",
+      "ar": "نجهز القصور الكبرى والمقرات الرئيسية بالاعتمادية الصناعية الأمريكية لـ Trane: مبردات Conquest و Sintesis المصممة للصحراء، وحدات الهواء النقي المعزولة، وشبكة…"
+    },
+    "productTypes": {
+      "uk": [
+        "Conquest™ & Sintesis™ Chiller Plants (тропічні чіллери вілл)",
+        "Trane Air-Handling Units (CLCP / Climate Changer) & Acoustic EC FCUs",
+        "Tracer® SC+ BACnet Building Controller & Symbio® Intelligence"
+      ],
+      "en": [
+        "Conquest™ High-Ambient Inverter Scroll & Sintesis™ Balance Chillers",
+        "Dual-Skin Thermal-Break Fresh Air AHUs & Ultra-Quiet Low-Static FCUs",
+        "Tracer® SC+ Open BACnet Automation & Chiller Plant Sequencing Optimizer"
+      ],
+      "ru": [
+        "Чиллерные станции Conquest™ и Sintesis™ для жары +52 °C",
+        "Двухстенные бесшовные приточные AHU (50 мм изоляция) и тихие EC-фанкойлы",
+        "Автоматика котельной/чиллерной Tracer® SC+ по протоколу BACnet IP"
+      ],
+      "ar": [
+        "محطات التشيلر Conquest™ و Sintesis™ المخصصة للحرارة القصوى",
+        "وحدات الهواء النقي المزدوجة الجدار AHU والفان كويل الهادئ EC",
+        "منظومة التحكم الآلي Tracer® SC+ وبروتوكول BACnet IP"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "carrier",
+      "daikin",
+      "mitsubishi-electric"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "skyline-penthouse"
+    ],
+    "detailModule": "hvac"
+  },
+  {
+    "id": "brand-lg",
+    "slug": "lg",
+    "code": "166",
+    "name": "LG",
+    "aliases": [
+      "LG",
+      "LG Multi V",
+      "Multi V 5",
+      "ЛДжи",
+      "ЛГ",
+      "ال جي"
+    ],
+    "publicationStatus": "published",
+    "category": "hvac",
+    "categories": [
+      "hvac",
+      "smart-home"
+    ],
+    "founded": "1947",
+    "country": {
+      "uk": "Південна Корея",
+      "en": "South Korea",
+      "ru": "Южная Корея",
+      "ar": "كوريا الجنوبية"
+    },
+    "origin": {
+      "uk": "Сеул, Південна Корея · Засновано в 1947 р. (GoldStar 1958)",
+      "en": "Seoul, South Korea · Founded 1947",
+      "ru": "Сеул, Южная Корея · Основано в 1947 г.",
+      "ar": "سيول، كوريا الجنوبية · تأسست عام 1947"
+    },
+    "leadTime": {
+      "uk": "2–5 тижнів (тропічні VRF Multi V 5 / Multi V i із захистом Black Fin, Dual Sensing і Hydro Kit для ОАЕ)",
+      "en": "2–5 weeks UAE-ready LG Multi V 5 / Multi V i Black Fin VRF & Hydro Kits",
+      "ru": "2–5 недель (оперативная поставка в ОАЭ Multi V 5 / i Black Fin с контролем влажности)",
+      "ar": "2–5 أسابيع لتوريد أنظمة LG Multi V 5 و Multi V i المعالجة بالـ Black Fin بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Кондиціонування та вентиляція",
+      "en": "HVAC & Ventilation",
+      "ru": "Кондиционирование и вентиляция",
+      "ar": "أنظمة التكييف والتهوية والفلترة"
+    },
+    "cardMeta": {
+      "uk": "Південна Корея · LG Multi V 5 & Multi V i T3",
+      "en": "South Korea · Multi V 5 & AI-Driven Multi V i Tropical VRF",
+      "ru": "Южная Корея · Тропические VRF Multi V 5 и Multi V i",
+      "ar": "كوريا الجنوبية · منظومة LG Multi V 5 و Multi V i المدارية"
+    },
+    "summary": {
+      "uk": "Впроваджуємо інтелектуальні VRF-системи сеульського технологічного гіганта з акцентом на прибережні умови Дубая: унікальний датчик подвійного контролю…",
+      "en": "Engineering coastal Gulf comfort through Seoul’s innovative VRF architecture: LG’s exclusive Dual-Sensing control monitoring both temperature AND sticky coastal…",
+      "ru": "Проектируем климатические комплексы на базе LG Multi V 5 / i в Дубае: уникальное отслеживание не только температуры, но и влажности (Dual Sensing для комфорта…",
+      "ar": "ننفذ أنظمة LG Multi V 5 / i المصممة لمناخ سواحل دبي: تقنية Dual Sensing المزدوجة لضبط الحرارة والرطوبة معاً، وطبقة Ocean Black Fin™ المضادة للتآكل الملحي حتى +52…"
+    },
+    "productTypes": {
+      "uk": [
+        "LG Multi V 5 & Multi V i T3 (тропічний AI-VRF із захистом Ocean Black Fin™)",
+        "High/Medium/Low-Static Concealed Ducts + Dual-Vane & ERV",
+        "LG Hydro Kit (гаряча вода / підігрів підлоги й басейну) + ThinQ / KNX / Modbus"
+      ],
+      "en": [
+        "Multi V 5 & AI-Driven Multi V i Tropical VRF (Up to +52 °C / Ocean Black Fin)",
+        "Low-Noise Concealed Ceiling Ducts, Dual-Sensing & Commercial ERV Fresh Air",
+        "Multi V Hydro Kit Water Heating & Native ThinQ / KNX / Modbus Bridges"
+      ],
+      "ru": [
+        "Тропические VRF Multi V 5 и Multi V i (+52 °C, нейросеть и Black Fin)",
+        "Скрытые канальные блоки (со встроенным дренажом и тихой статикой) + ПВУ ERV",
+        "Гидромодули Hydro Kit (подогрев полов, ГВС и бассейна) + шлюз в Умный дом"
+      ],
+      "ar": [
+        "منظومة LG Multi V 5 و Multi V i المدارية (+52 مئوية وطلاء Black Fin)",
+        "وحدات السقف المخفية الهادئة بمضخات صرف مدمجة ووحدات الهواء النقي ERV",
+        "وحدات تسخين المياه Hydro Kit والربط الذكي عبر ThinQ و KNX و Modbus"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "daikin",
+      "mitsubishi-electric",
+      "carrier"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "marbella-villa"
+    ],
+    "detailModule": "hvac"
+  },
+  {
+    "id": "brand-geberit",
+    "slug": "geberit",
+    "code": "167",
+    "name": "Geberit",
+    "aliases": [
+      "Geberit",
+      "Duofix",
+      "Геберит",
+      "Геберіт",
+      "جيبيريت"
+    ],
+    "publicationStatus": "published",
+    "category": "plumbing-water",
+    "categories": [
+      "plumbing-water",
+      "sanitaryware"
+    ],
+    "founded": "1874",
+    "country": {
+      "uk": "Швейцарія",
+      "en": "Switzerland",
+      "ru": "Швейцария",
+      "ar": "سويسرا"
+    },
+    "origin": {
+      "uk": "Рапперсвіль-Йона, Швейцарія · Засновано в 1874 р.",
+      "en": "Rapperswil-Jona, Switzerland · Founded 1874",
+      "ru": "Рапперсвиль-Йона, Швейцария · Основано в 1874 г.",
+      "ar": "رابيرسفيل-يونا، سويسرا · تأسست عام 1874"
+    },
+    "leadTime": {
+      "uk": "2–5 тижнів (швейцарські інсталяції Duofix Sigma, безшумна каналізація Silent-db20 і трапи CleanLine в ОАЕ)",
+      "en": "2–5 weeks UAE stock/import Duofix Sigma frames, Silent-db20 & CleanLine",
+      "ru": "2–5 недель (инсталляции Duofix Sigma, тихие трубы Silent-db20 и трапы CleanLine в ОАЭ)",
+      "ar": "2–5 أسابيع لتوريد أنظمة جيبيريت السويسرية Duofix و Silent-db20 ومصارف CleanLine بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Водопостачання та водовідведення",
+      "en": "Plumbing & Water Systems",
+      "ru": "Водоснабжение и водоотведение",
+      "ar": "أنظمة السباكة والمياه والتنقية"
+    },
+    "cardMeta": {
+      "uk": "Швейцарія · Geberit Duofix Sigma & Sigma40 / Sigma50 / Flush Plates",
+      "en": "Switzerland · Duofix Sigma Frames + Flush Stone/Glass Sigma70 & Sigma50 Buttons",
+      "ru": "Швейцария · Инсталляции Duofix Sigma, электронные смывы Sigma80 и кнопки вровень",
+      "ar": "سويسرا · إطارات Duofix Sigma المخفية مع لوحات الضغط Sigma المتناسقة"
+    },
+    "summary": {
+      "uk": "Встановлюємо те, що ховається за дорогим італійським мармуром та не має права на помилку протягом 50 років: швейцарські безшовні бачки Duofix із 25-річною…",
+      "en": "Embedding Swiss reliability securely behind irreplaceable luxury marble where zero leaks are ever tolerated: seamless 50-year-tested Duofix Sigma cisterns,…",
+      "ru": "Закладываем за дорогой итальянский мрамор швейцарскую инженерию с полувековым запасом прочности: цельновыдувные бачки Duofix Sigma (выдерживают 400 кг…",
+      "ar": "نُأسس خلف الرخام الإيطالي أنظمة موثوقة لا تقبل التسرب لعقود: خزانات Duofix Sigma الملحومة بالنفخ دون فواصل (تتحمل 400 كجم)، مواسير Silent-db20 العازلة للصوت،…"
+    },
+    "productTypes": {
+      "uk": [
+        "Geberit Duofix Sigma (8 / 12 см) & Sigma40 / Sigma50 / Flush Plates",
+        "Silent-db20 / Silent-Pro (акустичні каналізаційні стояки вілли)",
+        "CleanLine 20/50/80 & Setaplano + Pluvia (душові трапи і злив покрівлі)"
+      ],
+      "en": [
+        "Duofix Sigma (8 & 12 cm) Frames + Flush Stone/Glass Sigma70 & Sigma50 Buttons",
+        "Geberit Silent-db20™ Mineral-Filled Acoustic Drainage Pipe Stacks",
+        "CleanLine Brushed Metal/Black-Chrome Shower Channels & Pluvia Roof Drains"
+      ],
+      "ru": [
+        "Инсталляции Duofix Sigma (12 и 8 см), электронные смывы Sigma80 и кнопки вровень",
+        "Бесшумная минеральная канализация Silent-db20™ / Silent-Pro (12–16 дБ тишины)",
+        "Безрамочные душевые каналы CleanLine, трап в стену и вакуумный отвод Pluvia"
+      ],
+      "ar": [
+        "إطارات Duofix Sigma المخفية (8 و 12 سم) مع لوحات الضغط Sigma المتناسقة",
+        "مواسير الصرف الصامتة Silent-db20™ المدعمة بالمعادن لعزل الضوضاء",
+        "قنوات الاستحمام النظيفة CleanLine المصقولة وأنظمة تصريف الأسطح Pluvia"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "tece",
+      "viega",
+      "rehau"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "plumbing-water"
+  },
+  {
+    "id": "brand-rehau",
+    "slug": "rehau",
+    "code": "168",
+    "name": "REHAU",
+    "aliases": [
+      "REHAU",
+      "RAUTITAN",
+      "RAUPIANO",
+      "Рехау",
+      "Раутитан",
+      "ريهاو"
+    ],
+    "publicationStatus": "published",
+    "category": "plumbing-water",
+    "categories": [
+      "plumbing-water"
+    ],
+    "founded": "1948",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Рехау (Баварія), Німеччина / Мурі, Швейцарія · Засновано в 1948 р.",
+      "en": "Rehau (Bavaria), Germany / Muri, Switzerland · Founded 1948",
+      "ru": "Рехау, Германия / Мури, Швейцария · Основано в 1948 г.",
+      "ar": "ريهاو، ألمانيا / موري، سويسرا · تأسست عام 1948"
+    },
+    "leadTime": {
+      "uk": "2–5 тижнів (німецькі труби PEX-a RAUTITAN без гумок на насувній гільзі + тихий злив RAUPIANO)",
+      "en": "2–5 weeks UAE/EU RAUTITAN compression-sleeve PEX-a & RAUPIANO Plus piping",
+      "ru": "2–5 недель (сшитый полиэтилен RAUTITAN на надвижной гильзе и тихие трубы RAUPIANO)",
+      "ar": "2–5 أسابيع لتوريد أنابيب REHAU RAUTITAN السباكة الآمنة والصرف الصامت RAUPIANO بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Водопостачання та водовідведення",
+      "en": "Plumbing & Water Systems",
+      "ru": "Водоснабжение и водоотведение",
+      "ar": "أنظمة السباكة والمياه والتنقية"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · RAUTITAN Stabil / Flex / Pink PEX-a",
+      "en": "Germany · RAUTITAN Flex / Stabil PEX-a Piping & Brass/PPSU Compression Fittings",
+      "ru": "Германия · Водопровод и обвязка RAUTITAN Flex / Stabil на вечной надвижной гильзе",
+      "ar": "ألمانيا · أنابيب المياه RAUTITAN Flex و Stabil بتقنية الجلبة المنزلقة والوصلات الثابتة"
+    },
+    "summary": {
+      "uk": "Міняємо ризикований паяний пластик PPR і преси з гумовими колечками на найбезпечнішу в Європі систему водопостачання з Баварії: зшитий поліетилен RAUTITAN PEX-a,…",
+      "en": "Replacing brittle PPR welds and vulnerable O-ring press couplings cleanly with Bavaria’s golden waterproof insurance: oxygen-tight REHAU RAUTITAN PEX-a where…",
+      "ru": "Заменяем рискованный строительный паяный полипропилен PPR и фитинги с резиновыми колечками (которые дубеют в горячих стенах!) на немецкую систему RAUTITAN на…",
+      "ar": "نستبدل مواسير الـ PPR التقليدية ووصلات الحلقات المطاطية المعرضة للجفاف بنظام REHAU RAUTITAN PEX-a الألماني الذي يعتمد على تمدد الأنبوب نفسه كعازل دائم بالكبس…"
+    },
+    "productTypes": {
+      "uk": [
+        "RAUTITAN Stabil / Flex / Pink PEX-a (водогін і теплоносій на 50+ років)",
+        "RAUPIANO Plus (тришарова біла шумопоглинаюча каналізація до 17 dB)",
+        "RAUTHERM S (водяне охолодження / підігрів мармурової підлоги) & RE.GUARD"
+      ],
+      "en": [
+        "RAUTITAN Flex / Stabil (Aluminum Core) PEX-a Piping & Brass/PPSU Compression Fittings",
+        "RAUPIANO Plus Multi-Layer Heavy Acoustic Drainage Pipes & Decoupled Clamps",
+        "RAUTHERM Radiant Floor Comfort Heating/Cooling & RE.GUARD Ultrasonic Leak Guard"
+      ],
+      "ru": [
+        "Водопровод и обвязка RAUTITAN Flex / Stabil (PEX-a) на вечной надвижной гильзе",
+        "Трёхслойная бесшумная канализация RAUPIANO Plus (17 дБ, толстые повороты)",
+        "Системы тёплых мраморных полов RAUTHERM S и умный контроль протечек RE.GUARD"
+      ],
+      "ar": [
+        "أنابيب المياه RAUTITAN Flex و Stabil بتقنية الجلبة المنزلقة والوصلات الثابتة",
+        "نظام الصرف الصامت ثلاثي الطبقات RAUPIANO Plus (حتى 17 ديسيبل)",
+        "أنظمة التدفئة الأرضية للرخام RAUTHERM S وصمام الحماية الذكي RE.GUARD"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "uponor",
+      "viega",
+      "geberit"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "dubai-palm-jumeirah",
+      "skyline-penthouse"
+    ],
+    "detailModule": "plumbing-water"
+  },
+  {
+    "id": "brand-viega",
+    "slug": "viega",
+    "code": "169",
+    "name": "Viega",
+    "aliases": [
+      "Viega",
+      "Profipress",
+      "Sanpress Inox",
+      "Advantix",
+      "Виега",
+      "Вієга",
+      "فييغا"
+    ],
+    "publicationStatus": "published",
+    "category": "plumbing-water",
+    "categories": [
+      "plumbing-water",
+      "sanitaryware"
+    ],
+    "founded": "1899",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Аттендорн (Північний Рейн-Вестфалія), Німеччина · Засновано в 1899 р.",
+      "en": "Attendorn, Germany · Founded 1899",
+      "ru": "Аттендорн, Германия · Основано в 1899 г.",
+      "ar": "أتندورن، ألمانيا · تأسست عام 1899"
+    },
+    "leadTime": {
+      "uk": "3–7 тижнів (німецька прес-мідь Profipress, нержавійка Sanpress Inox 316, щілинні трапи Advantix Vario)",
+      "en": "3–7 weeks German Profipress copper, Sanpress Inox 316 & Advantix Vario",
+      "ru": "3–7 недель (пресс-системы из нержавейки 316/меди и душевые трапы Advantix Vario)",
+      "ar": "3–7 أسابيع لتوريد أنظمة Viega الألمانية (Sanpress Inox و Advantix Vario) بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Водопостачання та водовідведення",
+      "en": "Plumbing & Water Systems",
+      "ru": "Водоснабжение и водоотведение",
+      "ar": "أنظمة السباكة والمياه والتنقية"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · Advantix Vario Floor & Wall Drain",
+      "en": "Germany · Advantix Vario™ Cut-to-Length Floor & In-Wall Razor-Slot Shower Drains",
+      "ru": "Германия · Щелевой подрезной душевой трап Advantix Vario",
+      "ar": "ألمانيا · مصارف الاستحمام القابلة للقص Advantix Vario للأرضية أو الجدار"
+    },
+    "summary": {
+      "uk": "Прокладаємо наддовговічні магістралі питної води і створюємо бездоганну естетику душових зон на базі німецької компанії з Аттендорна 1899 року: ультратонкі…",
+      "en": "Building luxury sanitary arteries and sleek minimalist bathrooms upon Attendorn’s 1899 benchmark: razor-thin 4 mm cut-to-fit Advantix Vario linear floor/wall…",
+      "ru": "Можем построить вечный водопровод на элитной нержавеющей стали Sanpress Inox 316 / меди Profipress с защитой SC-Contur и интегрировать культовые щелевые трапы…",
+      "ar": "ننفذ شبكات مياه الشرب الصحية من الفولاذ المقاوم للصدأ 316 Sanpress Inox أو النحاس Profipress بأمان SC-Contur، بجانب مصارف Advantix Vario التي تُقص بدقة المليمتر…"
+    },
+    "productTypes": {
+      "uk": [
+        "Advantix Vario Floor & Wall Drain (щілинний підрізний трап 30–280 см)",
+        "Sanpress Inox (нержавійка AISI 316L) & Profipress / Megapress + SC-Contur",
+        "Viega Prevista Dry + Visign for More (електронний дотик та преміум-метал)"
+      ],
+      "en": [
+        "Advantix Vario™ Cut-to-Length Floor & In-Wall Razor-Slot Shower Drains",
+        "Sanpress Inox 316L Hygienic Steel & Profipress Copper Mains with SC-Contur™",
+        "Prevista Flush Frames & Electronic Touchless Visign for More 204/205 Plates"
+      ],
+      "ru": [
+        "Щелевой подрезной душевой трап Advantix Vario (в пол или в стену до 280 см)",
+        "Трубопроводы из морской нержавейки Sanpress Inox (316L) и меди Profipress",
+        "Инсталляции Prevista и элитные кнопки смыва Visign for More (бесконтактные/латунь)"
+      ],
+      "ar": [
+        "مصارف الاستحمام القابلة للقص Advantix Vario للأرضية أو الجدار (حتى 280 سم)",
+        "مواسير الفولاذ الصحي 316L Sanpress Inox والنحاس Profipress بتقنية SC-Contur",
+        "إطارات Prevista وأزرار الطرد الراقية والذكية Visign for More بدون لمس"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "geberit",
+      "tece",
+      "rehau"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "skyline-penthouse",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "plumbing-water"
+  },
+  {
+    "id": "brand-uponor",
+    "slug": "uponor",
+    "code": "170",
+    "name": "Uponor",
+    "aliases": [
+      "Uponor",
+      "Quick & Easy",
+      "Uni Pipe",
+      "Упонор",
+      "اوبونور"
+    ],
+    "publicationStatus": "published",
+    "category": "plumbing-water",
+    "categories": [
+      "plumbing-water",
+      "hvac"
+    ],
+    "founded": "1918",
+    "country": {
+      "uk": "Фінляндія",
+      "en": "Finland",
+      "ru": "Финляндия",
+      "ar": "فنلندا"
+    },
+    "origin": {
+      "uk": "Гельсінкі / Лахті, Фінляндія · Засновано в 1918 р. (GF Group)",
+      "en": "Helsinki, Finland · Founded 1918 (Georg Fischer Group)",
+      "ru": "Хельсинки / Лахти, Финляндия · Основано в 1918 г. (GF Group)",
+      "ar": "هلسنكي، فنلندا · تأسست عام 1918 (مجموعة GF السويسرية)"
+    },
+    "leadTime": {
+      "uk": "2–5 тижнів (фінсько-швейцарські системи Quick & Easy PE-Xa, променисте охолодження стелі й труба SACP Uni Pipe)",
+      "en": "2–5 weeks UAE/EU Quick & Easy PE-Xa, Uni Pipe Plus & Radiant cooling panels",
+      "ru": "2–5 недель (система памяти Quick & Easy PEX-a, трубы Uni Pipe и охлаждаемые потолки)",
+      "ar": "2–5 أسابيع لتوريد أنابيب Uponor Quick & Easy PE-Xa وألواح التبريد السقفي بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Водопостачання та водовідведення",
+      "en": "Plumbing & Water Systems",
+      "ru": "Водоснабжение и водоотведение",
+      "ar": "أنظمة السباكة والمياه والتنقية"
+    },
+    "cardMeta": {
+      "uk": "Фінляндія · Uponor Comfort Pipe / Aqua Pipe & Quick & Easy",
+      "en": "Finland · Aqua Pipe / Comfort Pipe PE-Xa & Patented Quick & Easy Expansion Rings",
+      "ru": "Финляндия · Система водоснабжения и тёплых полов PE-Xa с кольцом памяти Quick & Easy",
+      "ar": "فنلندا · أنظمة المياه والتدفئة Quick & Easy PE-Xa ذات حلقات الذاكرة الشكلية"
+    },
+    "summary": {
+      "uk": "Закладаємо перевірену століттям нордичну гідравліку від групи Georg Fischer / Uponor: унікальний вузол Quick & Easy (де кільце з того ж полімеру PE-Xa з роками…",
+      "en": "Installing century-proven Nordic hydraulic mastery (now part of Swiss Georg Fischer Group) across Emirates villas: the self-tightening Quick & Easy PE-Xa…",
+      "ru": "Внедряем скандинавские технологии водоснабжения и бесшумного климата от Uponor (группа GF): соединение Quick & Easy с памятью формы (где полимерное кольцо с…",
+      "ar": "ننفذ حلول السباكة والتبريد الإشعاعي من Uponor (تحت مظلة مجموعة GF السويسرية): وصلات Quick & Easy التي تزداد إحكاماً بمرور الوقت بفعل الذاكرة الشكلية للأنبوب،…"
+    },
+    "productTypes": {
+      "uk": [
+        "Uponor Comfort Pipe / Aqua Pipe & Quick & Easy (PE-Xa + PPSU)",
+        "Uni Pipe PLUS (безшовна екструдована труба SACP без зварного шва алюмінію)",
+        "Thermatop™ & Renovis / Smatrix (безшумне променисте охолодження стелі)"
+      ],
+      "en": [
+        "Aqua Pipe / Comfort Pipe PE-Xa & Patented Quick & Easy Expansion Rings",
+        "Uni Pipe PLUS Seamless Extruded Composite Pipe (Tightest Bend Radius)",
+        "Thermatop™ Acoustic Radiant Chilled Ceilings & Smatrix Pulse Control"
+      ],
+      "ru": [
+        "Система водоснабжения и тёплых полов PE-Xa с кольцом памяти Quick & Easy",
+        "Уникальная цельнотянутая металлополимерная труба Uni Pipe PLUS (SACP)",
+        "Потолочные системы лучистого охлаждения Thermatop™ / Renovis и автоматика Smatrix"
+      ],
+      "ar": [
+        "أنظمة المياه والتدفئة Quick & Easy PE-Xa ذات حلقات الذاكرة الشكلية",
+        "أنابيب Uni Pipe PLUS الملساء بدون لحام طولي لأدق انحناءات السباكة",
+        "أنظمة التبريد السقفي الإشعاعي الصامت Thermatop™ والتحكم الذكي Smatrix"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "rehau",
+      "viega",
+      "geberit"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "skyline-penthouse",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "plumbing-water"
+  },
+  {
+    "id": "brand-tece",
+    "slug": "tece",
+    "code": "171",
+    "name": "TECE",
+    "aliases": [
+      "TECE",
+      "TECEprofil",
+      "TECEdrainline",
+      "TECElux",
+      "TECEsquare",
+      "Теце",
+      "Тісі",
+      "تيسي"
+    ],
+    "publicationStatus": "published",
+    "category": "plumbing-water",
+    "categories": [
+      "plumbing-water",
+      "sanitaryware"
+    ],
+    "founded": "1987",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Емсдеттен (Північний Рейн-Вестфалія), Німеччина · Засновано в 1987 р. (коріння 1955 р.)",
+      "en": "Emsdetten, Germany · Founded 1987 (roots 1955)",
+      "ru": "Эмсдеттен, Германия · Основано в 1987 г. (корни 1955)",
+      "ar": "إمسديتن، ألمانيا · تأسست عام 1987 (جذور منذ 1955)"
+    },
+    "leadTime": {
+      "uk": "3–7 тижнів (німецькі трапи під вклейку мармуру TECEdrainline, скляні термінали TECElux, кнопки TECEsquare та каркаси TECEprofil)",
+      "en": "3–7 weeks German TECEdrainline stone trays, TECEsquare & TECElux supply",
+      "ru": "3–7 недель (трапы под вклейку мрамора TECEdrainline, терминалы TECElux и кнопки TECEsquare)",
+      "ar": "3–7 أسابيع لتوريد مصارف TECEdrainline المغطاة بالرخام وأزرار TECEsquare وتيرمينال TECElux بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Водопостачання та водовідведення",
+      "en": "Plumbing & Water Systems",
+      "ru": "Водоснабжение и водоотведение",
+      "ar": "أنظمة السباكة والمياه والتنقية"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · TECEdrainline Natural Stone & TECEdrainprofile",
+      "en": "Germany · TECEdrainline \"Plate II\" Stone-Inlay Tray & TECEdrainprofile Cut-to-Fit PVD",
+      "ru": "Германия · Душевые каналы TECEdrainline под вклейку мрамора/плитки и профиль PVD",
+      "ar": "ألمانيا · مصارف TECEdrainline المخفية تحت الرخام الطبيعي وقنوات PVD المعدنية"
+    },
+    "summary": {
+      "uk": "Втілюємо найвитонченіший німецький інтерʼєрний сантехнічний дизайн із Вестфалії: лотки TECEdrainline Natural Stone (де сляб мармуру лежить просто поверх трапа…",
+      "en": "Achieving bathroom minimalism where drainage and buttons disappear directly into architectural stone: Westphalia’s TECEdrainline natural stone inlay trays…",
+      "ru": "Доводим эстетику мраморных санузлов до абсолюта с немецкой TECE: душевой лоток TECEdrainline «под вклейку камня» (на полу остаётся только тонкая щель по…",
+      "ar": "نحقق أرقى درجات النقاء البصري في الحمامات الرخامية بمنتجات TECE الألمانية: مصارف TECEdrainline التي تسمح بتلبيس نفس رخام الأرضية فوقها دون شريط معدني، وأزرار…"
+    },
+    "productTypes": {
+      "uk": [
+        "TECEdrainline Natural Stone & TECEdrainprofile (невидимі душові трапи під камінь)",
+        "TECEsquare II Metal & TECEvelvet / TECEnow (архітектурні кнопки врівень)",
+        "TECElux Mini / Terminal, TECEprofil & TECEflex (скляна стіна з очищенням повітря)"
+      ],
+      "en": [
+        "TECEdrainline \"Plate II\" Stone-Inlay Tray & TECEdrainprofile Cut-to-Fit PVD",
+        "TECEsquare Solid Metal (2–3 mm PVD Brass/Black/Brushed) & TECEvelvet Matte",
+        "TECElux™ Heated Glass Toilet Terminal (Air Purifier), TECEprofil & Zero-O-Ring Pipes"
+      ],
+      "ru": [
+        "Душевые каналы TECEdrainline под вклейку мрамора/плитки и профиль PVD",
+        "Фрезерованные металлические кнопки TECEsquare Metal / Glass и матовый TECEvelvet",
+        "Стеклянный терминал TECElux с очисткой запахов, рамы TECEprofil и трубы TECEflex"
+      ],
+      "ar": [
+        "مصارف TECEdrainline المخفية تحت الرخام الطبيعي وقنوات PVD المعدنية",
+        "لوحات الضغط المعدنية فائقة النحافة TECEsquare والزجاجية الفاخرة TECEvelvet",
+        "ألواح TECElux الزجاجية بتنقية الروائح، هياكل TECEprofil، وأنابيب TECEflex"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "geberit",
+      "viega",
+      "rehau"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "interior-design",
+      "turnkey-construction"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "zurich-loft",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "plumbing-water"
+  },
+  {
+    "id": "brand-knauf",
+    "slug": "knauf",
+    "code": "172",
+    "name": "Knauf",
+    "aliases": [
+      "Knauf",
+      "Knauf Diamant",
+      "Knauf Aquapanel",
+      "Кнауф",
+      "كناف"
+    ],
+    "publicationStatus": "published",
+    "category": "construction-materials",
+    "categories": [
+      "construction-materials"
+    ],
+    "founded": "1932",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Іпгофен (Баварія), Німеччина · Засновано в 1932 р.",
+      "en": "Iphofen (Bavaria), Germany · Founded 1932",
+      "ru": "Ипхофен, Германия · Основано в 1932 г.",
+      "ar": "إبفهوفن، ألمانيا · تأسست عام 1932"
+    },
+    "leadTime": {
+      "uk": "1–4 тижні (системи Knauf ОАЕ/ЄС: акустика Diamant, цементні Aquapanel Outdoor/Indoor та шпаклівки Q4)",
+      "en": "1–4 weeks GCC/German Knauf Diamant, Aquapanel & Q4 finish systems",
+      "ru": "1–4 недели (акустические листы Diamant, цементная Aquapanel и сухие смеси в ОАЭ)",
+      "ar": "1–4 أسابيع لتوريد ألواح Knauf Diamant العازلة وألواح Aquapanel المقاومة للماء بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Будівельні матеріали",
+      "en": "Construction Materials",
+      "ru": "Строительные материалы",
+      "ar": "مواد البناء والعزل التأسيسية"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · Knauf Diamant & Silentboard",
+      "en": "Germany · Knauf Diamant Multi-Purpose & Silentboard Extreme Acoustic Wall Systems",
+      "ru": "Германия · Сверхплотная акустика Knauf Diamant и тяжёлая плита Silentboard",
+      "ar": "ألمانيا · أنظمة العزل الصوتي والكثافة الفائقة Knauf Diamant و Silentboard"
+    },
+    "summary": {
+      "uk": "Замінюємо крихкий базовий гіпсокартон забудовників на системні багатошарові рішення від франконської династії 1932 року: високощільний акустичний лист Diamant…",
+      "en": "Replacing hollow echoing developer drywall cleanly with Iphofen’s 1932 engineering standard: high-density Knauf Diamant boards delivering 55–65 dB suite silence…",
+      "ru": "Заменяем гулкий тонкий гипсокартон на эталонные немецкие перегородки Knauf Diamant (звукоизоляция до 65 дБ и навеска тяжёлых шкафов на 65 кг/дюбель!) и 100%…",
+      "ar": "نستبدل الجدران الجبسية التقليدية بحلول Knauf الهندسية: ألواح Diamant الكثيفة لعزل صوتي حتى 65 ديسيبل مع قدرة تعليق عالية، وألواح Aquapanel الإسمنتية المقاومة…"
+    },
+    "productTypes": {
+      "uk": [
+        "Knauf Diamant & Silentboard (елітна звукоізоляція і міцність стін 55–65 dB)",
+        "Knauf Aquapanel® Indoor / Outdoor (100% водостійка цементна плита)",
+        "Knauf Sheetrock / Uniflott / Rotband + Fireboard (ідеальна площина Q4 і вогнестійкість)"
+      ],
+      "en": [
+        "Knauf Diamant Multi-Purpose & Silentboard Extreme Acoustic Wall Systems",
+        "Aquapanel® Cement Board Indoor (Spas/Pools) & Outdoor Facade Substrates",
+        "Knauf Q4 Skimming Compounds, Sliding Shadow Gaps & EI Fireboard Ceilings"
+      ],
+      "ru": [
+        "Сверхплотная акустика Knauf Diamant и тяжёлая плита Silentboard (до 65 дБ)",
+        "Цементные плиты Aquapanel® Indoor / Outdoor (100% иммунитет к воде и плесени)",
+        "Смеси уровня Q4 (Sheetrock / Uniflott), теневые профили и огнезащита Fireboard"
+      ],
+      "ar": [
+        "أنظمة العزل الصوتي والكثافة الفائقة Knauf Diamant و Silentboard (65 ديسيبل)",
+        "ألواح Aquapanel® الإسمنتية للحمامات والسبا والواجهات الخارجية (مقاومة 100% للماء)",
+        "معاجين التشطيب الفائق Q4، فواصل الظل المنزلقة، وألواح الحريق Fireboard"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "saint-gobain",
+      "sika",
+      "mapei"
+    ],
+    "relatedServices": [
+      "turnkey-construction",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "skyline-penthouse",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "construction-materials"
+  },
+  {
+    "id": "brand-sika",
+    "slug": "sika",
+    "code": "173",
+    "name": "Sika",
+    "aliases": [
+      "Sika",
+      "SikaTop",
+      "Sikaflex",
+      "SikaCeram",
+      "Сика",
+      "Сіка",
+      "سيكا"
+    ],
+    "publicationStatus": "published",
+    "category": "construction-materials",
+    "categories": [
+      "construction-materials",
+      "decorative-coatings"
+    ],
+    "founded": "1910",
+    "country": {
+      "uk": "Швейцарія",
+      "en": "Switzerland",
+      "ru": "Швейцария",
+      "ar": "سويسرا"
+    },
+    "origin": {
+      "uk": "Баар (Цуг), Швейцарія · Засновано в 1910 р.",
+      "en": "Baar (Zug), Switzerland · Founded 1910",
+      "ru": "Баар, Швейцария · Основано в 1910 г.",
+      "ar": "بار، سويسرا · تأسست عام 1910"
+    },
+    "leadTime": {
+      "uk": "1–4 тижні (швейцарська будівельна хімія ОАЕ: гідроізоляція басейнів, еластичний клей SikaCeram-295 S2 та Sikafloor/мікроцемент)",
+      "en": "1–4 weeks UAE-stocked SikaTop waterproofing, S2 marble adhesives & resins",
+      "ru": "1–4 недели (швейцарская гидроизоляция бассейнов, клей S2 и микроцемент Sikafloor)",
+      "ar": "1–4 أسابيع لتوريد كيماويات البناء السويسرية Sika لعزل المسابح ولواصق الرخام S2 بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Будівельні матеріали",
+      "en": "Construction Materials",
+      "ru": "Строительные материалы",
+      "ar": "مواد البناء والعزل التأسيسية"
+    },
+    "cardMeta": {
+      "uk": "Швейцарія · SikaTop® Seal-107 / 109 & Sikalastic®",
+      "en": "Switzerland · SikaTop® Seal-107/109 Crack-Bridging Pool Shield & Seamless Sikalastic® Roofs",
+      "ru": "Швейцария · Гидроизоляция бассейнов SikaTop® Seal-107/109 и полиуретановые мембраны Sikalastic®",
+      "ar": "سويسرا · أنظمة العزل المائي للمسابح والأسطح SikaTop® Seal و Sikalastic®"
+    },
+    "summary": {
+      "uk": "Захищаємо фундаменти, інфініті-басейни, безшовні поліуретанові тераси та сляби Calacatta з глобальним швейцарським лідером 1910 року (який побудував тунелі Альп…",
+      "en": "Protecting villa structures, infinity pools and bookmatched Calacatta slabs with Switzerland’s 1910 chemical icon: seamless polyurethane Sikalastic roofs,…",
+      "ru": "Защищаем бетон, переливные бассейны и редкие слябы оникса и мрамора химией швейцарского концерна (с 1910 года): мембраны Sikalastic/SikaTop Seal-107,…",
+      "ar": "نحمي الأساسات والمسابح وألواح الرخام النادرة بأحدث تقنيات Sika السويسرية (منذ 1910): أغشية العزل Sikalastic و SikaTop، اللواصق البيضاء فائقة المرونة S2 للرخام…"
+    },
+    "productTypes": {
+      "uk": [
+        "SikaTop® Seal-107 / 109 & Sikalastic® (гідроізоляція басейнів, терас і дахів)",
+        "SikaCeram®-295 Star S2 / S1 + Sika AnchorFix® (клеї класу S2 під сляби і хіманкери)",
+        "Sikafloor® Comfort / DecoCem & Sikaflex® (безшовні підлоги та УФ-герметики)"
+      ],
+      "en": [
+        "SikaTop® Seal-107/109 Crack-Bridging Pool Shield & Seamless Sikalastic® Roofs",
+        "SikaCeram®-295 Star S2 Ultra-Flexible Slab Adhesive & Sika AnchorFix®",
+        "Sikafloor® Seamless Mineral/Comfort Microcement, Garage Epoxy & Sikaflex®"
+      ],
+      "ru": [
+        "Гидроизоляция бассейнов SikaTop® Seal-107/109 и полиуретановые мембраны Sikalastic®",
+        "Белые высокоэластичные клеи SikaCeram S2 для крупного мрамора и химанкеры AnchorFix",
+        "Бесшовные полы Sikafloor® (микроцемент / гаражи суперкаров) и герметики Sikaflex®"
+      ],
+      "ar": [
+        "أنظمة العزل المائي للمسابح والأسطح SikaTop® Seal و Sikalastic®",
+        "لواصق الرخام الكبيرة المرنة SikaCeram S2 ومواد التثبيت AnchorFix®",
+        "أرضيات Sikafloor® المتصلة (مايكروسمنت وإيبوكسي الكراجات) وفواصل Sikaflex®"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "mapei",
+      "weber",
+      "knauf"
+    ],
+    "relatedServices": [
+      "turnkey-construction",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "marbella-villa"
+    ],
+    "detailModule": "construction-materials"
+  },
+  {
+    "id": "brand-mapei",
+    "slug": "mapei",
+    "code": "174",
+    "name": "Mapei",
+    "aliases": [
+      "Mapei",
+      "Keraflex",
+      "Ultralite",
+      "Mapelastic",
+      "Kerapoxy",
+      "Мапей",
+      "Мапеі",
+      "ماباي"
+    ],
+    "publicationStatus": "published",
+    "category": "construction-materials",
+    "categories": [
+      "construction-materials",
+      "decorative-coatings"
+    ],
+    "founded": "1937",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Мілан, Італія · Засновано в 1937 р.",
+      "en": "Milan, Italy · Founded 1937",
+      "ru": "Милан, Италия · Основано в 1937 г.",
+      "ar": "ميلانو، إيطاليا · تأسست عام 1937"
+    },
+    "leadTime": {
+      "uk": "1–4 тижні (італійський хімічний стандарт для плитки і каменю: Mapelastic Smart, Ultralite S2, Kerapoxy CQ)",
+      "en": "1–4 weeks UAE-stocked Milanese Mapelastic, Ultralite S2 & Kerapoxy",
+      "ru": "1–4 недели (легендарная итальянская линейка: Mapelastic, Ultralite S2, Kerapoxy CQ в ОАЭ)",
+      "ar": "1–4 أسابيع لتوريد منتجات Mapei الإيطالية للعزل واللصق والـ Kerapoxy بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Будівельні матеріали",
+      "en": "Construction Materials",
+      "ru": "Строительные материалы",
+      "ar": "مواد البناء والعزل التأسيسية"
+    },
+    "cardMeta": {
+      "uk": "Італія · Mapelastic® / Mapelastic Smart & Mapegum WPS",
+      "en": "Italy · Mapelastic® Smart Two-Part Membrane & Mapeband Easy Interior/Pool Waterproofing",
+      "ru": "Италия · Легендарная гидроизоляция Mapelastic® Smart и Mapegum WPS",
+      "ar": "إيطاليا · العزل المرن المعتمد عالمياً Mapelastic® Smart للمسابح والتراسات و Mapegum للحمامات"
+    },
+    "summary": {
+      "uk": "Виконуємо найвідповідальніше укладання італійського мармуру, мозаїки в басейнах та мікроцементу на базі розробленої в Мілані (1937 р.) легенди Mapei:…",
+      "en": "Installing priceless Italian marble slabs, glass mosaics and seamless architectural stone atop Milan’s 1937 benchmark: globally celebrated Mapelastic Smart…",
+      "ru": "Выполняем укладку крупноформатного камня и мозаики на миланской системе Mapei: эталонная гидроизоляция Mapelastic, воздушный клей высокой адгезии Ultralite S2…",
+      "ar": "ننفذ تركيب الرخام الإيطالي والفسيفساء بالاعتماد على Mapei الإيطالية (منذ 1937): عزل Mapelastic الفائق، لاصق Ultralite S2 الخفيف للألواح الكبرى، وترويبة Kerapoxy…"
+    },
+    "productTypes": {
+      "uk": [
+        "Mapelastic® / Mapelastic Smart & Mapegum WPS (еталонна гідроізоляція)",
+        "Ultralite S2 / Keraflex Maxi S1 & Granirapid (бездоганний монтаж каменю і кераміки)",
+        "Kerapoxy Easy Design / Kerapoxy CQ & Ultratop® / Mapesil AC (вічні шви та мікроцемент)"
+      ],
+      "en": [
+        "Mapelastic® Smart Two-Part Membrane & Mapeband Easy Interior/Pool Waterproofing",
+        "Ultralite S2 Lightweight 3 m Slab Adhesive & Fast Non-Stain Granirapid®",
+        "Kerapoxy® Easy Design / CQ Stain-Proof Epoxy Grouts & Ultratop® Architectural Stone Floors"
+      ],
+      "ru": [
+        "Легендарная гидроизоляция Mapelastic® Smart (бассейны/террасы) и Mapegum WPS",
+        "Полегчённый клей Ultralite S2 для 3-метровых плит, Keraflex S1 и быстрый Granirapid",
+        "Эпоксидная затирка Kerapoxy Easy Design (40+ цветов), силикон Mapesil и наливной Ultratop"
+      ],
+      "ar": [
+        "العزل المرن المعتمد عالمياً Mapelastic® Smart للمسابح والتراسات و Mapegum للحمامات",
+        "لاصق الألواح الكبرى الخفيف Ultralite S2 و Granirapid السريع الخالي من البقع",
+        "ترويبة Kerapoxy الإيبوكسية (40+ لوناً)، سيليكون Mapesil، وأرضيات Ultratop المعمارية"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "sika",
+      "weber",
+      "saint-gobain"
+    ],
+    "relatedServices": [
+      "turnkey-construction",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "marbella-villa"
+    ],
+    "detailModule": "construction-materials"
+  },
+  {
+    "id": "brand-saint-gobain",
+    "slug": "saint-gobain",
+    "code": "175",
+    "name": "Saint-Gobain",
+    "aliases": [
+      "Saint-Gobain",
+      "Gyproc",
+      "Isover",
+      "Habito",
+      "Cool-Lite",
+      "Сен-Гобен",
+      "Гипрок",
+      "سانت غوبان"
+    ],
+    "publicationStatus": "published",
+    "category": "construction-materials",
+    "categories": [
+      "construction-materials",
+      "windows-facades"
+    ],
+    "founded": "1665",
+    "country": {
+      "uk": "Франція",
+      "en": "France",
+      "ru": "Франция",
+      "ar": "فرنسا"
+    },
+    "origin": {
+      "uk": "Курбевуа / Париж, Франція · Засновано в 1665 р.",
+      "en": "La Défense (Paris), France · Founded 1665 by Royal Decree",
+      "ru": "Париж, Франция · Основано в 1665 г.",
+      "ar": "باريس، فرنسا · تأسست عام 1665"
+    },
+    "leadTime": {
+      "uk": "1–5 тижнів (локальна база Gyproc/Isover в ОАЕ + європейське сонцезахисне скло Cool-Lite і акустика)",
+      "en": "1–5 weeks UAE Gyproc/Isover stock & architectural Cool-Lite DGU glass",
+      "ru": "1–5 недель (плиты Gyproc Habito в ОАЭ, вата Isover и стекло Cool-Lite / SageGlass)",
+      "ar": "1–5 أسابيع لتوريد ألواح Gyproc وعوازل Isover وزجاج Cool-Lite من Saint-Gobain بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Будівельні матеріали",
+      "en": "Construction Materials",
+      "ru": "Строительные материалы",
+      "ar": "مواد البناء والعزل التأسيسية"
+    },
+    "cardMeta": {
+      "uk": "Франція · Cool-Lite® Xtreme & SKN + Stadip Silence",
+      "en": "France · Cool-Lite® Xtreme / SKN Triple-Silver Solar Glass & Stadip Silence Acoustic Laminated",
+      "ru": "Франция · Селективные стёкла Cool-Lite® Xtreme и триплекс тишины Stadip Silence",
+      "ar": "فرنسا · زجاج Cool-Lite® Xtreme العازل لشمس الخليج والزجاج الصوتي المصفح Stadip Silence"
+    },
+    "summary": {
+      "uk": "Будуємо енергоефективну оболонку і тиху внутрішню структуру вілли на базі заснованої у 1665 році за наказом Людовика XIV компанії Saint-Gobain:…",
+      "en": "Building complete villa thermal shells and serene acoustic walls upon the 1665 Royal Mirror Manufactory of France: double-silver Cool-Lite solar glazing…",
+      "ru": "Строим энергоэффективные фасады и суперпрочные стены на материалах компании, основанной Людовиком XIV в 1665 году: селективные солнцезащитные стёкла Cool-Lite…",
+      "ar": "ننفذ الغلاف الزجاجي والعزل المعماري بتقنيات الشركة الملكية الفرنسية (منذ 1665): زجاج Cool-Lite Xtreme العازل لحرارة شمس دبي مع أعلى شفافية، ألواح Gyproc Habito…"
+    },
+    "productTypes": {
+      "uk": [
+        "Cool-Lite® Xtreme & SKN + Stadip Silence (сонцезахисне і тихе скло)",
+        "Gyproc® Habito, Moisture Resistant & GypWall Acoustic (надміцні перегородки)",
+        "Isover® Ultimate / Mineral Acoustic Wool & Weber (тепло-звуко-барʼєр)"
+      ],
+      "en": [
+        "Cool-Lite® Xtreme / SKN Triple-Silver Solar Glass & Stadip Silence Acoustic Laminated",
+        "Gyproc® Habito Heavy-Load Drywall, FireLine & GypWall Acoustic Partitions",
+        "Isover® G3-Touch Thermal/Acoustic Wool & Glasroc® H Ocean Wet Boards"
+      ],
+      "ru": [
+        "Селективные стёкла Cool-Lite® Xtreme (блок жары ОАЭ) и триплекс тишины Stadip Silence",
+        "Ударопрочные стены Gyproc® Habito (30 кг на 1 саморез!) и система тишины GypWall",
+        "Минеральная и стекловата Isover® Acoustic + влагостойкий стекловолоконный лист Glasroc® H"
+      ],
+      "ar": [
+        "زجاج Cool-Lite® Xtreme العازل لشمس الخليج والزجاج الصوتي المصفح Stadip Silence",
+        "ألواح Gyproc® Habito الفائقة الصلابة وأنظمة الجدران الصوتية GypWall",
+        "الصوف الصخري والزجاجي الصوتي Isover® وألواح Glasroc® H المقاومة للرطوبة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "knauf",
+      "weber",
+      "schuco"
+    ],
+    "relatedServices": [
+      "turnkey-construction",
+      "engineering-systems",
+      "technical-supervision"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "zurich-loft"
+    ],
+    "detailModule": "construction-materials"
+  },
+  {
+    "id": "brand-weber",
+    "slug": "weber",
+    "code": "176",
+    "name": "Weber",
+    "aliases": [
+      "Weber",
+      "Saint-Gobain Weber",
+      "webercol",
+      "webertherm",
+      "Вебер",
+      "Вебер Ветонит",
+      "ويبر"
+    ],
+    "publicationStatus": "published",
+    "category": "construction-materials",
+    "categories": [
+      "construction-materials",
+      "decorative-coatings"
+    ],
+    "founded": "1900",
+    "country": {
+      "uk": "Франція",
+      "en": "France",
+      "ru": "Франция",
+      "ar": "فرنسا"
+    },
+    "origin": {
+      "uk": "Париж (Saint-Gobain Weber), Франція / Виробнича база в ОАЕ · Засновано в 1900/1927 рр.",
+      "en": "Paris, France (Saint-Gobain Weber · UAE Mfg) · Est. 1900/1927",
+      "ru": "Париж, Франция (Saint-Gobain Weber) · С 1900 / 1927 гг.",
+      "ar": "باريس، فرنسا (مجموعة Saint-Gobain Weber) · تأسست 1900 / 1927"
+    },
+    "leadTime": {
+      "uk": "1–3 тижні (виробництво прямо в ОАЕ та ЄС: фасадне утеплення webertherm EIFS, клеї webercol, розчини і захист)",
+      "en": "1–3 weeks rapid Dubai/UAE plant dispatch: webertherm EIFS, webercol S2 & screeds",
+      "ru": "1–3 недели (оперативные поставки в ОАЭ: фасадная теплоизоляция EIFS, клеи webercol и ровнители)",
+      "ar": "1–3 أسابيع لتوريد أنظمة العزل الحراري للواجهات webertherm ولواصق webercol في دبي"
+    },
+    "categoryLabel": {
+      "uk": "Будівельні матеріали",
+      "en": "Construction Materials",
+      "ru": "Строительные материалы",
+      "ar": "مواد البناء والعزل التأسيسية"
+    },
+    "cardMeta": {
+      "uk": "Франція · webertherm® EIFS",
+      "en": "France · webertherm® EIFS Exterior Thermal Insulation & Crack-Proof Mineral Renders",
+      "ru": "Франция · Фасадная теплоизоляция webertherm® EIFS",
+      "ar": "فرنسا · نظام العزل الحراري الخارجي للواجهات webertherm® EIFS المعتمد بدبي"
+    },
+    "summary": {
+      "uk": "Захищаємо стіни вілл від +50 °C спеки за допомогою локального і європейського гіганта Saint-Gobain Weber (з 1900 р.): сертифіковані у Дубаї фасадні системи…",
+      "en": "Shielding villa architecture against blazing Gulf radiation via Saint-Gobain Weber’s UAE-tailored chemistry: Dubai-certified webertherm EIFS exterior insulation…",
+      "ru": "Защищаем стены вилл от летнего нагрева бетона на базе Saint-Gobain Weber: сертифицированные в Дубае системы утепления «мокрый фасад» webertherm EIFS (минус 35%…",
+      "ar": "نحمي جدران الفلل من امتصاص حرارة الشمس الحارقة عبر منظومة Saint-Gobain Weber المصنعة بمعايير الخليج: العزل الحراري الخارجي webertherm EIFS (يوفر حتى 35% من…"
+    },
+    "productTypes": {
+      "uk": [
+        "webertherm® EIFS (сертифіковані фасадні системи теплоізоляції ОАЕ)",
+        "weberfloor® Self-Leveling Screeds & Screed Repairs (ідеальна основа під паркет/смоли)",
+        "webercol flex S2 / weberepox & weberdry (клеї під сляби і безшовний вологозахист)"
+      ],
+      "en": [
+        "webertherm® EIFS Exterior Thermal Insulation & Crack-Proof Mineral Renders",
+        "weberfloor® High-Strength Self-Leveling Compounds & Fast Timber Screeds",
+        "webercol Flex S2 Large-Format Tile Adhesives, weberepox & weberdry Barriers"
+      ],
+      "ru": [
+        "Фасадная теплоизоляция webertherm® EIFS (сертификация Al Sa’fat / Civil Defense)",
+        "Высокопрочные ровнители пола weberfloor® (под массив/паркет и эпоксидные смолы)",
+        "Клеи webercol flex S2, эпоксид weberepox и гидроизоляция weberdry"
+      ],
+      "ar": [
+        "نظام العزل الحراري الخارجي للواجهات webertherm® EIFS المعتمد بدبي",
+        "مركبات التسوية الذاتية للأرضيات عالية التحمل weberfloor® تحت الباركيه والإيبوكسي",
+        "لواصق webercol المرنة، إيبوكسي weberepox، ومواد العزل weberdry"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "saint-gobain",
+      "sika",
+      "mapei"
+    ],
+    "relatedServices": [
+      "turnkey-construction",
+      "technical-supervision",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "marbella-villa",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "construction-materials"
+  },
+  {
+    "id": "brand-oikos",
+    "slug": "oikos",
+    "code": "177",
+    "name": "Oikos",
+    "aliases": [
+      "Oikos",
+      "Oikos Paint",
+      "Ottocento",
+      "Ойкос",
+      "Оікос",
+      "أويكوس"
+    ],
+    "publicationStatus": "published",
+    "category": "decorative-coatings",
+    "categories": [
+      "decorative-coatings"
+    ],
+    "founded": "1984",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Гаттео (Форлі-Чезена), Італія · Засновано в 1984 р.",
+      "en": "Gatteo (Forlì-Cesena), Italy · Founded 1984",
+      "ru": "Гаттео (Форли-Чезена), Италия · Основано в 1984 г.",
+      "ar": "غاتيو (فورلي)، إيطاليا · تأسست عام 1984"
+    },
+    "leadTime": {
+      "uk": "3–7 тижнів (екологічна італійська палітра: велюр Ottocento, натуральний вапняк Travertino Romano та Encanto)",
+      "en": "3–7 weeks Italian Ottocento silk velvet, Travertino Romano & ecological paints",
+      "ru": "3–7 недель (итальянский шёлк Ottocento, минеральный Travertino Romano и Encanto)",
+      "ar": "3–7 أسابيع لتوريد دهانات Oikos الإيطالية الفاخرة (Ottocento و Travertino) لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Декоративні покриття",
+      "en": "Decorative Coatings",
+      "ru": "Декоративные покрытия",
+      "ar": "الطلاءات الديكورية والمايكروسيمنت"
+    },
+    "cardMeta": {
+      "uk": "Італія · Ottocento® Antico Velluto",
+      "en": "Italy · Ottocento® Antico Velluto Iconic Velvet-Silk Luster Wall Finish",
+      "ru": "Италия · Культовый шёлк Ottocento®",
+      "ar": "إيطاليا · دهان Ottocento® الأيقوني بملمس المخمل والحرير الإيطالي اللامع"
+    },
+    "summary": {
+      "uk": "Створюємо живі, дихаючі й неповторні стінові полотна в резиденціях Дубая за допомогою піонера екологічної декоративної культури з 1984 року (Романья, Італія):…",
+      "en": "Hand-troweling living Italian artistry across Dubai residences with Romagna’s 1984 zero-solvent decorative pioneer: luminous velvet Ottocento silk effects,…",
+      "ru": "Наносим руками мастеров эталонную итальянскую декоративку с 1984 года (регион Эмилия-Романья): знаменитый перламутровый «мокрый шёлк» Ottocento, натуральный…",
+      "ar": "ننفذ بأيدي أمهر الحرفيين أرقى الجداريات الإيطالية الخالية من المذيبات من Oikos: المخمل الحريري المضيء Ottocento، الترافرتين الطبيعي المنحوت من الجير ومسحوق…"
+    },
+    "productTypes": {
+      "uk": [
+        "Ottocento® Antico Velluto (легендарний велюровий «мокрий шовк»)",
+        "Travertino Romano & Marmorino Naturale (різьблений натуральний камінь)",
+        "Encanto, Aureum, Rafaello Decor Stucco & Ultrasaten (метал, золото і мийні фарби)"
+      ],
+      "en": [
+        "Ottocento® Antico Velluto Iconic Velvet-Silk Luster Wall Finish",
+        "Travertino Romano® Mineral Marble-Dust Relief & Hand-Burnished Marmorino",
+        "Encanto Metallic Sand, Aureum Gold-Flake, Rafaello Gloss Stucco & Ultrasaten"
+      ],
+      "ru": [
+        "Культовый шёлк Ottocento® (эффект переливающегося бархата и дамаста)",
+        "Натуральный известковый камень Travertino Romano® и полированный Marmorino",
+        "Металлический шёлк Encanto, венецианка Rafaello и моющиеся эко-краски Ultrasaten"
+      ],
+      "ar": [
+        "دهان Ottocento® الأيقوني بملمس المخمل والحرير الإيطالي اللامع",
+        "جص الترافرتين الطبيعي Travertino Romano® والـ Marmorino الإيطالي المصقول",
+        "دهانات Encanto المعدنية، الذهب الإيطالي Aureum، الجص اللامع، ودهانات Ultrasaten"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "novacolor",
+      "san-marco",
+      "giorgio-graesan"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "turnkey-construction",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "decorative-coatings"
+  },
+  {
+    "id": "brand-novacolor",
+    "slug": "novacolor",
+    "code": "178",
+    "name": "Novacolor",
+    "aliases": [
+      "Novacolor",
+      "Wall2Floor",
+      "Metallo_Fuso",
+      "Marmorino KS",
+      "Новаколор",
+      "نوفاكولور"
+    ],
+    "publicationStatus": "published",
+    "category": "decorative-coatings",
+    "categories": [
+      "decorative-coatings"
+    ],
+    "founded": "1982",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Форлі (Емілія-Романья), Італія · Засновано в 1982 р. (San Marco Group)",
+      "en": "Forlì (Emilia-Romagna), Italy · Founded 1982 (San Marco Group)",
+      "ru": "Форли, Италия · Основано в 1982 г. (San Marco Group)",
+      "ar": "فورلي، إيطاليا · تأسست عام 1982"
+    },
+    "leadTime": {
+      "uk": "3–7 тижнів (безшовний мікроцемент у душові/підлогу Wall2Floor, рідкий метал Metallo_Fuso та Archi+)",
+      "en": "3–7 weeks Italian Wall2Floor microcement, liquid bronze Metallo_Fuso & lime",
+      "ru": "3–7 недель (микроцемент Wall2Floor для душевых/полов, жидкий металл Metallo_Fuso)",
+      "ar": "3–7 أسابيع لتوريد أنظمة Novacolor الإيطالية (مايكروسمنت Wall2Floor والمعادن السائلة) لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Декоративні покриття",
+      "en": "Decorative Coatings",
+      "ru": "Декоративные покрытия",
+      "ar": "الطلاءات الديكورية والمايكروسيمنت"
+    },
+    "cardMeta": {
+      "uk": "Італія · Wall2Floor® Seamless System",
+      "en": "Italy · Wall2Floor® 6-Layer Certified Waterproof Microcement",
+      "ru": "Италия · Системный микроцемент Wall2Floor®",
+      "ar": "إيطاليا · نظام المايكروسمنت المتعدد الطبقات Wall2Floor® للأرضيات والجدران والدش المباشر"
+    },
+    "summary": {
+      "uk": "Реалізуємо найсучаснішу мінерально-індустріальну естетику з Форлі в Дубаї: 6-шаровий водонепроникний мікроцемент Wall2Floor для душових, ванн, стільниць та…",
+      "en": "Crafting sleek joint-free architectural monoliths from Forlì inside Dubai estates: Novacolor’s 6-layer certified waterproof Wall2Floor microcement covering…",
+      "ru": "Создаём абсолютные монолиты без швов на материалах из Форли: сертифицированная влагостойкая система микроцемента Wall2Floor (прямо в душевую под воду и на пол!),…",
+      "ar": "نُبدع أسطحاً معمارية متصلة تماماً بلا أي فواصل في دبي: منظومة المايكروسمنت المقاوم للماء Wall2Floor لأرضيات الدش والمغاسل والصالات، والمعادن السائلة الحقيقية…"
+    },
+    "productTypes": {
+      "uk": [
+        "Wall2Floor® Seamless System (багатошаровий водонепроникний мікроцемент)",
+        "Metallo_Fuso® & Iron/Verderame (справжній рідкий метал і природна іржа/бронза)",
+        "Archi+ Concrete / Pietra & Marmorino KS / Dune (мінеральний бетон та оксамит)"
+      ],
+      "en": [
+        "Wall2Floor® 6-Layer Certified Waterproof Microcement (Floors, Walls & Wet Showers)",
+        "Metallo_Fuso® Cold-Cast Liquid Metal (Tin, Copper, Brass, Bronze) & Iron Oxidations",
+        "Archi+® Mineral Plaster Concrete, Marmorino KS® Satin Lime & Dune Silky Sand"
+      ],
+      "ru": [
+        "Системный микроцемент Wall2Floor® (для полов, стен, раковин и душевых под воду)",
+        "Настоящий жидкий металл Metallo_Fuso® (бронза, латунь, медь, олово) и окисление",
+        "Минеральный бетон Archi+®, сатиновая известь Marmorino KS и бархатный песок Dune"
+      ],
+      "ar": [
+        "نظام المايكروسمنت المتعدد الطبقات Wall2Floor® للأرضيات والجدران والدش المباشر",
+        "المعادن السائلة الحقيقية Metallo_Fuso® (البرونز والنحاس والقصدير) والأكسدة الطبيعية",
+        "الخرسانة المعدنية Archi+®، جص Marmorino KS الساتيني، وملمس رمال Dune"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "oikos",
+      "san-marco",
+      "giorgio-graesan"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "turnkey-construction",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "zurich-loft",
+      "skyline-penthouse",
+      "dubai-palm-jumeirah"
+    ],
+    "detailModule": "decorative-coatings"
+  },
+  {
+    "id": "brand-san-marco",
+    "slug": "san-marco",
+    "code": "179",
+    "name": "San Marco",
+    "aliases": [
+      "San Marco",
+      "Colorificio San Marco",
+      "Marco Polo",
+      "Cadoro",
+      "Сан Марко",
+      "سان ماركو"
+    ],
+    "publicationStatus": "published",
+    "category": "decorative-coatings",
+    "categories": [
+      "decorative-coatings"
+    ],
+    "founded": "1962",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Маркон (Венеція), Італія · Засновано в 1962 р. (витоки 1937 р.)",
+      "en": "Marcon (Venice), Italy · Founded 1962 (roots 1937)",
+      "ru": "Маркон (Венеция), Италия · Основано в 1962 г. (корни 1937)",
+      "ar": "ماركون (البندقية)، إيطاليا · تأسست 1962 (جذور منذ 1937)"
+    },
+    "leadTime": {
+      "uk": "2–6 тижнів (венеційська класика Марко Поло: Cadoro, Marcopolo Luxury, античне вапно Grassi di Calce)",
+      "en": "2–6 weeks Venetian Cadoro silk, Marcopolo textured sand & Grassi di Calce lime",
+      "ru": "2–6 недель (венецианские хиты: шёлк Cadoro, песок Marcopolo и известь Grassi di Calce)",
+      "ar": "2–6 أسابيع لتوريد دهانات San Marco الفينيسية (Cadoro و Marcopolo والجير العتيق) بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Декоративні покриття",
+      "en": "Decorative Coatings",
+      "ru": "Декоративные покрытия",
+      "ar": "الطلاءات الديكورية والمايكروسيمنت"
+    },
+    "cardMeta": {
+      "uk": "Італія · Cadoro & Cadoro Velvet",
+      "en": "Italy · Cadoro® Iridescent Silk & Cadoro Velvet Matte Soft-Sheen Plasters",
+      "ru": "Италия · Линия шёлка Cadoro® и бархатный матовый эффект Cadoro Velvet",
+      "ar": "إيطاليا · مجموعة Cadoro® الحريرية المتلألئة و Cadoro Velvet المطفية المخملية"
+    },
+    "summary": {
+      "uk": "Приносимо традицію ремісників Венеції з 1937 року на вілли Дубая: вишукана переливчаста лінія Cadoro Velvet, фактурний пісок перлинного блиску Marcopolo Luxury,…",
+      "en": "Bringing authentic Venetian palazzo heritage (since 1937/1962) into contemporary Dubai residences: lustrous Cadoro Velvet silk, crystalline brushed Marcopolo…",
+      "ru": "Переносим искусство венецианских мастеров (с 1937 года) в Дубай: благородный перламутровый Cadoro, песочный металлик Marcopolo Luxury, настоящая известковая…",
+      "ar": "ننقل تراث الحرف الفينيسية منذ 1937 إلى فلل دبي: لمسة حرير Cadoro المترفة، وبريق رمال Marcopolo المعدنية، وجص الجير البندقي المعتق مع دهانات مقاومة لرطوبة الساحل."
+    },
+    "productTypes": {
+      "uk": [
+        "Cadoro & Cadoro Velvet (шовковий перламутр і благородний оксамит)",
+        "Marcopolo & Marcopolo Luxury (піщаний перламутр та металеве сяйво)",
+        "Stucco Veneziano / Grassi di Calce & Acrisyl Decora (венеціанка і фасади)"
+      ],
+      "en": [
+        "Cadoro® Iridescent Silk & Cadoro Velvet Matte Soft-Sheen Plasters",
+        "Marcopolo® & Marcopolo Luxury Fine Desert Sand Metallic Finishes",
+        "Grassi di Calce Antique Stucco, Marmorino Classico & Seaside Acrisyl Exterior"
+      ],
+      "ru": [
+        "Линия шёлка Cadoro® и бархатный матовый эффект Cadoro Velvet",
+        "Фактурный перламутровый песок Marcopolo® и мелкий шиммер Luxury",
+        "Настоящая венецианка Grassi di Calce (блестящий мрамор) и морские фасады Acrisyl"
+      ],
+      "ar": [
+        "مجموعة Cadoro® الحريرية المتلألئة و Cadoro Velvet المطفية المخملية",
+        "رمال Marcopolo® و Marcopolo Luxury المعدنية البراقة المقاومة للاحتكاك",
+        "الجص البندقي العتيق Grassi di Calce واللياسة الساحلية للواجهات Acrisyl"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "oikos",
+      "giorgio-graesan",
+      "novacolor"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "turnkey-construction",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "marbella-villa"
+    ],
+    "detailModule": "decorative-coatings"
+  },
+  {
+    "id": "brand-giorgio-graesan",
+    "slug": "giorgio-graesan",
+    "code": "180",
+    "name": "Giorgio Graesan",
+    "aliases": [
+      "Giorgio Graesan",
+      "Segui il Tuo Istinto",
+      "Spatula Stuhhi",
+      "Джорджио Граесан",
+      "Граесан",
+      "جورجيو غريسان"
+    ],
+    "publicationStatus": "published",
+    "category": "decorative-coatings",
+    "categories": [
+      "decorative-coatings"
+    ],
+    "founded": "1994",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Падерно-Дуньяно (Мілан), Італія · Засновано в 1994 р.",
+      "en": "Paderno Dugnano (Milan), Italy · Founded 1994",
+      "ru": "Падерно-Дуньяно (Милан), Италия · Основано в 1994 г.",
+      "ar": "باديرنو دونيانو (ميلانو)، إيطاليا · تأسست عام 1994"
+    },
+    "leadTime": {
+      "uk": "3–7 тижнів (міланська авторська легенда: глибокий природний камінь Segui il Tuo Istinto та Spatula Stuhhi)",
+      "en": "3–7 weeks Milanese Segui il Tuo Istinto, Spatula Stuhhi & La Via Lattea",
+      "ru": "3–7 недель (знаменитый «камень Инстинкт» Segui il Tuo Istinto и венецианка Spatula Stuhhi)",
+      "ar": "3–7 أسابيع لتوريد أنظمة Giorgio Graesan من ميلانو (Segui il Tuo Istinto و Spatula Stuhhi) بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Декоративні покриття",
+      "en": "Decorative Coatings",
+      "ru": "Декоративные покрытия",
+      "ar": "الطلاءات الديكورية والمايكروسيمنت"
+    },
+    "cardMeta": {
+      "uk": "Італія · Segui il Tuo Istinto®",
+      "en": "Italy · Segui il Tuo Istinto® Sculpted Marble-Lime Plaster",
+      "ru": "Италия · Культовый Segui il Tuo Istinto®",
+      "ar": "إيطاليا · معجون Segui il Tuo Istinto® النحتي"
+    },
+    "summary": {
+      "uk": "Перетворюємо акцентні стіни вілл на витвори міланської мануфактури 1994 року Джорджіо Граєсана: надміцна густа мінеральна паста Segui il Tuo Istinto з живою…",
+      "en": "Hand-carving dramatic architectural focal walls from Paderno Dugnano inside Dubai villas: thick marble-gravel Segui il Tuo Istinto (carved stone, Japanese zen &…",
+      "ru": "Превращаем акцентные стены вилл в арт-скульптуру миланского маэстро 1994 года: легендарная толстая мраморно-известковая паста Istinto (резные эффекты Пиетра…",
+      "ar": "نحول الجدران الرئيسية إلى منحوتات فنية إيطالية من ميلانو: معجون Segui il Tuo Istinto الغني بفتات الرخام والميكا لإنشاء نقوش الحجر الطبيعي والزخارف المعمارية، مع…"
+    },
+    "productTypes": {
+      "uk": [
+        "Segui il Tuo Istinto® (глибокий рельєф каменя: Pietra Spaccata, Bamboo, Zen)",
+        "Spatula Stuhhi® (еталонне 3-шарове дзеркальне венеціанське марморування)",
+        "La Via Lattea / Gioia / Colore & Oro (мікро-слюда, золото, перламутр і захист Vetro)"
+      ],
+      "en": [
+        "Segui il Tuo Istinto® Sculpted Marble-Lime Plaster (Split Stone, Bamboo & Zen)",
+        "Spatula Stuhhi® Glossy Natural Lime Stucco (Mirrored Italian Marble Look)",
+        "La Via Lattea Sparkle Glaze, Gioia Pearl & Protective Water-Clear Vetro Shield"
+      ],
+      "ru": [
+        "Культовый Segui il Tuo Istinto® (фактуры сколотого камня, травертина, бамбука, дзен)",
+        "Классическая зеркальная венецианка Spatula Stuhhi® на чистой извести",
+        "Топы с блеском звёздной пыли La Via Lattea, перламутр Gioia и прозрачный щит Vetro"
+      ],
+      "ar": [
+        "معجون Segui il Tuo Istinto® النحتي (تأثيرات الحجر الطبيعي والزخارف العضوية والـ Zen)",
+        "الجص الفينيسي الكلاسيكي عالي اللمعان Spatula Stuhhi®",
+        "إضافات اللمعان اللؤلؤي Gioia والنجوم La Via Lattea وحماية Vetro الشفافة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "oikos",
+      "san-marco",
+      "novacolor"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "turnkey-construction",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "marbella-villa"
+    ],
+    "detailModule": "decorative-coatings"
+  },
+  {
+    "id": "brand-dedar",
+    "slug": "dedar",
+    "code": "181",
+    "name": "Dedar",
+    "aliases": [
+      "Dedar",
+      "Dedar Milano",
+      "Дедар",
+      "ديدار"
+    ],
+    "publicationStatus": "published",
+    "category": "wallpaper-textiles",
+    "categories": [
+      "wallpaper-textiles"
+    ],
+    "founded": "1976",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Аппіано-Джентіле (Комо), Італія · Засновано в 1976 р.",
+      "en": "Appiano Gentile (Como), Italy · Founded 1976",
+      "ru": "Аппиано-Джентиле (Комо), Италия · Основано в 1976 г.",
+      "ar": "أبيانو جينتيلي (كومو)، إيطاليا · تأسست عام 1976"
+    },
+    "leadTime": {
+      "uk": "3–7 тижнів (міланські тканини, шовк, жакарди Tiger Mountain і текстильні шпалери Комо)",
+      "en": "3–7 weeks Como silk weaves, Flame-Retardant Trevira & Dedar wallcoverings",
+      "ru": "3–7 недель (итальянский текстиль Комо: шторы, обивки, жаккарды и стеновые ткани)",
+      "ar": "3–7 أسابيع لتوريد أقمشة ومفروشات وتغطيات جدران Dedar الفاخرة من كومو لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Шпалери та текстиль",
+      "en": "Wallpaper & Textiles",
+      "ru": "Обои и текстиль",
+      "ar": "ورق الجدران والستائر والمنسوجات"
+    },
+    "cardMeta": {
+      "uk": "Італія · Jacquards, Silks & Hermès Maison Curated Weaves",
+      "en": "Italy · Tiger Mountain & Adamo & Eva Silk Velvet / Architectural Jacquards",
+      "ru": "Италия · Художественные жаккарды, шёлк Комо и культовый бархат Adamo & Eva",
+      "ar": "إيطاليا · منسوجات الجاكار الفنية، الحرير الإيطالي، ومخمل Adamo & Eva الفاخر"
+    },
+    "summary": {
+      "uk": "Одягаємо вікна й інтерʼєри Дубая культовою італійською мануфактурою 1976 року (виробником текстильної колекції Hermès Maison!): виразні шовкові та вовняні…",
+      "en": "Dressing panoramic Dubai spaces in Como’s most expressive couture fabrics since 1976 (chosen partner to craft Hermès Maison home textiles): sculptural Tiger…",
+      "ru": "Одеваем окна и интерьеры вилл текстилем дома, с 1976 года создающего коллекции в Комо (включая домашнюю линию Hermès Maison!): выразительные жаккарды, 5-метровые…",
+      "ar": "نُلبس نوافذ وجدران دبي بأرقى أنسجة كومو منذ عام 1976 (الشريك المصنع لمفروشات Hermès Maison): الجاكار الفاخر، الحرير والمخمل الكثيف، والستائر الآلية بارتفاع 4-6…"
+    },
+    "productTypes": {
+      "uk": [
+        "Jacquards, Silks & Hermès Maison Curated Weaves (художні панно)",
+        "Double-Width Sheers, Blackout Linens & Trevira CS (тюль і штори для ОАЕ)",
+        "Dedar Wallcoverings & Acoustic Textiles (тканинні та паперово-вінілові шпалери)"
+      ],
+      "en": [
+        "Tiger Mountain & Adamo & Eva Silk Velvet / Architectural Jacquards",
+        "Double-Width Seamless 300+ cm Drapery Sheers & UV Flame-Retardant Trevira",
+        "Architectural Jacquard Wallcoverings & Sound-Absorbing Interior Wall Fabrics"
+      ],
+      "ru": [
+        "Художественные жаккарды, шёлк Комо и культовый бархат Adamo & Eva",
+        "Тюли и шторы двойной ширины (до 320 см без вертикальных швов!) и линия Trevira CS",
+        "Текстильные и флизелиновые стеновые покрытия Dedar (плюс акустика)"
+      ],
+      "ar": [
+        "منسوجات الجاكار الفنية، الحرير الإيطالي، ومخمل Adamo & Eva الفاخر",
+        "ستائر الشيفون والكتان بعرض مضاعف (320 سم بدون فواصل) ومجموعة Trevira CS",
+        "أغطية الجدران النسيجية والجاكار الصوتي من Dedar للمجالس وغرف السينما"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "rubelli",
+      "pierre-frey",
+      "elitis"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "custom-furniture",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "wallpaper-textiles"
+  },
+  {
+    "id": "brand-elitis",
+    "slug": "elitis",
+    "code": "182",
+    "name": "Élitis",
+    "aliases": [
+      "Elitis",
+      "Élitis",
+      "Элитис",
+      "Елітіс",
+      "إيليتيس"
+    ],
+    "publicationStatus": "published",
+    "category": "wallpaper-textiles",
+    "categories": [
+      "wallpaper-textiles"
+    ],
+    "founded": "1988",
+    "country": {
+      "uk": "Франція",
+      "en": "France",
+      "ru": "Франция",
+      "ar": "فرنسا"
+    },
+    "origin": {
+      "uk": "Тулуза, Франція · Засновано в 1988 р.",
+      "en": "Toulouse, France · Founded 1988",
+      "ru": "Тулуза, Франция · Основано в 1988 г.",
+      "ar": "تولوز، فرنسا · تأسست عام 1988"
+    },
+    "leadTime": {
+      "uk": "3–7 тижнів (французька текстурна сенсація: 3D-акустичні стіни, рафія, природні панорами й тиснений вініл Anguille)",
+      "en": "3–7 weeks French 3D acoustic coverings, woven raffia, panoramic murals & vinyl",
+      "ru": "3–7 недель (французские обои 3D-акустика, натуральная рафия, панно и тиснёный винил)",
+      "ar": "3–7 أسابيع لتوريد تغطيات جدران Élitis الفرنسية ثلاثية الأبعاد والرافيا والبانوراما لدبي"
+    },
+    "categoryLabel": {
+      "uk": "Шпалери та текстиль",
+      "en": "Wallpaper & Textiles",
+      "ru": "Обои и текстиль",
+      "ar": "ورق الجدران والستائر والمنسوجات"
+    },
+    "cardMeta": {
+      "uk": "Франція · Anguille, Chance & Kandy",
+      "en": "France · Anguille, Chance & Big Croco Architectural Heavy-Embossed Vinyl",
+      "ru": "Франция · Культовый широкий винил Élitis с глубоким рельефом",
+      "ar": "فرنسا · فينيل Élitis العريض المحفور المقاوم للرطوبة والغسيل"
+    },
+    "summary": {
+      "uk": "Переносимо експериментальну сміливість Тулузи 1988 року на стіни вілл та пентхаусів Дубая: ультрастійкий вологозахисний тиснений вініл Anguille / Big Croco (не…",
+      "en": "Bringing Toulouse’s audacious 1988 sensory atelier onto Dubai statement walls: scrub-proof deep-embossed vinyls replicating pleated straw, raw silk & Anguille…",
+      "ru": "Преображаем стены апартаментов и вилл дерзким и тактильным брендом из Тулузы (с 1988 года): неубиваемый рельефный винил под шёлк, замшу и кожу (можно ставить…",
+      "ar": "نُضفي جرأة التصميم الفرنسي من تولوز على جدران دبي عبر علامة Élitis: فينيل محفور فائق المتانة يحاكي الحرير والجلد والشبك المقاوم للرطوبة، الرافيا الطبيعية…"
+    },
+    "productTypes": {
+      "uk": [
+        "Anguille, Chance & Kandy (широкий 3D-тиснений мийний вініл преміуму)",
+        "Raffia, Banana Bark & Natural Weaves (автентичні рослинні та шовкові волокна)",
+        "Panoramics & 3D Acoustic Asteria / L’Originale (фрески й звукопоглинання)"
+      ],
+      "en": [
+        "Anguille, Chance & Big Croco Architectural Heavy-Embossed Vinyl (100 cm+ Wide)",
+        "Hand-Loomed Madagascar Raffia, Silk Threads & Natural Bark Wallcoverings",
+        "Seamless Large-Scale Panoramic Murals & Sculpted 3D Acoustic Wall Panels"
+      ],
+      "ru": [
+        "Культовый широкий винил Élitis (Anguille, Chance, Big Croco) с глубоким рельефом",
+        "Натуральные волокна ручного ткачества: мадагаскарская рафия, банановая кора и шёлк",
+        "Авторские панорамные фрески (Panoramics) и объёмные акустические 3D-полотна"
+      ],
+      "ar": [
+        "فينيل Élitis العريض المحفور (Anguille و Chance و Big Croco) المقاوم للرطوبة والغسيل",
+        "الألياف النباتية والمنسوجات اليدوية الطبيعية: رافيا مدغشقر والحرير والكتان",
+        "الجداريات البانورامية الكبيرة (Panoramics) وألواح 3D الماصة للصوت"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "arte",
+      "pierre-frey",
+      "dedar"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "turnkey-construction",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "marbella-villa"
+    ],
+    "detailModule": "wallpaper-textiles"
+  },
+  {
+    "id": "brand-rubelli",
+    "slug": "rubelli",
+    "code": "183",
+    "name": "Rubelli",
+    "aliases": [
+      "Rubelli",
+      "Rubelli Venezia",
+      "Kieffer",
+      "Donghia",
+      "Рубелли",
+      "Рубеллі",
+      "روبيلي"
+    ],
+    "publicationStatus": "published",
+    "category": "wallpaper-textiles",
+    "categories": [
+      "wallpaper-textiles"
+    ],
+    "founded": "1889",
+    "country": {
+      "uk": "Італія",
+      "en": "Italy",
+      "ru": "Италия",
+      "ar": "إيطاليا"
+    },
+    "origin": {
+      "uk": "Венеція (Палаццо Корнер Спінеллі), Італія · Засновано в 1889 р. (витоки 1858 / 1781 рр.)",
+      "en": "Venice, Italy · Founded 1889 (roots 1858)",
+      "ru": "Венеция, Италия · Основано в 1889 г. (корни 1858)",
+      "ar": "البندقية، إيطاليا · تأسست عام 1889 (جذور منذ 1858)"
+    },
+    "leadTime": {
+      "uk": "4–8 тижнів (венеційські шовкові дамаски, жакарди Kieffer/Donghia, шпалери Rubelli Walls і Trevira CS)",
+      "en": "4–8 weeks Venetian Rubelli silk damasks, Kieffer/Donghia & Rubelli Walls",
+      "ru": "4–8 недель (венецианские шёлковые дамаски, ткани Kieffer и стеновые панели Rubelli)",
+      "ar": "4–8 أسابيع لتوريد حرائر ومنسوجات Rubelli الفينيسية وجداريات Rubelli Walls بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Шпалери та текстиль",
+      "en": "Wallpaper & Textiles",
+      "ru": "Обои и текстиль",
+      "ar": "ورق الجدران والستائر والمنسوجات"
+    },
+    "cardMeta": {
+      "uk": "Італія · Rubelli Venezia Heritage Silks, Lampas & Soprarizzo Velvet",
+      "en": "Italy · Rubelli Venezia Archival Silk Damasks, Lampas & Soprarizzo Velvets",
+      "ru": "Италия · Дворцовые шедеври Rubelli Venezia: шёлковый лампас, дамаск и бархат сопрариццо",
+      "ar": "إيطاليا · التحف الحريرية الملكية: الداماسك واللامباس ومخمل السوبراريتسو الفينيسي"
+    },
+    "summary": {
+      "uk": "Оздоблюємо парадні меджліси, палацові вітальні та пентхауси Дубая спадщиною найпрестижнішої венеційської ткацької династії з 1889 року (тканини якої прикрашають…",
+      "en": "Adorning royal majlis salons, Dubai penthouses and bespoke suites with Venice’s noblest 1889 weaving house (trusted by La Scala & historic European palaces):…",
+      "ru": "Наполняем парадные меджлисы и резиденции историческим величием Венеции: подлинный шёлковый лампас и бархат-сопрариццо с вековых станков Rubelli (для Ла Скала и…",
+      "ar": "نزين المجالس الملكية والقصور في دبي بإرث أعرق دار نسج فينيسية منذ 1889 (المعتمدة في دار أوبرا لا سكالا): حرير الداماسك واللامباس التاريخي، مخمل السوبراريتسو،…"
+    },
+    "productTypes": {
+      "uk": [
+        "Rubelli Venezia Heritage Silks, Lampas & Soprarizzo Velvet",
+        "Kieffer by Rubelli & High-Tech Trevira CS (сучасний архітектурний мінімалізм)",
+        "Rubelli Walls & Architectural Silk Wallcoverings (стіни венеційського палаццо)"
+      ],
+      "en": [
+        "Rubelli Venezia Archival Silk Damasks, Lampas & Soprarizzo Velvets",
+        "Kieffer Architectural Organic Weaves & Contract Trevira CS / Outdoor",
+        "Rubelli Walls Silk-Embossed Vinyls, Woven Linen Murals & Jacquard Walls"
+      ],
+      "ru": [
+        "Дворцовые шедеври Rubelli Venezia: шёлковый лампас, дамаск и бархат сопрариццо",
+        "Авангардная линия Kieffer (минимализм и этника) и негорючая Trevira CS",
+        "Обои Rubelli Walls (тактильный рельеф шёлка, дамаска и льна на стенах)"
+      ],
+      "ar": [
+        "التحف الحريرية الملكية: الداماسك واللامباس ومخمل السوبراريتسو الفينيسي",
+        "مجموعة Kieffer المعاصرة الهادئة وأنسجة Trevira CS المقاومة للحريق والطقس",
+        "أغطية جدران Rubelli Walls المنسوجة والمحفورة بنقوش الحرير والداماسك الفينيسي"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "dedar",
+      "pierre-frey",
+      "zoffany"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "custom-furniture",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "zurich-loft"
+    ],
+    "detailModule": "wallpaper-textiles"
+  },
+  {
+    "id": "brand-zoffany",
+    "slug": "zoffany",
+    "code": "184",
+    "name": "Zoffany",
+    "aliases": [
+      "Zoffany",
+      "Sanderson Design",
+      "Зоффани",
+      "Зоффані",
+      "زوفاني"
+    ],
+    "publicationStatus": "published",
+    "category": "wallpaper-textiles",
+    "categories": [
+      "wallpaper-textiles"
+    ],
+    "founded": "1983",
+    "country": {
+      "uk": "Велика Британія",
+      "en": "United Kingdom",
+      "ru": "Великобритания",
+      "ar": "المملكة المتحدة"
+    },
+    "origin": {
+      "uk": "Денхем / Лондон, Велика Британія · Засновано в 1983 р. (Sanderson Design Group)",
+      "en": "Denham (London), United Kingdom · Founded 1983",
+      "ru": "Денхэм (Лондон), Великобритания · Основано в 1983 г.",
+      "ar": "دينهام (لندن)، المملكة المتحدة · تأسست عام 1983"
+    },
+    "leadTime": {
+      "uk": "3–7 тижнів (британський аристократичний шарм: архівні дамаски, металізовані шпалери Alchemy і лляні тканини)",
+      "en": "3–7 weeks British archival wallpapers, Alchemy metallics & Cotswold linens",
+      "ru": "3–7 недель (английская классика и неон-архив: обои Alchemy, дамаски и лён)",
+      "ar": "3–7 أسابيع لتوريد ورق جدران وأنسجة Zoffany البريطانية الفاخرة (Alchemy و Archive) بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Шпалери та текстиль",
+      "en": "Wallpaper & Textiles",
+      "ru": "Обои и текстиль",
+      "ar": "ورق الجدران والستائر والمنسوجات"
+    },
+    "cardMeta": {
+      "uk": "Велика Британія · Alchemy, Rhombi & Tespi",
+      "en": "United Kingdom · Alchemy, Rhombi & Tespi Shimmering Mineral Metallic Wallcoverings",
+      "ru": "Великобритания · Современная классика: коллекции Alchemy, Rhombi, Tespi",
+      "ar": "المملكة المتحدة · مجموعات ورق الجدران المعدني: Alchemy و Rhombi و Tespi بتأثير الميكا المعتقة"
+    },
+    "summary": {
+      "uk": "Привносимо британську «сучасну алхімію» Лондона в інтерʼєри Дубая: благородні металізовані флізелінові шпалери серії Alchemy з ефектом старовинної патини й…",
+      "en": "Infusing understated London aristocratic polish into Emirates villas through Zoffany’s celebrated archive: luminous Alchemy mineral-metallic wallpapers…",
+      "ru": "Наполняем интерьеры в Дубае лондонским благородством бренда королевских поместий (с 1983 г.): переливчатые металлизированные обои Alchemy с эффектом патины и…",
+      "ar": "نضفي الرقي اللندني العريق على مساكن دبي عبر مجموعات Zoffany: ورق الجدران المعدني البراق Alchemy بلمسة الميكا المعتقة، نقوش القصور التاريخية، والكتان والمخمل…"
+    },
+    "productTypes": {
+      "uk": [
+        "Alchemy, Rhombi & Tespi (сучасні металізовані й мінеральні шпалери)",
+        "Historic Damasks & Cotswold Archival Prints (англійський архів маєтків)",
+        "Darnley, Cotswold Linen & Quartz Velvets (лляний текстиль, штори й меблі)"
+      ],
+      "en": [
+        "Alchemy, Rhombi & Tespi Shimmering Mineral Metallic Wallcoverings",
+        "Temple Newsam Heritage Damasks, Flocks & Classical Estate Wallpapers",
+        "Cotswold Heavy Washed Linens, Mohair/Silk Velvets & Tailored Upholstery"
+      ],
+      "ru": [
+        "Современная классика: коллекции Alchemy, Rhombi, Tespi (патина и металлик)",
+        "Исторические дамаски, бархатный флок и классика поместий (Archive)",
+        "Ткани Zoffany: плотный английский лён Cotswold, букле, шёлк и бархат (до 80 000 циклов)"
+      ],
+      "ar": [
+        "مجموعات ورق الجدران المعدني: Alchemy و Rhombi و Tespi بتأثير الميكا المعتقة",
+        "الداماسك التاريخي ونقوش المخمل البارز (Flock) المستوحاة من القصور",
+        "أنسجة Zoffany: الكتان الإنجليزي الثقيل Cotswold والمخمل والأقمشة المنجدة الفاخرة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "pierre-frey",
+      "rubelli",
+      "arte"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "custom-furniture",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "zurich-loft"
+    ],
+    "detailModule": "wallpaper-textiles"
+  },
+  {
+    "id": "brand-pierre-frey",
+    "slug": "pierre-frey",
+    "code": "185",
+    "name": "Pierre Frey",
+    "aliases": [
+      "Pierre Frey",
+      "Maison Pierre Frey",
+      "Braquenié",
+      "Fadini Borghi",
+      "Пьер Фрей",
+      "Пʼєр Фрей",
+      "بيير فراي"
+    ],
+    "publicationStatus": "published",
+    "category": "wallpaper-textiles",
+    "categories": [
+      "wallpaper-textiles",
+      "premium-furniture"
+    ],
+    "founded": "1935",
+    "country": {
+      "uk": "Франція",
+      "en": "France",
+      "ru": "Франция",
+      "ar": "فرنسا"
+    },
+    "origin": {
+      "uk": "Париж (Рю дю Мель), Франція · Засновано в 1935 р.",
+      "en": "Paris (Rue du Mail), France · Founded 1935",
+      "ru": "Париж (Рю дю Мель), Франция · Основано в 1935 г.",
+      "ar": "باريس، فرنسا · تأسست عام 1935"
+    },
+    "leadTime": {
+      "uk": "4–9 тижнів (паризька текстильна спадщина 1935 р.: панорами музеїв Лувру/Braquenié, тканини, килими й меблі)",
+      "en": "4–9 weeks Parisian archival panoramic murals, Braquenié & bespoke textiles",
+      "ru": "4–9 недель (парижские панорамы, ткани Braquenié/Fadini Borghi и ковры на заказ)",
+      "ar": "4–9 أسابيع لتوريد أقمشة وجداريات Pierre Frey الباريسية الفاخرة ومجموعات Braquenié بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Шпалери та текстиль",
+      "en": "Wallpaper & Textiles",
+      "ru": "Обои и текстиль",
+      "ar": "ورق الجدران والستائر والمنسوجات"
+    },
+    "cardMeta": {
+      "uk": "Франція · Panoramic Murals & Hand-Painted Archival Wallpapers",
+      "en": "France · Bespoke Museum Panoramic Wallcoverings & Architectural Hand-Crafted Murals",
+      "ru": "Франция · Музейные панорамные фрески-обои во всю стену",
+      "ar": "فرنسا · الجداريات البانورامية المتحفية المصممة حسب أبعاد الحائط"
+    },
+    "summary": {
+      "uk": "Перетворюємо резиденції на приватні арт-салони з домом вищого паризького смаку на Рю дю Мель (з 1935 р.): казкові безшовні панорамні шпалери з архівів Лувру і…",
+      "en": "Elevating Dubai villas into Parisian collector salons via 1935 Rue du Mail heritage: sweeping archival wall panoramics inspired by Louvre treasures, heirloom…",
+      "ru": "Создаём интерьерный арт-шик парижского уровня на базе дома с Рю дю Мель (1935): музейные панорамные фрески на всю стену, ручные вышивки, архивы Braquenié / шёлк…",
+      "ar": "نرتقي بتصاميم الفلل في دبي إلى صالونات باريسية راقية عبر دار Pierre Frey منذ 1935: جداريات بانورامية تاريخية، أقمشة مطرزة يدوياً، أرشيف Braquenié، حرائر Fadini…"
+    },
+    "productTypes": {
+      "uk": [
+        "Panoramic Murals & Hand-Painted Archival Wallpapers (безшовні фрески)",
+        "Braquenié, Fadini Borghi & Studio Embroidered Couture Fabrics (текстиль і вишивка)",
+        "Pierre Frey Tapis (кастомні килими) & Indoor/Outdoor + M1 Flame Line"
+      ],
+      "en": [
+        "Bespoke Museum Panoramic Wallcoverings & Architectural Hand-Crafted Murals",
+        "Braquenié Toiles, Fadini Borghi Silks, Couture Embroideries & Wool Bouclés",
+        "Pierre Frey Tapis Custom Hand-Tufted Rugs & Vivid Outdoor Performance Weaves"
+      ],
+      "ru": [
+        "Музейные панорамные фрески-обои во всю стену (Panoramics)",
+        "Шедевры Braquenié, шёлк Fadini Borghi, объёмное букле и ручная вышивка",
+        "Кастомные ковры Pierre Frey (любой размер) и уличная линия Indoor/Outdoor"
+      ],
+      "ar": [
+        "الجداريات البانورامية المتحفية المصممة حسب أبعاد الحائط",
+        "أرشيف Braquenié، حرائر Fadini Borghi، المطرزات اليدوية، وأنسجة البوكليه",
+        "السجاد المصنوع يدوياً حسب الطلب والأنسجة الخارجية الملونة للمسابح واليخوت"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "zoffany",
+      "rubelli",
+      "dedar"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "custom-furniture",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "marbella-villa"
+    ],
+    "detailModule": "wallpaper-textiles"
+  },
+  {
+    "id": "brand-arte",
+    "slug": "arte",
+    "code": "186",
+    "name": "Arte",
+    "aliases": [
+      "Arte",
+      "Arte International",
+      "Arte Walls",
+      "Moooi Wallcovering",
+      "Арте",
+      "арте бельгия",
+      "آرتي"
+    ],
+    "publicationStatus": "published",
+    "category": "wallpaper-textiles",
+    "categories": [
+      "wallpaper-textiles"
+    ],
+    "founded": "1981",
+    "country": {
+      "uk": "Бельгія",
+      "en": "Belgium",
+      "ru": "Бельгия",
+      "ar": "بلجيكا"
+    },
+    "origin": {
+      "uk": "Зонховен (Лімбург), Бельгія · Засновано в 1981 р.",
+      "en": "Zonhoven (Limburg), Belgium · Founded 1981",
+      "ru": "Зонховен (Лимбург), Бельгия · Основано в 1981 г.",
+      "ar": "زونهوفن (ليمبورغ)، بلجيكا · تأسست عام 1981"
+    },
+    "leadTime": {
+      "uk": "3–7 тижнів (бельгійська сенсація текстури: акустичний 3D-замш, колаборація Moooi, капіз-перламутр і шовк)",
+      "en": "3–7 weeks Belgian 3D suede acoustic murals, Moooi Extinct Animals & natural capiz shell",
+      "ru": "3–7 недель (бельгийские объёмные 3D-обои, коллаборация Moooi, сизаль и ракушки капиз)",
+      "ar": "3–7 أسابيع لتوريد تغطيات جدران Arte البلجيكية ثلاثية الأبعاد و Moooi والصدف الطبيعي بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Шпалери та текстиль",
+      "en": "Wallpaper & Textiles",
+      "ru": "Обои и текстиль",
+      "ar": "ورق الجدران والستائر والمنسوجات"
+    },
+    "cardMeta": {
+      "uk": "Бельгія · 3D Thermo-Molded Acoustic & Suede",
+      "en": "Belgium · 3D Thermo-Molded Velvet & Suede Acoustic Wallcoverings",
+      "ru": "Бельгия · Запатентованные объёмные 3D-обои с замшей и велюром",
+      "ar": "بلجيكا · أغطية الجدران المقولبة 3D بالمخمل والشمواه الماصة للصوت"
+    },
+    "summary": {
+      "uk": "Трансформуємо геометрію стін вілл, кінозалів і спалень Дубая за допомогою новаторської мануфактури із Зонховена 1981 року: мʼякі термоформовані 3D-покриття із…",
+      "en": "Reshaping interior walls across Dubai villas and home cinemas with Zonhoven’s global design trailblazer: sculpted 3D velvet acoustic coverings straight from the…",
+      "ru": "Оживляем стены и кинозалы с главным новатором Бельгии (с 1981 г.): уникальные термоформованные 3D-обои под мягкую замшу (дают 3D-объём и реально глушат эхо!),…",
+      "ar": "نُحوّل جدران الغرف والسينما في دبي بتصاميم مصنع زونهوفن البلجيكي الرائد: أغطية جدارية ثلاثية الأبعاد من المخمل المقولب تمتص الصدى، تعاونات Moooi الجريئة، ترصيع…"
+    },
+    "productTypes": {
+      "uk": [
+        "3D Thermo-Molded Acoustic & Suede (Spectra / Intrigue / Monsoon 2.0)",
+        "Moooi by Arte (ексклюзивні арт-світи: Extinct Animals, Tokyo Blue, Memento)",
+        "Artisan Natural (мушлі Capiz, металізована пробка Decors, сизаль і банан)"
+      ],
+      "en": [
+        "3D Thermo-Molded Velvet & Suede Acoustic Wallcoverings (Intrigue / Spectra)",
+        "Moooi Wallcovering by Arte (Extinct Animals, Menagerie of Extinct Animals & Flock)",
+        "Handcrafted Capiz Mother-of-Pearl Shell, Metallic Cork, Sisal & Woven Banana Bark"
+      ],
+      "ru": [
+        "Запатентованные объёмные 3D-обои с замшей и велюром (акустика + геометрия)",
+        "Арт-коллаборация Moooi Wallcovering by Arte (джинса, плюш, экзотика и позолота)",
+        "Ручная инкрустация: морская ракушка Капиз (Capiz), золотая пробка, сизаль и буазери"
+      ],
+      "ar": [
+        "أغطية الجدران المقولبة 3D بالمخمل والشمواه الماصة للصوت",
+        "التشكيلة الإبداعية Moooi by Arte (الأنسجة الفنية، الدنيم، والزخارف النادرة)",
+        "الحرفية الطبيعية اليدوية: صدف الكابيز اللؤلؤي، الفلين الذهبي، السيزال، وقشر الموز"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "elitis",
+      "pierre-frey",
+      "dedar"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "custom-furniture",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "skyline-penthouse",
+      "dubai-palm-jumeirah",
+      "zurich-loft"
+    ],
+    "detailModule": "wallpaper-textiles"
+  },
+  {
+    "id": "brand-jacuzzi",
+    "slug": "jacuzzi",
+    "code": "187",
+    "name": "Jacuzzi",
+    "aliases": [
+      "Jacuzzi",
+      "Jacuzzi Wellness",
+      "Jacuzzi Italian Collection",
+      "Джакузи",
+      "Джакузі",
+      "جاكوزي"
+    ],
+    "publicationStatus": "published",
+    "category": "pools-spa",
+    "categories": [
+      "pools-spa",
+      "sanitaryware"
+    ],
+    "founded": "1915",
+    "country": {
+      "uk": "США",
+      "en": "United States",
+      "ru": "США",
+      "ar": "الولايات المتحدة"
+    },
+    "origin": {
+      "uk": "Чино-Гіллс (Каліфорнія), США / Італія · Засновано в 1915 р.",
+      "en": "California, USA & Italian Collection · Founded 1915",
+      "ru": "Калифорния, США / Итальянская линейка · Основано в 1915 г.",
+      "ar": "كاليفورنيا، الولايات المتحدة / المجموعة الإيطالية · تأسست عام 1915"
+    },
+    "leadTime": {
+      "uk": "6–12 тижнів (гідромасажні ванни, вуличні спа J-400/J-500, вбудовані переливні чаші та Sasha SPA)",
+      "en": "6–12 weeks custom-configured hydrotherapy spas, sunken decks & Sasha suites",
+      "ru": "6–12 недель (уличные СПА J-400/J-500, переливные встраиваемые чаши и модули Sasha)",
+      "ar": "6–12 أسبوعاً لتوريد أحواض الجاكوزي الخارجية والمدمجة وأجنحة Sasha بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Басейни та SPA",
+      "en": "Pools & SPA",
+      "ru": "Бассейны и SPA",
+      "ar": "المسابح ومنتجعات السبا المنزلية"
+    },
+    "cardMeta": {
+      "uk": "США · Italian Collection: Profile, Virtus & Sasha",
+      "en": "United States · Italian Collection: Flush Profile / Virtus Overflow Spas & Sasha Wellness Cabins",
+      "ru": "США · Итальянская коллекция: переливные чаши в пол и велнес-модули Sasha",
+      "ar": "الولايات المتحدة · المجموعة الإيطالية: أحواض الفائض المدفونة وأجنحة السبا Sasha"
+    },
+    "summary": {
+      "uk": "Інтегруємо спа-системи легендарного винахідника гідромасажу 1915 року (серії J-500, вбудовані безбортові Lodge / Virtus та архітектурний комплекс Sasha від…",
+      "en": "Integrating original 1915 hydrotherapy mastery cleanly into Palm villas, penthouse terraces and private wellness wings: flush-deck Virtus/Profile overflow spas,…",
+      "ru": "Интегрируем системы родоначальника гидромассажа (с 1915 года): встраиваемые в террасную доску или мрамор переливные спа Profile / Virtus, дизайнерскую серию…",
+      "ar": "ندمج أنظمة رائد العلاج المائي العالمي (منذ 1915) في فلل وبنتهاوس دبي: أحواض الفائض المدمجة بمستوى الرخام، سلسلتا J-400/J-500، وأجنحة الساونا والحمام Sasha مع عزل…"
+    },
+    "productTypes": {
+      "uk": [
+        "Italian Collection: Profile, Virtus & Sasha (вбудований велнес без бортів)",
+        "J-500™ & J-400™ Designer Outdoor Series (PowerPro® + ClearRay UV-C)",
+        "Swim Spas & Custom ProFlow (протитечія для щоденного плавання на невеликій ділянці)"
+      ],
+      "en": [
+        "Italian Collection: Flush Profile / Virtus Overflow Spas & Sasha Wellness Cabins",
+        "J-500™ Curvalux Woven & J-400™ High-Back Therapeutic Spas",
+        "Jacuzzi® PowerPlay & PowerActive® Counter-Current Swim Spas"
+      ],
+      "ru": [
+        "Итальянская коллекция: переливные чаши в пол и велнес-модули Sasha",
+        "Вулично-терасові колекції J-500™ і J-400™ із форсунками PowerPro®",
+        "Плавательные СПА-бассейны с ламинарным противотоком"
+      ],
+      "ar": [
+        "المجموعة الإيطالية: أحواض الفائض المدفونة وأجنحة السبا Sasha",
+        "مجموعة الجاكوزي الخارجي الفاخر J-500™ و J-400™ بتقنية PowerPro®",
+        "أحواض السباحة العلاجية بنظام التيار المعاكس Swim Spas"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "klafs",
+      "astralpool",
+      "gessi"
+    ],
+    "relatedServices": [
+      "turnkey-construction",
+      "engineering-systems",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "marbella-villa",
+      "skyline-penthouse"
+    ],
+    "detailModule": "pools-spa"
+  },
+  {
+    "id": "brand-astralpool",
+    "slug": "astralpool",
+    "code": "188",
+    "name": "AstralPool",
+    "aliases": [
+      "AstralPool",
+      "Fluidra AstralPool",
+      "АстралПул",
+      "أسترال بول"
+    ],
+    "publicationStatus": "published",
+    "category": "pools-spa",
+    "categories": [
+      "pools-spa",
+      "plumbing-water"
+    ],
+    "founded": "1969",
+    "country": {
+      "uk": "Іспанія",
+      "en": "Spain",
+      "ru": "Испания",
+      "ar": "إسبانيا"
+    },
+    "origin": {
+      "uk": "Сабадель (Барселона), Іспанія (Fluidra) · Засновано в 1969 р.",
+      "en": "Barcelona, Spain (Fluidra Group) · Founded 1969",
+      "ru": "Барселона, Испания (группа Fluidra) · Основано в 1969 г.",
+      "ar": "برشلونة، إسبانيا (مجموعة فلويدرا) · تأسست عام 1969"
+    },
+    "leadTime": {
+      "uk": "1–4 тижні (складське обладнання ОАЕ та спецзамовлення: закладні 316L, інвертори Pro-Elyo/Evoline, LumiPlus)",
+      "en": "1–4 weeks GCC-stocked & Spanish Fluidra LumiPlus LED, 316L & inverter chillers",
+      "ru": "1–4 недели (закладные AISI-316L, свет LumiPlus LED, электролиз и чиллеры-тепловые насосы)",
+      "ar": "1–4 أسابيع لتوريد تجهيزات المسابح من الفولاذ 316L وإضاءة LumiPlus ومضخات التبريد بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Басейни та SPA",
+      "en": "Pools & SPA",
+      "ru": "Бассейны и SPA",
+      "ar": "المسابح ومنتجعات السبا المنزلية"
+    },
+    "cardMeta": {
+      "uk": "Іспанія · Signature 316L, Інфініті-переливи і підводне світло LumiPlus Essential / Rapid",
+      "en": "Spain · AISI-316L Stainless Fittings, Infinity Grilles & LumiPlus Architectural LEDs",
+      "ru": "Испания · Закладные AISI-316L, инфинити-лотки и свет LumiPlus LED / DMX",
+      "ar": "إسبانيا · التمديدات المعمارية من فولاذ 316L وإضاءة المسابح الغاطسة LumiPlus"
+    },
+    "summary": {
+      "uk": "Комплектуємо приватні плавальні та інфініті-басейни на віллах рішеннями європейського лідера групи Fluidra (з 1969 р.): антикорозійні закладні зі сталі…",
+      "en": "Equipping Palm and Dubai Hills infinity pools cleanly with Europe’s Fluidra flagship (since 1969): marine-grade AISI-316L skimmers and floor drains,…",
+      "ru": "Комплектуем видовые переливные и скиммерные бассейны на оборудовании европейского флагмана (с 1969 г.): морская нержавейка 316L в бетон, малошумные насосы,…",
+      "ar": "نجهز المسابح الفاخرة ومسـابح الإنفينيتي بحلول AstralPool الأوروبية الرائدة (منذ 1969): تجهيزات الخرسانة من ستانلس ستيل 316L البحري، مضخات صامتة، تعقيم ملحي لطيف…"
+    },
+    "productTypes": {
+      "uk": [
+        "Signature 316L, Інфініті-переливи і підводне світло LumiPlus Essential / Rapid",
+        "Pro-Elyo / Evoline / Inverter Chillers-Heaters (охолодження +27 °C і нагрів +31 °C)",
+        "Halo Chlor / Sel Clear / Fluidra Connect & Victoria Plus / Cantabric Filtration"
+      ],
+      "en": [
+        "AISI-316L Stainless Fittings, Infinity Grilles & LumiPlus Architectural LEDs",
+        "Tropic-Spec Inverter Pool Chiller & Heat Pumps (Year-Round 27–31°C)",
+        "Smart Salt-Chlorination, Glass-Media Filtration & Automated pH/ORP Dosing"
+      ],
+      "ru": [
+        "Закладные AISI-316L, инфинити-лотки и свет LumiPlus LED / DMX",
+        "Реверсивные инверторные чиллеры-теплонасосы (охлаждение летом / нагрев зимой)",
+        "Солевой электролиз, стеклянная фильтрация и автодозирование pH / Redox"
+      ],
+      "ar": [
+        "التمديدات المعمارية من فولاذ 316L وإضاءة المسابح الغاطسة LumiPlus",
+        "مضخات التبريد والتسخين العكسية Inverter لضبط الحرارة صيفاً وشتاءً",
+        "التعقيم بالملح الذكي، الفلترة الزجاجية، والموازنة التلقائية للحموضة pH"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "hayward",
+      "pentair",
+      "jacuzzi"
+    ],
+    "relatedServices": [
+      "turnkey-construction",
+      "engineering-systems",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "marbella-villa",
+      "skyline-penthouse"
+    ],
+    "detailModule": "pools-spa"
+  },
+  {
+    "id": "brand-hayward",
+    "slug": "hayward",
+    "code": "189",
+    "name": "Hayward",
+    "aliases": [
+      "Hayward",
+      "Hayward Pool",
+      "OmniLogic",
+      "TriStar VS",
+      "Хейворд",
+      "Гейворд",
+      "هايوارد"
+    ],
+    "publicationStatus": "published",
+    "category": "pools-spa",
+    "categories": [
+      "pools-spa",
+      "smart-home"
+    ],
+    "founded": "1925",
+    "country": {
+      "uk": "США",
+      "en": "United States",
+      "ru": "США",
+      "ar": "الولايات المتحدة"
+    },
+    "origin": {
+      "uk": "Шарлотт (Північна Кароліна), США · Засновано в 1925 р.",
+      "en": "Charlotte (North Carolina), USA · Founded 1925",
+      "ru": "Шарлотт, США · Основано в 1925 г.",
+      "ar": "شارلوت، الولايات المتحدة · تأسست عام 1925"
+    },
+    "leadTime": {
+      "uk": "2–5 тижнів (насоси TriStar VS зі змінним приводом, контролери OmniLogic, фільтри SwimClear і ColorLogic LED)",
+      "en": "2–5 weeks UAE/US TriStar VS pumps, OmniLogic automation & ColorLogic lighting",
+      "ru": "2–5 недель (тихие частотные насосы TriStar VS, автоматика OmniLogic и свет ColorLogic)",
+      "ar": "2–5 أسابيع لتوريد مضخات TriStar VS الصامتة وأنظمة التحكم الذكي OmniLogic بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Басейни та SPA",
+      "en": "Pools & SPA",
+      "ru": "Бассейны и SPA",
+      "ar": "المسابح ومنتجعات السبا المنزلية"
+    },
+    "cardMeta": {
+      "uk": "США · TriStar® VS 950 / MaxFlo VS",
+      "en": "United States · TriStar® VS 950 Permanent-Magnet Totally-Enclosed Fan-Cooled Pumps",
+      "ru": "США · Частотные насосы TriStar® VS 950 с двигателем TEFC",
+      "ar": "الولايات المتحدة · مضخات TriStar® VS 950 الصامتة عالية الاعتمادية"
+    },
+    "summary": {
+      "uk": "Поєднуємо 100-річну американську школу надійної басейнової гідравліки (з 1925 р.) із глибоким підключенням до систем розумного дому вілли: безщіткові…",
+      "en": "Delivering a century of American hydraulic muscle (since 1925) natively bridged into your villa’s control brain: permanent-magnet TriStar® VS 950 pumps cut…",
+      "ru": "Объединяем 100-летнюю американскую индустриальную надёжность (с 1925 года) с умным домом виллы: частотные насосы TriStar VS 950 убирают назойливый ночной гул и…",
+      "ar": "نجمع عراقة الهندسة الأمريكية (منذ 1925) مع تكامل المنزل الذكي: مضخات TriStar VS الدائمة المغناطيس تخفض الضجيج وفاتورة DEWA حتى 80%، بينما تدير لوحة OmniLogic…"
+    },
+    "productTypes": {
+      "uk": [
+        "TriStar® VS 950 / MaxFlo VS (частотні насоси з безшумним приводом)",
+        "OmniLogic® / OmniHub® Automation (глибока сумісність з Crestron, Control4, Savant, Apple/Alexa)",
+        "SwimClear™ Ultra-Fine Cartridges, AquaRite® Salt & ColorLogic® Micro-LED"
+      ],
+      "en": [
+        "TriStar® VS 950 Permanent-Magnet Totally-Enclosed Fan-Cooled (TEFC) Pumps",
+        "OmniLogic® Pool/Spa Logic & Certified Crestron / Control4 / Savant Drivers",
+        "SwimClear™ Water-Saving Filtration, AquaRite® Pro & ColorLogic® 320 Nicheless LED"
+      ],
+      "ru": [
+        "Частотные насосы TriStar® VS 950 с двигателем TEFC (ультратихие и надёжные)",
+        "Системна автоматика OmniLogic® (официальные драйверы под Crestron, Control4, Savant)",
+        "Тонкие фильтры SwimClear™, солевой генератор AquaRite® и тонкий свет ColorLogic®"
+      ],
+      "ar": [
+        "مضخات TriStar® VS 950 الصامتة عالية الاعتمادية (محرك TEFC المعزول)",
+        "منظومة التحكم الذكي OmniLogic® بتكامل مباشر مع Crestron و Control4 و Savant",
+        "فلاتر SwimClear™ الموفرة للماء، التعقيم AquaRite®، وإضاءة ColorLogic® النحيفة"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "pentair",
+      "astralpool",
+      "crestron"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "turnkey-construction",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "marbella-villa"
+    ],
+    "detailModule": "pools-spa"
+  },
+  {
+    "id": "brand-pentair",
+    "slug": "pentair",
+    "code": "190",
+    "name": "Pentair",
+    "aliases": [
+      "Pentair",
+      "IntelliFlo3",
+      "Pentair Pool",
+      "BioShield UV",
+      "Пентаир",
+      "Пентаїр",
+      "بنتير"
+    ],
+    "publicationStatus": "published",
+    "category": "pools-spa",
+    "categories": [
+      "pools-spa",
+      "plumbing-water"
+    ],
+    "founded": "1966",
+    "country": {
+      "uk": "США",
+      "en": "United States",
+      "ru": "США",
+      "ar": "الولايات المتحدة"
+    },
+    "origin": {
+      "uk": "Голден-Веллі (Міннесота), США · Засновано в 1966 р.",
+      "en": "Minnesota, USA (NYSE Global Engineering) · Founded 1966",
+      "ru": "Миннесота, США · Основано в 1966 г.",
+      "ar": "مينيسوتا، الولايات المتحدة · تأسست عام 1966"
+    },
+    "leadTime": {
+      "uk": "2–5 тижнів (розумні насоси IntelliFlo3 VSF, УФ-реактори BioShield UV, піщано-скляні баки Triton II та обігрів UltraTemp)",
+      "en": "2–5 weeks UAE/US IntelliFlo3® VSF flow-control pumps, Triton® vessels & UV sanitation",
+      "ru": "2–5 недель (насосы контроля потока IntelliFlo3 VSF, УФ-реакторы BioShield, фильтры Triton II)",
+      "ar": "2–5 أسابيع لتوريد مضخات IntelliFlo3 VSF وفلاتر Triton II ومعقمات الأشعة BioShield بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Басейни та SPA",
+      "en": "Pools & SPA",
+      "ru": "Бассейны и SPA",
+      "ar": "المسابح ومنتجعات السبا المنزلية"
+    },
+    "cardMeta": {
+      "uk": "США · IntelliFlo3® VSF Pumps",
+      "en": "United States · IntelliFlo3® VSF Sensorless Flow-Regulated Pumps & High-Performance WhisperFlo®",
+      "ru": "США · Интеллектуальные насосы IntelliFlo3® VSF",
+      "ar": "الولايات المتحدة · مضخات IntelliFlo3® VSF ذات الضبط الذكي للتدفق لمسابح الإنفينيتي"
+    },
+    "summary": {
+      "uk": "Постачаємо і налаштовуємо басейнове та магістральне водоочисне обладнання глобального лідера з 1966 року: унікальні насоси IntelliFlo3 VSF із контролем реальних…",
+      "en": "Deploying global water-technology leader Pentair (since 1966) across ultra-luxury residential infinity pools and whole-villa filtration plants: IntelliFlo3® VSF…",
+      "ru": "Применяем передовые американские технологии водоподготовки (с 1966 г.) для вилл и курортных комплексов в Дубае: умные насосы IntelliFlo3 VSF с автоматическим…",
+      "ar": "نعتمد تقنيات Pentair الرائدة (منذ 1966) في مسابح الفلل الفاخرة ومحطات تنقية مياه الشرب بالفيلا: مضخات IntelliFlo3® VSF التي تثبّت معدل التدفق تلقائياً ليظل شلال…"
+    },
+    "productTypes": {
+      "uk": [
+        "IntelliFlo3® VSF Pumps (автоматична стабілізація потоку для інфініті та водоспадів)",
+        "Triton® II / ClearPro® Fiberglass Filters (суцільнолита фіброскляна броня без швів)",
+        "BioShield® UV-C, IntelliChem® & Магістральна очистка питної води для всієї вілли"
+      ],
+      "en": [
+        "IntelliFlo3® VSF Sensorless Flow-Regulated Pumps & High-Performance WhisperFlo®",
+        "Triton® II Seamless Filament-Wound Fiberglass Tanks with ClearPro® Nano-Filtration",
+        "BioShield® UV-C Sanitization, Whole-Villa Membrane Purification & IntelliChem® Telemetry"
+      ],
+      "ru": [
+        "Интеллектуальные насосы IntelliFlo3® VSF (автостабилизация м³/ч для инфинити и каскадов)",
+        "Монолитные бесшовные фильтры Triton® II (технология ClearPro® — 10 микрон)",
+        "УФ-установки BioShield® UV-C и очистка всей входящей водопроводной воды DEWA в доме"
+      ],
+      "ar": [
+        "مضخات IntelliFlo3® VSF ذات الضبط الذكي للتدفق لمسابح الإنفينيتي",
+        "فلاتر الألياف الزجاجية المصمتة Triton® II بتقنية ClearPro® النقية",
+        "معقمات BioShield® UV-C وأنظمة تنقية المياه الشاملة للفيلا"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "hayward",
+      "astralpool",
+      "jacuzzi"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "turnkey-construction",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "marbella-villa"
+    ],
+    "detailModule": "pools-spa"
+  },
+  {
+    "id": "brand-klafs",
+    "slug": "klafs",
+    "code": "191",
+    "name": "KLAFS",
+    "aliases": [
+      "KLAFS",
+      "Sanarium",
+      "KLAFS S1",
+      "KLAFS Sauna",
+      "Клафс",
+      "كلافس"
+    ],
+    "publicationStatus": "published",
+    "category": "pools-spa",
+    "categories": [
+      "pools-spa",
+      "sanitaryware"
+    ],
+    "founded": "1928",
+    "country": {
+      "uk": "Німеччина",
+      "en": "Germany",
+      "ru": "Германия",
+      "ar": "ألمانيا"
+    },
+    "origin": {
+      "uk": "Швебіш-Галль (Баден-Вюртемберг), Німеччина · Засновано в 1928 р.",
+      "en": "Schwäbisch Hall, Germany · Founded 1928",
+      "ru": "Швебиш-Халль, Германия · Основано в 1928 г.",
+      "ar": "شفيبيش هال، ألمانيا · تأسست عام 1928"
+    },
+    "leadTime": {
+      "uk": "8–14 тижнів (німецьке виготовлення під точні розміри ніші: сауни S1, SANARIUM®, парні та снігові кімнати)",
+      "en": "8–14 weeks bespoke German build-to-room S1, SANARIUM®, Steam & Snow Suites",
+      "ru": "8–14 недель (изготовление на заводе в Германии по размерам ниши: сауны, SANARIUM®, хамамы)",
+      "ar": "8–14 أسبوعاً للتصنيع الألماني حسب المقاس لأنظمة الساونا SANARIUM® و S1 وغرف البخار بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Басейни та SPA",
+      "en": "Pools & SPA",
+      "ru": "Бассейны и SPA",
+      "ar": "المسابح ومنتجعات السبا المنزلية"
+    },
+    "cardMeta": {
+      "uk": "Німеччина · SANARIUM® & BONATHERM® Hidden-Stove Custom Cabins",
+      "en": "Germany · SANARIUM® 5-Climate Suites & Hidden Under-Bench BONATHERM® Heater Architecture",
+      "ru": "Германия · Индивидуальные сауны с технологией SANARIUM® и скрытой печью",
+      "ar": "ألمانيا · غرف الساونا المخصصة بنظام SANARIUM® والفرن المخفي أسفل المقاعد"
+    },
+    "summary": {
+      "uk": "Перетворюємо частину майстер-блоку чи цокольного поверху вілли на СПА світового готельного рівня з лідером 1928 року (співпраця з Matteo Thun та Porsche Design):…",
+      "en": "Crafting hotel-caliber private sanctuaries inside Palm basements or master wings cleanly with Germany’s 1928 wellness authority (collaborations with Matteo Thun…",
+      "ru": "Создаём домашние СПА на уровне лучших альпийских отелей с лидером индустрии с 1928 года (коллаборации Matteo Thun / Studio Porsche Design): мягкая влажная…",
+      "ar": "نصنع أجنحة سبا منزلية بمستوى أفخم فنادق سويسرا وألمانيا مع عملاق الرفاهية منذ 1928 (بتصاميم Matteo Thun و Porsche Design): نظام SANARIUM® ذو الـ 5 مناخات صحية…"
+    },
+    "productTypes": {
+      "uk": [
+        "SANARIUM® & BONATHERM® Hidden-Stove Custom Cabins (5 кліматичних зон в одній сауні)",
+        "KLAFS S1 Retractable Sauna (революційна розсувна сауна для апартаментів і яхт-пентхаусів)",
+        "Private Steam Bath, Microsalt, Infrared & Snow Paradise / Ice Fountain (повний контрастний СПА-цикл)"
+      ],
+      "en": [
+        "SANARIUM® 5-Climate Suites & Hidden Under-Bench BONATHERM® Heater Architecture",
+        "KLAFS S1 Motorized Folding Sauna (Expands 160 cm Deep, Retracts to 60 cm Flush Cabinet!)",
+        "Custom Marble Steam Hammams, Microsalt Inhalation & Snow Paradise / Ice Fountains"
+      ],
+      "ru": [
+        "Индивидуальные сауны с технологией SANARIUM® (5 режимов климата) и скрытой печью",
+        "Раздвижная моторизованная сауна S1 (глубина в сложенном виде всего 60 см — как шкаф!)",
+        "Приватные паровые хамамы (D12 / S11), соляные ингаляции Microsalt и Снежная комната / Ледяной фонтан"
+      ],
+      "ar": [
+        "غرف الساونا المخصصة بنظام SANARIUM® (5 مناخات صحية) والفرن المخفي أسفل المقاعد",
+        "ساونا KLAFS S1 القابلة للانكماش آلياً (تطوى بعمق 60 سم فقط كخزانة أنيقة!)",
+        "غرف البخار الحجرية الفاخرة، استنشاق الملح Microsalt، ونوافير الثلج للاستشفاء البارد"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "jacuzzi",
+      "gessi",
+      "astralpool"
+    ],
+    "relatedServices": [
+      "turnkey-construction",
+      "interior-design",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "skyline-penthouse"
+    ],
+    "detailModule": "pools-spa"
+  },
+  {
+    "id": "brand-bang-olufsen",
+    "slug": "bang-olufsen",
+    "code": "192",
+    "name": "Bang & Olufsen",
+    "aliases": [
+      "Bang & Olufsen",
+      "Bang and Olufsen",
+      "B&O",
+      "Beolab",
+      "Beosound",
+      "Бэнг энд Олуфсен",
+      "Бенг енд Олуфсен",
+      "بانغ آند أولفسن"
+    ],
+    "publicationStatus": "published",
+    "category": "audio-home-cinema",
+    "categories": [
+      "audio-home-cinema",
+      "smart-home"
+    ],
+    "founded": "1925",
+    "country": {
+      "uk": "Данія",
+      "en": "Denmark",
+      "ru": "Дания",
+      "ar": "الدنمارك"
+    },
+    "origin": {
+      "uk": "Струер, Данія · Засновано в 1925 р.",
+      "en": "Struer, Denmark · Founded 1925",
+      "ru": "Струэр, Дания · Основано в 1925 г.",
+      "ar": "ستروير، الدنمارك · تأسست عام 1925"
+    },
+    "leadTime": {
+      "uk": "3–10 тижнів (активні колонки Beolab 90/50/28, моторизовані Beovision Harmony / Theatre та вбудована акустика Celestial)",
+      "en": "3–10 weeks bespoke oak/aluminum Beolab 90/50/28, Beovision Theatre & Celestial custom finishes",
+      "ru": "3–10 недель (флагманы Beolab 90/50/28, телевизоры Harmony / Theatre, индивидуальный подбор дуба и анодированного алюминия)",
+      "ar": "3–10 أسابيع لتوريد أنظمة Beolab 90/50/28 وشاشات Beovision بتخصيصات الخشب والألمنيوم المؤكسد بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Аудіосистеми та домашні кінотеатри",
+      "en": "Audio & Home Cinema",
+      "ru": "Аудиосистемы и домашние кинотеатры",
+      "ar": "الأنظمة الصوتية والسينما المنزلية"
+    },
+    "cardMeta": {
+      "uk": "Данія · Beolab 90 / Beolab 50 / Beolab 28",
+      "en": "Denmark · Beolab 90, Beolab 50 & Slim Column Beolab 28",
+      "ru": "Дания · Флагманские активные колонки Beolab 90, Beolab 50 и стройные Beolab 28",
+      "ar": "الدنمارك · السماعات النشطة الرائدة Beolab 90 و Beolab 50 و Beolab 28"
+    },
+    "summary": {
+      "uk": "Інтегруємо культову датську інженерію з 1925 року (Beolab 90, Beolab 50, Beovision Theatre і вбудовані в стелю Celestial) прямо у проєкт меблів і стін: активна…",
+      "en": "Architecting Struer’s 1925 icon directly into bespoke stone & walnut interiors: sculpted active Beolab 90 / 50 / 28 loudspeakers, motorized Beovision Harmony /…",
+      "ru": "Встраиваем легендарную датскую акустику (с 1925 г.) прямо в архитектуру из мрамора и ореха: флагманы Beolab 90 / 50, моторизованные системы Beovision Theatre и…",
+      "ar": "ندمج إرث الدنمارك السمعي العريق (منذ 1925) في صلب التصميم الداخلي: سماعات Beolab 90/50/28 النحتية، شاشات Beovision، والسماعات المخفية Celestial؛ حيث تتغلب تقنية…"
+    },
+    "productTypes": {
+      "uk": [
+        "Beolab 90 / Beolab 50 / Beolab 28 (флагманська активна скульптурна акустика)",
+        "Beovision Harmony / Beovision Theatre & Beosound Theatre (OLED-кінотеатри й саундбари Dolby Atmos)",
+        "Celestial In-Ceiling/Wall, Beosound Shape & BeoLiving Intelligence (архітектурний мультирум та KNX)"
+      ],
+      "en": [
+        "Beolab 90 (8,200W Beam Control), Beolab 50 & Slim Column Beolab 28",
+        "Motorized Beovision Harmony, Beovision Theatre (Up to 97\") & Beosound Theatre Atmos",
+        "Celestial Concealed Architecture, Beosound Shape Wall Art & BeoLiving KNX Control"
+      ],
+      "ru": [
+        "Флагманские активные колонки Beolab 90, Beolab 50 и стройные Beolab 28",
+        "Моторизованные ТВ-центры Beovision Harmony, Theatre (до 97\") и саундбар Theatre",
+        "Встроенная акустика Celestial, модульное арт-панно Beosound Shape и шлюз KNX/Lutron"
+      ],
+      "ar": [
+        "السماعات النشطة الرائدة Beolab 90 (8200 واط) و Beolab 50 و Beolab 28",
+        "شاشات السينما المتحركة Beovision Harmony و Theatre (حتى 97 إنش) ونظام الصوت Theatre",
+        "السماعات المعمارية المخفية Celestial ولوحة الحائط الصوتية Shape والربط مع KNX"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bowers-wilkins",
+      "focal",
+      "crestron"
+    ],
+    "relatedServices": [
+      "interior-design",
+      "engineering-systems",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "skyline-penthouse"
+    ],
+    "detailModule": "audio-home-cinema"
+  },
+  {
+    "id": "brand-bowers-wilkins",
+    "slug": "bowers-wilkins",
+    "code": "193",
+    "name": "Bowers & Wilkins",
+    "aliases": [
+      "Bowers & Wilkins",
+      "B&W",
+      "Bowers and Wilkins",
+      "800 Diamond",
+      "Бауэрс энд Уилкинс",
+      "Бауерс енд Вілкінс",
+      "باورز آند ويلكنز"
+    ],
+    "publicationStatus": "published",
+    "category": "audio-home-cinema",
+    "categories": [
+      "audio-home-cinema"
+    ],
+    "founded": "1966",
+    "country": {
+      "uk": "Велика Британія",
+      "en": "United Kingdom",
+      "ru": "Великобритания",
+      "ar": "المملكة المتحدة"
+    },
+    "origin": {
+      "uk": "Вортінг (Західний Сассекс), Велика Британія · Засновано в 1966 р.",
+      "en": "Worthing (West Sussex), United Kingdom · Founded 1966",
+      "ru": "Уэртинг, Великобритания · Основано в 1966 г.",
+      "ar": "ورثينغ، المملكة المتحدة · تأسست عام 1966"
+    },
+    "leadTime": {
+      "uk": "2–8 тижнів (референсні 800 Series D4, вбудовані кінозальні системи CI 700 / CI 800 Diamond і всепогодні AM-1)",
+      "en": "2–8 weeks UAE/UK CI 700/800 Diamond custom cinema packages, 800 Series D4 & AM-1 outdoor",
+      "ru": "2–8 недель (встраиваемый домашний кинотеатр CI 700 / CI 800 Diamond, флагманы 800 D4 и уличные AM-1)",
+      "ar": "2–8 أسابيع لتوريد أنظمة السينما المخفية CI 700/800 Diamond وسلسلة 800 D4 ومكبرات AM-1 الخارجية بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Аудіосистеми та домашні кінотеатри",
+      "en": "Audio & Home Cinema",
+      "ru": "Аудиосистемы и домашние кинотеатры",
+      "ar": "الأنظمة الصوتية والسينما المنزلية"
+    },
+    "cardMeta": {
+      "uk": "Велика Британія · CI 800 Series Diamond & CI 700 S2",
+      "en": "United Kingdom · CI 800 Diamond & CI 700 Reference Cinema Framing",
+      "ru": "Великобритания · Встраиваемая кино-серия CI 800 Diamond и CI 700 S2",
+      "ar": "المملكة المتحدة · مكبرات السينما المدمجة المرجعية CI 800 Diamond و CI 700 S2 في الجدران والأسقف"
+    },
+    "summary": {
+      "uk": "Проєктуємо та будуємо приватні домашні кінозали класу люкс на референсній британській акустиці 1966 року (офіційний вибір легендарної студії Abbey Road):…",
+      "en": "Designing and framing acoustically isolated private cinemas around Britain’s 1966 master (studio monitor choice of London’s iconic Abbey Road Studios): Custom…",
+      "ru": "Строим звукоизолированные домашние кинотеатры на акустике знаменитых лондонских студий Abbey Road (с 1966 года): скрытая инсталляция CI 800 Diamond с алмазными…",
+      "ar": "نبني صالات سينما منزلية معزولة صوتياً بأرقى أنظمة استوديوهات Abbey Road اللندنية (منذ 1966): سلسلة CI 800 Diamond المجهزة بقبة الألماس تختفي تماماً خلف الأقمشة…"
+    },
+    "productTypes": {
+      "uk": [
+        "CI 800 Series Diamond & CI 700 S2 (невидима вбудована акустика для кінотеатрів)",
+        "800 Series D4 (801 D4 Signature / 802 D4 / 803 D4 — скульптури Hi-End стерео)",
+        "CCM362/382 Ceiling, Marine 6/8 (СПА/хамам) & AM-1 All-Weather (садові та пляжні тераси)"
+      ],
+      "en": [
+        "CI 800 Diamond (CWM8.3 D / CCM8.5 D) & CI 700 Reference Cinema Framing",
+        "800 Series D4 Reference Floorstanders (801 D4 Signature, 802 D4 & 803 D4)",
+        "Architectural CCM Ceiling Series, Marine IP66 Spa Drivers & AM-1 Saltproof Outdoor Monitors"
+      ],
+      "ru": [
+        "Встраиваемая кино-серия CI 800 Diamond и CI 700 S2 (алмазные твитеры в стене)",
+        "Эталонные напольные системы 800 Series D4 (корпуса Matrix™ и турбинная голова)",
+        "Фоновая акустика CCM в потолок, влагозащищённая Marine (для СПА) и уличные AM-1"
+      ],
+      "ar": [
+        "مكبرات السينما المدمجة المرجعية CI 800 Diamond و CI 700 S2 في الجدران والأسقف",
+        "مكبرات الصوت الأرضية الأيقونية 800 Series D4 (توربينات الألمنيوم وتقنية Matrix™)",
+        "سماعات الأسقف المعمارية CCM، سماعات البخار البحرية Marine، ومكبرات الشرفات AM-1"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "focal",
+      "bang-olufsen",
+      "knauf"
+    ],
+    "relatedServices": [
+      "turnkey-construction",
+      "engineering-systems",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "marbella-villa"
+    ],
+    "detailModule": "audio-home-cinema"
+  },
+  {
+    "id": "brand-sonos",
+    "slug": "sonos",
+    "code": "194",
+    "name": "Sonos",
+    "aliases": [
+      "Sonos",
+      "Sonos Amp",
+      "Sonos Architectural",
+      "Sonos Era 300",
+      "Сонос",
+      "سونوس"
+    ],
+    "publicationStatus": "published",
+    "category": "audio-home-cinema",
+    "categories": [
+      "audio-home-cinema",
+      "smart-home"
+    ],
+    "founded": "2002",
+    "country": {
+      "uk": "США",
+      "en": "United States",
+      "ru": "США",
+      "ar": "الولايات المتحدة"
+    },
+    "origin": {
+      "uk": "Санта-Барбара (Каліфорнія), США · Засновано в 2002 р.",
+      "en": "Santa Barbara (California), USA · Founded 2002",
+      "ru": "Санта-Барбара, США · Основано в 2002 г.",
+      "ar": "سانتا باربرا، الولايات المتحدة · تأسست عام 2002"
+    },
+    "leadTime": {
+      "uk": "1–2 тижні (стійковий мультирум Sonos Amp, вбудовані в стелю/ландшафт Sonos by Sonance, Arc Ultra, Era 300)",
+      "en": "1–2 weeks UAE-stocked Sonos Amp rack stacks, In-Ceiling by Sonance, Arc Ultra & Era 300",
+      "ru": "1–2 недели (стоечные усилители Sonos Amp, встроенная акустика Sonance, Era 300 и саундбар Arc Ultra)",
+      "ar": "1–2 أسبوع لتوريد مضخمات Sonos Amp وسماعات السقف بالـ Sonance و Arc Ultra بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Аудіосистеми та домашні кінотеатри",
+      "en": "Audio & Home Cinema",
+      "ru": "Аудиосистемы и домашние кинотеатры",
+      "ar": "الأنظمة الصوتية والسينما المنزلية"
+    },
+    "cardMeta": {
+      "uk": "США · Sonos Amp Architectural Rack & Sonos In-Ceiling / In-Wall by Sonance",
+      "en": "United States · Ventilated Rack Sonos Amp Driving Architectural In-Ceiling & In-Wall by Sonance",
+      "ru": "США · Стоечный мультирум Sonos Amp + бесшовная акустика In-Ceiling / In-Wall by Sonance",
+      "ar": "الولايات المتحدة · خزانات مضخمات Sonos Amp مع سماعات السقف والجدران المخفية Sonance"
+    },
+    "summary": {
+      "uk": "Будуємо для родин у Дубаї максимально просту і при цьому архітектурно чисту систему мультируму: замість видимих колонок на полицях або нестабільного Wi-Fi крізь…",
+      "en": "Delivering the world’s cleanest user-friendly whole-home audio cleanly engineered for Dubai villas: rather than littering tables with plugged cords or dropping…",
+      "ru": "Строим самый дружелюбный семейный мультирум для вилл и квартир без паутины Wi-Fi и розеток! Все усилители Sonos Amp собираем в серверном шкафу по надёжному…",
+      "ar": "نصمم أسهل منظومة صوت منزلية لجميع أفراد العائلة في فلل دبي؛ بدلاً من الأسلاك الظاهرة أو تقطع الواي فاي خلف الخرسانة السميكة، نركب مصفوفة مضخمات Sonos Amp بكابلات…"
+    },
+    "productTypes": {
+      "uk": [
+        "Sonos Amp Architectural Rack & Sonos In-Ceiling / In-Wall by Sonance",
+        "Sonos Outdoor by Sonance (погодостійкий звук саду та басейну без електроніки на сонці)",
+        "Sonos Arc Ultra (Sound Motion™), Era 300 Dolby Atmos & Sub 4 (сімейні медіа-вітальні)"
+      ],
+      "en": [
+        "Ventilated Rack Sonos Amp (125W/ch) Driving Architectural In-Ceiling & In-Wall by Sonance",
+        "Sonos Outdoor Architectural by Sonance (IP66 Passive Drivers Sealed for Dubai Climate)",
+        "Sonos Arc Ultra Soundbar (9.1.4 Spatial Audio), Era 300 & Sub 4 Wire-Free Living Cinemas"
+      ],
+      "ru": [
+        "Стоечный мультирум Sonos Amp + бесшовная акустика In-Ceiling / In-Wall by Sonance",
+        "Вулична пасивна акустика Sonos Outdoor by Sonance (IP66, +65 °C, без электроники снаружи)",
+        "Семейные ТВ-зоны: саундбар Arc Ultra (Sound Motion™), тылы Era 300 и бесшумный Sub 4"
+      ],
+      "ar": [
+        "خزانات مضخمات Sonos Amp (125 واط/قناة) مع سماعات السقف والجدران المخفية Sonance",
+        "السماعات الخارجية المعزولة Sonos Outdoor by Sonance لحرارة وأملاح دبي (IP66)",
+        "أنظمة تلفاز المعيشة العائلية: ساوندبار Arc Ultra وتجربة Dolby Atmos عبر Era 300 و Sub 4"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bose",
+      "bowers-wilkins",
+      "control4"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "interior-design",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "skyline-penthouse",
+      "marbella-villa"
+    ],
+    "detailModule": "audio-home-cinema"
+  },
+  {
+    "id": "brand-bose",
+    "slug": "bose",
+    "code": "195",
+    "name": "Bose",
+    "aliases": [
+      "Bose",
+      "Bose Professional",
+      "DesignMax",
+      "FreeSpace",
+      "Боуз",
+      "Бозе",
+      "بوز"
+    ],
+    "publicationStatus": "published",
+    "category": "audio-home-cinema",
+    "categories": [
+      "audio-home-cinema"
+    ],
+    "founded": "1964",
+    "country": {
+      "uk": "США",
+      "en": "United States",
+      "ru": "США",
+      "ar": "الولايات المتحدة"
+    },
+    "origin": {
+      "uk": "Фрамінгем (Массачусетс), США · Засновано в 1964 р.",
+      "en": "Framingham (Massachusetts), USA · Founded 1964",
+      "ru": "Фрамингем, США · Основано в 1964 г.",
+      "ar": "فرامينغهام، الولايات المتحدة · تأسست عام 1964"
+    },
+    "leadTime": {
+      "uk": "1–4 тижні (професійна лінійка Bose DesignMax / FreeSpace 360P, саундбари Smart Ultra, матричні процесори ControlSpace)",
+      "en": "1–4 weeks UAE-stocked Bose Professional DesignMax®, FreeSpace® 360P & ControlSpace® systems",
+      "ru": "1–4 недели (профлинейки DesignMax / FreeSpace 360P для вилл и садов, саундбары Smart Ultra)",
+      "ar": "1–4 أسابيع لتوريد أنظمة Bose DesignMax الاحترافية وسماعات الحدائق FreeSpace 360P بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Аудіосистеми та домашні кінотеатри",
+      "en": "Audio & Home Cinema",
+      "ru": "Аудиосистемы и домашние кинотеатры",
+      "ar": "الأنظمة الصوتية والسينما المنزلية"
+    },
+    "cardMeta": {
+      "uk": "США · Bose FreeSpace® 360P Series II",
+      "en": "United States · FreeSpace® 360P Series II Buried 360° Outdoor Environmental Speakers & Bass Pods",
+      "ru": "США · Вкапываемая всенаправленная садовая акустика FreeSpace® 360P Series II",
+      "ar": "الولايات المتحدة · سماعات الحدائق المغمورة بانتشار دائري FreeSpace® 360P Series II"
+    },
+    "summary": {
+      "uk": "Вирішуємо дві найскладніші задачі великих дубайських вілл і комерційних лаунжів за допомогою інженерних лінійок професора Амара Боуза (1964 р.): підвісні та…",
+      "en": "Solving the two hardest sound challenges on expansive Palm and Emirates Hills grounds cleanly using Bose’s acoustic lineage (1964): DesignMax® ceiling/pendant…",
+      "ru": "Закрываем две самые сложные акустические задачи больших резиденций в ОАЭ профессиональной линейкой Bose: 1) в высоких 8-метровых холлах и коммерческих бутиках…",
+      "ar": "نحل أصعب تحديين صوتيين في القصور والفلل الكبرى بدبي عبر فئات Bose الهندسية (منذ 1964): فئة DesignMax تضمن وضوحاً مثالياً في البهو ذي السقف 8 أمتار، بينما تنتشر…"
+    },
+    "productTypes": {
+      "uk": [
+        "Bose FreeSpace® 360P Series II (непомітна ландшафтна всенаправлена акустика для садів)",
+        "Bose DesignMax® (DM2C-LP / DM5C / DM8C-SUB — вбудовані та підвісні модулі для високих стель)",
+        "Bose ControlSpace® DSP Matrix & Smart Ultra Soundbar (багатозальне профі-керування і ТВ)"
+      ],
+      "en": [
+        "FreeSpace® 360P Series II Buried 360° Outdoor Environmental Speakers & Bass Pods",
+        "Bose Professional DesignMax® Coaxial Ceiling, Pendant Cylinders & DM8S Surface Cubes",
+        "ControlSpace® Multi-Zone DSP Amplifiers & Bose Smart Ultra Living-Space Bars"
+      ],
+      "ru": [
+        "Вкапываемая всенаправленная садовая акустика FreeSpace® 360P Series II (360° в траве)",
+        "Архитектурная линейка DesignMax® (тонкие LP-чаши под тесный потолок, подвесы и сабы)",
+        "Матрицы усиления ControlSpace® / PowerShareX и домашние саундбары Smart Ultra"
+      ],
+      "ar": [
+        "سماعات الحدائق المغمورة بانتشار دائري FreeSpace® 360P Series II",
+        "سلسلة التصميم المعماري DesignMax® للأسقف الضيقة والبارزة والصالات الشاهقة",
+        "معالجات الصوت الاحترافية ControlSpace® وساوندبار Smart Ultra للمجالس"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "sonos",
+      "focal",
+      "bang-olufsen"
+    ],
+    "relatedServices": [
+      "engineering-systems",
+      "turnkey-construction",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "marbella-villa",
+      "skyline-penthouse"
+    ],
+    "detailModule": "audio-home-cinema"
+  },
+  {
+    "id": "brand-focal",
+    "slug": "focal",
+    "code": "196",
+    "name": "Focal",
+    "aliases": [
+      "Focal",
+      "Focal Utopia",
+      "Focal 1000 Series",
+      "Focal Littora",
+      "Фокал",
+      "فوكال"
+    ],
+    "publicationStatus": "published",
+    "category": "audio-home-cinema",
+    "categories": [
+      "audio-home-cinema"
+    ],
+    "founded": "1979",
+    "country": {
+      "uk": "Франція",
+      "en": "France",
+      "ru": "Франция",
+      "ar": "فرنسا"
+    },
+    "origin": {
+      "uk": "Сент-Етьєн (Ла-Талодьєр), Франція · Засновано в 1979 р.",
+      "en": "Saint-Étienne (La Talaudière), France · Founded 1979",
+      "ru": "Сент-Этьен, Франция · Основано в 1979 г.",
+      "ar": "سانت إتيان، فرنسا · تأسست عام 1979"
+    },
+    "leadTime": {
+      "uk": "3–10 тижнів (французька серія кінозалів 1000 Utopia IWLCR, скульптурна Utopia III Evo / Sopra та морська IP65 Littora)",
+      "en": "3–10 weeks French-crafted 1000 Series Utopia Cinema, Sopra/Utopia III Evo & Littora IP65 yacht/pool audio",
+      "ru": "3–10 недель (кинозалы 1000 Utopia с бериллием, напольные Sopra/Utopia Evo и улично-морская серия Littora IP65)",
+      "ar": "3–10 أسابيع لتوريد أنظمة السينما 1000 Utopia المصنوعة بفرنسا، فئة Sopra/Utopia وسلسلة Littora IP65 البحرية بدبي"
+    },
+    "categoryLabel": {
+      "uk": "Аудіосистеми та домашні кінотеатри",
+      "en": "Audio & Home Cinema",
+      "ru": "Аудиосистемы и домашние кинотеатры",
+      "ar": "الأنظمة الصوتية والسينما المنزلية"
+    },
+    "cardMeta": {
+      "uk": "Франція · 1000 Series Utopia & Electra Custom Integration",
+      "en": "France · 1000 Series Utopia Custom Integrated Cinema with Pure Beryllium & Naim",
+      "ru": "Франция · Встраиваемая кино-серия 1000 Series Utopia",
+      "ar": "فرنسا · أنظمة السينما المخفية المرجعية 1000 Series Utopia"
+    },
+    "summary": {
+      "uk": "Реалізуємо найчистіші приватні кінозали, вітальні Hi-End і пляжні тераси з прославленою французькою мануфактурою 1979 року (альянс із британським Naim Audio):…",
+      "en": "Bringing Saint-Étienne’s handmade acoustic atelier (since 1979, united with British Naim amplification) directly into luxury estates: 1000 Series Utopia in-walls…",
+      "ru": "Собираем в Дубае кинозалы и музыкальные залы мирового уровня на легендарной французской акустике (с 1979 г., альянс с Naim Audio): серия 1000 Series Utopia с…",
+      "ar": "نرتقي بصالات السينما والمسابح في دبي بأرقى الصوتيات المصنوعة يدوياً في فرنسا (منذ 1979، بالشراكة مع Naim): فئة 1000 Series Utopia المدمجة بمكبرات البريليوم…"
+    },
+    "productTypes": {
+      "uk": [
+        "1000 Series Utopia & Electra Custom Integration (берилієві бескомпромісні домашні кінозали)",
+        "Utopia III Evo (Grande / Scala) & Sopra N°2 / N°3 (французька висока мода скульптури Hi-End)",
+        "Littora 200 & 1000 Yacht/Coastal IP65 + 300 Series Flax (пляжі, басейни, спа і стелі вілл)"
+      ],
+      "en": [
+        "1000 Series Utopia (IWLCR / IWSUB) Custom Integrated Cinema with Pure Beryllium & Naim",
+        "Utopia III Evo & Sculptural Sopra N°2 / N°3 Hand-Lacquered French Hi-End Towers",
+        "Littora 200/1000 IP65 Superyacht Coastal Audio + 300 Series Normandy Flax Architectural Ceilings"
+      ],
+      "ru": [
+        "Встраиваемая кино-серия 1000 Series Utopia (чистый бериллий, поворотная сцена за экраном)",
+        "Скульптурные напольные шедевры Sopra N°2 / N°3 и флагман Utopia III Evo (Carrara / Oak / Black)",
+        "Морская серия Littora 200/1000 IP65 для пляжей и террас + льняная стельова 300 Series Flax"
+      ],
+      "ar": [
+        "أنظمة السينما المخفية المرجعية 1000 Series Utopia (تويتر البريليوم وتوجيه البؤرة الصوتية)",
+        "التحف الصوتية الأرضية Utopia III Evo و Sopra المطلية يدوياً كأثاث فرنسي فاخر",
+        "سلسلة اليخوت والواجهات البحرية Littora IP65 وسماعات الأسقف الكتانية 300 Series Flax"
+      ]
+    },
+    "heroImage": null,
+    "heroPosition": "50% 48%",
+    "cardImage": null,
+    "cardPosition": "50% 48%",
+    "imageStatus": "needs_google_flow",
+    "alternativeSlugs": [
+      "bowers-wilkins",
+      "bang-olufsen",
+      "sonos"
+    ],
+    "relatedServices": [
+      "turnkey-construction",
+      "engineering-systems",
+      "procurement"
+    ],
+    "relatedProjects": [
+      "dubai-palm-jumeirah",
+      "zurich-loft",
+      "marbella-villa"
+    ],
+    "detailModule": "audio-home-cinema"
   }
 ]

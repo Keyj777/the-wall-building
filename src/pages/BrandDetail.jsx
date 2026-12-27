@@ -381,11 +381,11 @@ export default function BrandDetail() {
                     {loc({ uk: 'Інженерія та матеріали', en: 'Engineering & finishes', ru: 'Материалы и технологии', ar: 'الهندسة والمواد والتشطيبات' })}
                   </span>
                   <h2 className="brand-section-title">{brand.materialsAndTech.heading}</h2>
-                  <p className="brand-prose">{brand.materialsAndTech.intro}</p>
+                  {brand.materialsAndTech.intro && <p className="brand-prose">{brand.materialsAndTech.intro}</p>}
                 </Reveal>
 
                 <ul className="spec-list">
-                  {brand.materialsAndTech.specs.map((sp, i) => (
+                  {(brand.materialsAndTech.specs || []).map((sp, i) => (
                     <Reveal as="li" className="spec-item" key={sp.label} delay={(i % 4) * 0.06}>
                       <h3 className="spec-item__title">{sp.label}</h3>
                       <p className="spec-item__text">{sp.value}</p>
@@ -402,11 +402,11 @@ export default function BrandDetail() {
                     {loc({ uk: 'Застосування на обʼєкті', en: 'Spatial planning', ru: 'Применение в интерьерах', ar: 'التطبيق في المساحات السكنية' })}
                   </span>
                   <h2 className="brand-section-title">{brand.applications.heading}</h2>
-                  <p className="brand-prose">{brand.applications.intro}</p>
+                  {brand.applications.intro && <p className="brand-prose">{brand.applications.intro}</p>}
                 </Reveal>
 
                 <ul className="space-list">
-                  {brand.applications.spaces.map((sp, i) => (
+                  {(brand.applications.spaces || []).map((sp, i) => (
                     <Reveal as="li" className="space-card" key={sp.title} delay={(i % 3) * 0.07}>
                       <span className="space-card__dot" aria-hidden="true">◆</span>
                       <div>
