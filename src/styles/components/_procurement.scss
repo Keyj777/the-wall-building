@@ -287,11 +287,15 @@ html[lang="ar"] .procurement-hero__title {
 // ── 25-Category Architectural Grid ──────────────────────────────
 .procurement-cats {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(10px, 1.5vw, 18px);
 
+  &__item {
+    min-width: 0;
+  }
+
   @include mq(lg) {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
   }
 }
@@ -301,6 +305,7 @@ html[lang="ar"] .procurement-hero__title {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  min-width: 0;
   aspect-ratio: 1 / 0.88;
   min-height: 156px;
   padding: clamp(12px, 1.7vw, 22px);
@@ -358,15 +363,23 @@ html[lang="ar"] .procurement-hero__title {
     align-items: flex-end;
     justify-content: space-between;
     gap: 8px;
+    min-width: 0;
   }
 
   &__title {
+    min-width: 0;
     font-size: clamp(0.95rem, 1.55vw, 1.38rem);
     font-weight: 500;
     line-height: 1.16;
     color: $ink;
     text-shadow: 0 2px 12px rgba($bg, 0.75);
+    overflow-wrap: anywhere;
+    hyphens: auto;
     transition: color 0.3s $ease-soft;
+
+    @media (max-width: 479px) {
+      font-size: clamp(0.82rem, 3.5vw, 0.94rem);
+    }
   }
 
   &__arrow {
@@ -542,7 +555,7 @@ html[dir="rtl"] .procurement-cat {
 
 .procurement-brands__grid {
   @media (min-width: 560px) and (max-width: 1023px) {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -600,15 +613,15 @@ html[dir="rtl"] .procurement-cat {
 
   &__cards {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 16px;
 
     @include mq(sm) {
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     @include mq(lg) {
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
   }
 

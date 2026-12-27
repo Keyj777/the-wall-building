@@ -72,3 +72,21 @@ Production (`main` / VPS `31.131.24.253`): untouched (per pre-release hold until
   - `npm run build` -> Vite client `3.64s`, SSR `1.62s`, `1290` prerendered HTML pages (`258` `/ar/*` RTL), `1033` sitemap URLs (`uk`, `ru`, `en`, `ar-AE`, `x-default`).
   - Verified all **`892` direction pages** (`8/8` core, `100/100` categories, `784/784` brand pages with `__TWB_BRAND__`, canonical, H1, mutual hreflang).
   - Zero production deployment (`main` / VPS `31.131.24.253` untouched pending approval).
+
+### Final QA, Registry & Mobile Grid Fix (Post-Stage 4)
+- Status: **Completed & Committed**
+- **Unified Visual Asset Registry (`PROCUREMENT_IMAGE_REGISTRY.md`):**
+  - Full production inventory across **1** main hero, **25** categories (`1024×1024`, `25/25` distinct temp assets, zero intra-category duplicates) and **196** manufacturers (`7` `existing_photo` pilot houses + `189` `needs_google_flow` houses using unique `BrandVisualPlate` SVG schematics, zero duplicate photos across `008..196`).
+  - Audited **17** cross-entity temporary image overlaps (`main hero` + `25 categories` vs `7 pilot brands`) and organized **Waves G0–G4** Google Flow generation queue (without running paid image generation).
+- **Mobile CSS Grid Overflow Fix (`_procurement.scss`, `_brands.scss`):**
+  - Caught via visual screenshot inspection on `/ru/procurement/pools-spa@390x844`: `repeat(2, 1fr)` without `minmax(0, 1fr)` expanded mobile right-column category tiles (`203px`/`210px`) when all 25 categories were rendered with long terms (`электроустановочные`), clipping right-column arrows inside section wrappers.
+  - Updated `.procurement-cats`, `.procurement-brands__grid`, `.procurement-sourcing__cards`, and `.brands-grid` to `minmax(0, 1fr)` with `min-width: 0` + `overflow-wrap: anywhere` / `hyphens: auto` and mobile `@media (max-width: 479px)` title sizing (`0.82rem–0.94rem`).
+  - Rebuilt (`vite build` + `vite build --ssr` + `1290` prerendered HTMLs + `1033` sitemap URLs) and verified `clippedCount: 0` (`150/150` at `320px`, `163/163` at `375px`, `170/170` at `390px` across `ru/ua/en/ar`, `189/189` at `430px`, `384/384` at `1440px`, plus WebKit `390×844` `clipped: 0`).
+- **Final Cross-Browser & Functional QA (`qa-final-196.mjs`):**
+  - **Chromium (`9` viewports):** `320×568`, `375×667`, `390×844`, `430×932`, `768×1024`, `1024×768`, `1280×720`, `1440×900`, `1920×1080` -> `0` horizontal overflow, `0` broken images, `1` `<h1/>` per page, `0` console/page/HTTP errors.
+  - **Touch Targets (`>= 44×44 px`):** `0` visible UI touch targets under `44×44 px` across `/ru/procurement` (`0`), `/ru/procurement/pools-spa` (`0`); `/ru/brands`, `/ru/brands/focal`, `/ar/brands/klafs` flagged only `1` hidden `<input class="visually-hidden">` (`1×1 px` offscreen accessible file input paired with full-size `Select files` dropzone).
+  - **Catalog & Search:** All `25/25` category routes returned `200`, active index `01..25`, `overflowX = 0`; `/ru/brands` rendered all `196` manufacturer cards; multi-stage live search (`Blum`, `Poliform`, `Lasvit`, `Sub-Zero`, `Marazzi`, `Schüco`, `Crestron`, `Knauf`, `Dedar`, `KLAFS`, `Focal`, `Bang & Olufsen`, plus empty state) passed `100%`.
+  - **Arabic `/ar/*` RTL & `F5` Reload:** Verified `dir="rtl"`, `0` overflow on Desktop `1440×900` & Mobile `390×844`, `F5` persistence on `/ua/procurement/pools-spa` & `/ar/brands/klafs`.
+  - **Specification Upload & Live `TEST` Telegram Delivery:** Validated client rejection of `.txt` (`Формат не поддерживается`), attached `.pdf` spec, submitted `TEST QA` lead through `/api/telegram` returning `HTTP 200` (`{"success":true,"message":"Sent successfully","filesCount":1}`), and cleaned temporary server uploads.
+  - **WebKit (`3` viewports):** `1440×900`, `768×1024`, `390×844` passed with `0` overflow, `0` broken images, `0` console/network errors, interactive category filter verified (`Focal` card visible).
+  - **Firefox:** Blocked from launching in headless OS sandbox (`browserType.launch: Failed to launch the browser process`) — reported honestly as sandbox-blocked.

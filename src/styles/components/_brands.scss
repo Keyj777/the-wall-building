@@ -118,14 +118,16 @@
 
 .brands-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
 
-  @include mq(md) { grid-template-columns: repeat(2, 1fr); }
-  @include mq(lg) { grid-template-columns: repeat(3, 1fr); }
+  @include mq(md) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @include mq(lg) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 .brand-card {
+  min-width: 0;
+
   &__link {
     display: flex;
     flex-direction: column;
