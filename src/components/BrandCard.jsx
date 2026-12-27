@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Img from './Img'
+import BrandVisualPlate from './BrandVisualPlate'
 import Reveal from './Reveal'
 import useLocale from '../hooks/useLocale'
 
@@ -14,18 +15,23 @@ export default function BrandCard({
   const { lp } = useLocale()
   const Heading = headingTag
   const isCompact = variant === 'procurement'
+  const mediaSrc = brand.cardImage || brand.heroImage
 
   return (
     <Reveal as="li" className={`brand-card${isCompact ? ' brand-card--procurement' : ''}`} delay={delay}>
       <Link className="brand-card__link" to={lp(to)}>
         <div className="brand-card__media">
-          <Img
-            className="brand-card__img"
-            src={brand.cardImage || brand.heroImage}
-            alt={brand.name}
-            sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"
-            style={brand.cardPosition ? { objectPosition: brand.cardPosition } : undefined}
-          />
+          {mediaSrc ? (
+            <Img
+              className="brand-card__img"
+              src={mediaSrc}
+              alt={brand.name}
+              sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"
+              style={brand.cardPosition ? { objectPosition: brand.cardPosition } : undefined}
+            />
+          ) : (
+            <BrandVisualPlate brand={brand} variant="card" />
+          )}
           {!isCompact && (
             <>
               <div className="brand-card__shade" aria-hidden="true" />

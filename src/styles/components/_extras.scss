@@ -173,7 +173,16 @@ html[dir="rtl"] .reading-progress {
 }
 
 // ── Cookie "learn more" + footer legal ──────────────────────────
-.cookie__more { color: $accent; text-decoration: underline; }
+.cookie__more {
+  color: $accent;
+  text-decoration: underline;
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 15px 10px;
+  margin: -15px -10px;
+}
 
 // ── Legal pages ─────────────────────────────────────────────────
 .legal {

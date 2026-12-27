@@ -161,7 +161,7 @@ const fendiCasa = {
       },
     },
     {
-      src: '/img/palm-jumeirah-8.jpg',
+      src: '/img/int-6.jpg',
       alt: {
         uk: 'Парадна їдальня на Palm Jumeirah у Дубаї з мармуровим столом, мʼякими стільцями й камʼяними нішами',
         en: 'Formal dining room in Palm Jumeirah Dubai with veined marble tabletop, tailored chairs and crimson marble alcoves',

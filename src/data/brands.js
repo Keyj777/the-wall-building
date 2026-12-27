@@ -1,32 +1,24 @@
-import minotti from './brands/minotti.js'
-import fendiCasa from './brands/fendiCasa.js'
-import gessi from './brands/gessi.js'
-import flos from './brands/flos.js'
-import blum from './brands/blum.js'
-import hettich from './brands/hettich.js'
-import hafele from './brands/hafele.js'
+import { publishedCatalogIndex } from './publishedIndex.js'
 import { draftBrands } from './brandDrafts.js'
 import { procurementCategories } from './procurementCategories.js'
 export { brandsCatalog } from './brandsMeta.js'
 
 /**
- * Published pilot manufacturers (7 houses across 4 languages = 28 indexed brand pages).
- * Only brands with `publicationStatus === 'published'` receive standalone routes and sitemap URLs.
+ * Lightweight central index of all published manufacturers (scales 7 -> 25 -> 50 -> 100 -> 196).
+ * Full 4-language editorial bodies load cleanly on demand via brandDetailContext.jsx
+ * so client entry bundles stay small and core web vitals stay fast.
  */
-export const publishedBrands = [
-  minotti,
-  fendiCasa,
-  gessi,
-  flos,
-  blum,
-  hettich,
-  hafele,
-].filter((b) => b.publicationStatus === 'published')
+export const publishedBrands = publishedCatalogIndex.filter((b) => b.publicationStatus === 'published')
 
-export const draftManufacturers = draftBrands
+const publishedSlugSet = new Set(publishedBrands.map((b) => b.slug))
+
+/**
+ * Draft manufacturers not yet promoted to full standalone detail pages.
+ * Automatically shrinks cleanly as batches promote manufacturers into publishedCatalogIndex.
+ */
+export const draftManufacturers = draftBrands.filter((d) => !publishedSlugSet.has(d.slug))
 export const allManufacturers = [...publishedBrands, ...draftManufacturers]
 
-// Kept as `brands` for seamless compatibility across existing components and prerender.
 export const brands = publishedBrands
 export const brandSlugs = publishedBrands.map((b) => b.slug)
 
@@ -45,7 +37,7 @@ export const brandCategories = [
 ]
 
 /**
- * Returns both published pilot brands and registered draft houses for a category slug.
+ * Returns both published houses and remaining draft houses for a category slug.
  */
 export function getManufacturersByCategory(categorySlug) {
   if (!categorySlug) {
@@ -53,12 +45,12 @@ export function getManufacturersByCategory(categorySlug) {
   }
   return {
     published: publishedBrands.filter((b) => b.categories.includes(categorySlug)),
-    drafts: draftManufacturers.filter((b) => b.categories.includes(categorySlug)),
+    drafts: draftManufacturers.filter((d) => d.categories.includes(categorySlug)),
   }
 }
 
 /**
- * Searches across categories, subcategories, localized keywords, published houses & draft houses.
+ * Instant search across categories, subcategories, localized keywords, published & draft manufacturers.
  */
 export function searchProcurementCatalog(rawQuery = '') {
   const q = String(rawQuery || '').trim().toLowerCase()

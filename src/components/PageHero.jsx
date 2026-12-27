@@ -3,23 +3,38 @@ import { motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
 import Img from './Img'
+import BrandVisualPlate from './BrandVisualPlate'
 
 /**
  * Cinematic inner-page header: dark image, glow, kicker + serif title + crumbs.
  */
-export default function PageHero({ kicker, title, text, image, imagePosition, crumbs = [], homeTo = '/', homeLabel }) {
+export default function PageHero({
+  kicker,
+  title,
+  text,
+  image,
+  imagePosition,
+  plateBrand = null,
+  crumbs = [],
+  homeTo = '/',
+  homeLabel,
+}) {
   const { t } = useTranslation()
   const { lp } = useLocale()
   return (
     <section className="page-hero">
       <div className="page-hero__media">
-        <Img
-          className="page-hero__img"
-          src={image}
-          alt=""
-          eager
-          style={imagePosition ? { objectPosition: imagePosition } : undefined}
-        />
+        {image ? (
+          <Img
+            className="page-hero__img"
+            src={image}
+            alt=""
+            eager
+            style={imagePosition ? { objectPosition: imagePosition } : undefined}
+          />
+        ) : plateBrand ? (
+          <BrandVisualPlate brand={plateBrand} variant="hero" />
+        ) : null}
         <div className="page-hero__overlay" />
         <div className="page-hero__glow" aria-hidden="true" />
       </div>

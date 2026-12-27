@@ -18,7 +18,7 @@ function stripFallbackHeadTags(html) {
     .replace(/<!-- Open Graph \/ Twitter[\s\S]*?-->\s*/i, '')
 }
 
-function buildPageHtml(templateClean, { url, i18nLang, appHtml, helmet }) {
+function buildPageHtml(templateClean, { url, i18nLang, appHtml, helmet, preloadedBrand }) {
   const htmlAttrs = helmet?.htmlAttributes?.toString() || `lang="${i18nLang}" dir="${i18nLang === 'ar' ? 'rtl' : 'ltr'}"`
   const headParts = [
     helmet?.title?.toString() || '',
@@ -30,13 +30,15 @@ function buildPageHtml(templateClean, { url, i18nLang, appHtml, helmet }) {
     headParts.push('<link id="twb-arabic-font" rel="stylesheet" href="/fonts/ibm-plex-sans-arabic.css" />')
   }
   const headMarkup = headParts.filter(Boolean).join('\n    ')
+  const brandJsonScript = preloadedBrand
+    ? `<script id="__TWB_BRAND__" type="application/json">${JSON.stringify(preloadedBrand).replace(/</g, '\\u003c')}</script>`
+    : ''
 
   let out = templateClean
     .replace('<html>', `<html ${htmlAttrs}>`)
     .replace('</head>', `    ${headMarkup}\n  </head>`)
-    .replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`)
+    .replace('<div id="root"></div>', `<div id="root">${appHtml}</div>${brandJsonScript}`)
 
-  // Rewrite canonical url fallback check inside inline script if needed cleanly already handles /(ua|ru|en|ar)
   void url
   return out
 }
@@ -90,12 +92,13 @@ async function main() {
   let arCount = 0
 
   for (const route of targets) {
-    const { appHtml, helmet } = await ssr.render(route.url, route.i18nLang)
+    const { appHtml, helmet, preloadedBrand } = await ssr.render(route.url, route.i18nLang)
     const html = buildPageHtml(templateClean, {
       url: route.url,
       i18nLang: route.i18nLang,
       appHtml,
       helmet,
+      preloadedBrand,
     })
 
     const outFile = routeToFilePath(route.url)

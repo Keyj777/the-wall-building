@@ -31,7 +31,8 @@ import { projects } from './data/projects'
 import { posts } from './data/journal'
 import { procurementCategories } from './data/procurementCategories'
 import { publishedBrands } from './data/brands'
-import { URL_LANGS, URL_TO_I18N, buildLocalePath, syncDocumentLocale } from './lib/locale'
+import { BrandDetailProvider, loadBrandDetailAsync } from './data/brandDetailContext'
+import { URL_LANGS, URL_TO_I18N, buildLocalePath, extractLocaleRoute, syncDocumentLocale } from './lib/locale'
 
 function renderInnerRoutes() {
   return (
@@ -119,29 +120,35 @@ export async function render(url, i18nLang = 'en') {
   }
   syncDocumentLocale(i18nLang)
 
+  const { basePath } = extractLocaleRoute(url)
+  const brandMatch = basePath.match(/^\/brands\/([^/]+)$/i)
+  const preloadedBrand = brandMatch ? await loadBrandDetailAsync(brandMatch[1]) : null
+
   const helmetContext = {}
   const skipText = i18n.t('labels.skipToContent', { lng: i18nLang })
 
   const appHtml = renderToString(
     <HelmetProvider context={helmetContext}>
       <MotionConfig reducedMotion="always">
-        <StaticRouter location={url}>
-          <BlueprintGrid />
-          <Grain />
-          <a className="skip-link" href="#main">{skipText}</a>
-          <Layout>
-            <ErrorBoundary>
-              <Routes>
-                <Route path="/:lang">{renderInnerRoutes()}</Route>
-                <Route path="/">{renderInnerRoutes()}</Route>
-              </Routes>
-            </ErrorBoundary>
-          </Layout>
-          <FloatingDock />
-        </StaticRouter>
+        <BrandDetailProvider value={preloadedBrand}>
+          <StaticRouter location={url}>
+            <BlueprintGrid />
+            <Grain />
+            <a className="skip-link" href="#main">{skipText}</a>
+            <Layout>
+              <ErrorBoundary>
+                <Routes>
+                  <Route path="/:lang">{renderInnerRoutes()}</Route>
+                  <Route path="/">{renderInnerRoutes()}</Route>
+                </Routes>
+              </ErrorBoundary>
+            </Layout>
+            <FloatingDock />
+          </StaticRouter>
+        </BrandDetailProvider>
       </MotionConfig>
     </HelmetProvider>,
   )
 
-  return { appHtml, helmet: helmetContext.helmet }
+  return { appHtml, helmet: helmetContext.helmet, preloadedBrand }
 }

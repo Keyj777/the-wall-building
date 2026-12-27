@@ -7,6 +7,7 @@ import SectionHead from '../components/SectionHead'
 import BrandCard from '../components/BrandCard'
 import Reveal from '../components/Reveal'
 import Img from '../components/Img'
+import BrandVisualPlate from '../components/BrandVisualPlate'
 import Lightbox from '../components/Lightbox'
 import FAQ from '../components/FAQ'
 import SpecificationForm from '../components/SpecificationForm'
@@ -14,6 +15,7 @@ import ProjectCard from '../components/ProjectCard'
 import Seo, { orgJsonLdNode } from '../components/Seo'
 import useLocale from '../hooks/useLocale'
 import { brands, brandsCatalog, getBrand } from '../data/brands'
+import { useBrandDetail } from '../data/brandDetailContext'
 import { services } from '../data/services'
 import { projects } from '../data/projects'
 import { contact, getWhatsappUrl } from '../data/site'
@@ -26,7 +28,9 @@ export default function BrandDetail() {
   const { urlLang, lang, loc, lp } = useLocale()
   const [lb, setLb] = useState(null)
 
-  const raw = getBrand(slug)
+  const indexEntry = getBrand(slug)
+  const { detail } = useBrandDetail(slug)
+  const raw = detail ? { ...(indexEntry || {}), ...detail } : indexEntry
   if (!raw) {
     return <Navigate to={lp('/brands')} replace />
   }
@@ -38,17 +42,51 @@ export default function BrandDetail() {
   const catalogUrl = `${SITE_URL}${lp('/brands')}`
   const pageUrl = `${SITE_URL}${lp(`/brands/${brand.slug}`)}`
 
+  const relServiceSlugs = brand.relatedServices?.length
+    ? brand.relatedServices
+    : ['procurement', 'interior-design', 'turnkey-construction']
   const relatedServices = loc(
-    brand.relatedServices
+    relServiceSlugs
       .map((sSlug) => services.find((s) => s.slug === sSlug))
       .filter(Boolean),
   )
+
+  const relProjSlugs = brand.relatedProjects?.length
+    ? brand.relatedProjects
+    : ['dubai-palm-jumeirah', 'lipky-residence', 'skyline-penthouse']
   const relatedProjects = loc(
-    brand.relatedProjects
+    relProjSlugs
       .map((pSlug) => projects.find((p) => p.slug === pSlug))
       .filter(Boolean),
   )
-  const siblingBrands = loc(brands.filter((b) => b.slug !== brand.slug))
+
+  // Curate relevant alternative & same-category houses instead of dumping all published entries
+  const siblingRaw = (() => {
+    const picked = []
+    const seen = new Set([brand.slug])
+    const addCandidate = (b) => {
+      if (b && !seen.has(b.slug)) {
+        seen.add(b.slug)
+        picked.push(b)
+      }
+    }
+    if (Array.isArray(raw.alternativeSlugs)) {
+      for (const altSlug of raw.alternativeSlugs) addCandidate(getBrand(altSlug))
+    }
+    const rawCats = raw.categories || [raw.category]
+    for (const candidate of brands) {
+      if (picked.length >= 3) break
+      if ((candidate.categories || [candidate.category]).some((c) => rawCats.includes(c))) {
+        addCandidate(candidate)
+      }
+    }
+    for (const candidate of brands) {
+      if (picked.length >= 3) break
+      addCandidate(candidate)
+    }
+    return picked.slice(0, 3)
+  })()
+  const siblingBrands = loc(siblingRaw)
 
   const waHref = getWhatsappUrl(
     lang,
@@ -60,7 +98,13 @@ export default function BrandDetail() {
     }),
   )
 
-  const gallerySrcs = brand.gallery.map((g) => g.src)
+  const hasPhotoGallery = Array.isArray(brand.gallery) && brand.gallery.length > 0
+  const gallerySrcs = hasPhotoGallery ? brand.gallery.map((g) => g.src) : []
+  const faqItems = Array.isArray(brand.faq) ? brand.faq : []
+  const heroTitleText = brand.heroTitle || `${brand.name} — ${brand.categoryLabel}`
+  const heroDescText = brand.heroText || brand.summary || brand.tagline
+  const seoTitleText = brand.seo?.title || `${brand.name} — ${brand.categoryLabel} | The Wall Building`
+  const seoDescText = brand.seo?.description || heroDescText
   const crumbs = [
     { label: t('nav.procurement'), to: '/procurement' },
     { label: t('nav.brands'), to: '/brands' },
@@ -72,8 +116,8 @@ export default function BrandDetail() {
     '@graph': [
       {
         '@type': 'WebPage',
-        name: brand.seo.title,
-        description: brand.seo.description,
+        name: seoTitleText,
+        description: seoDescText,
         url: pageUrl,
         inLanguage: lang,
         isPartOf: { '@type': 'CollectionPage', url: catalogUrl },
@@ -88,36 +132,40 @@ export default function BrandDetail() {
       },
       {
         '@type': 'Service',
-        name: brand.heroTitle,
+        name: heroTitleText,
         serviceType: loc({
           uk: `${brand.name} — підбір, комплектація та встановлення під ключ`,
           en: `${brand.name} Specification, Procurement & Turnkey Installation`,
           ru: `${brand.name} — подбор, комплектация и монтаж под ключ`,
           ar: `توريد وتحديد مواصفات وتركيب ${brand.name} على المفتاح`,
         }),
-        description: brand.seo.description,
+        description: seoDescText,
         inLanguage: lang,
         areaServed: { '@type': 'City', name: 'Dubai' },
         provider: orgJsonLdNode,
         url: pageUrl,
       },
-      {
-        '@type': 'FAQPage',
-        inLanguage: lang,
-        mainEntity: brand.faq.map((item) => ({
-          '@type': 'Question',
-          name: item.q,
-          acceptedAnswer: { '@type': 'Answer', text: item.a },
-        })),
-      },
+      ...(faqItems.length > 0
+        ? [
+            {
+              '@type': 'FAQPage',
+              inLanguage: lang,
+              mainEntity: faqItems.map((item) => ({
+                '@type': 'Question',
+                name: item.q,
+                acceptedAnswer: { '@type': 'Answer', text: item.a },
+              })),
+            },
+          ]
+        : []),
     ],
   }
 
   return (
     <PageWrap>
       <Seo
-        title={brand.seo.title}
-        description={brand.seo.description}
+        title={seoTitleText}
+        description={seoDescText}
         path={`/brands/${brand.slug}`}
         image={brand.heroImage}
         crumbs={crumbs}
@@ -126,10 +174,11 @@ export default function BrandDetail() {
 
       <PageHero
         kicker={brand.origin}
-        title={brand.heroTitle}
-        text={brand.heroText}
+        title={heroTitleText}
+        text={heroDescText}
         image={brand.heroImage}
         imagePosition={brand.heroPosition}
+        plateBrand={!brand.heroImage ? brand : null}
         crumbs={crumbs}
       />
 
@@ -162,29 +211,33 @@ export default function BrandDetail() {
       <section className="section">
         <div className="container detail">
           <div className="detail__main">
-            <Reveal>
-              <span className="section-head__kicker">{brand.categoryLabel}</span>
-              <h2 className="brand-section-title">{brand.history.heading}</h2>
-              <p className="detail__lead brand-lead">{brand.history.lead}</p>
-              <p className="brand-prose">{brand.history.body}</p>
-            </Reveal>
+            {brand.history && (
+              <Reveal>
+                <span className="section-head__kicker">{brand.categoryLabel}</span>
+                <h2 className="brand-section-title">{brand.history.heading}</h2>
+                <p className="detail__lead brand-lead">{brand.history.lead}</p>
+                <p className="brand-prose">{brand.history.body}</p>
+              </Reveal>
+            )}
 
             <h2 className="detail__subtitle">
               {loc({ uk: 'Основні колекції та системи', en: 'Signature collections & systems', ru: 'Ключевые коллекции и линейки', ar: 'أبرز المجموعات والأنظمة' })}
             </h2>
 
-            <ul className="collection-grid">
-              {brand.collections.map((c, i) => (
-                <Reveal as="li" className="collection-card" key={c.code} delay={(i % 2) * 0.07}>
-                  <div className="collection-card__top">
-                    <span className="collection-card__num" dir="ltr">{c.code}</span>
-                    <span className="collection-card__focus">{c.focus}</span>
-                  </div>
-                  <h3 className="collection-card__title" dir="ltr">{c.name}</h3>
-                  <p className="collection-card__text">{c.description}</p>
-                </Reveal>
-              ))}
-            </ul>
+            {Array.isArray(brand.collections) && brand.collections.length > 0 && (
+              <ul className="collection-grid">
+                {brand.collections.map((c, i) => (
+                  <Reveal as="li" className="collection-card" key={c.code} delay={(i % 2) * 0.07}>
+                    <div className="collection-card__top">
+                      <span className="collection-card__num" dir="ltr">{c.code}</span>
+                      <span className="collection-card__focus">{c.focus}</span>
+                    </div>
+                    <h3 className="collection-card__title" dir="ltr">{c.name}</h3>
+                    <p className="collection-card__text">{c.description}</p>
+                  </Reveal>
+                ))}
+              </ul>
+            )}
           </div>
 
           <aside className="detail__aside">
@@ -193,7 +246,9 @@ export default function BrandDetail() {
                 <span className="detail__price-label">
                   {loc({ uk: 'Орієнтовний цикл', en: 'Turnaround cycle', ru: 'Цикл поставки', ar: 'المدة الزمنية للتوريد' })}
                 </span>
-                <span className="detail__price-value brand-turnaround-value">{brand.leadTime}</span>
+                <span className="detail__price-value brand-turnaround-value">
+                  {brand.leadTime || loc({ uk: 'За проєктом у Дубаї', en: 'Project schedule in UAE', ru: 'По графику проекта в ОАЭ', ar: 'وفق جدول المشروع في دبي' })}
+                </span>
               </div>
               <p className="detail__price-note">
                 {loc({
@@ -208,7 +263,7 @@ export default function BrandDetail() {
                 {loc({ uk: 'Що робить The Wall Building', en: 'Scope handled turnkey', ru: 'Что берём на себя', ar: 'نطاق العمل على المفتاح' })}
               </h3>
               <ul className="detail__list">
-                {brand.dubaiProcurement.inclusions.map((inc) => (
+                {(brand.dubaiProcurement?.inclusions || []).map((inc) => (
                   <li className="detail__list-item" key={inc}>
                     <span className="detail__list-mark" aria-hidden="true">✦</span>
                     <span>{inc}</span>
@@ -247,99 +302,149 @@ export default function BrandDetail() {
             })}
           />
           <div className="gallery">
-            {brand.gallery.map((item, i) => (
-              <Reveal className={`gallery__item${i === 0 ? ' gallery__item--wide' : ''}`} key={item.src} delay={(i % 2) * 0.08}>
-                <button
-                  type="button"
-                  className="gallery__btn"
-                  onClick={() => setLb(i)}
-                  aria-label={`${item.caption} — ${loc({ uk: 'відкрити фото', en: 'zoom image', ru: 'открыть фото', ar: 'تكبير الصورة' })}`}
-                >
-                  <Img
-                    className="gallery__img"
-                    src={item.src}
-                    alt={item.alt}
-                    sizes={i === 0 ? '100vw' : '(min-width:768px) 50vw, 100vw'}
-                  />
-                  <span className="gallery__zoom" aria-hidden="true">⤢</span>
-                </button>
-                <span className="brand-gallery-caption">{item.caption}</span>
-              </Reveal>
-            ))}
+            {hasPhotoGallery ? (
+              brand.gallery.map((item, i) => (
+                <Reveal className={`gallery__item${i === 0 ? ' gallery__item--wide' : ''}`} key={item.src} delay={(i % 2) * 0.08}>
+                  <button
+                    type="button"
+                    className="gallery__btn"
+                    onClick={() => setLb(i)}
+                    aria-label={`${item.caption} — ${loc({ uk: 'відкрити фото', en: 'zoom image', ru: 'открыть фото', ar: 'تكبير الصورة' })}`}
+                  >
+                    <Img
+                      className="gallery__img"
+                      src={item.src}
+                      alt={item.alt}
+                      sizes={i === 0 ? '100vw' : '(min-width:768px) 50vw, 100vw'}
+                    />
+                    <span className="gallery__zoom" aria-hidden="true">⤢</span>
+                  </button>
+                  <span className="brand-gallery-caption">{item.caption}</span>
+                </Reveal>
+              ))
+            ) : (
+              [0, 1, 2].map((i) => {
+                const cap =
+                  brand.showcaseCaptions?.[i] ||
+                  (i === 0
+                    ? `${brand.name} — ${brand.categoryLabel}`
+                    : i === 1
+                      ? loc({
+                          uk: 'Технічна специфікація та матеріали в Дубаї',
+                          en: 'Material finishes & tolerance check in Dubai',
+                          ru: 'Технические узлы и проверка материалов для ОАЭ',
+                          ar: 'فحص الخامات والمواصفات الفنية في دبي',
+                        })
+                      : loc({
+                          uk: 'Координація з інженерією та монтаж під ключ',
+                          en: 'MEP alignment & turnkey installation',
+                          ru: 'Увязка с инженерией и чистовой монтаж',
+                          ar: 'التنسيق الهندسي والتركيب النهائي بالموقع',
+                        }))
+                return (
+                  <Reveal
+                    className={`gallery__item${i === 0 ? ' gallery__item--wide' : ''} gallery__item--plate`}
+                    key={`plate-${i}`}
+                    delay={(i % 2) * 0.08}
+                  >
+                    <BrandVisualPlate brand={brand} variant={`panel-${i + 1}`} caption={cap} />
+                  </Reveal>
+                )
+              })
+            )}
           </div>
-          <p className="brand-gallery-note">{visualDisclaimer}</p>
+          <p className="brand-gallery-note">
+            {hasPhotoGallery
+              ? visualDisclaimer
+              : loc({
+                  uk: `${visualDisclaimer} Індивідуальні фотоматеріали Google Flow для ${brand.name} перебувають у черзі на затвердження.`,
+                  en: `${visualDisclaimer} Dedicated Google Flow photography for ${brand.name} is scheduled in our visual registry.`,
+                  ru: `${visualDisclaimer} Для ${brand.name} подготовлено техническое задание в реестре визуализаций Google Flow (без использования дублирующихся фотографий).`,
+                  ar: `${visualDisclaimer} تم إدراج التصورات البصرية المخصصة لعلامة ${brand.name} في جدول الإنتاج عبر Google Flow دون تكرار الصور.`,
+                })}
+          </p>
         </div>
       </section>
 
-      <Lightbox images={gallerySrcs} index={lb} onClose={() => setLb(null)} onIndex={setLb} />
+      {hasPhotoGallery && (
+        <Lightbox images={gallerySrcs} index={lb} onClose={() => setLb(null)} onIndex={setLb} />
+      )}
 
       {/* Materials/Tech + Residential Applications */}
-      <section className="section">
-        <div className="container brand-split">
-          <div className="brand-split__col">
-            <Reveal>
-              <span className="section-head__kicker">
-                {loc({ uk: 'Інженерія та матеріали', en: 'Engineering & finishes', ru: 'Материалы и технологии', ar: 'الهندسة والمواد والتشطيبات' })}
-              </span>
-              <h2 className="brand-section-title">{brand.materialsAndTech.heading}</h2>
-              <p className="brand-prose">{brand.materialsAndTech.intro}</p>
-            </Reveal>
-
-            <ul className="spec-list">
-              {brand.materialsAndTech.specs.map((sp, i) => (
-                <Reveal as="li" className="spec-item" key={sp.label} delay={(i % 4) * 0.06}>
-                  <h3 className="spec-item__title">{sp.label}</h3>
-                  <p className="spec-item__text">{sp.value}</p>
+      {(brand.materialsAndTech || brand.applications) && (
+        <section className="section">
+          <div className="container brand-split">
+            {brand.materialsAndTech && (
+              <div className="brand-split__col">
+                <Reveal>
+                  <span className="section-head__kicker">
+                    {loc({ uk: 'Інженерія та матеріали', en: 'Engineering & finishes', ru: 'Материалы и технологии', ar: 'الهندسة والمواد والتشطيبات' })}
+                  </span>
+                  <h2 className="brand-section-title">{brand.materialsAndTech.heading}</h2>
+                  <p className="brand-prose">{brand.materialsAndTech.intro}</p>
                 </Reveal>
-              ))}
-            </ul>
+
+                <ul className="spec-list">
+                  {brand.materialsAndTech.specs.map((sp, i) => (
+                    <Reveal as="li" className="spec-item" key={sp.label} delay={(i % 4) * 0.06}>
+                      <h3 className="spec-item__title">{sp.label}</h3>
+                      <p className="spec-item__text">{sp.value}</p>
+                    </Reveal>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {brand.applications && (
+              <div className="brand-split__col">
+                <Reveal>
+                  <span className="section-head__kicker">
+                    {loc({ uk: 'Застосування на обʼєкті', en: 'Spatial planning', ru: 'Применение в интерьерах', ar: 'التطبيق في المساحات السكنية' })}
+                  </span>
+                  <h2 className="brand-section-title">{brand.applications.heading}</h2>
+                  <p className="brand-prose">{brand.applications.intro}</p>
+                </Reveal>
+
+                <ul className="space-list">
+                  {brand.applications.spaces.map((sp, i) => (
+                    <Reveal as="li" className="space-card" key={sp.title} delay={(i % 3) * 0.07}>
+                      <span className="space-card__dot" aria-hidden="true">◆</span>
+                      <div>
+                        <h3 className="space-card__title">{sp.title}</h3>
+                        <p className="space-card__text">{sp.text}</p>
+                      </div>
+                    </Reveal>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
+        </section>
+      )}
 
-          <div className="brand-split__col">
-            <Reveal>
-              <span className="section-head__kicker">
-                {loc({ uk: 'Застосування на обʼєкті', en: 'Spatial planning', ru: 'Применение в интерьерах', ar: 'التطبيق في المساحات السكنية' })}
-              </span>
-              <h2 className="brand-section-title">{brand.applications.heading}</h2>
-              <p className="brand-prose">{brand.applications.intro}</p>
-            </Reveal>
-
-            <ul className="space-list">
-              {brand.applications.spaces.map((sp, i) => (
-                <Reveal as="li" className="space-card" key={sp.title} delay={(i % 3) * 0.07}>
-                  <span className="space-card__dot" aria-hidden="true">◆</span>
+      {/* Turnkey Dubai Procurement Pipeline */}
+      {brand.dubaiProcurement && (
+        <section className="section section--alt">
+          <div className="container">
+            <SectionHead
+              kicker={loc({ uk: 'Супровід у Дубаї', en: 'Dubai procurement process', ru: 'Комплектация в Дубае', ar: 'منهجية التوريد والتنفيذ في دبي' })}
+              title={brand.dubaiProcurement.heading}
+              lead={brand.dubaiProcurement.intro}
+            />
+            <ol className="steps">
+              {brand.dubaiProcurement.steps.map((st, i) => (
+                <Reveal as="li" className="steps__item" key={st.title} delay={(i % 4) * 0.06}>
+                  <span className="steps__num" dir="ltr">{String(i + 1).padStart(2, '0')}</span>
                   <div>
-                    <h3 className="space-card__title">{sp.title}</h3>
-                    <p className="space-card__text">{sp.text}</p>
+                    <h3 className="steps__title">{st.title}</h3>
+                    <p className="steps__text">{st.text}</p>
                   </div>
                 </Reveal>
               ))}
-            </ul>
+            </ol>
           </div>
-        </div>
-      </section>
-
-      {/* Turnkey Dubai Procurement Pipeline */}
-      <section className="section section--alt">
-        <div className="container">
-          <SectionHead
-            kicker={loc({ uk: 'Супровід у Дубаї', en: 'Dubai procurement process', ru: 'Комплектация в Дубае', ar: 'منهجية التوريد والتنفيذ في دبي' })}
-            title={brand.dubaiProcurement.heading}
-            lead={brand.dubaiProcurement.intro}
-          />
-          <ol className="steps">
-            {brand.dubaiProcurement.steps.map((st, i) => (
-              <Reveal as="li" className="steps__item" key={st.title} delay={(i % 4) * 0.06}>
-                <span className="steps__num" dir="ltr">{String(i + 1).padStart(2, '0')}</span>
-                <div>
-                  <h3 className="steps__title">{st.title}</h3>
-                  <p className="steps__text">{st.text}</p>
-                </div>
-              </Reveal>
-            ))}
-          </ol>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Related Internal Services & Projects */}
       <section className="section">
@@ -397,17 +502,19 @@ export default function BrandDetail() {
       </section>
 
       {/* Targeted FAQ */}
-      <FAQ
-        items={brand.faq}
-        altBg
-        kicker={loc({ uk: 'Запитання та відповіді', en: 'Procurement FAQ', ru: 'Вопросы по заказу', ar: 'الأسئلة الشائعة حول التوريد' })}
-        title={loc({
-          uk: `Часті запитання щодо комплектації ${brand.name}`,
-          en: `Frequently asked about ${brand.name} fit-out`,
-          ru: `Частые вопросы по комплектации ${brand.name}`,
-          ar: `الأسئلة الأكثر شيوعاً حول توريد وتركيب ${brand.name}`,
-        })}
-      />
+      {faqItems.length > 0 && (
+        <FAQ
+          items={faqItems}
+          altBg
+          kicker={loc({ uk: 'Запитання та відповіді', en: 'Procurement FAQ', ru: 'Вопросы по заказу', ar: 'الأسئلة الشائعة حول التوريد' })}
+          title={loc({
+            uk: `Часті запитання щодо комплектації ${brand.name}`,
+            en: `Frequently asked about ${brand.name} fit-out`,
+            ru: `Частые вопросы по комплектации ${brand.name}`,
+            ar: `الأسئلة الأكثر شيوعاً حول توريد وتركيب ${brand.name}`,
+          })}
+        />
+      )}
 
       {/* Consultation & Cost Calculation Funnel */}
       <section className="section" id="brand-inquiry">

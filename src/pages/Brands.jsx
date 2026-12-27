@@ -24,8 +24,17 @@ export default function Brands() {
   const catalog = loc(brandsCatalog)
   const localizedBrands = loc(brands)
   const localizedDrafts = loc(draftManufacturers)
-  const primaryFilterSlugs = new Set(['all', 'premium-furniture', 'ultra-luxury', 'lighting', 'sanitaryware', 'furniture-hardware'])
-  const categories = loc(brandCategories).filter((c) => primaryFilterSlugs.has(c.id))
+  const availableCatSlugs = useMemo(() => {
+    const s = new Set(['all'])
+    for (const b of brands) {
+      if (b.category) s.add(b.category)
+      if (Array.isArray(b.categories)) {
+        for (const c of b.categories) s.add(c)
+      }
+    }
+    return s
+  }, [])
+  const categories = loc(brandCategories).filter((c) => availableCatSlugs.has(c.id))
   const keyServices = loc(
     services.filter((s) => ['procurement', 'interior-design', 'turnkey-construction', 'furniture'].includes(s.slug)),
   )
@@ -39,11 +48,16 @@ export default function Brands() {
         (Array.isArray(b.categories) && b.categories.includes(category))
       if (!catMatch) return false
       if (!q) return true
+      const aliasHit = Array.isArray(b.aliases) && b.aliases.some((a) => String(a).toLowerCase().includes(q))
+      const typeHit = Array.isArray(b.productTypes) && b.productTypes.some((p) => String(p).toLowerCase().includes(q))
       return (
         b.name.toLowerCase().includes(q) ||
+        aliasHit ||
+        typeHit ||
+        (b.country || '').toLowerCase().includes(q) ||
         b.categoryLabel.toLowerCase().includes(q) ||
         b.summary.toLowerCase().includes(q) ||
-        b.tagline.toLowerCase().includes(q) ||
+        (b.tagline || '').toLowerCase().includes(q) ||
         (b.cardMeta || '').toLowerCase().includes(q)
       )
     })
@@ -147,7 +161,12 @@ export default function Brands() {
         <div className="container">
           <div className="section__top">
             <SectionHead
-              kicker={loc({ uk: 'Пілотні фабрики · 07 виробників', en: 'Published houses · 07 manufacturers', ru: 'Опубликованные бренды · 07 фабрик', ar: 'دور عالمية معتمدة · 07 مصانع' })}
+              kicker={loc({
+                uk: `Каталог фабрик · ${String(brands.length).padStart(2, '0')} виробників`,
+                en: `Published directory · ${String(brands.length).padStart(2, '0')} houses`,
+                ru: `Опубликованные бренды · ${String(brands.length).padStart(2, '0')} фабрик`,
+                ar: `الدليل المعتمد · ${String(brands.length).padStart(2, '0')} مصانع`,
+              })}
               title={loc({ uk: 'Рішення для вілл і пентхаусів у Дубаї', en: 'Architectural brands we source & install', ru: 'Производители для вилл и резиденций', ar: 'علامات معمارية نوفرها ونركبها في دبي' })}
               lead={loc({
                 uk: 'Оберіть бренд, щоб переглянути інженерну специфікацію, застосування в резиденціях та схему доставки й монтажу через The Wall Building.',

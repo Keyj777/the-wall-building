@@ -25,19 +25,19 @@ export const brandsCatalog = {
   seo: {
     uk: {
       title: 'Бренди та матеріали — комплектація вілл у Дубаї під ключ',
-      description: 'Підбір, специфікація, закупівля, логістика в ОАЕ та монтаж інтерʼєрних і інженерних рішень Minotti, Fendi Casa, Gessi, Flos, Blum, Hettich і Häfele у Дубаї.',
+      description: 'Підбір, специфікація, закупівля, логістика в ОАЕ та монтаж інтерʼєрних і інженерних рішень світових виробників для вілл у Дубаї.',
     },
     en: {
       title: 'Brands & Materials — Luxury Villa Procurement & Fit-Out in Dubai',
-      description: 'Turnkey architectural specification, sourcing, UAE logistics and installation of Minotti, Fendi Casa, Gessi, Flos, Blum, Hettich and Häfele systems for Dubai estates.',
+      description: 'Turnkey architectural specification, sourcing, UAE logistics and installation across global luxury interior and engineering manufacturers in Dubai.',
     },
     ru: {
       title: 'Бренды и материалы — комплектация вилл в Дубае под ключ',
-      description: 'Подбор, спецификация, закупка, логистика в ОАЭ и профессиональный монтаж решений Minotti, Fendi Casa, Gessi, Flos, Blum, Hettich и Häfele для вилл и резиденций в Дубае.',
+      description: 'Подбор, спецификация, закупка, логистика в ОАЭ и профессиональный монтаж мебели, света, сантехники и инженерных систем ведущих мировых производителей.',
     },
     ar: {
       title: 'العلامات التجارية والمواد — توريد وتأثيث الفلل في دبي تسليم على المفتاح',
-      description: 'إعداد المواصفات الفنية، التوريد المباشر من أوروبا، الشحن والتخليص الجمركي في الإمارات، والتركيب الاحترافي لمنتجات Minotti وFendi Casa وGessi وFlos وBlum وHettich وHäfele في دبي.',
+      description: 'إعداد المواصفات الفنية، التوريد المباشر من المصانع العالمية، الشحن والتخليص الجمركي في الإمارات، والتركيب الاحترافي لمشاريع الفلل في دبي.',
     },
   },
   hero: {

@@ -7,12 +7,18 @@
   margin-bottom: fluid(28, 48);
 
   &__filter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
     padding: 10px 22px;
     border-radius: 100px;
     border: 1.5px solid $line;
     font-weight: 500;
     font-size: 0.9rem;
     color: $ink-2;
+    touch-action: manipulation;
     transition: color $dur $ease-soft, background $dur $ease-soft, border-color $dur $ease-soft;
 
     &:hover { border-color: $line-2; color: $ink; }

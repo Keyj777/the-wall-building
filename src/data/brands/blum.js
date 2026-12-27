@@ -176,7 +176,7 @@ const blum = {
       },
     },
     {
-      src: '/img/palm-jumeirah-4.jpg',
+      src: '/img/service-furniture-v1.jpg',
       alt: {
         uk: 'Гардеробний острів і високі шафи у майстер-спальні з рифленими фасадами й тонкою фурнітурою',
         en: 'Bespoke master dressing island drawers paired with tall floor-to-ceiling wardrobe cabinets',
