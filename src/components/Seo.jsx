@@ -39,8 +39,7 @@ export default function Seo({ title, description, path = '', image = DEFAULT_OG,
   )
 }
 
-export const orgJsonLd = {
-  '@context': 'https://schema.org',
+export const orgJsonLdNode = {
   '@type': ['GeneralContractor', 'LocalBusiness'],
   name: 'THE WALL BUILDING',
   url: SITE,
@@ -59,6 +58,11 @@ export const orgJsonLd = {
     longitude: 55.18068,
   },
   hasMap: 'https://www.google.com/maps/search/?api=1&query=I-Rise+Tower,+Barsha+Heights,+Dubai,+UAE',
-  areaServed: ['AE', 'ES'],
+  areaServed: ['AE', 'ES', 'CH', 'CZ', 'PL'],
   sameAs: ['https://t.me/The_Wall_Building'],
+}
+
+export const orgJsonLd = {
+  '@context': 'https://schema.org',
+  ...orgJsonLdNode,
 }

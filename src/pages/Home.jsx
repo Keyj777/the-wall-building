@@ -11,12 +11,13 @@ import Testimonials from '../components/Testimonials'
 import FAQ from '../components/FAQ'
 import CTA from '../components/CTA'
 import Reveal from '../components/Reveal'
-import Seo, { orgJsonLd } from '../components/Seo'
+import Seo, { orgJsonLdNode } from '../components/Seo'
 import { asset } from '../lib/asset'
 import useLocale from '../hooks/useLocale'
 import { services } from '../data/services'
 import { projects } from '../data/projects'
 import { home } from '../data/site'
+import { buildFaqPageNode } from '../data/faq'
 
 const PROCESS = [
   { step: '01', title: { uk: 'Знайомство', en: 'Getting to know you', ru: 'Знакомство' }, text: { uk: 'Зустріч, бриф, аналіз ділянки та вхідних умов.', en: 'A meeting, a brief, and a look at the site and constraints.', ru: 'Встреча, бриф, анализ участка и вводных условий.' } },
@@ -33,11 +34,15 @@ const AWARDS = [
 ]
 
 export default function Home() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const { loc } = useLocale()
+  const homeJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [orgJsonLdNode, buildFaqPageNode(i18n.language)],
+  }
   return (
     <PageWrap>
-      <Seo path="/" jsonLd={orgJsonLd} />
+      <Seo path="/" jsonLd={homeJsonLd} />
       <HomeHero />
 
       {/* Services preview */}

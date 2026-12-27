@@ -7,8 +7,10 @@ import FAQ from '../components/FAQ'
 import CTA from '../components/CTA'
 import Seo from '../components/Seo'
 import Reveal from '../components/Reveal'
+import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
 import { services } from '../data/services'
+import { buildFaqJsonLd } from '../data/faq'
 
 const formats = [
   { n: '01', title: { uk: 'Окрема послуга', en: 'A single service', ru: 'Отдельная услуга' }, text: { uk: 'Беремо лише потрібний етап — наприклад, технагляд чи дизайн інтерʼєру.', en: 'We take just the stage you need — say, supervision or interior design.', ru: 'Берём только нужный этап — например, технадзор или дизайн интерьера.' } },
@@ -17,10 +19,16 @@ const formats = [
 ]
 
 export default function Services() {
+  const { i18n } = useTranslation()
   const { loc } = useLocale()
   return (
     <PageWrap>
-      <Seo title={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги' })} description={loc({ uk: 'Повний цикл — від ідеї до ключів: управління, будівництво, дизайн, інженерія, технагляд, меблі та комплектація обʼєктів.', en: 'The full cycle — from idea to keys: management, construction, design, engineering, supervision, furniture and FF&E procurement.', ru: 'Полный цикл — от идеи до ключей: управление, строительство, дизайн, инженерия, технадзор, мебель и комплектация объектов.' })} path="/services" />
+      <Seo
+        title={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги' })}
+        description={loc({ uk: 'Повний цикл — від ідеї до ключів: управління, будівництво, дизайн, інженерія, технагляд, меблі та комплектація обʼєктів.', en: 'The full cycle — from idea to keys: management, construction, design, engineering, supervision, furniture and FF&E procurement.', ru: 'Полный цикл — от идеи до ключей: управление, строительство, дизайн, инженерия, технадзор, мебель и комплектация объектов.' })}
+        path="/services"
+        jsonLd={buildFaqJsonLd(i18n.language)}
+      />
       <PageHero
         kicker={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги' })}
         title={loc({ uk: 'Повний цикл — від ідеї до ключів', en: 'The full cycle — from idea to keys', ru: 'Полный цикл — от идеи до ключей' })}

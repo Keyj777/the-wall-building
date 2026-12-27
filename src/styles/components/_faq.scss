@@ -1,53 +1,419 @@
 @use '../abstracts' as *;
 
 .faq__wrap {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: fluid(28, 56);
-  @include mq(lg) { grid-template-columns: 0.8fr 1.2fr; align-items: start; }
+  display: flex;
+  flex-direction: column;
+  gap: fluid(28, 40);
+
+  @include mq(lg) {
+    display: grid;
+    grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+    gap: fluid(40, 64);
+    align-items: start;
+  }
 }
 
-.faq__list { border-top: 1px solid $line; }
+// On Mobile/Tablet < lg, `display: contents` places the heading above the list
+// and the consultation CTA right below the list without duplicating DOM nodes.
+.faq__aside {
+  display: contents;
+
+  @include mq(lg) {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    position: sticky;
+    top: 108px;
+  }
+}
+
+.faq__head {
+  order: 1;
+
+  .section-head {
+    margin-bottom: 0;
+  }
+
+  @include mq(lg) {
+    order: initial;
+  }
+}
+
+.faq__main {
+  order: 2;
+  min-width: 0;
+
+  @include mq(lg) {
+    order: initial;
+  }
+}
+
+.faq__cta {
+  order: 3;
+  padding: clamp(22px, 3vw, 30px);
+  border-radius: $radius;
+  border: 1px solid $line;
+  background:
+    radial-gradient(90% 130% at 0% 0%, rgba($accent, 0.1), transparent 60%),
+    $bg-2;
+
+  @include mq(lg) {
+    order: initial;
+    max-width: 380px;
+  }
+}
+
+.faq__cta-title {
+  font-family: $font-display;
+  font-size: fluid(19, 23);
+  font-weight: 500;
+  line-height: 1.2;
+  color: $ink;
+}
+
+.faq__cta-text {
+  margin-top: 10px;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: $ink-2;
+}
+
+.faq__cta-btn {
+  margin-top: 20px;
+  min-height: 48px;
+  width: 100%;
+
+  @media (min-width: 480px) {
+    width: auto;
+  }
+
+  &-arrow,
+  .faq__cta-arrow {
+    transition: transform 280ms $ease-out;
+  }
+
+  &:hover .faq__cta-arrow {
+    transform: translate(2px, -2px);
+  }
+}
+
+.faq__list {
+  border-top: 1px solid $line;
+
+  &--extra {
+    border-top: 0;
+  }
+}
 
 .faq__item {
   border-bottom: 1px solid $line;
+}
 
-  &__open { }
+.faq__heading {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
 }
 
 .faq__q {
   width: 100%;
+  min-height: 64px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  padding: 26px 0;
+  padding: 22px 0;
   text-align: left;
   font-family: $font-display;
-  font-size: fluid(18, 24);
+  font-size: fluid(17, 22);
+  font-weight: 500;
+  line-height: 1.28;
   color: $ink;
-  transition: color $dur $ease-soft;
-  &:hover { color: $accent; }
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 300ms $ease-soft;
+
+  &:hover {
+    color: $accent;
+  }
+
+  &:focus:not(:focus-visible) {
+    outline: none;
+    box-shadow: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent;
+    outline-offset: 4px;
+    border-radius: 6px;
+  }
+}
+
+.faq__q-text {
+  min-width: 0;
+}
+
+.faq__item--open .faq__q {
+  color: $accent-2;
 }
 
 .faq__icon {
   position: relative;
   flex-shrink: 0;
-  width: 22px; height: 22px;
+  width: 22px;
+  height: 22px;
 
   &::before,
   &::after {
     content: '';
     position: absolute;
-    top: 50%; left: 50%;
-    width: 14px; height: 2px;
+    top: 50%;
+    left: 50%;
+    width: 14px;
+    height: 2px;
     background: $accent;
     transform: translate(-50%, -50%);
-    transition: transform $dur $ease-out;
+    transition: transform 340ms $ease-out;
   }
-  &::after { transform: translate(-50%, -50%) rotate(90deg); }
-}
-.faq__item--open .faq__icon::after { transform: translate(-50%, -50%) rotate(0); }
 
-.faq__a-wrap { overflow: hidden; }
-.faq__a { padding-bottom: 26px; color: $ink-2; max-width: 60ch; }
+  &::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+}
+
+.faq__item--open .faq__icon::after {
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+
+// Smooth accordion panel (keeps content in HTML/DOM while removing hidden links from tab order).
+.faq__panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    grid-template-rows 360ms $ease-out,
+    opacity 320ms $ease-soft,
+    visibility 0s linear 360ms;
+
+  &--open {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    visibility: visible;
+    transition:
+      grid-template-rows 360ms $ease-out,
+      opacity 320ms $ease-soft,
+      visibility 0s linear 0s;
+  }
+}
+
+.faq__panel-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.faq__a {
+  padding-bottom: 26px;
+  color: $ink-2;
+  font-size: fluid(15, 16);
+  line-height: 1.65;
+  max-width: 68ch;
+}
+
+.faq__p {
+  + .faq__p {
+    margin-top: 12px;
+  }
+}
+
+.faq__link {
+  color: $accent-2;
+  text-decoration: underline;
+  text-decoration-color: rgba($accent, 0.5);
+  text-underline-offset: 3px;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 240ms $ease-soft, text-decoration-color 240ms $ease-soft;
+
+  &:hover {
+    color: $ink;
+    text-decoration-color: $accent-2;
+  }
+
+  &:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent;
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+}
+
+// Structured geography breakdown inside Q4.
+.faq__geo {
+  margin-top: 20px;
+}
+
+.faq__geo-title {
+  margin-bottom: 14px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: $accent;
+}
+
+.faq__geo-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+
+  @media (min-width: 600px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+.faq__geo-card {
+  padding: 16px 18px;
+  border-radius: 12px;
+  border: 1px solid $line;
+  background: rgba(255, 255, 255, 0.02);
+  min-width: 0;
+
+  @media (min-width: 600px) {
+    &--wide {
+      grid-column: 1 / -1;
+
+      .faq__geo-cities {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 20px;
+      }
+    }
+  }
+}
+
+.faq__geo-country {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 11px;
+}
+
+.faq__geo-flag {
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+
+.faq__geo-name {
+  font-family: $font-display;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: $accent-2;
+  letter-spacing: 0.01em;
+}
+
+.faq__geo-cities {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.faq__geo-city {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+.faq__geo-city-name {
+  font-weight: 600;
+  color: $ink;
+}
+
+.faq__geo-districts {
+  color: $ink-2;
+}
+
+.faq__geo-note {
+  margin-top: 14px;
+  font-size: 0.875rem;
+  color: $muted;
+}
+
+// Collapsible remaining 6 questions (present in DOM on initial load).
+.faq__more-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    grid-template-rows 380ms $ease-out,
+    opacity 320ms $ease-soft,
+    visibility 0s linear 380ms;
+
+  &--open {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    visibility: visible;
+    transition:
+      grid-template-rows 380ms $ease-out,
+      opacity 320ms $ease-soft,
+      visibility 0s linear 0s;
+  }
+}
+
+.faq__more-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.faq__controls {
+  margin-top: 26px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.faq__more {
+  min-height: 48px;
+  padding: 12px 24px;
+  gap: 10px;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+
+  &:focus:not(:focus-visible) {
+    outline: none;
+    box-shadow: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent;
+    outline-offset: 3px;
+    border-radius: 100px;
+  }
+}
+
+.faq__more-arrow {
+  flex-shrink: 0;
+  transition: transform 320ms $ease-out;
+}
+
+.faq__more--open .faq__more-arrow {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq__q,
+  .faq__icon::before,
+  .faq__icon::after,
+  .faq__panel,
+  .faq__more-panel,
+  .faq__more-arrow,
+  .faq__cta-arrow,
+  .faq__link {
+    transition-duration: 0.001ms !important;
+  }
+}
