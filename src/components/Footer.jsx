@@ -1,11 +1,10 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
 import { brand, contact } from '../data/site'
 import { asset } from '../lib/asset'
 import SocialIcon from './SocialIcon'
-import DubaiSkyline from './DubaiSkyline'
 
 const SERVICE_LINKS = [
   {
@@ -73,8 +72,6 @@ function FooterAccordionSection({ id, title, isMobile, isOpen, onToggle, childre
 export default function Footer() {
   const { t } = useTranslation()
   const { loc } = useLocale()
-  const footerRef = useRef(null)
-  const [skylineVisible, setSkylineVisible] = useState(false)
   const [isMobile, setIsMobile] = useState(() =>
     typeof window !== 'undefined' ? window.matchMedia('(max-width: 767px)').matches : false
   )
@@ -89,27 +86,6 @@ export default function Footer() {
     setIsMobile(mq.matches)
     mq.addEventListener('change', sync)
     return () => mq.removeEventListener('change', sync)
-  }, [])
-
-  useEffect(() => {
-    const el = footerRef.current
-    if (!el) return
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (reduced || typeof IntersectionObserver === 'undefined') {
-      setSkylineVisible(true)
-      return
-    }
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
-          setSkylineVisible(true)
-          observer.disconnect()
-        }
-      },
-      { threshold: 0.08 }
-    )
-    observer.observe(el)
-    return () => observer.disconnect()
   }, [])
 
   const year = new Date().getFullYear()
@@ -139,7 +115,7 @@ export default function Footer() {
   }
 
   return (
-    <footer className="footer" ref={footerRef}>
+    <footer className="footer">
       <div className="footer__glow" aria-hidden="true" />
 
       <div className="container footer__top">
@@ -177,7 +153,17 @@ export default function Footer() {
                 </a>
               ))}
             </div>
-            <DubaiSkyline visible={skylineVisible} />
+            <div className="footer__skyline-wrap" aria-hidden="true">
+              <img
+                className="footer__skyline"
+                src={asset('/img/dubai-skyline-v1.webp')}
+                alt=""
+                width={1867}
+                height={505}
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
           </div>
         </div>
 
