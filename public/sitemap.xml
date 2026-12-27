@@ -280,6 +280,312 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://thewallbuilding.com/ua/procurement</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/premium-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/premium-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/kitchens</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/kitchens" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/lighting</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/lighting" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/sanitaryware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/sanitaryware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/furniture-hardware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/furniture-hardware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/stone-surfaces</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/stone-surfaces" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/ultra-luxury</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/ultra-luxury" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/designer-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/designer-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/dressing-systems</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/dressing-systems" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/home-appliances</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/home-appliances" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/tiles-porcelain</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/tiles-porcelain" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/parquet-flooring</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/parquet-flooring" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/doors-partitions</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/doors-partitions" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/door-hardware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/door-hardware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/windows-facades</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/windows-facades" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/outdoor-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/outdoor-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/smart-home</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/smart-home" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/electrical</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/electrical" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/hvac</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/hvac" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/plumbing-water</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/plumbing-water" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/construction-materials</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/construction-materials" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/decorative-coatings</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/decorative-coatings" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/wallpaper-textiles</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/wallpaper-textiles" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/pools-spa</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/pools-spa" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/procurement/audio-home-cinema</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/audio-home-cinema" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/brands</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/brands/minotti</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/minotti" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/brands/fendi-casa</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/fendi-casa" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/brands/gessi</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/gessi" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/brands/flos</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/flos" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/brands/blum</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/blum" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/brands/hettich</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/hettich" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ua/brands/hafele</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/hafele" />
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://thewallbuilding.com/ua/estimate</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/estimate" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/estimate" />
@@ -593,6 +899,312 @@
     <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/journal/one-contact-principle" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/journal/one-contact-principle" />
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/premium-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/premium-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/kitchens</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/kitchens" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/lighting</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/lighting" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/sanitaryware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/sanitaryware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/furniture-hardware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/furniture-hardware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/stone-surfaces</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/stone-surfaces" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/ultra-luxury</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/ultra-luxury" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/designer-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/designer-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/dressing-systems</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/dressing-systems" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/home-appliances</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/home-appliances" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/tiles-porcelain</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/tiles-porcelain" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/parquet-flooring</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/parquet-flooring" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/doors-partitions</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/doors-partitions" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/door-hardware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/door-hardware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/windows-facades</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/windows-facades" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/outdoor-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/outdoor-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/smart-home</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/smart-home" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/electrical</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/electrical" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/hvac</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/hvac" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/plumbing-water</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/plumbing-water" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/construction-materials</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/construction-materials" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/decorative-coatings</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/decorative-coatings" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/wallpaper-textiles</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/wallpaper-textiles" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/pools-spa</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/pools-spa" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/procurement/audio-home-cinema</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/audio-home-cinema" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/brands</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/brands/minotti</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/minotti" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/brands/fendi-casa</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/fendi-casa" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/brands/gessi</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/gessi" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/brands/flos</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/flos" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/brands/blum</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/blum" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/brands/hettich</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/hettich" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ru/brands/hafele</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/hafele" />
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://thewallbuilding.com/ru/estimate</loc>
@@ -910,6 +1522,312 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://thewallbuilding.com/en/procurement</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/premium-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/premium-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/kitchens</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/kitchens" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/lighting</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/lighting" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/sanitaryware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/sanitaryware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/furniture-hardware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/furniture-hardware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/stone-surfaces</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/stone-surfaces" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/ultra-luxury</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/ultra-luxury" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/designer-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/designer-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/dressing-systems</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/dressing-systems" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/home-appliances</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/home-appliances" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/tiles-porcelain</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/tiles-porcelain" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/parquet-flooring</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/parquet-flooring" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/doors-partitions</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/doors-partitions" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/door-hardware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/door-hardware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/windows-facades</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/windows-facades" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/outdoor-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/outdoor-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/smart-home</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/smart-home" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/electrical</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/electrical" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/hvac</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/hvac" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/plumbing-water</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/plumbing-water" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/construction-materials</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/construction-materials" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/decorative-coatings</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/decorative-coatings" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/wallpaper-textiles</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/wallpaper-textiles" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/pools-spa</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/pools-spa" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/procurement/audio-home-cinema</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/audio-home-cinema" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/brands</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/brands/minotti</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/minotti" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/brands/fendi-casa</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/fendi-casa" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/brands/gessi</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/gessi" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/brands/flos</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/flos" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/brands/blum</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/blum" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/brands/hettich</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/hettich" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/en/brands/hafele</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/hafele" />
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://thewallbuilding.com/en/estimate</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/estimate" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/estimate" />
@@ -1223,6 +2141,312 @@
     <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/journal/one-contact-principle" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/journal/one-contact-principle" />
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/premium-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/premium-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/premium-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/kitchens</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/kitchens" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/kitchens" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/lighting</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/lighting" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/lighting" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/sanitaryware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/sanitaryware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/sanitaryware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/furniture-hardware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/furniture-hardware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/furniture-hardware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/stone-surfaces</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/stone-surfaces" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/stone-surfaces" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/ultra-luxury</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/ultra-luxury" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/ultra-luxury" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/designer-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/designer-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/designer-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/dressing-systems</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/dressing-systems" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/dressing-systems" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/home-appliances</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/home-appliances" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/home-appliances" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/tiles-porcelain</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/tiles-porcelain" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/tiles-porcelain" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/parquet-flooring</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/parquet-flooring" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/parquet-flooring" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/doors-partitions</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/doors-partitions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/doors-partitions" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/door-hardware</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/door-hardware" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/door-hardware" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/windows-facades</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/windows-facades" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/windows-facades" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/outdoor-furniture</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/outdoor-furniture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/outdoor-furniture" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/smart-home</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/smart-home" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/smart-home" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/electrical</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/electrical" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/electrical" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/hvac</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/hvac" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/hvac" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/plumbing-water</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/plumbing-water" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/plumbing-water" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/construction-materials</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/construction-materials" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/construction-materials" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/decorative-coatings</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/decorative-coatings" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/decorative-coatings" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/wallpaper-textiles</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/wallpaper-textiles" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/wallpaper-textiles" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/pools-spa</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/pools-spa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/pools-spa" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/procurement/audio-home-cinema</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/procurement/audio-home-cinema" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/procurement/audio-home-cinema" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/brands</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/brands/minotti</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/minotti" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/minotti" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/brands/fendi-casa</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/fendi-casa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/fendi-casa" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/brands/gessi</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/gessi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/gessi" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/brands/flos</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/flos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/flos" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/brands/blum</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/blum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/blum" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/brands/hettich</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/hettich" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/hettich" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thewallbuilding.com/ar/brands/hafele</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/brands/hafele" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/brands/hafele" />
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://thewallbuilding.com/ar/estimate</loc>

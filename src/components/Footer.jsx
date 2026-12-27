@@ -33,7 +33,7 @@ const SERVICE_LINKS = [
   },
   {
     to: '/services/procurement',
-    label: { uk: 'Комплектація обʼєктів', en: 'FF&E Procurement', ru: 'Комплектация объектов', ar: 'توريد وتأثيث المشاريع' },
+    label: { uk: 'Меблювання та комплектація', en: 'Furnishing & Procurement', ru: 'Меблировка и комплектация', ar: 'التأثيث والتوريد المتكامل' },
   },
 ]
 
@@ -104,7 +104,8 @@ export default function Footer() {
     { to: '/projects', label: t('footer.projects') },
     { to: '/team', label: t('footer.ourTeam') },
     { to: '/journal', label: t('footer.journal') },
-    { to: '/services/procurement', label: t('footer.brandsMaterials') },
+    { to: '/procurement', label: t('footer.procurement') },
+    { to: '/brands', label: t('footer.brandsFactories') },
     { to: '/contacts', label: t('nav.contacts') },
   ]
 

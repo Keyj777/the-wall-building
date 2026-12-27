@@ -11,6 +11,7 @@ export const brand = {
 export const nav = [
   { to: '/about', key: 'about' },
   { to: '/services', key: 'services' },
+  { to: '/procurement', key: 'procurement' },
   { to: '/projects', key: 'projects' },
   { to: '/team', key: 'team' },
   { to: '/journal', key: 'journal' },

@@ -13,8 +13,8 @@ const resources = {
   uk: {
     translation: {
       nav: {
-        home: 'Головна', about: 'Про нас', services: 'Послуги', projects: 'Проєкти',
-        team: 'Команда', journal: 'Журнал', brands: 'Бренди та матеріали',
+        home: 'Головна', about: 'Про нас', services: 'Послуги', procurement: 'Комплектація',
+        projects: 'Проєкти', team: 'Команда', journal: 'Журнал', brands: 'Бренди та фабрики',
         estimate: 'Калькулятор', contacts: 'Контакти',
       },
       footer: {
@@ -25,6 +25,8 @@ const resources = {
         projects: 'Проєкти',
         ourTeam: 'Команда',
         journal: 'Журнал',
+        procurement: 'Комплектація',
+        brandsFactories: 'Бренди та фабрики',
         brandsMaterials: 'Бренди та матеріали',
         estimateCta: 'Розрахувати вартість',
         backToTop: 'Догори',
@@ -93,8 +95,8 @@ const resources = {
   en: {
     translation: {
       nav: {
-        home: 'Home', about: 'About', services: 'Services', projects: 'Projects',
-        team: 'Team', journal: 'Journal', brands: 'Brands & Materials',
+        home: 'Home', about: 'About', services: 'Services', procurement: 'Procurement',
+        projects: 'Projects', team: 'Team', journal: 'Journal', brands: 'Brands & Factories',
         estimate: 'Estimate', contacts: 'Contacts',
       },
       footer: {
@@ -105,6 +107,8 @@ const resources = {
         projects: 'Projects',
         ourTeam: 'Our Team',
         journal: 'Journal',
+        procurement: 'Procurement',
+        brandsFactories: 'Brands & Factories',
         brandsMaterials: 'Brands & Materials',
         estimateCta: 'Get an Estimate',
         backToTop: 'Back to top',
@@ -173,8 +177,8 @@ const resources = {
   ru: {
     translation: {
       nav: {
-        home: 'Главная', about: 'О нас', services: 'Услуги', projects: 'Проекты',
-        team: 'Команда', journal: 'Журнал', brands: 'Бренды и материалы',
+        home: 'Главная', about: 'О нас', services: 'Услуги', procurement: 'Комплектация',
+        projects: 'Проекты', team: 'Команда', journal: 'Журнал', brands: 'Бренды и фабрики',
         estimate: 'Калькулятор', contacts: 'Контакты',
       },
       footer: {
@@ -185,6 +189,8 @@ const resources = {
         projects: 'Проекты',
         ourTeam: 'Команда',
         journal: 'Журнал',
+        procurement: 'Комплектация',
+        brandsFactories: 'Бренды и фабрики',
         brandsMaterials: 'Бренды и материалы',
         estimateCta: 'Рассчитать стоимость',
         backToTop: 'Наверх',
@@ -253,8 +259,8 @@ const resources = {
   ar: {
     translation: {
       nav: {
-        home: 'الرئيسية', about: 'من نحن', services: 'الخدمات', projects: 'المشاريع',
-        team: 'الفريق', journal: 'المجلة', brands: 'العلامات والمواد',
+        home: 'الرئيسية', about: 'من نحن', services: 'الخدمات', procurement: 'التوريد والتجهيز',
+        projects: 'المشاريع', team: 'الفريق', journal: 'المجلة', brands: 'العلامات والمصانع',
         estimate: 'حاسبة التكلفة', contacts: 'تواصل معنا',
       },
       footer: {
@@ -265,6 +271,8 @@ const resources = {
         projects: 'معرض المشاريع',
         ourTeam: 'فريق العمل',
         journal: 'المجلة الهندسية',
+        procurement: 'التوريد والتجهيز',
+        brandsFactories: 'العلامات والمصانع',
         brandsMaterials: 'العلامات والمواد',
         estimateCta: 'احسب التكلفة التقديرية',
         backToTop: 'العودة إلى الأعلى',

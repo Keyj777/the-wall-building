@@ -7,10 +7,13 @@ import CTA from '../components/CTA'
 import Seo, { orgJsonLdNode } from '../components/Seo'
 import SectionHead from '../components/SectionHead'
 import ProjectCard from '../components/ProjectCard'
+import BrandCard from '../components/BrandCard'
 import Img from '../components/Img'
 import useLocale from '../hooks/useLocale'
 import { getService, services } from '../data/services'
 import { projects } from '../data/projects'
+import { publishedBrands } from '../data/brands'
+import { getWhatsappUrl } from '../data/site'
 
 const packages = [
   {
@@ -53,7 +56,20 @@ export default function ServiceDetail() {
   if (!raw) return <Navigate to={lp('/services')} replace />
 
   const service = loc(raw)
+  const isProcurement = raw.slug === 'procurement'
+  const relatedBrands = loc(
+    publishedBrands.filter((b) => isProcurement || b.relatedServices.includes(raw.slug)),
+  )
   const others = loc(services.filter((s) => s.slug !== slug).slice(0, 3))
+  const waProcurementHref = getWhatsappUrl(
+    lang,
+    loc({
+      uk: 'Вітаю! Хочу надіслати специфікацію та замовити комплектацію обʼєкта в Дубаї.',
+      en: 'Hello The Wall Building! I would like to share a specification and order turnkey procurement in Dubai.',
+      ru: 'Здравствуйте! Хочу отправить спецификацию и заказать комплектацию объекта под ключ в Дубае.',
+      ar: 'مرحباً فريق The Wall Building، أرغب في إرسال جدول المواصفات وطلب توريد وتأثيث مشروعي في دبي.',
+    }),
+  )
   const crumbs = [{ label: t('nav.services'), to: '/services' }, { label: service.title }]
 
   return (
@@ -171,7 +187,107 @@ export default function ServiceDetail() {
         </div>
       </section>
 
-      <section className="section section--alt">
+      {relatedBrands.length > 0 && (
+        <section className="section section--alt" id={isProcurement ? 'procurement-brands' : 'service-brands'}>
+          <div className="container">
+            <div className="section__top">
+              <SectionHead
+                kicker={loc({
+                  uk: isProcurement ? 'Напрям «Комплектація»' : 'Повʼязана комплектація',
+                  en: isProcurement ? 'Procurement division' : 'Specified manufacturers',
+                  ru: isProcurement ? 'Раздел «Комплектация»' : 'Производители направления',
+                  ar: isProcurement ? 'قسم التوريد والتجهيز' : 'العلامات المرتبطة بالخدمة',
+                })}
+                title={loc({
+                  uk: isProcurement
+                    ? '25 категорій та перевірені виробники'
+                    : 'Виробники, з якими ми працюємо в рамках цієї послуги',
+                  en: isProcurement
+                    ? '25 sourcing categories & architectural houses'
+                    : 'Featured brands for this discipline',
+                  ru: isProcurement
+                    ? 'Каталог комплектации и производители в Дубае'
+                    : 'Производители, интегрируемые в рамках этой услуги',
+                  ar: isProcurement
+                    ? 'كتالوج من 25 فئة وأبرز المصانع العالمية في دبي'
+                    : 'علامات تجارية ننفذها ضمن نطاق هذه الخدمة',
+                })}
+                lead={loc({
+                  uk: isProcurement
+                    ? 'Перегляньте інтерактивний каталог із 25 категорій, знайдіть фабрики за проєктом або завантажте готову специфікацію на розрахунок.'
+                    : 'Підбираємо оригінальну продукцію за вашим проєктом, узгоджуємо інженерні закладні й монтуємо на обʼєкті під єдину гарантію.',
+                  en: isProcurement
+                    ? 'Browse 25 structured product categories, explore verified European factories or submit a CAD/PDF/XLS specification schedule.'
+                    : 'All specified collections are verified directly against construction drawings, MEP rough-ins and turnkey fit-out milestones.',
+                  ru: isProcurement
+                    ? 'Переходите в основной каталог направления «Комплектация»: 25 категорий, умный поиск по брендам и мгновенная отправка спецификации.'
+                    : 'Все позиции согласуются с рабочими чертежами, инженерными закладными и общим графиком строительства под ключ.',
+                  ar: isProcurement
+                    ? 'استعرض كتالوج التوريد والتجهيز بـ 25 فئة مع بحث ذكي وإمكانية رفع جدول المواصفات مباشرة.'
+                    : 'تُنسّق جميع المنتجات مباشرة مع المخططات التنفيذية ونقاط التأسيس الهندسي ضمن جدول التنفيذ الموحد.',
+                })}
+              />
+              <Link className="link-arrow" to={lp('/procurement')}>
+                {loc({
+                  uk: 'Перейти до «Комплектації»',
+                  en: 'Open Procurement catalog',
+                  ru: 'Перейти в раздел «Комплектация»',
+                  ar: 'فتح قسم التوريد والتجهيز',
+                })}{' '}
+                <span aria-hidden="true">→</span>
+              </Link>
+            </div>
+
+            <ul className="brands-grid">
+              {relatedBrands.slice(0, 6).map((b, i) => (
+                <BrandCard
+                  key={b.slug}
+                  brand={b}
+                  to={`/brands/${b.slug}`}
+                  ctaLabel={loc({
+                    uk: 'Специфікація і монтаж',
+                    en: 'Specs & procurement',
+                    ru: 'Подробнее',
+                    ar: 'المواصفات والتوريد',
+                  })}
+                  delay={(i % 3) * 0.06}
+                  variant="procurement"
+                />
+              ))}
+            </ul>
+
+            <div className="service-brands__actions">
+              <Link className="btn btn--accent" to={lp('/procurement')}>
+                {loc({
+                  uk: 'Каталог комплектації · 25 категорій',
+                  en: 'Procurement catalog · 25 categories',
+                  ru: 'Каталог комплектации · 25 категорий',
+                  ar: 'كتالوج التوريد · 25 فئة',
+                })}
+              </Link>
+              <a className="btn btn--outline" href={waProcurementHref} target="_blank" rel="noopener noreferrer">
+                {loc({
+                  uk: 'WhatsApp · Комплектація в Дубаї',
+                  en: 'WhatsApp · Dubai Procurement',
+                  ru: 'WhatsApp · Запрос по комплектации',
+                  ar: 'واتساب · قسم التوريد في دبي',
+                })}
+              </a>
+              <Link className="btn btn--ghost" to={lp('/brands')}>
+                {loc({
+                  uk: 'Усі бренди та фабрики',
+                  en: 'All brands & factories',
+                  ru: 'Все бренды и фабрики',
+                  ar: 'جميع العلامات والمصانع',
+                })}{' '}
+                <span className="btn__arrow" aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
+      <section className={`section${relatedBrands.length > 0 ? '' : ' section--alt'}`}>
         <div className="container">
           <h2 className="detail__related-title">{t('labels.otherServices')}</h2>
           <ul className="services-grid">

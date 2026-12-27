@@ -28,6 +28,9 @@ const ProjectDetail = lazy(() => import('./pages/ProjectDetail'))
 const Team = lazy(() => import('./pages/Team'))
 const Journal = lazy(() => import('./pages/Journal'))
 const JournalPost = lazy(() => import('./pages/JournalPost'))
+const Procurement = lazy(() => import('./pages/Procurement'))
+const Brands = lazy(() => import('./pages/Brands'))
+const BrandDetail = lazy(() => import('./pages/BrandDetail'))
 const Estimate = lazy(() => import('./pages/Estimate'))
 const Guarantees = lazy(() => import('./pages/Guarantees'))
 const Contacts = lazy(() => import('./pages/Contacts'))
@@ -82,6 +85,10 @@ function renderInnerRoutes(prefixed = false) {
       <Route path="team" element={wrap(<Team />)} />
       <Route path="journal" element={wrap(<Journal />)} />
       <Route path="journal/:slug" element={wrap(<JournalPost />)} />
+      <Route path="procurement" element={wrap(<Procurement />)} />
+      <Route path="procurement/:categorySlug" element={wrap(<Procurement />)} />
+      <Route path="brands" element={wrap(<Brands />)} />
+      <Route path="brands/:slug" element={wrap(<BrandDetail />)} />
       <Route path="estimate" element={wrap(<Estimate />)} />
       <Route path="guarantees" element={wrap(<Guarantees />)} />
       <Route path="contacts" element={wrap(<Contacts />)} />
@@ -96,6 +103,11 @@ export default function App() {
   useLenis()
   const location = useLocation()
   const { t } = useTranslation()
+  // Keep Procurement page mounted when switching category filters (/procurement/:slug)
+  const routeKey = location.pathname.replace(
+    /^(\/(?:ua|en|ru|ar))?\/procurement(?:\/.*)?$/,
+    (_, prefix) => `${prefix || ''}/procurement`,
+  )
 
   return (
     <>
@@ -110,7 +122,7 @@ export default function App() {
         <ErrorBoundary>
           <Suspense fallback={<div className="route-fallback" aria-busy="true" />}>
             <AnimatePresence mode="wait">
-              <Routes location={location} key={location.pathname}>
+              <Routes location={location} key={routeKey}>
                 <Route path="/:lang">{renderInnerRoutes(true)}</Route>
                 <Route path="/">{renderInnerRoutes(false)}</Route>
               </Routes>

@@ -2,6 +2,7 @@ import http from 'node:http'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { dispatchTelegramHttp } from '../server/telegram-server.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const DIST = path.resolve(__dirname, '..', 'dist')
@@ -25,8 +26,14 @@ const MIME = {
   '.webmanifest': 'application/manifest+json; charset=utf-8',
 }
 
-const server = http.createServer((req, res) => {
+const server = http.createServer(async (req, res) => {
   const cleanUrl = (req.url || '/').split('?')[0].split('#')[0]
+
+  if (cleanUrl === '/api/telegram') {
+    await dispatchTelegramHttp(req, res)
+    return
+  }
+
   let target = path.join(DIST, cleanUrl)
 
   if (fs.existsSync(target) && fs.statSync(target).isDirectory()) {

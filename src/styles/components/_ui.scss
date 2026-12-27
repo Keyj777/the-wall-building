@@ -277,15 +277,17 @@ html[dir="rtl"] .loader__bar-fill {
 // ── Skip link & route fallback ──────────────────────────────────
 .skip-link {
   position: fixed;
-  top: -60px; inset-inline-start: 16px;
+  top: -120px; inset-inline-start: 16px;
   z-index: 10000;
   padding: 12px 20px;
   border-radius: 0 0 12px 12px;
   background: $accent;
   color: $on-accent;
   font-weight: 600;
-  transition: top 0.3s $ease-out;
-  &:focus { top: 0; }
+  opacity: 0;
+  pointer-events: none;
+  transition: top 0.3s $ease-out, opacity 0.2s;
+  &:focus { top: 0; opacity: 1; pointer-events: auto; }
 }
 .route-fallback { min-height: 60vh; }
 

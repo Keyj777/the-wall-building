@@ -1,0 +1,520 @@
+@use '../abstracts' as *;
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.btn--ghost {
+  color: $ink-2;
+  border: 1px solid $line;
+  background: rgba($bg-3, 0.55);
+
+  &:hover {
+    color: $accent;
+    border-color: $accent;
+    background: rgba($bg-3, 0.9);
+  }
+}
+
+.brand-cta-strip {
+  border-bottom: 1px solid $line;
+  background: rgba($bg-2, 0.94);
+  padding-block: 14px;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    @include mq(md) {
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px 24px;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 22px;
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    min-height: 44px;
+    padding: 11px 20px;
+    font-size: 0.88rem;
+  }
+}
+
+.detail__price--stack {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.brand-turnaround-value {
+  font-size: 1.2rem;
+  line-height: 1.25;
+  text-align: start;
+}
+
+.brands-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: fluid(28, 48);
+
+  @include mq(lg) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__filters {
+    margin-bottom: 0;
+  }
+
+  &__search {
+    width: 100%;
+    @include mq(lg) {
+      width: 280px;
+      flex-shrink: 0;
+    }
+  }
+
+  &__input {
+    min-height: 44px;
+    border-radius: 100px;
+    padding-inline: 18px;
+  }
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+
+  @include mq(md) { grid-template-columns: repeat(2, 1fr); }
+  @include mq(lg) { grid-template-columns: repeat(3, 1fr); }
+}
+
+.brand-card {
+  &__link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border-radius: $radius-lg;
+    border: 1px solid $line;
+    background: $bg-3;
+    overflow: hidden;
+    transition: transform $dur $ease-out, border-color $dur $ease-soft, box-shadow $dur $ease-out;
+
+    &:hover {
+      transform: translateY(-6px);
+      border-color: $line-2;
+      box-shadow: 0 28px 56px rgba(0, 0, 0, 0.45);
+      .brand-card__img { transform: scale(1.04); }
+      .brand-card__arrow { transform: translateX(5px); }
+    }
+  }
+
+  &__media {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: $bg-2;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.9s $ease-out;
+  }
+
+  &__shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba($bg, 0.08) 0%, rgba($bg, 0.12) 45%, rgba($bg, 0.78) 100%);
+  }
+
+  &__index {
+    position: absolute;
+    top: 16px;
+    inset-inline-start: 18px;
+    z-index: 1;
+    font-family: $font-display;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: $accent-2;
+    text-shadow: 0 2px 10px rgba($bg, 0.8);
+  }
+
+  &__cat {
+    position: absolute;
+    inset-inline-end: 16px;
+    bottom: 14px;
+    z-index: 1;
+    padding: 5px 12px;
+    border-radius: 100px;
+    border: 1px solid rgba($ink, 0.18);
+    background: rgba($bg, 0.72);
+    backdrop-filter: blur(8px);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $ink;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 26px 26px 28px;
+  }
+
+  &__origin {
+    font-size: 0.76rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $accent;
+  }
+
+  &__title {
+    margin-top: 10px;
+    font-size: fluid(22, 26);
+  }
+
+  &__text {
+    margin-top: 12px;
+    color: $ink-2;
+    font-size: 0.95rem;
+    flex: 1;
+  }
+
+  &__more {
+    margin-top: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: $accent;
+  }
+
+  &__arrow {
+    display: inline-block;
+    transition: transform $dur $ease-out;
+  }
+}
+
+html[dir="rtl"] .brand-card {
+  &__arrow { transform: scaleX(-1); }
+  &__link:hover &__arrow { transform: translateX(-5px) scaleX(-1); }
+}
+
+.brands-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 36px;
+  border-radius: $radius-lg;
+  border: 1px solid $line;
+  background: $bg-3;
+  color: $ink-2;
+}
+
+.brands-compliance {
+  margin-top: fluid(32, 48);
+  padding: 20px 24px;
+  border-inline-start: 2px solid $accent;
+  border-start-start-radius: 0;
+  border-start-end-radius: $radius;
+  border-end-end-radius: $radius;
+  border-end-start-radius: 0;
+  background: rgba($bg-3, 0.75);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: $ink-2;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+
+  @include mq(sm) { grid-template-columns: repeat(2, 1fr); }
+  @include mq(lg) { grid-template-columns: repeat(4, 1fr); }
+}
+
+.pillar-card {
+  padding: 30px 26px;
+  border-radius: $radius-lg;
+  border: 1px solid $line;
+  background: $bg-3;
+
+  &__num {
+    display: block;
+    font-family: $font-display;
+    font-size: 1.4rem;
+    color: $accent;
+  }
+
+  &__title {
+    margin-top: 14px;
+    font-size: 1.25rem;
+  }
+
+  &__text {
+    margin-top: 10px;
+    font-size: 0.93rem;
+    color: $ink-2;
+  }
+}
+
+.brand-section-title {
+  margin-top: 16px;
+  font-size: fluid(26, 40);
+}
+
+.brand-lead {
+  margin-top: 18px;
+}
+
+.brand-prose {
+  margin-top: 16px;
+  color: $ink-2;
+  max-width: 62ch;
+}
+
+.collection-grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+
+  @include mq(md) { grid-template-columns: repeat(2, 1fr); }
+}
+
+.collection-card {
+  padding: 26px 24px;
+  border-radius: $radius-lg;
+  border: 1px solid $line;
+  background: $bg-3;
+
+  &__top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  &__num {
+    font-family: $font-display;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: $accent;
+  }
+
+  &__focus {
+    font-size: 0.74rem;
+    color: $muted;
+    letter-spacing: 0.04em;
+  }
+
+  &__title {
+    margin-top: 12px;
+    font-size: 1.2rem;
+  }
+
+  &__text {
+    margin-top: 10px;
+    color: $ink-2;
+    font-size: 0.92rem;
+  }
+}
+
+.brand-aside-actions {
+  display: grid;
+  gap: 10px;
+
+  .btn {
+    min-height: 44px;
+  }
+}
+
+.brand-aside-note {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid $line;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: $muted;
+}
+
+.brand-gallery-caption {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 14px;
+  z-index: 1;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: rgba($bg, 0.8);
+  backdrop-filter: blur(8px);
+  color: $ink;
+  font-size: 0.82rem;
+  pointer-events: none;
+}
+
+.brand-gallery-note {
+  margin-top: 18px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: $muted;
+}
+
+.gallery__item {
+  position: relative;
+}
+
+.brand-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: fluid(40, 64);
+
+  @include mq(lg) {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.spec-list {
+  margin-top: 28px;
+  border-top: 1px solid $line;
+}
+
+.spec-item {
+  padding: 20px 0;
+  border-bottom: 1px solid $line;
+
+  &__title {
+    font-size: 1.15rem;
+    color: $accent;
+  }
+
+  &__text {
+    margin-top: 8px;
+    color: $ink-2;
+    font-size: 0.95rem;
+  }
+}
+
+.space-list {
+  margin-top: 28px;
+  display: grid;
+  gap: 16px;
+}
+
+.space-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 22px 24px;
+  border-radius: $radius-lg;
+  border: 1px solid $line;
+  background: $bg-3;
+
+  &__dot {
+    color: $accent;
+    font-size: 0.8rem;
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+
+  &__title {
+    font-size: 1.18rem;
+  }
+
+  &__text {
+    margin-top: 8px;
+    color: $ink-2;
+    font-size: 0.94rem;
+  }
+}
+
+.brand-projects-sub {
+  margin-top: fluid(48, 84);
+}
+
+.brand-inquiry {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: fluid(32, 56);
+
+  @include mq(lg) {
+    grid-template-columns: 1fr 1.05fr;
+    align-items: start;
+  }
+
+  &__copy .section-head {
+    margin-bottom: 24px;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 12px;
+
+    .btn {
+      min-height: 44px;
+    }
+  }
+
+  &__form {
+    padding: fluid(24, 38);
+    border-radius: $radius-lg;
+    border: 1px solid $line-2;
+    background: $bg-3;
+  }
+}
+
+.service-brands__actions {
+  margin-top: fluid(28, 40);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 14px;
+
+  .btn {
+    min-height: 46px;
+  }
+}
+
+#catalog-inquiry,
+#brand-inquiry,
+#procurement-brands,
+#service-brands {
+  scroll-margin-top: 96px;
+}

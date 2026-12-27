@@ -18,6 +18,9 @@ import ProjectDetail from './pages/ProjectDetail'
 import Team from './pages/Team'
 import Journal from './pages/Journal'
 import JournalPost from './pages/JournalPost'
+import Procurement from './pages/Procurement'
+import Brands from './pages/Brands'
+import BrandDetail from './pages/BrandDetail'
 import Estimate from './pages/Estimate'
 import Guarantees from './pages/Guarantees'
 import Contacts from './pages/Contacts'
@@ -26,6 +29,8 @@ import NotFound from './pages/NotFound'
 import { services } from './data/services'
 import { projects } from './data/projects'
 import { posts } from './data/journal'
+import { procurementCategories } from './data/procurementCategories'
+import { publishedBrands } from './data/brands'
 import { URL_LANGS, URL_TO_I18N, buildLocalePath, syncDocumentLocale } from './lib/locale'
 
 function renderInnerRoutes() {
@@ -40,6 +45,10 @@ function renderInnerRoutes() {
       <Route path="team" element={<Team />} />
       <Route path="journal" element={<Journal />} />
       <Route path="journal/:slug" element={<JournalPost />} />
+      <Route path="procurement" element={<Procurement />} />
+      <Route path="procurement/:categorySlug" element={<Procurement />} />
+      <Route path="brands" element={<Brands />} />
+      <Route path="brands/:slug" element={<BrandDetail />} />
       <Route path="estimate" element={<Estimate />} />
       <Route path="guarantees" element={<Guarantees />} />
       <Route path="contacts" element={<Contacts />} />
@@ -61,6 +70,10 @@ export function getPrerenderRoutes() {
     { path: '/team', priority: '0.7' },
     { path: '/journal', priority: '0.7' },
     ...posts.map((p) => ({ path: `/journal/${p.slug}`, priority: '0.6' })),
+    { path: '/procurement', priority: '0.9' },
+    ...procurementCategories.map((c) => ({ path: `/procurement/${c.slug}`, priority: '0.8' })),
+    { path: '/brands', priority: '0.8' },
+    ...publishedBrands.map((b) => ({ path: `/brands/${b.slug}`, priority: '0.7' })),
     { path: '/estimate', priority: '0.8' },
     { path: '/guarantees', priority: '0.6' },
     { path: '/contacts', priority: '0.7' },

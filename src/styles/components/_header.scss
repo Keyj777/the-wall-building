@@ -71,8 +71,8 @@
   }
   &__logo-dot { color: $accent; margin-left: 1px; }
 
-  &__nav { display: flex; align-items: center; gap: clamp(14px, 2vw, 28px); }
-  &__list { display: flex; gap: clamp(10px, 1.35vw, 22px); }
+  &__nav { display: flex; align-items: center; gap: clamp(10px, 1.4vw, 22px); }
+  &__list { display: flex; gap: clamp(6px, 0.95vw, 18px); }
 
   &__link {
     position: relative;
@@ -82,7 +82,7 @@
     min-width: 44px;
     min-height: 44px;
     font-weight: 500;
-    font-size: clamp(0.84rem, 0.72rem + 0.16vw, 0.95rem);
+    font-size: clamp(0.81rem, 0.72rem + 0.12vw, 0.94rem);
     color: $ink-2;
     white-space: nowrap;
     touch-action: manipulation;
@@ -128,7 +128,7 @@
     &__actions { gap: 0; }
   }
 
-  @include mq-down(lg) {
+  @media (max-width: 1199px) {
     &.header--open {
       background: transparent;
       backdrop-filter: none;
@@ -193,7 +193,7 @@
     span:nth-child(2) { opacity: 0; }
     span:nth-child(3) { top: 21px; transform: rotate(-45deg); }
   }
-  @include mq-down(lg) { display: block; }
+  @media (max-width: 1199px) { display: block; }
 }
 
 html[dir="rtl"] .header__link::after {
@@ -202,9 +202,9 @@ html[dir="rtl"] .header__link::after {
 
 html[lang="ar"] .header__link {
   letter-spacing: 0;
-  font-size: clamp(0.9rem, 0.78rem + 0.18vw, 1rem);
+  font-size: clamp(0.86rem, 0.74rem + 0.14vw, 0.96rem);
 
-  @include mq-down(lg) {
+  @media (max-width: 1199px) {
     font-size: clamp(1.35rem, 4.5vw, 1.65rem);
   }
 }

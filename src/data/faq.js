@@ -392,22 +392,22 @@ export const faq = [
     paragraphs: {
       ru: [
         ['Да. Мы предоставляем услуги полной комплектации объектов мебелью, освещением, сантехникой, отделочными материалами, фурнитурой и предметами интерьера.'],
-        ['Благодаря доступу к европейским фабрикам и поставщикам мы можем предложить индивидуальные условия закупки и специальные цены на продукцию премиальных брендов в рамках направления ', { text: 'Brands & Materials', to: '/services/procurement' }, '.'],
+        ['Благодаря доступу к европейским фабрикам и поставщикам мы можем предложить индивидуальные условия закупки и специальные цены на продукцию премиальных брендов в рамках направления ', { text: 'Комплектация', to: '/procurement' }, ' и ', { text: 'Бренды и фабрики', to: '/brands' }, '.'],
         ['Мы сопровождаем процесс от подбора и согласования продукции до организации поставки, ', { text: 'установки мебели', to: '/services/furniture' }, ' и финальной комплектации объекта.'],
       ],
       en: [
         ['Yes. We deliver complete FF&E procurement — sourcing furniture, lighting, sanitaryware, architectural finishes, hardware, and interior decor.'],
-        ['With direct access to European factories and suppliers, we arrange bespoke purchasing terms and preferred pricing on luxury brands via our ', { text: 'Brands & Materials', to: '/services/procurement' }, ' procurement program.'],
+        ['With direct access to European factories and suppliers, we arrange bespoke purchasing terms and preferred pricing via our ', { text: 'Procurement catalog', to: '/procurement' }, ' and ', { text: 'Brands & Factories', to: '/brands' }, '.'],
         ['We oversee every step from product specification and approval to logistics, ', { text: 'custom furniture installation', to: '/services/furniture' }, ', and final styling.'],
       ],
       uk: [
         ['Так. Ми надаємо послуги повної комплектації обʼєктів меблями, освітленням, сантехнікою, оздоблювальними матеріалами, фурнітурою та предметами інтерʼєру.'],
-        ['Завдяки доступу до європейських фабрик і постачальників ми можемо запропонувати індивідуальні умови закупівлі та спеціальні ціни на продукцію преміальних брендів у напрямі ', { text: 'Brands & Materials', to: '/services/procurement' }, '.'],
+        ['Завдяки доступу до європейських фабрик і постачальників ми можемо запропонувати індивідуальні умови закупівлі та спеціальні ціни на продукцію преміальних брендів у напрямі ', { text: 'Комплектація', to: '/procurement' }, ' та ', { text: 'Бренди і фабрики', to: '/brands' }, '.'],
         ['Ми супроводжуємо процес від підбору та погодження продукції до організації постачання, ', { text: 'встановлення меблів', to: '/services/furniture' }, ' та фінальної комплектації обʼєкта.'],
       ],
       ar: [
         ['نعم، نوفر خدمة تأثيث وتجهيز متكاملة (FF&E) تشمل الأثاث، والإضاءة المعمارية، والأدوات الصحية، ومواد التشطيب، والإكسسوارات، وقطع الديكور.'],
-        ['وبفضل شبكتنا المباشرة مع المصانع والموردين الأوروبيين، نتيح شروط شراء تفضيلية على أرقى الدور العالمية ضمن برنامج ', { text: 'العلامات والمواد (Brands & Materials)', to: '/services/procurement' }, '.'],
+        ['وبفضل شبكتنا المباشرة مع المصانع والموردين الأوروبيين، نتيح شروط شراء تفضيلية على أرقى الدور العالمية ضمن قسم ', { text: 'التوريد والتجهيز', to: '/procurement' }, ' ودليل ', { text: 'العلامات والمصانع', to: '/brands' }, '.'],
         ['ونشرف على المسار كاملاً من المواصفات والاعتماد وحتى الشحن والتخليص الجمركي و', { text: 'تركيب الأثاث', to: '/services/furniture' }, ' والتنسيق النهائي بالموقع.'],
       ],
     },
