@@ -5,6 +5,7 @@ import PageWrap from '../components/PageWrap'
 import Img from '../components/Img'
 import Reveal from '../components/Reveal'
 import BrandCard from '../components/BrandCard'
+import { BrandPlateSprite } from '../components/BrandVisualPlate'
 import SpecificationModal from '../components/SpecificationModal'
 import Seo, { orgJsonLdNode } from '../components/Seo'
 import useLocale from '../hooks/useLocale'
@@ -197,6 +198,7 @@ export default function Procurement() {
   }
 
   const pagePath = activeCategory ? `/procurement/${activeCategory.slug}` : '/procurement'
+  const canonicalHomeUrl = `${SITE_URL}${urlLang === 'en' ? '/' : lp('/')}`
   const canonicalUrl = `${SITE_URL}${lp(pagePath)}`
   const seoTitle = activeCategory ? activeCategory.seoTitle : meta.seo.title
   const seoDescription = activeCategory ? activeCategory.seoDescription : meta.seo.description
@@ -215,13 +217,13 @@ export default function Procurement() {
         description: seoDescription,
         url: canonicalUrl,
         inLanguage: lang,
-        isPartOf: { '@type': 'WebSite', name: 'The Wall Building', url: `${SITE_URL}${lp('/')}` },
+        isPartOf: { '@type': 'WebSite', name: 'The Wall Building', url: canonicalHomeUrl },
         about: orgJsonLdNode,
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: t('labels.crumbHome'), item: `${SITE_URL}${lp('/')}` },
+          { '@type': 'ListItem', position: 1, name: t('labels.crumbHome'), item: canonicalHomeUrl },
           { '@type': 'ListItem', position: 2, name: navLabel, item: `${SITE_URL}${lp('/procurement')}` },
           ...(activeCategory
             ? [{ '@type': 'ListItem', position: 3, name: activeCategory.title, item: canonicalUrl }]
@@ -267,6 +269,7 @@ export default function Procurement() {
 
   return (
     <PageWrap>
+      <BrandPlateSprite />
       <Seo
         title={seoTitle}
         description={seoDescription}
@@ -447,7 +450,7 @@ export default function Procurement() {
                           className="procurement-cat__img"
                           src={cat.image}
                           alt={cat.title}
-                          sizes="(min-width:1024px) 33vw, 50vw"
+                          sizes="(min-width:1280px) 384px, (min-width:1024px) 29vw, (min-width:640px) 44vw, calc(100vw - 42px)"
                           eager={expandedCats || isSearching}
                           style={cat.imagePosition ? { objectPosition: cat.imagePosition } : undefined}
                         />
@@ -578,6 +581,7 @@ export default function Procurement() {
                   delay={(i % 3) * 0.05}
                   variant="procurement"
                   headingTag={brandCardHeadingTag}
+                  useSprite
                 />
               ))}
             </ul>

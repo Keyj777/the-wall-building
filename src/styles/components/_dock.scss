@@ -1,0 +1,137 @@
+@use '../abstracts' as *;
+
+// ── Floating dock ───────────────────────────────────────────────
+.dock {
+  position: fixed;
+  right: calc(32px + env(safe-area-inset-right));
+  bottom: calc(32px + env(safe-area-inset-bottom));
+  z-index: 7000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  direction: ltr;
+  transition: bottom 300ms ease-in-out;
+
+  @include mq-down(md) {
+    right: calc(16px + env(safe-area-inset-right));
+    bottom: calc(20px + env(safe-area-inset-bottom));
+
+    // Lift cleanly above the mobile cookie banner using its measured dynamic height.
+    body.cookie-open & {
+      bottom: calc(max(10px, env(safe-area-inset-bottom)) + var(--twb-cookie-h, 136px) + 14px);
+    }
+  }
+
+  // Lift cleanly when cookie banner is open on tablet widths so expanded menu never overlaps it.
+  @media (min-width: $bp-md) and (max-width: 1199px) {
+    body.cookie-open & {
+      bottom: calc(18px + env(safe-area-inset-bottom) + var(--twb-cookie-h, 96px) + 14px);
+    }
+  }
+
+  &__btn {
+    position: relative;
+    width: 54px;
+    height: 54px;
+    min-width: 54px;
+    min-height: 54px;
+    flex-shrink: 0;
+    padding: 0;
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid #D2BD89;
+    background: rgba(28, 28, 34, 0.75);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    color: #D2BD89;
+    line-height: 0;
+    box-shadow: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      background-color 300ms ease-in-out,
+      color 300ms ease-in-out,
+      border-color 300ms ease-in-out,
+      transform 300ms ease-in-out;
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        background-color: #D2BD89;
+        border-color: #D2BD89;
+        color: #151519;
+        transform: scale(1.04);
+      }
+    }
+
+    &:active {
+      transform: scale(0.96);
+      transition-duration: 150ms;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #D2BD89;
+      outline-offset: 3px;
+    }
+  }
+
+  &__icon {
+    width: 22px;
+    height: 22px;
+    display: block;
+    flex-shrink: 0;
+  }
+
+  &__top-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  &__menu {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  &__menu-items {
+    position: absolute;
+    right: calc(100% + 12px);
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dock,
+  .dock__btn {
+    transition-duration: 0.001ms !important;
+  }
+
+  .dock__btn:hover,
+  .dock__btn:active {
+    transform: none;
+  }
+}
+
+// Keep floating buttons pinned bottom-right in Arabic RTL with unmirrored icons.
+html[dir="rtl"] .dock {
+  right: calc(32px + env(safe-area-inset-right));
+  left: auto;
+  direction: ltr;
+
+  @include mq-down(md) {
+    right: calc(16px + env(safe-area-inset-right));
+    left: auto;
+  }
+
+  .dock__icon {
+    transform: none;
+  }
+}

@@ -2,53 +2,71 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <!-- Meta Pixel Stub + Non-Blocking Deferred Loader (preserves PageView & conversion events without blocking LCP/TBT) -->
+    <!-- Meta Pixel Stub + Consent-Aware Non-Blocking Deferred Loader (preserves PageView & conversion events without blocking LCP/TBT) -->
     <script>
     !function(f,b,e,v,n,t,s){
+      var declined=false;
+      try{declined=f.localStorage&&f.localStorage.getItem('cookie-consent')==='declined';}catch(err){}
       if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
-      function injectPixel(){
+      var evs=['pointerdown','touchstart','keydown','scroll'];
+      function cleanup(){
+        evs.forEach(function(ev){f.removeEventListener(ev,injectPixel,{passive:!0});});
+      }
+      function injectPixel(force){
+        try{if(!force&&f.localStorage&&f.localStorage.getItem('cookie-consent')==='declined')return;}catch(err){}
         if(f.__twbPxLoaded)return;f.__twbPxLoaded=1;
+        cleanup();
         t=b.createElement(e);t.async=!0;t.src=v;
         s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);
       }
-      ['pointerdown','touchstart','keydown','scroll'].forEach(function(ev){
-        f.addEventListener(ev,injectPixel,{once:!0,passive:!0});
-      });
-      f.addEventListener('load',function(){
-        if('requestIdleCallback' in f){f.requestIdleCallback(injectPixel,{timeout:5500});}
-        else{f.setTimeout(injectPixel,4800);}
-      },{once:!0});
+      f.__twbLoadPixel=function(){injectPixel(true);};
+      if(!declined){
+        evs.forEach(function(ev){f.addEventListener(ev,injectPixel,{once:!0,passive:!0});});
+        f.addEventListener('load',function(){f.setTimeout(injectPixel,4500);},{once:!0});
+      }
     }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init','1789198265410934');
-    fbq('track','PageView');
+    try{
+      if(window.localStorage&&window.localStorage.getItem('cookie-consent')==='declined'){
+        fbq('consent','revoke');
+      }else{
+        window.__twbPxInited=1;
+        fbq('init','1789198265410934');
+        fbq('track','PageView');
+      }
+    }catch(err){
+      window.__twbPxInited=1;
+      fbq('init','1789198265410934');
+      fbq('track','PageView');
+    }
     </script>
     <!-- End Meta Pixel Code -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#0d0d10" />
 
-    <title>The Wall Building — Luxury Construction &amp; Renovation in Dubai</title>
-    <meta data-rh="true" name="description" content="Premium villa construction, renovation and bespoke interiors. From concept to turnkey delivery." />
+    <title>The Wall Building — Turnkey Villa Construction &amp; Design in Dubai</title>
+    <meta data-rh="true" name="description" content="Turnkey construction, renovation, architectural fit-out and bespoke interiors for luxury villas and residences in Dubai &amp; Europe." />
 
     <!-- Open Graph / Twitter (English default for root link; subpages override via react-helmet-async with data-rh deduplication) -->
     <meta data-rh="true" property="og:type" content="website" />
     <meta data-rh="true" property="og:site_name" content="The Wall Building" />
     <meta data-rh="true" property="og:locale" content="en_AE" />
     <meta data-rh="true" property="og:url" content="https://thewallbuilding.com/" />
-    <meta data-rh="true" property="og:title" content="The Wall Building — Luxury Construction &amp; Renovation in Dubai" />
-    <meta data-rh="true" property="og:description" content="Premium villa construction, renovation and bespoke interiors. From concept to turnkey delivery." />
+    <meta data-rh="true" property="og:title" content="The Wall Building — Turnkey Villa Construction &amp; Design in Dubai" />
+    <meta data-rh="true" property="og:description" content="Turnkey construction, renovation, architectural fit-out and bespoke interiors for luxury villas and residences in Dubai &amp; Europe." />
     <meta data-rh="true" property="og:image" content="https://thewallbuilding.com/img/og-thewallbuilding-dubai.jpg" />
     <meta data-rh="true" property="og:image:width" content="1200" />
     <meta data-rh="true" property="og:image:height" content="630" />
     <meta data-rh="true" property="og:image:type" content="image/jpeg" />
-    <meta data-rh="true" property="og:image:alt" content="The Wall Building — Luxury Construction &amp; Renovation in Dubai" />
+    <meta data-rh="true" property="og:image:alt" content="The Wall Building — Turnkey Villa Construction &amp; Design in Dubai" />
     <meta data-rh="true" name="twitter:card" content="summary_large_image" />
-    <meta data-rh="true" name="twitter:title" content="The Wall Building — Luxury Construction &amp; Renovation in Dubai" />
-    <meta data-rh="true" name="twitter:description" content="Premium villa construction, renovation and bespoke interiors. From concept to turnkey delivery." />
+    <meta data-rh="true" name="twitter:title" content="The Wall Building — Turnkey Villa Construction &amp; Design in Dubai" />
+    <meta data-rh="true" name="twitter:description" content="Turnkey construction, renovation, architectural fit-out and bespoke interiors for luxury villas and residences in Dubai &amp; Europe." />
     <meta data-rh="true" name="twitter:image" content="https://thewallbuilding.com/img/og-thewallbuilding-dubai.jpg" />
 
     <link data-rh="true" rel="canonical" href="https://thewallbuilding.com/" />
+    <!-- twb-dev-hero-preload -->
     <script>
       if (/^(?:\/(?:ua|ru|en|ar))?\/?(?:index\.html)?$/i.test(location.pathname)) {
         [
@@ -83,6 +101,7 @@
         });
       }
     </script>
+    <!-- /twb-dev-hero-preload -->
     <link rel="preload" as="image" type="image/svg+xml" href="/img/brand-emblem.svg" />
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg?v=3" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="%BASE_URL%favicon-32x32.png?v=3" />
@@ -95,6 +114,7 @@
     <div id="twb-early-loader" aria-hidden="true"></div>
     <script>
       (function(){
+        try{if(!window.localStorage||!localStorage.getItem('cookie-consent'))document.body.classList.add('cookie-open');}catch(e){}
         var el=document.getElementById('twb-early-loader');
         if(!el)return;
         try{

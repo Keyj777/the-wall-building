@@ -64,15 +64,26 @@ export default function Seo({
   const explicitInfo = path ? extractLocaleRoute(path) : null
 
   const canonicalPath = (() => {
-    if (explicitInfo?.isPrefixed) return buildLocalePath(explicitInfo.basePath, explicitInfo.prefix)
-    if (routeInfo.isPrefixed) return buildLocalePath(explicitInfo?.basePath || routeInfo.basePath, routeInfo.prefix)
+    if (explicitInfo?.isPrefixed) {
+      return explicitInfo.prefix === 'en' && explicitInfo.basePath === '/'
+        ? '/'
+        : buildLocalePath(explicitInfo.basePath, explicitInfo.prefix)
+    }
+    if (routeInfo.isPrefixed) {
+      const base = explicitInfo?.basePath || routeInfo.basePath
+      return routeInfo.prefix === 'en' && base === '/'
+        ? '/'
+        : buildLocalePath(base, routeInfo.prefix)
+    }
     const raw = explicitInfo?.basePath || routeInfo.basePath || '/'
     // Legacy unprefixed subpages consolidate cleanly onto /en/... rather than creating duplicate canonicals.
     return raw === '/' ? '/' : buildLocalePath(raw, 'en')
   })()
 
-  const isLegacyUnprefixedSubpage = !routeInfo.isPrefixed && !explicitInfo?.isPrefixed && canonicalPath !== '/'
   const basePathForAlternates = explicitInfo?.basePath || routeInfo.basePath || '/'
+  const isLegacyUnprefixedSubpage = !routeInfo.isPrefixed && !explicitInfo?.isPrefixed && canonicalPath !== '/'
+  const isDuplicateEnHome = routeInfo.isPrefixed && routeInfo.prefix === 'en' && basePathForAlternates === '/'
+  const shouldNoIndex = isLegacyUnprefixedSubpage || isDuplicateEnHome
   const resolvedAlternates =
     alternates === false
       ? []
@@ -80,17 +91,17 @@ export default function Seo({
         ? alternates
         : buildHreflangAlternates(basePathForAlternates)
 
-  // Keep root URL distinct for Global/Dubai social sharing vs /en/ localized route.
-  const isUnprefixedHome = !routeInfo.isPrefixed && canonicalPath === '/'
+  // Keep root English home (and /en/ mirror) synchronized with unified Global/Dubai title & description.
+  const isCanonicalRootHome = canonicalPath === '/'
   const fullTitle = title
     ? title.includes('The Wall Building')
       ? title
       : `${title} — The Wall Building`
-    : isUnprefixedHome
+    : isCanonicalRootHome
       ? ROOT_HOME_TITLE
       : DEFAULT_TITLES[activeLang] || DEFAULT_TITLES.en
 
-  const desc = description || (isUnprefixedHome ? ROOT_HOME_DESC : DEFAULT_DESCRIPTIONS[activeLang] || DEFAULT_DESCRIPTIONS.en)
+  const desc = description || (isCanonicalRootHome ? ROOT_HOME_DESC : DEFAULT_DESCRIPTIONS[activeLang] || DEFAULT_DESCRIPTIONS.en)
   const url = canonicalPath === '/' || canonicalPath === '' ? `${SITE}/` : `${SITE}${canonicalPath}`
   const img = image && image.startsWith('http') ? image : `${SITE}${image || '/img/og-thewallbuilding-dubai.jpg'}`
 
@@ -102,7 +113,7 @@ export default function Seo({
   )
 
   if (!hasBreadcrumbSchema && Array.isArray(crumbs) && crumbs.length > 0) {
-    const homeHref = routeInfo.isPrefixed ? buildLocalePath('/', routeInfo.prefix) : '/'
+    const homeHref = routeInfo.isPrefixed && routeInfo.prefix !== 'en' ? buildLocalePath('/', routeInfo.prefix) : '/'
     const listItems = [
       {
         '@type': 'ListItem',
@@ -133,7 +144,7 @@ export default function Seo({
     <Helmet htmlAttributes={{ lang: activeLang, dir: effectiveDir }}>
       <title>{fullTitle}</title>
       <meta name="description" content={desc} />
-      {isLegacyUnprefixedSubpage && <meta name="robots" content="noindex, follow" />}
+      {shouldNoIndex && <meta name="robots" content="noindex, follow" />}
       <link rel="canonical" href={url} />
       {resolvedAlternates.map((alt) => (
         <link

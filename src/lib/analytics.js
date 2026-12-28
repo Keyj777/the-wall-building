@@ -40,6 +40,15 @@ export function trackContactClick(channel, surface = 'site') {
 }
 
 export function initAnalytics() {
+  if (typeof window !== 'undefined' && typeof window.fbq === 'function') {
+    window.fbq('consent', 'grant')
+    if (!window.__twbPxInited) {
+      window.__twbPxInited = 1
+      window.fbq('init', '1789198265410934')
+      window.fbq('track', 'PageView')
+    }
+    if (typeof window.__twbLoadPixel === 'function') window.__twbLoadPixel()
+  }
   if (loaded) return
   const plausible = import.meta.env.VITE_PLAUSIBLE_DOMAIN
   const ga = import.meta.env.VITE_GA_ID
@@ -63,5 +72,11 @@ export function initAnalytics() {
     window.gtag = gtag
     gtag('js', new Date())
     gtag('config', ga)
+  }
+}
+
+export function revokeAnalytics() {
+  if (typeof window !== 'undefined' && typeof window.fbq === 'function') {
+    window.fbq('consent', 'revoke')
   }
 }

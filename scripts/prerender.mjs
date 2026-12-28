@@ -1,13 +1,55 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
-import { buildHreflangAlternates, buildLocalePath, SITE_URL } from '../src/lib/locale.js'
+import * as sass from 'sass'
+import { buildHreflangAlternates, SITE_URL } from '../src/lib/locale.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 const OUT_DIR_NAME = process.env.PRERENDER_OUT_DIR || 'dist'
 const DIST = path.join(ROOT, OUT_DIR_NAME)
 const DIST_SSR = path.join(ROOT, 'dist-ssr')
+
+const HOME_HERO_PRELOADS = [
+  '<link rel="preload" as="image" type="image/avif" media="(max-width: 767px) and (orientation: portrait)" imagesrcset="/img/hero-palm-villa-mobile-9x16-v2-480.avif 480w, /img/hero-palm-villa-mobile-9x16-v2-768.avif 768w, /img/hero-palm-villa-mobile-9x16-v2-1125.avif 1125w" imagesizes="100vw" fetchpriority="high" />',
+  '<link rel="preload" as="image" type="image/avif" media="(min-width: 768px) and (max-width: 1199px) and (orientation: portrait)" imagesrcset="/img/hero-palm-villa-tablet-3x4-v2-900.avif 900w, /img/hero-palm-villa-tablet-3x4-v2-1200.avif 1200w, /img/hero-palm-villa-tablet-3x4-v2-1500.avif 1500w" imagesizes="100vw" fetchpriority="high" />',
+  '<link rel="preload" as="image" type="image/avif" media="(min-width: 1200px), (orientation: landscape)" imagesrcset="/img/hero-palm-villa-1200-v1.avif 1200w, /img/hero-palm-villa-1440-v1.avif 1440w, /img/hero-palm-villa-1920-v1.avif 1920w, /img/hero-palm-villa-2000-v1.avif 2000w" imagesizes="100vw" fetchpriority="high" />',
+]
+
+function compileCriticalCssVariants() {
+  const baseModules = [
+    "@use 'src/styles/abstracts';",
+    "@use 'src/styles/base/fonts';",
+    "@use 'src/styles/base/reset';",
+    "@use 'src/styles/base/typography';",
+    "@use 'src/styles/base/layout';",
+    "@use 'src/styles/components/buttons';",
+    "@use 'src/styles/components/header';",
+    "@use 'src/styles/components/ui';",
+    "@use 'src/styles/components/dock';",
+  ]
+  const compile = (extra) =>
+    sass.compileString([...baseModules, ...extra].join('\n'), {
+      style: 'compressed',
+      quietDeps: true,
+      loadPaths: [ROOT],
+    }).css
+
+  return {
+    home: compile(["@use 'src/styles/components/home-hero';"]),
+    procurement: compile(["@use 'src/styles/components/procurement-hero';"]),
+    brands: compile(["@use 'src/styles/components/page-hero';", "@use 'src/styles/components/brand-cta';"]),
+    page: compile(["@use 'src/styles/components/page-hero';"]),
+  }
+}
+
+function pickCriticalVariant(basePath = '/') {
+  const clean = basePath === '/' ? '/' : String(basePath).replace(/\/+$/, '')
+  if (clean === '/') return 'home'
+  if (clean === '/procurement' || clean.startsWith('/procurement/')) return 'procurement'
+  if (clean === '/brands' || clean.startsWith('/brands/')) return 'brands'
+  return 'page'
+}
 
 function stripFallbackHeadTags(html) {
   return html
@@ -16,9 +58,10 @@ function stripFallbackHeadTags(html) {
     .replace(/<meta[^>]*data-rh="true"[^>]*>\s*/gi, '')
     .replace(/<link[^>]*data-rh="true"[^>]*>\s*/gi, '')
     .replace(/<!-- Open Graph \/ Twitter[\s\S]*?-->\s*/i, '')
+    .replace(/<!-- twb-dev-hero-preload -->[\s\S]*?<!-- \/twb-dev-hero-preload -->\s*/i, '')
 }
 
-function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet, preloadedBrand }) {
+function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet, preloadedBrand, criticalCss }) {
   const htmlAttrs = helmet?.htmlAttributes?.toString() || `lang="${i18nLang}" dir="${i18nLang === 'ar' ? 'rtl' : 'ltr'}"`
   const headParts = [
     helmet?.title?.toString() || '',
@@ -26,7 +69,6 @@ function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet
     helmet?.link?.toString() || '',
     helmet?.script?.toString() || '',
   ]
-  void basePath
 
   // Preload only the active language's primary WOFF2 font subset cleanly.
   if (i18nLang === 'ar') {
@@ -40,12 +82,17 @@ function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet
     headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-latin.woff2" crossorigin />')
   }
 
-  // Extract above-the-fold PageHero or ProcurementHero AVIF srcset for immediate inner-route LCP discovery.
-  const pageHeroMatch = appHtml.match(/<div class="(?:page-hero__media|procurement-hero__bg)">[\s\S]*?<source[^>]+type="image\/avif"[^>]+srcSet="([^"]+)"[\s\S]*?<\/div>/i)
-  if (pageHeroMatch?.[1]) {
-    headParts.push(
-      `<link rel="preload" as="image" type="image/avif" imagesrcset="${pageHeroMatch[1]}" imagesizes="100vw" fetchpriority="high" />`,
-    )
+  // Emit static responsive HomeHero AVIF preloads directly in HTML for immediate preload-scanner discovery.
+  if (basePath === '/') {
+    headParts.push(...HOME_HERO_PRELOADS)
+  } else {
+    // Extract above-the-fold PageHero or ProcurementHero AVIF srcset for immediate inner-route LCP discovery.
+    const pageHeroMatch = appHtml.match(/<div class="(?:page-hero__media|procurement-hero__media)"[^>]*>[\s\S]*?<source[^>]+type="image\/avif"[^>]+srcSet="([^"]+)"[\s\S]*?<\/div>/i)
+    if (pageHeroMatch?.[1]) {
+      headParts.push(
+        `<link rel="preload" as="image" type="image/avif" imagesrcset="${pageHeroMatch[1]}" imagesizes="100vw" fetchpriority="high" />`,
+      )
+    }
   }
 
   const headMarkup = headParts.filter(Boolean).join('\n    ')
@@ -54,6 +101,13 @@ function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet
     : ''
 
   let out = templateClean
+  if (criticalCss) {
+    out = out.replace(
+      /<link\s+rel="stylesheet"\s+crossorigin\s+href="([^"]+\.css)"\s*\/?>/i,
+      `<style id="twb-critical">${criticalCss}</style>\n    <link rel="preload" as="style" crossorigin href="$1" onload="this.onload=null;this.rel='stylesheet'" />\n    <noscript><link rel="stylesheet" crossorigin href="$1" /></noscript>`,
+    )
+  }
+  out = out
     .replace('<html>', `<html ${htmlAttrs}>`)
     .replace('</head>', `    ${headMarkup}\n  </head>`)
     .replace('<div id="root"></div>', `<div id="root">${appHtml}</div>${brandJsonScript}`)
@@ -99,12 +153,10 @@ async function main() {
     throw new Error(`Missing ${templatePath}. Run vite build before prerender.`)
   }
 
+  const criticalVariants = compileCriticalCssVariants()
   const rawTemplate = fs.readFileSync(templatePath, 'utf-8')
   const templateClean = stripFallbackHeadTags(rawTemplate)
-  const manifestPath = path.join(DIST, '.vite/manifest.json')
-  const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) : null
 
-  // Save clean SPA 404 shell (using root default English head before overwriting index.html)
   const entryPath = path.join(DIST_SSR, 'entry-prerender.js')
   const ssr = await import(pathToFileURL(entryPath).href)
   const { targets } = ssr.getPrerenderRoutes()
@@ -114,6 +166,7 @@ async function main() {
 
   for (const route of targets) {
     const { appHtml, helmet, preloadedBrand } = await ssr.render(route.url, route.i18nLang)
+    const criticalCss = criticalVariants[pickCriticalVariant(route.basePath)] || criticalVariants.page
     const html = buildPageHtml(templateClean, {
       url: route.url,
       basePath: route.basePath,
@@ -121,7 +174,7 @@ async function main() {
       appHtml,
       helmet,
       preloadedBrand,
-      manifest,
+      criticalCss,
     })
 
     const outFile = routeToFilePath(route.url)
@@ -131,7 +184,7 @@ async function main() {
     if (route.prefix === 'ar') arCount += 1
   }
 
-  // Write 404.html fallback using root template (with pre-rendered NotFound or root shell)
+  // Write 404.html fallback using root template
   fs.copyFileSync(path.join(DIST, 'index.html'), path.join(DIST, '404.html'))
 
   // Write multilingual sitemap.xml to dist/ (and public/ on standard production builds only)
@@ -154,7 +207,7 @@ async function main() {
   }
 
   const sitemapCount = targets.filter((t) => t.inSitemap).length
-  console.log(`Prerendered ${renderedCount} static HTML pages (${arCount} /ar/* RTL pages).`)
+  console.log(`Prerendered ${renderedCount} static HTML pages (${arCount} /ar/* RTL pages). Critical CSS home=${Buffer.byteLength(criticalVariants.home)}B, procurement=${Buffer.byteLength(criticalVariants.procurement)}B, brands=${Buffer.byteLength(criticalVariants.brands)}B.`)
   console.log(`Generated sitemap.xml with ${sitemapCount} localized URLs + mutual hreflang links.`)
 }
 

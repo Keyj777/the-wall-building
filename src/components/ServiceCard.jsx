@@ -16,7 +16,7 @@ export default function ServiceCard({ service, index = 0, headingTag = 'h3' }) {
             className="service-card__img"
             src={service.image}
             alt={service.title}
-            sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw"
+            sizes="(min-width:1280px) 384px, (min-width:1024px) 29vw, (min-width:768px) 44vw, calc(100vw - 42px)"
             style={service.imagePosition ? { objectPosition: service.imagePosition } : undefined}
           />
           <div className="service-card__shade" />

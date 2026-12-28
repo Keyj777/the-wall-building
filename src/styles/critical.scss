@@ -1,0 +1,16 @@
+// Above-the-fold critical CSS inlined at prerender time so FCP/LCP never block on the full stylesheet.
+@use 'abstracts';
+
+@use 'base/fonts';
+@use 'base/reset';
+@use 'base/typography';
+@use 'base/layout';
+
+@use 'components/buttons';
+@use 'components/header';
+@use 'components/home-hero';
+@use 'components/page-hero';
+@use 'components/procurement-hero';
+@use 'components/brand-cta';
+@use 'components/ui';
+@use 'components/dock';

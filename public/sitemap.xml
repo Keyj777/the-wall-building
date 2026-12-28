@@ -4,7 +4,7 @@
     <loc>https://thewallbuilding.com/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/" />
     <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/" />
     <priority>1.0</priority>
@@ -13,7 +13,7 @@
     <loc>https://thewallbuilding.com/ua/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/" />
     <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/" />
     <priority>1.0</priority>
@@ -2335,7 +2335,7 @@
     <loc>https://thewallbuilding.com/ru/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/" />
     <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/" />
     <priority>1.0</priority>
@@ -4654,15 +4654,6 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://thewallbuilding.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/" />
-    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/" />
-    <priority>1.0</priority>
-  </url>
-  <url>
     <loc>https://thewallbuilding.com/en/about</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/about" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/about" />
@@ -6979,7 +6970,7 @@
     <loc>https://thewallbuilding.com/ar/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://thewallbuilding.com/ua/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://thewallbuilding.com/ru/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/en/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://thewallbuilding.com/" />
     <xhtml:link rel="alternate" hreflang="ar-AE" href="https://thewallbuilding.com/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thewallbuilding.com/" />
     <priority>1.0</priority>

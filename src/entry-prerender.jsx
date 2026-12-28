@@ -96,7 +96,7 @@ export function getPrerenderRoutes() {
     })
   }
 
-  // All 4 indexable language trees (/ua, /ru, /en, /ar)
+  // All 4 indexable language trees (/ua, /ru, /en, /ar); /en/ home defers to canonical `/`
   for (const prefix of URL_LANGS) {
     const i18nLang = URL_TO_I18N[prefix]
     for (const r of baseRoutes) {
@@ -106,7 +106,7 @@ export function getPrerenderRoutes() {
         prefix,
         i18nLang,
         priority: r.priority,
-        inSitemap: true,
+        inSitemap: !(prefix === 'en' && r.path === '/'),
       })
     }
   }
