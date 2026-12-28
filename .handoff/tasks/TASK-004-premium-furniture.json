@@ -1,0 +1,29 @@
+{
+  "task_id": "TASK-004-premium-furniture",
+  "project": "the-wall-building",
+  "trusted_owner": "Keyj777",
+  "author": "chatgpt-codex",
+  "mode": "implementation",
+  "branch": "integration/agent-bridge",
+  "goal": "TASK-004 — проверить текущий статус Premium Furniture и завершить локальную интеграцию фотографий 34 производителей без публикации.",
+  "instructions": [
+    "Сначала проверь уже выполненную работу и активные задачи на Mac. Не запускай дублирующую интеграцию, сохрани параллельные изменения SEO и 25 категорий.",
+    "Сообщи статус до и после работы. Сколько из 34 карточек установлено? Какой фотографии не хватает? Сколько из 34 Desktop Hero и 34 Mobile Hero установлено? Завершена ли оптимизация WebP и AVIF и визуальная проверка ПК и МВ?",
+    "Если работа не завершена, продолжай TASK-004. Источники только для чтения — фотографии из Downloads/Premium Furniture : 01-Cards, 02-Hero-Desktop и 03-Hero-Mobile с тем же префиксом. Не трогай оригиналы, таблицы и посторонние файлы. Проверь дубликаты, сопоставь визуально все 34 бренда, неоднозначные позиции и пропуски перечисли отдельно без подмен.",
+    "Карточки 1200×750, Hero Desktop 21:9, Mobile 3:4, адаптивные WebP и AVIF через picture/media. Сохрани дизайн и функциональность. Проверь кадрирование, загрузку только нужного Hero, все страницы, переходы и F5 на EN/RU/UA/AR, RTL, Console и Network, 320×568, 375×667, 390×844, 430×932, 768×1024, 1024×768, 1440×900, 1920×1080.",
+    "Покажи скриншоты каталога и страниц на ПК и МВ, оставь рабочую локальную ссылку для просмотра. Передай таблицу по брендам, результаты тестов и блокеры через .handoff/reports/TASK-004-premium-furniture.md, скриншоты через .handoff/screenshots/TASK-004-premium-furniture/, обнови статус через bridge. Ничего не публикуй на production."
+  ],
+  "allowed_paths": [
+    "src/",
+    "public/img/brands/",
+    "scripts/optimize-images.mjs",
+    ".handoff/"
+  ],
+  "forbidden_actions": [
+    "deploy",
+    "modify_main",
+    "modify_production",
+    "modify_originals"
+  ],
+  "created_at": "2026-12-28T13:19:19.321Z"
+}
