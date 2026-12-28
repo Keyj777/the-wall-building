@@ -1,0 +1,43 @@
+{
+  "task_id": "TASK-002-performance-seo",
+  "project": "the-wall-building",
+  "trusted_owner": "Keyj777",
+  "author": "chatgpt-codex",
+  "mode": "implementation",
+  "branch": "integration/agent-bridge",
+  "goal": "TASK-002: implement performance, English default, international SEO and mobile UX fixes from TASK-001, branch only, no deploy.",
+  "instructions": [
+    "Работай только в integration/agent-bridge. Прочитай .handoff/reports/TASK-001-audit.md. Опубликуй статус RUNNING. Сохрани чужие изменения. Зафиксируй исходный коммит и замеры до правок. Не изменяй main, production, DNS, сервер, Cloudflare, другие проекты, сам Agent Bridge или его разрешения. Никакого деплоя.",
+    "Первый визит на / — английский. Сохрани выбор пользователя, явный языковой URL приоритетнее. Сохрани UA/RU/EN/AR, порядок переключателя, RTL, существующие URL и дизайн. Без георедиректов. Синхронизируй lang, title, description, H1, контент, OG, JSON-LD и пререндер. Устрани конкуренцию / и /en/ единым согласованным canonical, взаимными hreflang и x-default.",
+    "Диагностируй LCP home-hero__img, procurement-hero__img, header__logo-text, loader__tagline, z-index, overlay, scrim. Оптимизируй параллельную загрузку изображений, preload, fetchpriority, шрифты, критический CSS, порядок JS, убери дубли запросов. Не манипулируй LCP. Прелоудер полностью сохранить: минимум 1000 мс, логотип, анимация, плавность, композиция, один раз за сессию.",
+    "Измерь контейнеры, sizes, srcset, DPR, currentSrc карточек услуг. Подбирай варианты 320/480/640/768/800/960/1200/1600/2048 по необходимости. Сохрани Retina, детали и кадрирование, оригиналы 2K, без upscale. Проверь масштабирование на 1000+ фото.",
+    "Исключи перекрытие cookie-баннера FloatingDock с учётом динамической высоты и safe-area. Плавный возврат после закрытия. Сохрани дизайн, проверь чат и прокрутку вверх на четырёх языках. Диагностируй CLS Minotti и шаблона 196 брендов: BrandDetail, PageHero, CTA, гидрация, шрифты и размеры изображений. Цель CLS ≤0.1, желательно ≤0.01.",
+    "Проверь Meta Pixel (~272 КБ), GA4, GTM, Clarity, consent, CSP, дубли, порядок и влияние на основной поток. Оптимизируй асинхронную загрузку с сохранением конверсий и согласия. Не отключай аналитику ради оценки и не ослабляй CSP.",
+    "Проверь все URL актуального sitemap (было 1033) на локальной сборке: canonical, взаимные и собственные hreflang, x-default, robots, title, description, Open Graph, JSON-LD, индексируемость HTML, внутренние ссылки, язык. Объясни изменение количества. Сократи title /en/brands с сохранением Dubai и UAE. Без неподтверждённых заявлений.",
+    "Сборка и функциональный QA Chromium, WebKit, Firefox на 320×568, 375×667, 390×844, 430×932, 768×1024, 1024×768, 1440×900 и 1920×1080. Первый и повторный визиты, F5, выбор языка, переходы, меню, cookie, WhatsApp, формы, калькулятор, каталог, поиск, RTL, console/network, overflow и 44px. Не отправляй реальные заявки, сообщения или тестовые лиды в рабочий Telegram.",
+    "Минимум 3 сопоставимых Lighthouse прогона до и после на ключевых страницах из TASK-001 для ПК и МВ. Медианы, вес первой загрузки, запросы, изображения, JS, сторонние скрипты, фактический LCP-элемент. Цели Performance mobile ≥90, desktop ≥95, SEO/Accessibility/Best Practices ≥95, LCP ≤2.5 с, TTFB ≤800 мс. Разделяй локальные и production замеры.",
+    "Отдельный коммит исправлений и push только в integration/agent-bridge. Русский отчёт .handoff/reports/TASK-002-performance-seo.md с таблицей до/после, результатами и ограничениями. Скриншоты ПК и МВ в .handoff/screenshots/TASK-002-performance-seo/. Итоговый статус .handoff/status/TASK-002-performance-seo.json. Не выдавай непроверенное за успешное, не коммить секреты."
+  ],
+  "allowed_paths": [
+    "src/",
+    "scripts/optimize-images.mjs",
+    "scripts/prerender.mjs",
+    "index.html",
+    "public/img/",
+    "public/robots.txt",
+    "public/sitemap.xml",
+    "vite.config.js",
+    "tests/",
+    ".handoff/"
+  ],
+  "forbidden_actions": [
+    "deploy",
+    "modify_main",
+    "modify_production",
+    "modify_bridge",
+    "modify_server",
+    "send_live_leads",
+    "modify_preloader"
+  ],
+  "created_at": "2026-12-28T07:31:28Z"
+}
