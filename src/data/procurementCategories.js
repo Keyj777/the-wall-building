@@ -1,7 +1,7 @@
 /**
  * Centralized 25-category Procurement catalog architecture (4 languages: uk, ru, en, ar).
  * First 6 categories are displayed initially on /procurement; all 25 expand inline smoothly.
- * Each category uses a distinct temporary interior/project image from public/img/ for local preview.
+ * Each category uses its dedicated Flow-generated image in /img/procurement/categories/.
  */
 
 export const procurementMeta = {
@@ -128,8 +128,8 @@ export const procurementCategories = [
     code: '01',
     slug: 'premium-furniture',
     isPrimary: true,
-    image: '/img/palm-jumeirah-1.jpg',
-    imagePosition: '50% 48%',
+    image: '/img/procurement/categories/premium-furniture.jpg',
+    imagePosition: '50% 52%',
     title: {
       uk: 'Преміальні меблі',
       en: 'Premium Furniture',
@@ -172,8 +172,8 @@ export const procurementCategories = [
     code: '02',
     slug: 'kitchens',
     isPrimary: true,
-    image: '/img/palm-jumeirah-9.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/kitchens.jpg',
+    imagePosition: '50% 52%',
     title: {
       uk: 'Кухні',
       en: 'Kitchens',
@@ -216,8 +216,8 @@ export const procurementCategories = [
     code: '03',
     slug: 'lighting',
     isPrimary: true,
-    image: '/img/hero-interior.jpg',
-    imagePosition: '50% 42%',
+    image: '/img/procurement/categories/lighting.jpg',
+    imagePosition: '50% 38%',
     title: {
       uk: 'Освітлення',
       en: 'Lighting',
@@ -260,8 +260,8 @@ export const procurementCategories = [
     code: '04',
     slug: 'sanitaryware',
     isPrimary: true,
-    image: '/img/palm-jumeirah-5.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/sanitaryware.jpg',
+    imagePosition: '50% 44%',
     title: {
       uk: 'Сантехніка',
       en: 'Sanitaryware',
@@ -304,8 +304,8 @@ export const procurementCategories = [
     code: '05',
     slug: 'furniture-hardware',
     isPrimary: true,
-    image: '/img/palm-jumeirah-2.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/furniture-hardware.jpg',
+    imagePosition: '50% 42%',
     title: {
       uk: 'Меблева фурнітура',
       en: 'Furniture Hardware',
@@ -348,8 +348,8 @@ export const procurementCategories = [
     code: '06',
     slug: 'stone-surfaces',
     isPrimary: true,
-    image: '/img/palm-jumeirah-12.jpg',
-    imagePosition: '50% 50%',
+    image: '/img/procurement/categories/stone-surfaces.jpg',
+    imagePosition: '50% 54%',
     title: {
       uk: 'Камінь та поверхні',
       en: 'Stone & Surfaces',
@@ -393,8 +393,8 @@ export const procurementCategories = [
     code: '07',
     slug: 'ultra-luxury',
     isPrimary: false,
-    image: '/img/int-12.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/ultra-luxury.jpg',
+    imagePosition: '50% 56%',
     title: {
       uk: 'Меблі класу Ultra Luxury',
       en: 'Ultra Luxury Furniture',
@@ -437,7 +437,7 @@ export const procurementCategories = [
     code: '08',
     slug: 'designer-furniture',
     isPrimary: false,
-    image: '/img/palm-jumeirah-10.jpg',
+    image: '/img/procurement/categories/designer-furniture.jpg',
     imagePosition: '50% 48%',
     title: {
       uk: 'Дизайнерські меблі',
@@ -481,8 +481,8 @@ export const procurementCategories = [
     code: '09',
     slug: 'dressing-systems',
     isPrimary: false,
-    image: '/img/palm-jumeirah-4.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/dressing-systems.jpg',
+    imagePosition: '50% 46%',
     title: {
       uk: 'Гардеробні системи',
       en: 'Dressing Systems',
@@ -525,8 +525,8 @@ export const procurementCategories = [
     code: '10',
     slug: 'home-appliances',
     isPrimary: false,
-    image: '/img/int-4.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/home-appliances.jpg',
+    imagePosition: '50% 46%',
     title: {
       uk: 'Побутова техніка',
       en: 'Home Appliances',
@@ -569,8 +569,8 @@ export const procurementCategories = [
     code: '11',
     slug: 'tiles-porcelain',
     isPrimary: false,
-    image: '/img/palm-jumeirah-6.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/tiles-porcelain.jpg',
+    imagePosition: '50% 50%',
     title: {
       uk: 'Плитка та керамограніт',
       en: 'Tiles & Porcelain',
@@ -613,8 +613,8 @@ export const procurementCategories = [
     code: '12',
     slug: 'parquet-flooring',
     isPrimary: false,
-    image: '/img/int-11.jpg',
-    imagePosition: '50% 60%',
+    image: '/img/procurement/categories/parquet-flooring.jpg',
+    imagePosition: '50% 52%',
     title: {
       uk: 'Паркет і підлогові покриття',
       en: 'Parquet & Flooring',
@@ -657,8 +657,8 @@ export const procurementCategories = [
     code: '13',
     slug: 'doors-partitions',
     isPrimary: false,
-    image: '/img/int-2.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/doors-partitions.jpg',
+    imagePosition: '50% 46%',
     title: {
       uk: 'Двері та перегородки',
       en: 'Doors & Partitions',
@@ -701,8 +701,8 @@ export const procurementCategories = [
     code: '14',
     slug: 'door-hardware',
     isPrimary: false,
-    image: '/img/com-coworking.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/door-hardware.jpg',
+    imagePosition: '50% 48%',
     title: {
       uk: 'Дверна фурнітура',
       en: 'Door Hardware',
@@ -745,8 +745,8 @@ export const procurementCategories = [
     code: '15',
     slug: 'windows-facades',
     isPrimary: false,
-    image: '/img/int-10.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/windows-facades.jpg',
+    imagePosition: '50% 48%',
     title: {
       uk: 'Віконні та фасадні системи',
       en: 'Windows & Facade Systems',
@@ -789,8 +789,8 @@ export const procurementCategories = [
     code: '16',
     slug: 'outdoor-furniture',
     isPrimary: false,
-    image: '/img/hero-wide.jpg',
-    imagePosition: '50% 50%',
+    image: '/img/procurement/categories/outdoor-furniture.jpg',
+    imagePosition: '50% 54%',
     title: {
       uk: 'Вуличні меблі',
       en: 'Outdoor Furniture',
@@ -833,8 +833,8 @@ export const procurementCategories = [
     code: '17',
     slug: 'smart-home',
     isPrimary: false,
-    image: '/img/palm-jumeirah-3.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/smart-home.jpg',
+    imagePosition: '50% 48%',
     title: {
       uk: 'Розумний дім',
       en: 'Smart Home',
@@ -877,8 +877,8 @@ export const procurementCategories = [
     code: '18',
     slug: 'electrical',
     isPrimary: false,
-    image: '/img/com-office1.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/electrical.jpg',
+    imagePosition: '50% 50%',
     title: {
       uk: 'Електрика та електроустановчі вироби',
       en: 'Electrical & Wiring Devices',
@@ -921,8 +921,8 @@ export const procurementCategories = [
     code: '19',
     slug: 'hvac',
     isPrimary: false,
-    image: '/img/service-engineering-v1.jpg',
-    imagePosition: '48% 50%',
+    image: '/img/procurement/categories/hvac.jpg',
+    imagePosition: '52% 36%',
     title: {
       uk: 'Кондиціонування та вентиляція',
       en: 'HVAC & Ventilation',
@@ -965,7 +965,7 @@ export const procurementCategories = [
     code: '20',
     slug: 'plumbing-water',
     isPrimary: false,
-    image: '/img/com-office2.jpg',
+    image: '/img/procurement/categories/plumbing-water.jpg',
     imagePosition: '50% 45%',
     title: {
       uk: 'Водопостачання та водовідведення',
@@ -1009,8 +1009,8 @@ export const procurementCategories = [
     code: '21',
     slug: 'construction-materials',
     isPrimary: false,
-    image: '/img/hero-construction.jpg',
-    imagePosition: '50% 50%',
+    image: '/img/procurement/categories/construction-materials.jpg',
+    imagePosition: '50% 48%',
     title: {
       uk: 'Будівельні матеріали',
       en: 'Construction Materials',
@@ -1053,7 +1053,7 @@ export const procurementCategories = [
     code: '22',
     slug: 'decorative-coatings',
     isPrimary: false,
-    image: '/img/int-3.jpg',
+    image: '/img/procurement/categories/decorative-coatings.jpg',
     imagePosition: '50% 45%',
     title: {
       uk: 'Декоративні покриття',
@@ -1097,8 +1097,8 @@ export const procurementCategories = [
     code: '23',
     slug: 'wallpaper-textiles',
     isPrimary: false,
-    image: '/img/palm-jumeirah-7.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/wallpaper-textiles.jpg',
+    imagePosition: '52% 48%',
     title: {
       uk: 'Шпалери та текстиль',
       en: 'Wallpaper & Textiles',
@@ -1141,8 +1141,8 @@ export const procurementCategories = [
     code: '24',
     slug: 'pools-spa',
     isPrimary: false,
-    image: '/img/hero-house.jpg',
-    imagePosition: '50% 45%',
+    image: '/img/procurement/categories/pools-spa.jpg',
+    imagePosition: '52% 54%',
     title: {
       uk: 'Басейни та SPA',
       en: 'Pools & SPA',
@@ -1185,8 +1185,8 @@ export const procurementCategories = [
     code: '25',
     slug: 'audio-home-cinema',
     isPrimary: false,
-    image: '/img/office-principal.jpg',
-    imagePosition: '50% 48%',
+    image: '/img/procurement/categories/audio-home-cinema.jpg',
+    imagePosition: '52% 48%',
     title: {
       uk: 'Аудіосистеми та домашні кінотеатри',
       en: 'Audio & Home Cinema',
