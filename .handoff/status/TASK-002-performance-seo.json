@@ -1,0 +1,13 @@
+{
+  "task_id": "TASK-002-performance-seo",
+  "status": "RUNNING",
+  "updated_at": "2026-12-28T07:31:35Z",
+  "started_at": "2026-12-28T07:31:35Z",
+  "completed_at": "",
+  "branch": "integration/agent-bridge",
+  "task_sha256": "b3eace0987bd96d5b0cbbafceba8bcfdb61f1334cfd79df86ecb9468648a7219",
+  "commit_sha": "edf998b03f292f53e2b88fb486a424134809b2cc",
+  "conversation_id": "a9bfdc21-a309-4347-aadd-4491d9e647f0",
+  "runner": "antigravity-sidecar",
+  "reason": "Dispatched to Antigravity Conversations API"
+}
