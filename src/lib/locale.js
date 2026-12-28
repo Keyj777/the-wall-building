@@ -150,13 +150,17 @@ export function syncDocumentLocale(lang) {
 }
 
 export function getSavedLtrLang() {
-  if (typeof sessionStorage !== 'undefined') {
-    const s = sessionStorage.getItem('twb_last_ltr_lang')
-    if (s && LTR_I18N_LANGS.includes(s)) return s
-  }
-  if (typeof localStorage !== 'undefined') {
-    const l = localStorage.getItem('lang')
-    if (l && LTR_I18N_LANGS.includes(l)) return l
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      const s = sessionStorage.getItem('twb_last_ltr_lang')
+      if (s && LTR_I18N_LANGS.includes(s)) return s
+    }
+    if (typeof localStorage !== 'undefined') {
+      const l = localStorage.getItem('lang')
+      if (l && LTR_I18N_LANGS.includes(l)) return l
+    }
+  } catch {
+    // Ignore restricted storage contexts
   }
   return 'en'
 }

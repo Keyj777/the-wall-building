@@ -16,10 +16,14 @@ export default function LanguageToggle({ className = '' }) {
   const lang = normalizeI18nLang(i18n.language)
 
   const switchLang = (targetCode) => {
-    if (targetCode !== 'ar' && typeof sessionStorage !== 'undefined') {
-      sessionStorage.setItem('twb_last_ltr_lang', targetCode)
-    } else if (lang !== 'ar' && typeof sessionStorage !== 'undefined') {
-      sessionStorage.setItem('twb_last_ltr_lang', lang)
+    try {
+      if (targetCode !== 'ar' && typeof sessionStorage !== 'undefined') {
+        sessionStorage.setItem('twb_last_ltr_lang', targetCode)
+      } else if (lang !== 'ar' && typeof sessionStorage !== 'undefined') {
+        sessionStorage.setItem('twb_last_ltr_lang', lang)
+      }
+    } catch {
+      // Ignore restricted storage contexts
     }
 
     const { isPrefixed, basePath } = extractLocaleRoute(location.pathname)

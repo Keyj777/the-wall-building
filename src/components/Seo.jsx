@@ -50,6 +50,8 @@ export default function Seo({
   htmlLang,
   dir,
   alternates,
+  robots,
+  canonical = true,
   crumbs,
   jsonLd,
 }) {
@@ -84,6 +86,8 @@ export default function Seo({
   const isLegacyUnprefixedSubpage = !routeInfo.isPrefixed && !explicitInfo?.isPrefixed && canonicalPath !== '/'
   const isDuplicateEnHome = routeInfo.isPrefixed && routeInfo.prefix === 'en' && basePathForAlternates === '/'
   const shouldNoIndex = isLegacyUnprefixedSubpage || isDuplicateEnHome
+  const metaRobots = robots || (shouldNoIndex ? 'noindex, follow' : '')
+  const gscVerification = (import.meta.env.VITE_GSC_VERIFICATION || '').trim()
   const resolvedAlternates =
     alternates === false
       ? []
@@ -144,8 +148,9 @@ export default function Seo({
     <Helmet htmlAttributes={{ lang: activeLang, dir: effectiveDir }}>
       <title>{fullTitle}</title>
       <meta name="description" content={desc} />
-      {shouldNoIndex && <meta name="robots" content="noindex, follow" />}
-      <link rel="canonical" href={url} />
+      {gscVerification && canonical && <meta name="google-site-verification" content={gscVerification} />}
+      {metaRobots && <meta name="robots" content={metaRobots} />}
+      {canonical && <link rel="canonical" href={url} />}
       {resolvedAlternates.map((alt) => (
         <link
           key={alt.hreflang}
@@ -157,7 +162,7 @@ export default function Seo({
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content="The Wall Building" />
       <meta property="og:locale" content={ogLocale} />
-      <meta property="og:url" content={url} />
+      {canonical && <meta property="og:url" content={url} />}
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={desc} />
       <meta property="og:image" content={img} />

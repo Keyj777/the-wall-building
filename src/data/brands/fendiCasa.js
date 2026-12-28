@@ -32,10 +32,13 @@ const fendiCasa = {
     ru: '14–20 недель под проект',
     ar: '14–20 أسبوعاً لدورة التنفيذ الكاملة',
   },
-  heroImage: '/img/palm-jumeirah-7.jpg',
-  heroPosition: '50% 48%',
-  cardImage: '/img/int-12.jpg',
-  cardPosition: '50% 50%',
+  heroImage: '/img/brands/fendi-casa/hero-desktop.webp',
+  heroPosition: '50% 44%',
+  heroMobileImage: '/img/brands/fendi-casa/hero-mobile.webp',
+  heroMobilePosition: '50% 44%',
+  cardImage: '/img/brands/fendi-casa/card.webp',
+  cardPosition: '50% 55%',
+  imageStatus: 'task004_verified',
   seo: {
     uk: {
       title: 'Комплектація вілл меблями Fendi Casa у Дубаї — підбір і монтаж',

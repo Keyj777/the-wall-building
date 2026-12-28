@@ -1,6 +1,7 @@
 import { useState } from 'react'
-import { useParams, Link, Navigate } from 'react-router-dom'
+import { useParams, Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import NotFound from './NotFound'
 import PageWrap from '../components/PageWrap'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
@@ -21,7 +22,7 @@ export default function ProjectDetail() {
   const { slug } = useParams()
   const [lb, setLb] = useState(null)
   const raw = getProject(slug)
-  if (!raw) return <Navigate to={lp('/projects')} replace />
+  if (!raw) return <NotFound />
 
   const project = loc(raw)
   const idx = projects.findIndex((p) => p.slug === slug)

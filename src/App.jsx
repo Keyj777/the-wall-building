@@ -1,5 +1,5 @@
 import { Suspense, useEffect, useLayoutEffect } from 'react'
-import { Routes, Route, useLocation, useParams } from 'react-router-dom'
+import { Routes, Route, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import useLenis from './hooks/useLenis'
@@ -12,11 +12,14 @@ import BlueprintGrid from './components/BlueprintGrid'
 import CookieConsent from './components/CookieConsent'
 import FloatingDock from './components/FloatingDock'
 import {
+  URL_LANGS,
   extractLocaleRoute,
   getSavedLtrLang,
-  normalizeUrlLang,
   syncDocumentLocale,
 } from './lib/locale'
+import { trackPageView } from './lib/analytics'
+import Home from './pages/Home'
+import NotFound from './pages/NotFound'
 import {
   PageAbout,
   PageBrandDetail,
@@ -24,11 +27,9 @@ import {
   PageContacts,
   PageEstimate,
   PageGuarantees,
-  PageHome,
   PageJournal,
   PageJournalPost,
   PageLegal,
-  PageNotFound,
   PageProcurement,
   PageProjectDetail,
   PageProjects,
@@ -37,8 +38,7 @@ import {
   PageTeam,
 } from './lib/routePreload'
 
-// Preloadable route components — initial mount resolves before render (0 CLS) while keeping route splitting.
-const Home = PageHome
+// Preloadable route components — initial mount resolves before render (0 CLS) while keeping heavy sub-routes split; Home & NotFound stay inline in entry to keep homepage immune to WRS chunk aborts.
 const About = PageAbout
 const Services = PageServices
 const ServiceDetail = PageServiceDetail
@@ -54,12 +54,11 @@ const Estimate = PageEstimate
 const Guarantees = PageGuarantees
 const Contacts = PageContacts
 const Legal = PageLegal
-const NotFound = PageNotFound
 
 const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect
 
 function LocaleRouteSync() {
-  const { pathname } = useLocation()
+  const { pathname, search } = useLocation()
   const { i18n } = useTranslation()
 
   const applySync = () => {
@@ -82,37 +81,35 @@ function LocaleRouteSync() {
 
   useIsomorphicLayoutEffect(applySync, [pathname, i18n])
 
+  useEffect(() => {
+    const { i18nLang } = extractLocaleRoute(pathname)
+    trackPageView(`${pathname}${search}`, i18nLang || i18n.language)
+  }, [pathname, search, i18n.language])
+
   return null
 }
 
-function PrefixedPage({ element }) {
-  const { lang } = useParams()
-  if (!normalizeUrlLang(lang)) return <NotFound />
-  return element
-}
-
-function renderInnerRoutes(prefixed = false) {
-  const wrap = (el) => (prefixed ? <PrefixedPage element={el} /> : el)
+function renderInnerRoutes() {
   return (
     <>
-      <Route index element={wrap(<Home />)} />
-      <Route path="about" element={wrap(<About />)} />
-      <Route path="services" element={wrap(<Services />)} />
-      <Route path="services/:slug" element={wrap(<ServiceDetail />)} />
-      <Route path="projects" element={wrap(<Projects />)} />
-      <Route path="projects/:slug" element={wrap(<ProjectDetail />)} />
-      <Route path="team" element={wrap(<Team />)} />
-      <Route path="journal" element={wrap(<Journal />)} />
-      <Route path="journal/:slug" element={wrap(<JournalPost />)} />
-      <Route path="procurement" element={wrap(<Procurement />)} />
-      <Route path="procurement/:categorySlug" element={wrap(<Procurement />)} />
-      <Route path="brands" element={wrap(<Brands />)} />
-      <Route path="brands/:slug" element={wrap(<BrandDetail />)} />
-      <Route path="estimate" element={wrap(<Estimate />)} />
-      <Route path="guarantees" element={wrap(<Guarantees />)} />
-      <Route path="contacts" element={wrap(<Contacts />)} />
-      <Route path="privacy" element={wrap(<Legal kind="privacy" />)} />
-      <Route path="cookies" element={wrap(<Legal kind="cookies" />)} />
+      <Route index element={<Home />} />
+      <Route path="about" element={<About />} />
+      <Route path="services" element={<Services />} />
+      <Route path="services/:slug" element={<ServiceDetail />} />
+      <Route path="projects" element={<Projects />} />
+      <Route path="projects/:slug" element={<ProjectDetail />} />
+      <Route path="team" element={<Team />} />
+      <Route path="journal" element={<Journal />} />
+      <Route path="journal/:slug" element={<JournalPost />} />
+      <Route path="procurement" element={<Procurement />} />
+      <Route path="procurement/:categorySlug" element={<Procurement />} />
+      <Route path="brands" element={<Brands />} />
+      <Route path="brands/:slug" element={<BrandDetail />} />
+      <Route path="estimate" element={<Estimate />} />
+      <Route path="guarantees" element={<Guarantees />} />
+      <Route path="contacts" element={<Contacts />} />
+      <Route path="privacy" element={<Legal kind="privacy" />} />
+      <Route path="cookies" element={<Legal kind="cookies" />} />
       <Route path="*" element={<NotFound />} />
     </>
   )
@@ -142,8 +139,12 @@ export default function App() {
           <Suspense fallback={<div className="route-fallback" aria-busy="true" />}>
             <AnimatePresence mode="wait">
               <Routes location={location} key={routeKey}>
-                <Route path="/:lang">{renderInnerRoutes(true)}</Route>
-                <Route path="/">{renderInnerRoutes(false)}</Route>
+                {URL_LANGS.map((prefix) => (
+                  <Route key={prefix} path={`/${prefix}`}>
+                    {renderInnerRoutes()}
+                  </Route>
+                ))}
+                <Route path="/">{renderInnerRoutes()}</Route>
               </Routes>
             </AnimatePresence>
           </Suspense>

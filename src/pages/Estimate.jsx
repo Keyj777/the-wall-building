@@ -1,11 +1,11 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import PageWrap from '../components/PageWrap'
 import PageHero from '../components/PageHero'
 import Seo from '../components/Seo'
 import Reveal from '../components/Reveal'
 import useLocale from '../hooks/useLocale'
-import { trackEvent, trackContactClick } from '../lib/analytics'
+import { trackCalculatorComplete, trackCalculatorStart, trackQuoteRequest } from '../lib/analytics'
 
 // Rates are in USD per m² (base, "standard" finish, turnkey scope).
 const types = [
@@ -32,6 +32,8 @@ export default function Estimate() {
   const [area, setArea] = useState(150)
   const [finish, setFinish] = useState('standard')
   const [scope, setScope] = useState('turnkey')
+  const calcStartedRef = useRef(false)
+  const lastCompletedSigRef = useRef('')
 
   const estimate = useMemo(() => {
     const tp = types.find((x) => x.id === type)
@@ -40,6 +42,33 @@ export default function Estimate() {
     const base = tp.rate * area * f.k * s.k
     return { low: base * 0.9, high: base * 1.15, perM: base / area }
   }, [type, area, finish, scope])
+
+  const recordCalculation = (nextType = type, nextArea = area, nextFinish = finish, nextScope = scope) => {
+    if (!calcStartedRef.current) {
+      calcStartedRef.current = true
+      trackCalculatorStart({
+        property_type: nextType,
+        finish_level: nextFinish,
+        scope: nextScope,
+        area_m2: nextArea,
+      })
+    }
+    const sig = `${nextType}|${nextArea}|${nextFinish}|${nextScope}`
+    if (lastCompletedSigRef.current === sig) return
+    lastCompletedSigRef.current = sig
+    const tp = types.find((x) => x.id === nextType)
+    const f = finishes.find((x) => x.id === nextFinish)
+    const s = scopes.find((x) => x.id === nextScope)
+    const base = tp.rate * nextArea * f.k * s.k
+    trackCalculatorComplete({
+      property_type: nextType,
+      finish_level: nextFinish,
+      scope: nextScope,
+      area_m2: nextArea,
+      estimated_low_usd: Math.round((base * 0.9) / 500) * 500,
+      estimated_high_usd: Math.round((base * 1.15) / 500) * 500,
+    })
+  }
 
   const m2 = loc({ uk: 'м²', en: 'm²', ru: 'м²', ar: 'م²' })
   const crumbs = [{ label: loc({ uk: 'Калькулятор', en: 'Estimate', ru: 'Калькулятор', ar: 'حاسبة التكلفة' }) }]
@@ -77,7 +106,16 @@ export default function Estimate() {
               <span className="estimate__label">{loc({ uk: 'Тип обʼєкта', en: 'Property type', ru: 'Тип объекта', ar: 'نوع العقار' })}</span>
               <div className="chips">
                 {types.map((o) => (
-                  <button key={o.id} className={`chip${type === o.id ? ' chip--active' : ''}`} onClick={() => setType(o.id)}>{loc(o.label)}</button>
+                  <button
+                    key={o.id}
+                    className={`chip${type === o.id ? ' chip--active' : ''}`}
+                    onClick={() => {
+                      setType(o.id)
+                      recordCalculation(o.id, area, finish, scope)
+                    }}
+                  >
+                    {loc(o.label)}
+                  </button>
                 ))}
               </div>
             </Reveal>
@@ -97,8 +135,9 @@ export default function Estimate() {
                   const val = +e.target.value
                   setArea(val)
                 }}
-                onMouseUp={() => trackEvent('estimate_interact', { type, finish, scope, area })}
-                onTouchEnd={() => trackEvent('estimate_interact', { type, finish, scope, area })}
+                onMouseUp={() => recordCalculation(type, area, finish, scope)}
+                onTouchEnd={() => recordCalculation(type, area, finish, scope)}
+                onKeyUp={() => recordCalculation(type, area, finish, scope)}
               />
               <div className="estimate__scale"><span>40 {m2}</span><span>800 {m2}</span></div>
             </Reveal>
@@ -107,7 +146,16 @@ export default function Estimate() {
               <span className="estimate__label">{loc({ uk: 'Рівень оздоблення', en: 'Finish level', ru: 'Уровень отделки', ar: 'مستوى التشطيب' })}</span>
               <div className="chips">
                 {finishes.map((o) => (
-                  <button key={o.id} className={`chip${finish === o.id ? ' chip--active' : ''}`} onClick={() => setFinish(o.id)}>{loc(o.label)}</button>
+                  <button
+                    key={o.id}
+                    className={`chip${finish === o.id ? ' chip--active' : ''}`}
+                    onClick={() => {
+                      setFinish(o.id)
+                      recordCalculation(type, area, o.id, scope)
+                    }}
+                  >
+                    {loc(o.label)}
+                  </button>
                 ))}
               </div>
             </Reveal>
@@ -116,7 +164,16 @@ export default function Estimate() {
               <span className="estimate__label">{loc({ uk: 'Обсяг робіт', en: 'Scope of work', ru: 'Объём работ', ar: 'نطاق التنفيذ' })}</span>
               <div className="chips">
                 {scopes.map((o) => (
-                  <button key={o.id} className={`chip${scope === o.id ? ' chip--active' : ''}`} onClick={() => setScope(o.id)}>{loc(o.label)}</button>
+                  <button
+                    key={o.id}
+                    className={`chip${scope === o.id ? ' chip--active' : ''}`}
+                    onClick={() => {
+                      setScope(o.id)
+                      recordCalculation(type, area, finish, o.id)
+                    }}
+                  >
+                    {loc(o.label)}
+                  </button>
                 ))}
               </div>
             </Reveal>
@@ -142,7 +199,10 @@ export default function Estimate() {
             <Link
               className="btn btn--accent btn--block btn--lg"
               to={lp('/contacts')}
-              onClick={() => trackContactClick('estimate_request_quote', 'estimate')}
+              onClick={() => {
+                recordCalculation(type, area, finish, scope)
+                trackQuoteRequest('estimate', { area, finish, scope, type })
+              }}
             >
               {loc({ uk: 'Отримати точний кошторис', en: 'Get an exact estimate', ru: 'Получить точную смету', ar: 'طلب مقايسة دقيقة ومفصلة' })}
             </Link>

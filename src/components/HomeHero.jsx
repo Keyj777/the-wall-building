@@ -1,25 +1,70 @@
-import { useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { motion, useScroll, useTransform } from 'framer-motion'
+import { motion, useMotionValue, useMotionValueEvent, useScroll, useTransform } from 'framer-motion'
 import Magnetic from './Magnetic'
 import { asset, assetSrcSet } from '../lib/asset'
 import { trackContactClick } from '../lib/analytics'
 import useLocale from '../hooks/useLocale'
 import { home } from '../data/site'
 
-export default function HomeHero() {
-  const { t } = useTranslation()
-  const { loc, lp } = useLocale()
-  const ref = useRef(null)
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
+const DESKTOP_PARALLAX_MQ = '(min-width: 768px) and (hover: hover) and (pointer: fine)'
+
+function DesktopHeroParallax({ targetRef, mediaY, mediaScale, innerOpacity }) {
+  const { scrollYProgress } = useScroll({ target: targetRef, offset: ['start start', 'end start'] })
   const y = useTransform(scrollYProgress, [0, 1], ['0%', '6%'])
   const scale = useTransform(scrollYProgress, [0, 1], [1, 1.12])
   const fade = useTransform(scrollYProgress, [0, 0.85], [1, 0])
 
+  useMotionValueEvent(y, 'change', (v) => mediaY.set(v))
+  useMotionValueEvent(scale, 'change', (v) => mediaScale.set(v))
+  useMotionValueEvent(fade, 'change', (v) => innerOpacity.set(v))
+
+  useEffect(() => {
+    mediaY.set(y.get())
+    mediaScale.set(scale.get())
+    innerOpacity.set(fade.get())
+    return () => {
+      mediaY.set('0%')
+      mediaScale.set(1)
+      innerOpacity.set(1)
+    }
+  }, [y, scale, fade, mediaY, mediaScale, innerOpacity])
+
+  return null
+}
+
+export default function HomeHero() {
+  const { t } = useTranslation()
+  const { loc, lp } = useLocale()
+  const ref = useRef(null)
+  const mediaY = useMotionValue('0%')
+  const mediaScale = useMotionValue(1)
+  const innerOpacity = useMotionValue(1)
+  const [desktopParallax, setDesktopParallax] = useState(false)
+
+  useEffect(() => {
+    const mq = window.matchMedia(DESKTOP_PARALLAX_MQ)
+    const sync = () => setDesktopParallax(mq.matches)
+    sync()
+    mq.addEventListener('change', sync)
+    return () => mq.removeEventListener('change', sync)
+  }, [])
+
   return (
     <section className="home-hero" ref={ref}>
-      <motion.div className="home-hero__media" style={{ y, scale }}>
+      {desktopParallax && (
+        <DesktopHeroParallax
+          targetRef={ref}
+          mediaY={mediaY}
+          mediaScale={mediaScale}
+          innerOpacity={innerOpacity}
+        />
+      )}
+      <motion.div
+        className="home-hero__media"
+        style={desktopParallax ? { y: mediaY, scale: mediaScale } : undefined}
+      >
         <picture className="pic">
           <source
             media="(max-width: 767px) and (orientation: portrait)"
@@ -81,7 +126,10 @@ export default function HomeHero() {
         <div className="home-hero__overlay" aria-hidden="true" />
       </motion.div>
 
-      <motion.div className="container home-hero__inner" style={{ opacity: fade }}>
+      <motion.div
+        className="container home-hero__inner"
+        style={desktopParallax ? { opacity: innerOpacity } : undefined}
+      >
         <div className="home-hero__copy">
           <span className="home-hero__kicker">
             {loc(home.hero.kicker)}
@@ -90,6 +138,7 @@ export default function HomeHero() {
           <h1 className="home-hero__title">
             {loc(home.hero.title).map((line, i) => (
               <span className="home-hero__line" key={i}>
+                {i > 0 ? ' ' : ''}
                 <span className="home-hero__line-inner">
                   {line}
                 </span>

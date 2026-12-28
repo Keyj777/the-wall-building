@@ -164,6 +164,11 @@
     min-width: 0;
     max-width: none;
 
+    .pic {
+      display: block;
+      width: 100%;
+    }
+
     @include mq(md) {
       flex: none;
       width: 100%;
@@ -174,6 +179,7 @@
   &__skyline {
     width: 100%;
     height: auto;
+    aspect-ratio: 1867 / 505;
     object-fit: contain;
     display: block;
     background: transparent;

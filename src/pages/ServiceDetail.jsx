@@ -1,5 +1,6 @@
-import { useParams, Link, Navigate } from 'react-router-dom'
+import { useParams, Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import NotFound from './NotFound'
 import PageWrap from '../components/PageWrap'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
@@ -14,6 +15,7 @@ import { getService, services } from '../data/services'
 import { projects } from '../data/projects'
 import { serviceRelatedBrands } from '../data/serviceRelatedBrands'
 import { getWhatsappUrl } from '../data/site'
+import { trackContactClick } from '../lib/analytics'
 
 const packages = [
   {
@@ -53,7 +55,7 @@ export default function ServiceDetail() {
   const { lang, loc, lp } = useLocale()
   const { slug } = useParams()
   const raw = getService(slug)
-  if (!raw) return <Navigate to={lp('/services')} replace />
+  if (!raw) return <NotFound />
 
   const service = loc(raw)
   const isProcurement = raw.slug === 'procurement'
@@ -263,7 +265,13 @@ export default function ServiceDetail() {
                   ar: 'كتالوج التوريد · 25 فئة',
                 })}
               </Link>
-              <a className="btn btn--outline" href={waProcurementHref} target="_blank" rel="noopener noreferrer">
+              <a
+                className="btn btn--outline"
+                href={waProcurementHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackContactClick('whatsapp', 'service_procurement')}
+              >
                 {loc({
                   uk: 'WhatsApp · Комплектація в Дубаї',
                   en: 'WhatsApp · Dubai Procurement',

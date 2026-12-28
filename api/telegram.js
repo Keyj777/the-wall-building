@@ -124,6 +124,15 @@ export default async function handler(req, res) {
     return res.status(200).json({ success: true, message: 'Sent successfully' })
   }
 
+  // Require at least minimal contact fields or uploaded specification so empty probes don't trigger 200 leads
+  const hasName = String(fields.name || '').trim().length >= 2
+  const hasPhoneOrEmail =
+    String(fields.phone || '').replace(/\D/g, '').length >= 7 ||
+    /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(fields.email || '').trim())
+  if (!hasName && !hasPhoneOrEmail && incomingFiles.length === 0) {
+    return res.status(400).json({ error: 'Missing required contact fields' })
+  }
+
   let storedFiles = []
   try {
     storedFiles = await validateAndStoreFiles(incomingFiles)

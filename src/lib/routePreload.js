@@ -9,10 +9,15 @@ export function lazyWithPreload(loader) {
   const load = () => {
     if (Loaded) return Promise.resolve({ default: Loaded })
     if (!pending) {
-      pending = loader().then((mod) => {
-        Loaded = mod.default
-        return mod
-      })
+      pending = loader()
+        .then((mod) => {
+          Loaded = mod.default
+          return mod
+        })
+        .catch((err) => {
+          pending = null
+          throw err
+        })
     }
     return pending
   }
@@ -25,7 +30,6 @@ export function lazyWithPreload(loader) {
   return Preloadable
 }
 
-export const PageHome = lazyWithPreload(() => import('../pages/Home'))
 export const PageAbout = lazyWithPreload(() => import('../pages/About'))
 export const PageServices = lazyWithPreload(() => import('../pages/Services'))
 export const PageServiceDetail = lazyWithPreload(() => import('../pages/ServiceDetail'))
@@ -41,14 +45,14 @@ export const PageEstimate = lazyWithPreload(() => import('../pages/Estimate'))
 export const PageGuarantees = lazyWithPreload(() => import('../pages/Guarantees'))
 export const PageContacts = lazyWithPreload(() => import('../pages/Contacts'))
 export const PageLegal = lazyWithPreload(() => import('../pages/Legal'))
-export const PageNotFound = lazyWithPreload(() => import('../pages/NotFound'))
 
 export function matchRouteLoader(pathname = '/') {
   const clean = String(pathname || '/')
     .replace(/^\/(?:ua|ru|en|ar)(?=\/|$)/i, '')
     .replace(/\/+$/, '') || '/'
 
-  if (clean === '/') return PageHome
+  // Home and NotFound are bundled in the main entry for zero-abort Googlebot/SSR resilience.
+  if (clean === '/') return null
   if (clean === '/about') return PageAbout
   if (clean === '/services') return PageServices
   if (clean.startsWith('/services/')) return PageServiceDetail
@@ -64,14 +68,23 @@ export function matchRouteLoader(pathname = '/') {
   if (clean === '/guarantees') return PageGuarantees
   if (clean === '/contacts') return PageContacts
   if (clean === '/privacy' || clean === '/cookies') return PageLegal
-  return PageNotFound
+  return null
 }
 
 export async function preloadRouteChunk(pathname) {
+  const Comp = matchRouteLoader(pathname)
+  if (!Comp?.preload) return true
   try {
-    const Comp = matchRouteLoader(pathname)
-    if (Comp?.preload) await Comp.preload()
+    await Comp.preload()
+    return true
   } catch {
-    // Let React.lazy / ErrorBoundary surface load errors cleanly if retry is needed.
+    // Retry once cleanly in case of transient WRS/mobile fetch reset before deciding fallback.
+    try {
+      await new Promise((r) => setTimeout(r, 150))
+      await Comp.preload()
+      return true
+    } catch {
+      return false
+    }
   }
 }

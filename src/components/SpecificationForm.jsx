@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
-import { trackEvent } from '../lib/analytics'
+import { trackLeadSubmission, trackSpecificationUpload } from '../lib/analytics'
 import { procurementCategories } from '../data/procurementCategories'
 import { manufacturerNames } from '../data/manufacturerNames'
 
@@ -210,6 +210,7 @@ export default function SpecificationForm({
   const appendFiles = (incomingList) => {
     setFileError('')
     const next = [...files]
+    const addedExts = []
     for (const file of Array.from(incomingList || [])) {
       const ext = file.name.split('.').pop()?.toLowerCase() || ''
       if (!ALLOWED_EXTS.includes(ext)) {
@@ -225,9 +226,23 @@ export default function SpecificationForm({
         break
       }
       const dup = next.some((f) => f.name === file.name && f.size === file.size)
-      if (!dup) next.push(file)
+      if (!dup) {
+        next.push(file)
+        addedExts.push(ext)
+      }
     }
     setFiles(next)
+    if (addedExts.length > 0) {
+      trackSpecificationUpload({
+        files_added: addedExts.length,
+        total_files: next.length,
+        file_types: Array.from(new Set(addedExts)).join(','),
+        category: category || 'general',
+        manufacturer: manufacturer || 'unspecified',
+        lead_source: sourceLabel || 'specification_form',
+        lang: urlLang,
+      })
+    }
   }
 
   const removeFile = (index) => {
@@ -280,21 +295,22 @@ export default function SpecificationForm({
         body: fd,
       })
       const payload = await res.json().catch(() => ({}))
-      if (!res.ok) {
+      if (!res.ok || payload?.error || payload?.success === false) {
         throw new Error(payload.error || labels.errServer)
       }
 
       setStatus('sent')
-      trackEvent(
-        'specification_submit',
-        {
-          category: category || 'general',
-          manufacturer: manufacturer || 'unspecified',
-          filesCount: files.length,
-          lang: urlLang,
-        },
-        'Lead',
-      )
+      trackLeadSubmission({
+        formId: 'specification_form',
+        category: category || 'general',
+        manufacturer: manufacturer || 'unspecified',
+        filesCount: files.length,
+        leadSource: sourceLabel || 'specification_form',
+        isB2B: /\b(b2b|partner|commercial|developer|architect)\b/i.test(`${sourceLabel} ${comment}`),
+        isProcurement: true,
+        confirmed: true,
+        lang: urlLang,
+      })
       onSuccess?.()
     } catch (err) {
       setStatus('idle')
@@ -325,7 +341,15 @@ export default function SpecificationForm({
 
   return (
     <form className="spec-form form" onSubmit={handleSubmit} noValidate>
-      <input type="text" name="company" tabIndex={-1} autoComplete="off" className="form__honeypot" aria-hidden="true" />
+      <input
+        type="text"
+        name="company"
+        tabIndex={-1}
+        autoComplete="off"
+        className="form__honeypot"
+        aria-hidden="true"
+        aria-label="Leave blank"
+      />
 
       <div className="form__row">
         <label className="form__field">
@@ -358,6 +382,7 @@ export default function SpecificationForm({
               className={`form__input spec-phone-group__num${errors.phone ? ' form__input--error' : ''}`}
               type="tel"
               name="phone"
+              aria-label={labels.phone}
               value={phoneNumber}
               onChange={(e) => setPhoneNumber(e.target.value)}
               placeholder={labels.phonePh}
@@ -459,7 +484,7 @@ export default function SpecificationForm({
         >
           <input
             ref={fileInputRef}
-            className="visually-hidden"
+            hidden
             type="file"
             multiple
             aria-label={labels.filesLabel}

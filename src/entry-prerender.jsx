@@ -138,7 +138,11 @@ export async function render(url, i18nLang = 'en') {
             <Layout>
               <ErrorBoundary>
                 <Routes>
-                  <Route path="/:lang">{renderInnerRoutes()}</Route>
+                  {URL_LANGS.map((prefix) => (
+                    <Route key={prefix} path={`/${prefix}`}>
+                      {renderInnerRoutes()}
+                    </Route>
+                  ))}
                   <Route path="/">{renderInnerRoutes()}</Route>
                 </Routes>
               </ErrorBoundary>

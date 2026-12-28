@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import NotFound from './NotFound'
 import PageWrap from '../components/PageWrap'
 import Img from '../components/Img'
 import Reveal from '../components/Reveal'
@@ -10,6 +11,7 @@ import SpecificationModal from '../components/SpecificationModal'
 import Seo, { orgJsonLdNode } from '../components/Seo'
 import useLocale from '../hooks/useLocale'
 import { scrollToElement } from '../hooks/useLenis'
+import { trackQuoteRequest } from '../lib/analytics'
 import { SITE_URL } from '../lib/locale'
 import {
   getProcurementCategory,
@@ -26,7 +28,12 @@ function renderLines(textOrLines) {
   if (Array.isArray(textOrLines)) {
     return textOrLines.map((line, i) => (
       <span key={line}>
-        {i > 0 && <br />}
+        {i > 0 && (
+          <>
+            {' '}
+            <br />
+          </>
+        )}
         {line}
       </span>
     ))
@@ -42,7 +49,7 @@ export default function Procurement() {
 
   const rawCategory = categorySlug ? getProcurementCategory(categorySlug) : null
   if (categorySlug && !rawCategory) {
-    return <Navigate to={lp('/procurement')} replace />
+    return <NotFound />
   }
 
   const meta = loc(procurementMeta)
@@ -92,10 +99,15 @@ export default function Procurement() {
     return () => document.removeEventListener('pointerdown', onDocClick)
   }, [])
 
-  const openSpecModal = (prefillCatSlug = '', prefillBrand = '') => {
+  const openSpecModal = (prefillCatSlug = '', prefillBrand = '', surface = 'procurement_spec_modal') => {
+    const targetCategory = prefillCatSlug || categorySlug || ''
+    trackQuoteRequest(surface, {
+      category: targetCategory || 'all',
+      manufacturer: prefillBrand || 'unspecified',
+    })
     setSpecModal({
       open: true,
-      categorySlug: prefillCatSlug || categorySlug || '',
+      categorySlug: targetCategory,
       manufacturer: prefillBrand || '',
     })
   }
@@ -312,7 +324,7 @@ export default function Procurement() {
               <button
                 type="button"
                 className="btn btn--accent procurement-hero__btn"
-                onClick={() => openSpecModal(categorySlug || '', '')}
+                onClick={() => openSpecModal(categorySlug || '', '', 'procurement_hero')}
               >
                 {meta.hero.ctaPrimary}{' '}
                 <span className="procurement-hero__btn-icon" aria-hidden="true">↗</span>
@@ -674,7 +686,7 @@ export default function Procurement() {
             <button
               type="button"
               className="btn btn--accent spec-cta-bar__btn"
-              onClick={() => openSpecModal(categorySlug || '', '')}
+              onClick={() => openSpecModal(categorySlug || '', '', 'procurement_spec_bar')}
             >
               {meta.specBanner.cta} <span aria-hidden="true">↗</span>
             </button>

@@ -79,11 +79,13 @@ export const publishedCatalogIndex = [
         "أجنحة النوم والمكاتب التنفيذية"
       ]
     },
-    "heroImage": "/img/palm-jumeirah-11.jpg",
-    "heroPosition": "50% 48%",
-    "cardImage": "/img/int-8.jpg",
-    "cardPosition": "50% 50%",
-    "imageStatus": "temp_staging_photo",
+    "heroImage": "/img/brands/minotti/hero-desktop.webp",
+    "heroPosition": "50% 42%",
+    "heroMobileImage": "/img/brands/minotti/hero-mobile.webp",
+    "heroMobilePosition": "50% 42%",
+    "cardImage": "/img/brands/minotti/card.webp",
+    "cardPosition": "50% 55%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [],
     "relatedServices": [
       "procurement",
@@ -178,11 +180,13 @@ export const publishedCatalogIndex = [
         "جلسات التراسات الساحلية الفاخرة"
       ]
     },
-    "heroImage": "/img/palm-jumeirah-7.jpg",
-    "heroPosition": "50% 48%",
-    "cardImage": "/img/int-12.jpg",
-    "cardPosition": "50% 50%",
-    "imageStatus": "temp_staging_photo",
+    "heroImage": "/img/brands/fendi-casa/hero-desktop.webp",
+    "heroPosition": "50% 44%",
+    "heroMobileImage": "/img/brands/fendi-casa/hero-mobile.webp",
+    "heroMobilePosition": "50% 44%",
+    "cardImage": "/img/brands/fendi-casa/card.webp",
+    "cardPosition": "50% 55%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [],
     "relatedServices": [
       "procurement",
@@ -758,11 +762,13 @@ export const publishedCatalogIndex = [
         "أنظمة الجلوس Paul وMarteen وCleo"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/molteni-c/hero-desktop.webp",
+    "heroPosition": "50% 42%",
+    "heroMobileImage": "/img/brands/molteni-c/hero-mobile.webp",
+    "heroMobilePosition": "50% 44%",
+    "cardImage": "/img/brands/molteni-c/card.webp",
+    "cardPosition": "50% 55%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "poliform",
       "minotti",
@@ -856,11 +862,13 @@ export const publishedCatalogIndex = [
         "كراسي Mad ومطابخ Phoenix وAlea Pro"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/poliform/hero-desktop.webp",
+    "heroPosition": "50% 42%",
+    "heroMobileImage": "/img/brands/poliform/hero-mobile.webp",
+    "heroMobilePosition": "50% 45%",
+    "cardImage": "/img/brands/poliform/card.webp",
+    "cardPosition": "50% 55%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "molteni-c",
       "rimadesio",
@@ -953,11 +961,13 @@ export const publishedCatalogIndex = [
         "أيقونات Le Bambole وكرسي UP5_6"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/bb-italia/hero-desktop.webp",
+    "heroPosition": "50% 46%",
+    "heroMobileImage": "/img/brands/bb-italia/hero-mobile.webp",
+    "heroMobilePosition": "50% 46%",
+    "cardImage": "/img/brands/bb-italia/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "minotti",
       "molteni-c",
@@ -2215,11 +2225,13 @@ export const publishedCatalogIndex = [
         "غرف المعيشة والطعام والمنسوجات الفاخرة"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/armani-casa/hero-desktop.webp",
+    "heroPosition": "50% 44%",
+    "heroMobileImage": "/img/brands/armani-casa/hero-mobile.webp",
+    "heroMobilePosition": "50% 44%",
+    "cardImage": "/img/brands/armani-casa/card.webp",
+    "cardPosition": "50% 55%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "fendi-casa",
       "minotti",
@@ -2507,11 +2519,13 @@ export const publishedCatalogIndex = [
         "مجموعة Flexform الخارجية للتراسات"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/flexform/hero-desktop.webp",
+    "heroPosition": "50% 44%",
+    "heroMobileImage": "/img/brands/flexform/hero-mobile.webp",
+    "heroMobilePosition": "50% 44%",
+    "cardImage": "/img/brands/flexform/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "minotti",
       "molteni-c",
@@ -2604,11 +2618,13 @@ export const publishedCatalogIndex = [
         "طاولات الطعام النحتية والكنسول"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/cassina/hero-desktop.webp",
+    "heroPosition": "50% 46%",
+    "heroMobileImage": "/img/brands/cassina/hero-mobile.webp",
+    "heroMobilePosition": "50% 45%",
+    "cardImage": "/img/brands/cassina/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "bb-italia",
       "minotti",
@@ -2700,11 +2716,13 @@ export const publishedCatalogIndex = [
         "تشكيلات Open-Air للتراسات والحدائق الفاخرة"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/giorgetti/hero-desktop.webp",
+    "heroPosition": "48% 42%",
+    "heroMobileImage": "/img/brands/giorgetti/hero-mobile.webp",
+    "heroMobilePosition": "46% 42%",
+    "cardImage": "/img/brands/giorgetti/card.webp",
+    "cardPosition": "46% 54%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "maxalto",
       "baxter",
@@ -2797,11 +2815,13 @@ export const publishedCatalogIndex = [
         "طاولات الرخام النادر والنحاس والإضاءة الفنية"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/baxter/hero-desktop.webp",
+    "heroPosition": "50% 45%",
+    "heroMobileImage": "/img/brands/baxter/hero-mobile.webp",
+    "heroMobilePosition": "50% 45%",
+    "cardImage": "/img/brands/baxter/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "fendi-casa",
       "giorgetti",
@@ -2893,11 +2913,13 @@ export const publishedCatalogIndex = [
         "خزائن Alcor وطاولات Pathos الرخامية"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/maxalto/hero-desktop.webp",
+    "heroPosition": "50% 44%",
+    "heroMobileImage": "/img/brands/maxalto/hero-mobile.webp",
+    "heroMobilePosition": "50% 44%",
+    "cardImage": "/img/brands/maxalto/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "bb-italia",
       "giorgetti",
@@ -2990,11 +3012,13 @@ export const publishedCatalogIndex = [
         "كراسي Frog وEra ومجموعات التراس الخارجية"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/living-divani/hero-desktop.webp",
+    "heroPosition": "50% 46%",
+    "heroMobileImage": "/img/brands/living-divani/hero-mobile.webp",
+    "heroMobilePosition": "50% 46%",
+    "cardImage": "/img/brands/living-divani/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "flexform",
       "minotti",
@@ -3087,11 +3111,13 @@ export const publishedCatalogIndex = [
         "طاولات Ferro وMateric وكراسي Romby"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/porro/hero-desktop.webp",
+    "heroPosition": "50% 40%",
+    "heroMobileImage": "/img/brands/porro/hero-mobile.webp",
+    "heroMobilePosition": "50% 42%",
+    "cardImage": "/img/brands/porro/card.webp",
+    "cardPosition": "50% 52%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "rimadesio",
       "poliform",
@@ -3183,11 +3209,13 @@ export const publishedCatalogIndex = [
         "منحوتات ومقاعد خشب الأرز الفواح"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/riva-1920/hero-desktop.webp",
+    "heroPosition": "50% 44%",
+    "heroMobileImage": "/img/brands/riva-1920/hero-mobile.webp",
+    "heroMobilePosition": "50% 45%",
+    "cardImage": "/img/brands/riva-1920/card.webp",
+    "cardPosition": "50% 55%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "giorgetti",
       "baxter",
@@ -7167,11 +7195,13 @@ export const publishedCatalogIndex = [
         "أجنحة النوم Langport وBuxton وGalloway"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/bentley-home/hero-desktop.webp",
+    "heroPosition": "48% 42%",
+    "heroMobileImage": "/img/brands/bentley-home/hero-mobile.webp",
+    "heroMobilePosition": "46% 44%",
+    "cardImage": "/img/brands/bentley-home/card.webp",
+    "cardPosition": "48% 55%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "fendi-casa",
       "armani-casa",
@@ -7365,11 +7395,13 @@ export const publishedCatalogIndex = [
         "غرف النوم والكراسي المميزة Capri وMirage"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/roberto-cavalli-home/hero-desktop.webp",
+    "heroPosition": "50% 44%",
+    "heroMobileImage": "/img/brands/roberto-cavalli-home/hero-mobile.webp",
+    "heroMobilePosition": "48% 46%",
+    "cardImage": "/img/brands/roberto-cavalli-home/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "versace-home",
       "dolce-gabbana-casa",
@@ -7462,11 +7494,13 @@ export const publishedCatalogIndex = [
         "أجنحة النوم Medusa والمنسوجات الإيطالية الكاملة"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/versace-home/hero-desktop.webp",
+    "heroPosition": "48% 44%",
+    "heroMobileImage": "/img/brands/versace-home/hero-mobile.webp",
+    "heroMobilePosition": "48% 46%",
+    "cardImage": "/img/brands/versace-home/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "dolce-gabbana-casa",
       "roberto-cavalli-home",
@@ -7561,11 +7595,13 @@ export const publishedCatalogIndex = [
         "خزائن Carretto الحرفية وثريات زجاج مورانو اليدوية"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/dolce-gabbana-casa/hero-desktop.webp",
+    "heroPosition": "52% 44%",
+    "heroMobileImage": "/img/brands/dolce-gabbana-casa/hero-mobile.webp",
+    "heroMobilePosition": "48% 44%",
+    "cardImage": "/img/brands/dolce-gabbana-casa/card.webp",
+    "cardPosition": "48% 54%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "versace-home",
       "roberto-cavalli-home",
@@ -7855,11 +7891,13 @@ export const publishedCatalogIndex = [
         "أجنحة النوم الرئيسية Zero وMilano"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/turri/hero-desktop.webp",
+    "heroPosition": "48% 44%",
+    "heroMobileImage": "/img/brands/turri/hero-mobile.webp",
+    "heroMobilePosition": "48% 46%",
+    "cardImage": "/img/brands/turri/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "bentley-home",
       "armani-casa",
@@ -8051,11 +8089,13 @@ export const publishedCatalogIndex = [
         "فواصل البرونز وأجنحة النوم والمرايا المزخرفة"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/rugiano/hero-desktop.webp",
+    "heroPosition": "48% 44%",
+    "heroMobileImage": "/img/brands/rugiano/hero-mobile.webp",
+    "heroMobilePosition": "48% 45%",
+    "cardImage": "/img/brands/rugiano/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "turri",
       "visionnaire",
@@ -8149,11 +8189,13 @@ export const publishedCatalogIndex = [
         "خزائن Fidelio ومكاتب Trust وطاولات Bolero"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/poltrona-frau/hero-desktop.webp",
+    "heroPosition": "48% 44%",
+    "heroMobileImage": "/img/brands/poltrona-frau/hero-mobile.webp",
+    "heroMobilePosition": "46% 42%",
+    "cardImage": "/img/brands/poltrona-frau/card.webp",
+    "cardPosition": "46% 52%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "baxter",
       "flexform",
@@ -8246,11 +8288,13 @@ export const publishedCatalogIndex = [
         "المجموعات الفنية المنحوتة Boa وVermelha وAbsolu"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/edra/hero-desktop.webp",
+    "heroPosition": "50% 45%",
+    "heroMobileImage": "/img/brands/edra/hero-mobile.webp",
+    "heroMobilePosition": "50% 46%",
+    "cardImage": "/img/brands/edra/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "flexform",
       "baxter",
@@ -8343,11 +8387,13 @@ export const publishedCatalogIndex = [
         "طاولات الطعام النحتية Aqua وAstrolabe"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/roche-bobois/hero-desktop.webp",
+    "heroPosition": "50% 44%",
+    "heroMobileImage": "/img/brands/roche-bobois/hero-mobile.webp",
+    "heroMobilePosition": "50% 46%",
+    "cardImage": "/img/brands/roche-bobois/card.webp",
+    "cardPosition": "50% 56%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "edra",
       "ligne-roset",
@@ -8441,11 +8487,13 @@ export const publishedCatalogIndex = [
         "خزانة Kuramata الدوارة ورفوف Cloud والأرائك"
       ]
     },
-    "heroImage": null,
+    "heroImage": "/img/brands/cappellini/hero-desktop.webp",
     "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroMobileImage": "/img/brands/cappellini/hero-mobile.webp",
+    "heroMobilePosition": "50% 48%",
+    "cardImage": "/img/brands/cappellini/card.webp",
+    "cardPosition": "50% 58%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "vitra",
       "knoll",
@@ -8539,11 +8587,13 @@ export const publishedCatalogIndex = [
         "مجموعة Platner الذهبية وكراسي Womb وBertoia"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/knoll/hero-desktop.webp",
+    "heroPosition": "50% 44%",
+    "heroMobileImage": "/img/brands/knoll/hero-mobile.webp",
+    "heroMobilePosition": "50% 45%",
+    "cardImage": "/img/brands/knoll/card.webp",
+    "cardPosition": "50% 54%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "vitra",
       "cassina",
@@ -8637,11 +8687,13 @@ export const publishedCatalogIndex = [
         "مجموعة جان بروف وطاولات Noguchi وكراسي المكاتب الذكية"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/vitra/hero-desktop.webp",
+    "heroPosition": "48% 45%",
+    "heroMobileImage": "/img/brands/vitra/hero-mobile.webp",
+    "heroMobilePosition": "48% 44%",
+    "cardImage": "/img/brands/vitra/card.webp",
+    "cardPosition": "48% 54%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "knoll",
       "walter-knoll",
@@ -8735,11 +8787,13 @@ export const publishedCatalogIndex = [
         "كراسي FK الأيقونية وSheru وسجاد Legends اليدوي"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/walter-knoll/hero-desktop.webp",
+    "heroPosition": "48% 44%",
+    "heroMobileImage": "/img/brands/walter-knoll/hero-mobile.webp",
+    "heroMobilePosition": "50% 45%",
+    "cardImage": "/img/brands/walter-knoll/card.webp",
+    "cardPosition": "52% 55%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "poltrona-frau",
       "vitra",
@@ -8833,11 +8887,13 @@ export const publishedCatalogIndex = [
         "مجموعة Pumpkin من بيير بولان وPloum المنحوتة"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/ligne-roset/hero-desktop.webp",
+    "heroPosition": "50% 46%",
+    "heroMobileImage": "/img/brands/ligne-roset/hero-mobile.webp",
+    "heroMobilePosition": "50% 46%",
+    "cardImage": "/img/brands/ligne-roset/card.webp",
+    "cardPosition": "50% 58%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "edra",
       "roche-bobois",
@@ -8930,11 +8986,13 @@ export const publishedCatalogIndex = [
         "مكتبات الحوائط Selecta وأنظمة المعيشة LT40"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/lema/hero-desktop.webp",
+    "heroPosition": "50% 42%",
+    "heroMobileImage": "/img/brands/lema/hero-mobile.webp",
+    "heroMobilePosition": "50% 44%",
+    "cardImage": "/img/brands/lema/card.webp",
+    "cardPosition": "50% 55%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "rimadesio",
       "poliform",
@@ -9028,11 +9086,13 @@ export const publishedCatalogIndex = [
         "الجزر الوسطية المخصصة للساعات والمجوهرات والإكسسوارات"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/misuraemme/hero-desktop.webp",
+    "heroPosition": "50% 42%",
+    "heroMobileImage": "/img/brands/misuraemme/hero-mobile.webp",
+    "heroMobilePosition": "50% 44%",
+    "cardImage": "/img/brands/misuraemme/card.webp",
+    "cardPosition": "50% 54%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "lema",
       "rimadesio",
@@ -9126,11 +9186,13 @@ export const publishedCatalogIndex = [
         "أسرة وخزائن غرف النوم Dora وDedalo"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/pianca/hero-desktop.webp",
+    "heroPosition": "50% 42%",
+    "heroMobileImage": "/img/brands/pianca/hero-mobile.webp",
+    "heroMobilePosition": "50% 44%",
+    "cardImage": "/img/brands/pianca/card.webp",
+    "cardPosition": "50% 54%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "lema",
       "misuraemme",
@@ -14033,11 +14095,13 @@ export const publishedCatalogIndex = [
         "المظلات المعمارية الذكية والأجنحة الخارجية Pavilion H"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/kettal/hero-desktop.webp",
+    "heroPosition": "50% 42%",
+    "heroMobileImage": "/img/brands/kettal/hero-mobile.webp",
+    "heroMobilePosition": "50% 44%",
+    "cardImage": "/img/brands/kettal/card.webp",
+    "cardPosition": "50% 54%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "roda",
       "tribu",
@@ -14420,11 +14484,13 @@ export const publishedCatalogIndex = [
         "السجاد الخارجي الفاخر (Aqua / Zoe) وطاولات الحجر البركاني Sciara"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/paola-lenti/hero-desktop.webp",
+    "heroPosition": "50% 44%",
+    "heroMobileImage": "/img/brands/paola-lenti/hero-mobile.webp",
+    "heroMobilePosition": "50% 45%",
+    "cardImage": "/img/brands/paola-lenti/card.webp",
+    "cardPosition": "50% 55%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "tribu",
       "roda",
@@ -18084,11 +18150,13 @@ export const publishedCatalogIndex = [
         "السجاد المصنوع يدوياً حسب الطلب والأنسجة الخارجية الملونة للمسابح واليخوت"
       ]
     },
-    "heroImage": null,
-    "heroPosition": "50% 48%",
-    "cardImage": null,
-    "cardPosition": "50% 48%",
-    "imageStatus": "needs_google_flow",
+    "heroImage": "/img/brands/pierre-frey/hero-desktop.webp",
+    "heroPosition": "48% 45%",
+    "heroMobileImage": "/img/brands/pierre-frey/hero-mobile.webp",
+    "heroMobilePosition": "48% 44%",
+    "cardImage": "/img/brands/pierre-frey/card.webp",
+    "cardPosition": "48% 54%",
+    "imageStatus": "task004_verified",
     "alternativeSlugs": [
       "zoffany",
       "rubelli",

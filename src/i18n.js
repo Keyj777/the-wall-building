@@ -344,8 +344,12 @@ function getInitialLanguage() {
   if (typeof window !== 'undefined') {
     const route = extractLocaleRoute(window.location.pathname)
     if (route.isPrefixed && route.i18nLang) return route.i18nLang
-    const saved = typeof localStorage !== 'undefined' ? localStorage.getItem('lang') : null
-    if (saved && LTR_I18N_LANGS.includes(saved)) return saved
+    try {
+      const saved = typeof localStorage !== 'undefined' ? localStorage.getItem('lang') : null
+      if (saved && LTR_I18N_LANGS.includes(saved)) return saved
+    } catch {
+      // Ignore restricted storage contexts
+    }
     return getSavedLtrLang()
   }
   return 'en'
@@ -365,9 +369,13 @@ if (typeof window !== 'undefined') {
   i18n.on('languageChanged', (lng) => {
     const norm = normalizeI18nLang(lng)
     syncDocumentLocale(norm)
-    if (typeof localStorage !== 'undefined') localStorage.setItem('lang', norm)
-    if (norm !== 'ar' && typeof sessionStorage !== 'undefined') {
-      sessionStorage.setItem('twb_last_ltr_lang', norm)
+    try {
+      if (typeof localStorage !== 'undefined') localStorage.setItem('lang', norm)
+      if (norm !== 'ar' && typeof sessionStorage !== 'undefined') {
+        sessionStorage.setItem('twb_last_ltr_lang', norm)
+      }
+    } catch {
+      // Ignore restricted storage contexts
     }
   })
 }

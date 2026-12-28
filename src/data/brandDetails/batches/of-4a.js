@@ -22,9 +22,13 @@ export default {
       ru: '8–12 недель (уличная мебель Bitta, Cala и перголы Pavilion H из Барселоны)',
       ar: '8–12 أسبوعاً لتوريد أثاث Kettal ومظلات Pavilion H المعمارية من برشلونة إلى دبي',
     },
-    heroImage: null,
-    cardImage: null,
-    imageStatus: 'needs_google_flow',
+    heroImage: '/img/brands/kettal/hero-desktop.webp',
+    heroPosition: '50% 42%',
+    heroMobileImage: '/img/brands/kettal/hero-mobile.webp',
+    heroMobilePosition: '50% 44%',
+    cardImage: '/img/brands/kettal/card.webp',
+    cardPosition: '50% 54%',
+    imageStatus: 'task004_verified',
     seo: {
       uk: {
         title: 'Вуличні меблі та перголи Kettal у Дубаї — Bitta, Cala, Pavilion H | The Wall Building',
@@ -802,9 +806,13 @@ export default {
       ru: '10–16 недель (штучное изготовление в Меде: Ami, Orlando, нить Rope/Twiggy)',
       ar: '10–16 أسبوعاً لتصنيع قطع Paola Lenti الحرفية في إيطاليا وتوريدها لدبي',
     },
-    heroImage: null,
-    cardImage: null,
-    imageStatus: 'needs_google_flow',
+    heroImage: '/img/brands/paola-lenti/hero-desktop.webp',
+    heroPosition: '50% 44%',
+    heroMobileImage: '/img/brands/paola-lenti/hero-mobile.webp',
+    heroMobilePosition: '50% 45%',
+    cardImage: '/img/brands/paola-lenti/card.webp',
+    cardPosition: '50% 55%',
+    imageStatus: 'task004_verified',
     seo: {
       uk: {
         title: 'Ексклюзивні терасні меблі Paola Lenti у Дубаї — Ami, Cove, Rope, Aqua | The Wall Building',

@@ -1,5 +1,6 @@
-import { useParams, Link, Navigate } from 'react-router-dom'
+import { useParams, Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import NotFound from './NotFound'
 import PageWrap from '../components/PageWrap'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
@@ -16,7 +17,7 @@ export default function JournalPost() {
   const { lang, loc, lp } = useLocale()
   const { slug } = useParams()
   const raw = getPost(slug)
-  if (!raw) return <Navigate to={lp('/journal')} replace />
+  if (!raw) return <NotFound />
 
   const post = loc(raw)
   const idx = posts.findIndex((p) => p.slug === slug)

@@ -32,10 +32,13 @@ const minotti = {
     ru: '14–18 недель под проект',
     ar: '14–18 أسبوعاً لدورة التنفيذ الكاملة',
   },
-  heroImage: '/img/palm-jumeirah-11.jpg',
-  heroPosition: '50% 48%',
-  cardImage: '/img/int-8.jpg',
-  cardPosition: '50% 50%',
+  heroImage: '/img/brands/minotti/hero-desktop.webp',
+  heroPosition: '50% 42%',
+  heroMobileImage: '/img/brands/minotti/hero-mobile.webp',
+  heroMobilePosition: '50% 42%',
+  cardImage: '/img/brands/minotti/card.webp',
+  cardPosition: '50% 55%',
+  imageStatus: 'task004_verified',
   seo: {
     uk: {
       title: 'Комплектація вілл меблями Minotti у Дубаї під ключ',

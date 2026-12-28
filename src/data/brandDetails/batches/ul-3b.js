@@ -488,9 +488,13 @@ export default {
       ru: '12–18 недель (пошив кожи, шпонирование в Комо и поставка в ОАЭ)',
       ar: '12–18 أسبوعاً للتصنيع الإيطالي بالجلد والخشب والتوصيل لدبي',
     },
-    heroImage: null,
-    cardImage: null,
-    imageStatus: 'needs_google_flow',
+    heroImage: '/img/brands/turri/hero-desktop.webp',
+    heroPosition: '48% 44%',
+    heroMobileImage: '/img/brands/turri/hero-mobile.webp',
+    heroMobilePosition: '48% 46%',
+    cardImage: '/img/brands/turri/card.webp',
+    cardPosition: '50% 56%',
+    imageStatus: 'task004_verified',
     seo: {
       uk: {
         title: 'Меблі Turri у Дубаї — столітнє ремесло шкіри та лаку | The Wall Building',
@@ -952,9 +956,13 @@ export default {
       ru: '12–18 недель (кованая бронза, шорная кожа и мрамор из Брианцы)',
       ar: '12–18 أسبوعاً للصياغة اليدوية للبرونز والجلود والشحن لدبي',
     },
-    heroImage: null,
-    cardImage: null,
-    imageStatus: 'needs_google_flow',
+    heroImage: '/img/brands/rugiano/hero-desktop.webp',
+    heroPosition: '48% 44%',
+    heroMobileImage: '/img/brands/rugiano/hero-mobile.webp',
+    heroMobilePosition: '48% 45%',
+    cardImage: '/img/brands/rugiano/card.webp',
+    cardPosition: '50% 56%',
+    imageStatus: 'task004_verified',
     seo: {
       uk: {
         title: 'Меблі Rugiano у Дубаї — кована бронза, шкіра та камінь | The Wall Building',

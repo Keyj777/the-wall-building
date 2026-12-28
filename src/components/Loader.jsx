@@ -13,7 +13,12 @@ export default function Loader() {
   const reduced =
     typeof window !== 'undefined' &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  const seen = typeof sessionStorage !== 'undefined' && sessionStorage.getItem('intro')
+  let seen = false
+  try {
+    seen = typeof sessionStorage !== 'undefined' && Boolean(sessionStorage.getItem('intro'))
+  } catch {
+    seen = false
+  }
   const [show, setShow] = useState(typeof window !== 'undefined' && !seen && !reduced)
   const [loaded, setLoaded] = useState(false)
   const [exiting, setExiting] = useState(false)
@@ -70,7 +75,11 @@ export default function Loader() {
       settleTimer = setTimeout(() => {
         if (cancelled) return
         setLoaded(true)
-        sessionStorage.setItem('intro', '1')
+        try {
+          sessionStorage.setItem('intro', '1')
+        } catch {
+          // Ignore restricted storage contexts
+        }
         document.body.style.overflow = ''
         exitTimer = setTimeout(() => {
           if (cancelled) return

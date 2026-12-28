@@ -12,7 +12,12 @@ export default function CookieConsent() {
   const cookieRef = useRef(null)
 
   useEffect(() => {
-    const choice = localStorage.getItem('cookie-consent')
+    let choice = null
+    try {
+      choice = localStorage.getItem('cookie-consent')
+    } catch {
+      choice = null
+    }
     if (choice === 'accepted') initAnalytics()
     else if (choice === 'declined') revokeAnalytics()
     if (!choice) setShow(true)
@@ -54,7 +59,11 @@ export default function CookieConsent() {
   }, [show, i18n.language])
 
   const decide = (accepted) => {
-    localStorage.setItem('cookie-consent', accepted ? 'accepted' : 'declined')
+    try {
+      localStorage.setItem('cookie-consent', accepted ? 'accepted' : 'declined')
+    } catch {
+      // Ignore restricted storage contexts
+    }
     if (accepted) initAnalytics()
     else revokeAnalytics()
     setShow(false)

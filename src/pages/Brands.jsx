@@ -11,7 +11,7 @@ import Reveal from '../components/Reveal'
 import Seo, { orgJsonLdNode } from '../components/Seo'
 import Img from '../components/Img'
 import useLocale from '../hooks/useLocale'
-import { trackContactClick } from '../lib/analytics'
+import { trackContactClick, trackQuoteRequest } from '../lib/analytics'
 import { directoryBrands } from '../data/brandsDirIndex'
 import { procurementCategories } from '../data/procurementCategories'
 import { brandsCatalog } from '../data/brandsMeta'
@@ -74,8 +74,8 @@ export default function Brands() {
         aliasHit ||
         typeHit ||
         (b.country || '').toLowerCase().includes(q) ||
-        b.categoryLabel.toLowerCase().includes(q) ||
-        b.summary.toLowerCase().includes(q) ||
+        (b.categoryLabel || '').toLowerCase().includes(q) ||
+        (b.summary || '').toLowerCase().includes(q) ||
         (b.tagline || '').toLowerCase().includes(q) ||
         (b.cardMeta || '').toLowerCase().includes(q)
       )
@@ -157,7 +157,11 @@ export default function Brands() {
       <div className="brand-cta-strip">
         <div className="container brand-cta-strip__inner">
           <div className="brand-cta-strip__actions">
-            <a className="btn btn--accent" href="#catalog-inquiry">
+            <a
+              className="btn btn--accent"
+              href="#catalog-inquiry"
+              onClick={() => trackQuoteRequest('brands_strip', { category })}
+            >
               {loc({ uk: 'Запросити комплектацію', en: 'Request quote', ru: 'Запросить расчёт', ar: 'طلب عرض أسعار للتوريد' })}
             </a>
             <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', 'brands_strip')}>

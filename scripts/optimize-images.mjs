@@ -27,7 +27,7 @@ const CACHE_FILE = path.join(ROOT, '.image-opt-cache.json')
 const FORCE = process.argv.includes('--force')
 
 // Derived variant pattern matching so variants are never re-treated as source masters.
-const GENERATED_VARIANT_RE = /-(?:320|420|480|640|768|800|828|840|900|960|1024|1125|1200|1440|1500|1536|1600|1920|2000|2048)(?:-v\d+)?\.(avif|webp|jpe?g|png)$/i
+const GENERATED_VARIANT_RE = /-(?:320|400|420|480|640|768|800|828|840|900|960|1024|1125|1200|1440|1500|1536|1600|1920|2000|2048|2560)(?:-v\d+)?\.(avif|webp|jpe?g|png)$/i
 const SKIP_FILES = new Set([
   'og-thewallbuilding-dubai.jpg',
   'brand-emblem.svg',
@@ -43,6 +43,24 @@ const PROCUREMENT_CATEGORY_PRESET = {
   webpQ: 85,
   effort: 6,
   budgetByWidth: { 480: 60, 768: 110, 1024: 180, 1536: 350 },
+}
+const BRAND_CARD_PRESET = {
+  widths: [400, 640, 800, 1200],
+  avifQ: 60,
+  webpQ: 82,
+  effort: 5,
+}
+const BRAND_DESKTOP_PRESET = {
+  widths: [1024, 1600, 2000, 2560],
+  avifQ: 60,
+  webpQ: 82,
+  effort: 5,
+}
+const BRAND_MOBILE_PRESET = {
+  widths: [480, 768, 1200],
+  avifQ: 62,
+  webpQ: 82,
+  effort: 5,
 }
 const CUSTOM_PRESETS = {
   '/img/hero-palm-villa-mobile-9x16-v2.jpg': { widths: [480, 768, 1125], avifQ: 64, webpQ: 82 },
@@ -75,7 +93,8 @@ async function walkImages(dir, base = ROOT_IMG_DIR, acc = []) {
     const webPath = `/img/${relFromImg}`
     if (!/\.(jpe?g|png|webp)$/i.test(entry.name)) continue
     // Allow explicit .webp source like dubai-skyline-v1.webp when in CUSTOM_PRESETS
-    if (/\.webp$/i.test(entry.name) && !CUSTOM_PRESETS[webPath]) continue
+    const isBrandAssetMaster = /^\/img\/brands\/[^/]+\/(?:card|hero-desktop|hero-mobile)\.webp$/i.test(webPath)
+    if (/\.webp$/i.test(entry.name) && !CUSTOM_PRESETS[webPath] && !isBrandAssetMaster) continue
     if (SKIP_FILES.has(entry.name)) continue
     if (!CUSTOM_PRESETS[webPath] && GENERATED_VARIANT_RE.test(entry.name)) continue
     acc.push({ abs, relFromImg, webPath })
@@ -133,8 +152,16 @@ async function main() {
 
   await runPool(sources, 4, async ({ abs, relFromImg, webPath }) => {
     const isProcurementCategory = webPath.startsWith('/img/procurement/categories/')
+    const brandPreset = /^\/img\/brands\/[^/]+\/card\.webp$/i.test(webPath)
+      ? BRAND_CARD_PRESET
+      : /^\/img\/brands\/[^/]+\/hero-desktop\.webp$/i.test(webPath)
+        ? BRAND_DESKTOP_PRESET
+        : /^\/img\/brands\/[^/]+\/hero-mobile\.webp$/i.test(webPath)
+          ? BRAND_MOBILE_PRESET
+          : null
     const preset =
       CUSTOM_PRESETS[webPath] ||
+      brandPreset ||
       (isProcurementCategory
         ? PROCUREMENT_CATEGORY_PRESET
         : { widths: STANDARD_WIDTHS, avifQ: 54, webpQ: 76 })

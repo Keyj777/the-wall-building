@@ -8,7 +8,7 @@ export default function NotFound() {
   const title = loc({ uk: 'Сторінку не знайдено', en: 'Page not found', ru: 'Страница не найдена', ar: 'الصفحة غير موجودة' })
   return (
     <PageWrap>
-      <Seo title={`404 — ${title}`} alternates={false} />
+      <Seo title={`404 — ${title}`} alternates={false} robots="noindex, nofollow" canonical={false} />
       <section className="notfound">
         <div className="container notfound__inner">
           <span className="notfound__code" dir="ltr">404</span>

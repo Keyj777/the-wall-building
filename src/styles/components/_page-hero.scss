@@ -10,14 +10,43 @@
   overflow: hidden;
   color: $ink;
 
-  &__media { position: absolute; inset: 0; z-index: -2; }
-  &__img { width: 100%; height: 100%; object-fit: cover; }
+  &__media {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    .pic { display: block; width: 100%; height: 100%; }
+  }
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: var(--hero-pos, center center);
+    @media (max-width: 767px) and (orientation: portrait) {
+      object-position: var(--hero-pos-mobile, var(--hero-pos, center center));
+    }
+  }
 
   &__overlay {
     position: absolute;
     inset: 0;
     background:
-      linear-gradient(180deg, rgba($bg, 0.6) 0%, rgba($bg, 0.35) 40%, rgba($bg, 0.97) 100%);
+      linear-gradient(180deg, rgba($bg, 0.62) 0%, rgba($bg, 0.36) 36%, rgba($bg, 0.78) 76%, rgba($bg, 0.98) 100%),
+      radial-gradient(68% 72% at 24% 58%, rgba($bg, 0.46) 0%, rgba($bg, 0.22) 52%, transparent 82%);
+
+    @include mq-down(md) {
+      background:
+        linear-gradient(180deg, rgba($bg, 0.56) 0%, rgba($bg, 0.34) 30%, rgba($bg, 0.72) 64%, rgba($bg, 0.97) 100%);
+    }
+
+    @at-root html[dir="rtl"] & {
+      background:
+        linear-gradient(180deg, rgba($bg, 0.62) 0%, rgba($bg, 0.36) 36%, rgba($bg, 0.78) 76%, rgba($bg, 0.98) 100%),
+        radial-gradient(68% 72% at 76% 58%, rgba($bg, 0.46) 0%, rgba($bg, 0.22) 52%, transparent 82%);
+      @include mq-down(md) {
+        background:
+          linear-gradient(180deg, rgba($bg, 0.56) 0%, rgba($bg, 0.34) 30%, rgba($bg, 0.72) 64%, rgba($bg, 0.97) 100%);
+      }
+    }
   }
 
   &__glow {

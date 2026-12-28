@@ -26,9 +26,13 @@ const brandsMap = {
       ru: '14–20 недель (заказ в Милане, доставка и расстановка в Дубае)',
       ar: '14–20 أسبوعاً للتفصيل الكوتوري في ميلانو والشحن إلى دبي',
     },
-    heroImage: null,
-    cardImage: null,
-    imageStatus: 'needs_google_flow',
+    heroImage: '/img/brands/armani-casa/hero-desktop.webp',
+    heroPosition: '50% 44%',
+    heroMobileImage: '/img/brands/armani-casa/hero-mobile.webp',
+    heroMobilePosition: '50% 44%',
+    cardImage: '/img/brands/armani-casa/card.webp',
+    cardPosition: '50% 55%',
+    imageStatus: 'task004_verified',
     seo: {
       uk: {
         title: 'Колекційні інтерʼєри та меблі Armani/Casa у Дубаї | The Wall Building',

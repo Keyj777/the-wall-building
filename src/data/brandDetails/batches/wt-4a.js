@@ -802,9 +802,13 @@ export default {
       ru: '4–9 недель (парижские панорамы, ткани Braquenié/Fadini Borghi и ковры на заказ)',
       ar: '4–9 أسابيع لتوريد أقمشة وجداريات Pierre Frey الباريسية الفاخرة ومجموعات Braquenié بدبي',
     },
-    heroImage: null,
-    cardImage: null,
-    imageStatus: 'needs_google_flow',
+    heroImage: '/img/brands/pierre-frey/hero-desktop.webp',
+    heroPosition: '48% 45%',
+    heroMobileImage: '/img/brands/pierre-frey/hero-mobile.webp',
+    heroMobilePosition: '48% 44%',
+    cardImage: '/img/brands/pierre-frey/card.webp',
+    cardPosition: '48% 54%',
+    imageStatus: 'task004_verified',
     seo: {
       uk: {
         title: 'Французький текстиль та фрески Pierre Frey у Дубаї — Braquenié, панорами | The Wall Building',

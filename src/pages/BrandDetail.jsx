@@ -1,6 +1,7 @@
 import { useState } from 'react'
-import { Link, Navigate, useParams } from 'react-router-dom'
+import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import NotFound from './NotFound'
 import PageWrap from '../components/PageWrap'
 import PageHero from '../components/PageHero'
 import SectionHead from '../components/SectionHead'
@@ -14,8 +15,9 @@ import SpecificationForm from '../components/SpecificationForm'
 import ProjectCard from '../components/ProjectCard'
 import Seo, { orgJsonLdNode } from '../components/Seo'
 import useLocale from '../hooks/useLocale'
-import { trackContactClick } from '../lib/analytics'
+import { trackContactClick, trackQuoteRequest } from '../lib/analytics'
 import { brandsCatalog } from '../data/brandsMeta'
+import { getProcurementCategory } from '../data/procurementCategories'
 import { getProcurementBrand, procurementBrands } from '../data/procurementBrandsIndex'
 import { useBrandDetail } from '../data/brandDetailContext'
 import { services } from '../data/services'
@@ -34,10 +36,13 @@ export default function BrandDetail() {
   const { detail } = useBrandDetail(slug)
   const raw = detail ? { ...(indexEntry || {}), ...detail } : indexEntry
   if (!raw) {
-    return <Navigate to={lp('/brands')} replace />
+    return <NotFound />
   }
 
   const brand = loc(raw)
+  const categoryEntry = getProcurementCategory(raw.category)
+  const localizedCategory = categoryEntry ? loc(categoryEntry) : null
+  const resolvedCategoryLabel = brand.categoryLabel || localizedCategory?.title || ''
   const complianceNote = loc(brandsCatalog.complianceNote)
   const visualDisclaimer = loc(brandsCatalog.visualDisclaimer)
   const homeUrl = `${SITE_URL}${urlLang === 'en' ? '/' : lp('/')}`
@@ -103,9 +108,9 @@ export default function BrandDetail() {
   const hasPhotoGallery = Array.isArray(brand.gallery) && brand.gallery.length > 0
   const gallerySrcs = hasPhotoGallery ? brand.gallery.map((g) => g.src) : []
   const faqItems = Array.isArray(brand.faq) ? brand.faq : []
-  const heroTitleText = brand.heroTitle || `${brand.name} — ${brand.categoryLabel}`
+  const heroTitleText = brand.heroTitle || (resolvedCategoryLabel ? `${brand.name} — ${resolvedCategoryLabel}` : brand.name)
   const heroDescText = brand.heroText || brand.summary || brand.tagline
-  const seoTitleText = brand.seo?.title || `${brand.name} — ${brand.categoryLabel} | The Wall Building`
+  const seoTitleText = brand.seo?.title || (resolvedCategoryLabel ? `${brand.name} — ${resolvedCategoryLabel} | The Wall Building` : `${brand.name} | The Wall Building`)
   const seoDescText = brand.seo?.description || heroDescText
   const crumbs = [
     { label: t('nav.procurement'), to: '/procurement' },
@@ -180,6 +185,8 @@ export default function BrandDetail() {
         text={heroDescText}
         image={brand.heroImage}
         imagePosition={brand.heroPosition}
+        mobileImage={brand.heroMobileImage}
+        mobileImagePosition={brand.heroMobilePosition}
         plateBrand={!brand.heroImage ? brand : null}
         crumbs={crumbs}
       />
@@ -188,7 +195,11 @@ export default function BrandDetail() {
       <div className="brand-cta-strip">
         <div className="container brand-cta-strip__inner">
           <div className="brand-cta-strip__actions">
-            <a className="btn btn--accent" href="#brand-inquiry">
+            <a
+              className="btn btn--accent"
+              href="#brand-inquiry"
+              onClick={() => trackQuoteRequest(`brand_${brand.slug}_strip`, { category: brand.category, manufacturer: brand.name })}
+            >
               {loc({ uk: 'Запросити кошторис', en: 'Request quote', ru: 'Запросить расчёт', ar: 'طلب عرض أسعار' })}
             </a>
             <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', `brand_${brand.slug}_strip`)}>
@@ -197,7 +208,7 @@ export default function BrandDetail() {
           </div>
           <div className="brand-cta-strip__links">
             <Link className="link-arrow" to={lp(`/procurement/${brand.category}`)}>
-              {brand.categoryLabel} <span aria-hidden="true">→</span>
+              {resolvedCategoryLabel} <span aria-hidden="true">→</span>
             </Link>
             <Link className="link-arrow" to={lp('/estimate')}>
               {loc({ uk: 'Калькулятор бюджету', en: 'Project calculator', ru: 'Калькулятор стоимости', ar: 'حاسبة ميزانية المشروع' })} <span aria-hidden="true">→</span>
@@ -215,7 +226,7 @@ export default function BrandDetail() {
           <div className="detail__main">
             {brand.history && (
               <Reveal>
-                <span className="section-head__kicker">{brand.categoryLabel}</span>
+                {resolvedCategoryLabel && <span className="section-head__kicker">{resolvedCategoryLabel}</span>}
                 <h2 className="brand-section-title">{brand.history.heading}</h2>
                 <p className="detail__lead brand-lead">{brand.history.lead}</p>
                 <p className="brand-prose">{brand.history.body}</p>
@@ -274,7 +285,11 @@ export default function BrandDetail() {
               </ul>
 
               <div className="brand-aside-actions">
-                <a className="btn btn--accent btn--block" href="#brand-inquiry">
+                <a
+                  className="btn btn--accent btn--block"
+                  href="#brand-inquiry"
+                  onClick={() => trackQuoteRequest(`brand_${brand.slug}_aside`, { category: brand.category, manufacturer: brand.name })}
+                >
                   {loc({ uk: 'Замовити підбір і розрахунок', en: 'Book a sourcing consultation', ru: 'Заказать подбор и расчёт', ar: 'طلب التحديد وحساب التكلفة' })}
                 </a>
                 <a className="btn btn--outline btn--block" href={waHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', `brand_${brand.slug}_aside`)}>
@@ -329,7 +344,7 @@ export default function BrandDetail() {
                 const cap =
                   brand.showcaseCaptions?.[i] ||
                   (i === 0
-                    ? `${brand.name} — ${brand.categoryLabel}`
+                    ? `${brand.name}${resolvedCategoryLabel ? ` — ${resolvedCategoryLabel}` : ''}`
                     : i === 1
                       ? loc({
                           uk: 'Технічна специфікація та матеріали в Дубаї',

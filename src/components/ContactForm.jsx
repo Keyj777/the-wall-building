@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { trackEvent } from '../lib/analytics'
+import { trackLeadSubmission } from '../lib/analytics'
 import { normalizeI18nLang } from '../lib/locale'
 
 // Configure a real endpoint via VITE_FORM_ENDPOINT (e.g. a Formspree URL,
@@ -53,18 +53,33 @@ export default function ContactForm({ contextLabel = '', defaultType = '', messa
 
     setStatus('sending')
     try {
-      if (ENDPOINT) {
-        const res = await fetch(ENDPOINT, {
-          method: 'POST',
-          headers: { Accept: 'application/json', 'Content-Type': 'application/json; charset=utf-8' },
-          body: JSON.stringify(data),
-        })
-        if (!res.ok) throw new Error('Bad response')
-      } else {
-        await new Promise((r) => setTimeout(r, 700)) // demo delay
+      if (!ENDPOINT) {
+        await new Promise((r) => setTimeout(r, 700)) // preview/no-backend mode -> never emit confirmed lead
+        setStatus('sent')
+        form.reset()
+        return
+      }
+      const res = await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { Accept: 'application/json', 'Content-Type': 'application/json; charset=utf-8' },
+        body: JSON.stringify(data),
+      })
+      const payload = await res.json().catch(() => ({}))
+      if (!res.ok || payload?.error || payload?.success === false) {
+        throw new Error(payload?.error || 'Bad response')
       }
       setStatus('sent')
-      trackEvent('lead_submit', { type: data.type || 'unknown', lang: activeLang }, 'Lead')
+      const isB2B = data.type === t('form.t2') || /\b(b2b|partner|corporate|commercial)\b/i.test(contextLabel)
+      const isProcurement = data.type === t('form.t5') || /\b(procurement|brand|ff&e)\b/i.test(contextLabel)
+      trackLeadSubmission({
+        formId: 'contact_form',
+        leadType: data.type || 'unknown',
+        leadSource: contextLabel || 'contact_form',
+        isB2B,
+        isProcurement,
+        confirmed: true,
+        lang: activeLang,
+      })
       form.reset()
     } catch {
       setStatus('error')
@@ -84,7 +99,15 @@ export default function ContactForm({ contextLabel = '', defaultType = '', messa
   return (
     <form className="contact-form form" onSubmit={onSubmit} noValidate>
       {/* Honeypot — visually hidden, off-screen, not announced */}
-      <input type="text" name="company" tabIndex={-1} autoComplete="off" className="form__honeypot" aria-hidden="true" />
+      <input
+        type="text"
+        name="company"
+        tabIndex={-1}
+        autoComplete="off"
+        className="form__honeypot"
+        aria-hidden="true"
+        aria-label="Leave blank"
+      />
       <input type="hidden" name="lang" value={activeLang} />
 
       <div className="form__row">

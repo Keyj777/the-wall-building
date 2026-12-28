@@ -8,9 +8,16 @@ import './styles/main.scss'
 import { preloadRouteChunk } from './lib/routePreload'
 
 // Preload the active route's lazy module while static pre-rendered HTML stays painted,
-// preventing initial Suspense collapse and 0.40 layout shift on mount.
-preloadRouteChunk(window.location.pathname).finally(() => {
-  ReactDOM.createRoot(document.getElementById('root')).render(
+// preventing initial Suspense collapse and preserving SSR HTML if chunk loading fails (e.g. Googlebot WRS).
+const rootEl = document.getElementById('root')
+const hasPrerenderedDom = Boolean(rootEl && rootEl.firstElementChild)
+
+preloadRouteChunk(window.location.pathname).then((ok) => {
+  if (!ok && hasPrerenderedDom) {
+    document.getElementById('twb-early-loader')?.remove()
+    return
+  }
+  ReactDOM.createRoot(rootEl).render(
     <React.StrictMode>
       <HelmetProvider>
         <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>

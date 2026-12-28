@@ -6,6 +6,7 @@ import CountryFlag from './CountryFlag'
 import useLocale from '../hooks/useLocale'
 import { faq } from '../data/faq'
 import { getWhatsappUrl } from '../data/site'
+import { trackContactClick } from '../lib/analytics'
 
 const INITIAL_VISIBLE_COUNT = 6
 
@@ -19,6 +20,7 @@ function renderSegments(parts, lp) {
         </Link>
       )
     }
+    const isWa = /wa\.me/i.test(part.href || '')
     return (
       <a
         className="faq__link"
@@ -26,6 +28,7 @@ function renderSegments(parts, lp) {
         href={part.href}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={isWa ? () => trackContactClick('whatsapp', 'faq_answer') : undefined}
       >
         {part.text}
       </a>
@@ -160,6 +163,7 @@ export default function FAQ({ items: customItems, kicker, title, altBg = false }
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackContactClick('whatsapp', 'faq_cta')}
             >
               <span>{t('faq.ctaBtn')}</span>
               <span className="faq__cta-arrow" aria-hidden="true">↗</span>

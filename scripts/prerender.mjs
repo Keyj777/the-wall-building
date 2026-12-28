@@ -37,9 +37,13 @@ function compileCriticalCssVariants() {
 
   return {
     home: compile(["@use 'src/styles/components/home-hero';"]),
-    procurement: compile(["@use 'src/styles/components/procurement-hero';"]),
+    procurement: compile([
+      "@use 'src/styles/components/procurement-hero';",
+      "@use 'src/styles/components/procurement';",
+    ]),
     brands: compile(["@use 'src/styles/components/page-hero';", "@use 'src/styles/components/brand-cta';"]),
     page: compile(["@use 'src/styles/components/page-hero';"]),
+    notfound: compile(["@use 'src/styles/components/misc';"]),
   }
 }
 
@@ -86,12 +90,21 @@ function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet
   if (basePath === '/') {
     headParts.push(...HOME_HERO_PRELOADS)
   } else {
-    // Extract above-the-fold PageHero or ProcurementHero AVIF srcset for immediate inner-route LCP discovery.
-    const pageHeroMatch = appHtml.match(/<div class="(?:page-hero__media|procurement-hero__media)"[^>]*>[\s\S]*?<source[^>]+type="image\/avif"[^>]+srcSet="([^"]+)"[\s\S]*?<\/div>/i)
-    if (pageHeroMatch?.[1]) {
-      headParts.push(
-        `<link rel="preload" as="image" type="image/avif" imagesrcset="${pageHeroMatch[1]}" imagesizes="100vw" fetchpriority="high" />`,
-      )
+    // Extract above-the-fold PageHero or ProcurementHero AVIF srcset for immediate inner-route LCP discovery,
+    // preserving media queries when Desktop/Mobile art-directed <source> tags exist.
+    const heroBoxMatch = appHtml.match(/<div class="(?:page-hero__media|procurement-hero__media)"[^>]*>([\s\S]*?)<div class="(?:page-hero__overlay|procurement-hero__overlay)"/i)
+    if (heroBoxMatch?.[1]) {
+      const avifSources = [...heroBoxMatch[1].matchAll(/<source\b([^>]*\btype="image\/avif"[^>]*)>/gi)]
+      for (const [, attrs] of avifSources) {
+        const srcsetMatch = attrs.match(/\bsrcset="([^"]+)"/i)
+        const mediaMatch = attrs.match(/\bmedia="([^"]+)"/i)
+        if (srcsetMatch?.[1]) {
+          const mediaAttr = mediaMatch?.[1] ? ` media="${mediaMatch[1]}"` : ''
+          headParts.push(
+            `<link rel="preload" as="image" type="image/avif"${mediaAttr} imagesrcset="${srcsetMatch[1]}" imagesizes="100vw" fetchpriority="high" />`,
+          )
+        }
+      }
     }
   }
 
@@ -184,8 +197,18 @@ async function main() {
     if (route.prefix === 'ar') arCount += 1
   }
 
-  // Write 404.html fallback using root template
-  fs.copyFileSync(path.join(DIST, 'index.html'), path.join(DIST, '404.html'))
+  // Render dedicated styled 404.html fallback (noindex, nofollow, zero canonical) instead of copying homepage
+  const notFoundRender = await ssr.render('/404', 'en')
+  const notFoundHtml = buildPageHtml(templateClean, {
+    url: '/404',
+    basePath: '/404',
+    i18nLang: 'en',
+    appHtml: notFoundRender.appHtml,
+    helmet: notFoundRender.helmet,
+    preloadedBrand: null,
+    criticalCss: criticalVariants.notfound,
+  })
+  fs.writeFileSync(path.join(DIST, '404.html'), notFoundHtml, 'utf-8')
 
   // Write multilingual sitemap.xml to dist/ (and public/ on standard production builds only)
   const sitemapXml = generateSitemap(targets)
