@@ -40,7 +40,7 @@ export default function BrandDetail() {
   const brand = loc(raw)
   const complianceNote = loc(brandsCatalog.complianceNote)
   const visualDisclaimer = loc(brandsCatalog.visualDisclaimer)
-  const homeUrl = `${SITE_URL}${lp('/')}`
+  const homeUrl = `${SITE_URL}${urlLang === 'en' ? '/' : lp('/')}`
   const catalogUrl = `${SITE_URL}${lp('/brands')}`
   const pageUrl = `${SITE_URL}${lp(`/brands/${brand.slug}`)}`
 
@@ -191,7 +191,7 @@ export default function BrandDetail() {
             <a className="btn btn--accent" href="#brand-inquiry">
               {loc({ uk: 'Запросити кошторис', en: 'Request quote', ru: 'Запросить расчёт', ar: 'طلب عرض أسعار' })}
             </a>
-            <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer">
+            <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', `brand_${brand.slug}_strip`)}>
               {loc({ uk: 'WhatsApp · Dubai', en: 'WhatsApp · Dubai', ru: 'WhatsApp · Dubai', ar: 'واتساب · دبي' })}
             </a>
           </div>
@@ -277,7 +277,7 @@ export default function BrandDetail() {
                 <a className="btn btn--accent btn--block" href="#brand-inquiry">
                   {loc({ uk: 'Замовити підбір і розрахунок', en: 'Book a sourcing consultation', ru: 'Заказать подбор и расчёт', ar: 'طلب التحديد وحساب التكلفة' })}
                 </a>
-                <a className="btn btn--outline btn--block" href={waHref} target="_blank" rel="noopener noreferrer">
+                <a className="btn btn--outline btn--block" href={waHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', `brand_${brand.slug}_aside`)}>
                   {loc({ uk: 'Написати в WhatsApp', en: 'Chat on WhatsApp', ru: 'Обсудить в WhatsApp', ar: 'التواصل عبر WhatsApp' })}
                 </a>
                 <Link className="btn btn--ghost btn--block" to={lp('/estimate')}>
@@ -460,7 +460,7 @@ export default function BrandDetail() {
                       className="service-card__img"
                       src={s.image}
                       alt={s.title}
-                      sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw"
+                      sizes="(min-width:1280px) 384px, (min-width:1024px) 29vw, (min-width:768px) 44vw, calc(100vw - 42px)"
                       style={s.imagePosition ? { objectPosition: s.imagePosition } : undefined}
                     />
                     <div className="service-card__shade" />

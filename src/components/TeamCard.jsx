@@ -8,7 +8,7 @@ export default function TeamCard({ member, index = 0, headingTag = 'h3' }) {
     <Reveal as="li" className="team-card" delay={(index % 3) * 0.08}>
       <div className="team-card__media">
         {member.photo ? (
-          <Img className="team-card__img" src={member.photo} alt={member.name} sizes="(min-width:1024px) 33vw, (min-width:480px) 50vw, 100vw" />
+          <Img className="team-card__img" src={member.photo} alt={member.name} sizes="(min-width:1280px) 384px, (min-width:1024px) 29vw, (min-width:480px) 44vw, calc(100vw - 42px)" />
         ) : (
           <div className="team-card__monogram" aria-hidden="true">
             <span className="team-card__monogram-index">{String(index + 1).padStart(2, '0')}</span>

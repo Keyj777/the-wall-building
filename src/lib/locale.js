@@ -35,9 +35,10 @@ export const HREFLANG_MAP = {
 export function normalizeI18nLang(lang) {
   const code = String(lang || '').toLowerCase()
   if (code.startsWith('ar')) return 'ar'
-  if (code.startsWith('en')) return 'en'
+  if (code.startsWith('uk') || code.startsWith('ua')) return 'uk'
   if (code.startsWith('ru')) return 'ru'
-  return 'uk'
+  if (code.startsWith('en')) return 'en'
+  return 'en'
 }
 
 export function normalizeUrlLang(param) {
@@ -51,7 +52,7 @@ export function urlLangToI18n(urlLang) {
 }
 
 export function i18nToUrlLang(i18nLang) {
-  return I18N_TO_URL[normalizeI18nLang(i18nLang)] || 'ua'
+  return I18N_TO_URL[normalizeI18nLang(i18nLang)] || 'en'
 }
 
 /**
@@ -112,7 +113,8 @@ export function buildHreflangAlternates(basePath = '/') {
   return [
     ...URL_LANGS.map((u) => ({
       hreflang: HREFLANG_MAP[u],
-      href: `/${u}${tail}`,
+      // Unify English home onto `/` so `/` and `/en/` never compete in search or hreflang clusters.
+      href: u === 'en' && tail === '/' ? '/' : `/${u}${tail}`,
       urlLang: u,
     })),
     {
@@ -156,5 +158,5 @@ export function getSavedLtrLang() {
     const l = localStorage.getItem('lang')
     if (l && LTR_I18N_LANGS.includes(l)) return l
   }
-  return 'uk'
+  return 'en'
 }

@@ -348,7 +348,7 @@ function getInitialLanguage() {
     if (saved && LTR_I18N_LANGS.includes(saved)) return saved
     return getSavedLtrLang()
   }
-  return 'uk'
+  return 'en'
 }
 
 const initialLng = getInitialLanguage()
@@ -356,7 +356,7 @@ const initialLng = getInitialLanguage()
 i18n.use(initReactI18next).init({
   resources,
   lng: initialLng,
-  fallbackLng: 'uk',
+  fallbackLng: 'en',
   interpolation: { escapeValue: false },
 })
 

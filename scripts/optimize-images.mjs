@@ -27,7 +27,7 @@ const CACHE_FILE = path.join(ROOT, '.image-opt-cache.json')
 const FORCE = process.argv.includes('--force')
 
 // Derived variant pattern matching so variants are never re-treated as source masters.
-const GENERATED_VARIANT_RE = /-(?:320|420|480|640|768|800|828|840|900|1024|1125|1200|1440|1500|1600|1920|2000)(?:-v\d+)?\.(avif|webp|jpe?g|png)$/i
+const GENERATED_VARIANT_RE = /-(?:320|420|480|640|768|800|828|840|900|960|1024|1125|1200|1440|1500|1600|1920|2000|2048)(?:-v\d+)?\.(avif|webp|jpe?g|png)$/i
 const SKIP_FILES = new Set([
   'og-thewallbuilding-dubai.jpg',
   'brand-emblem.svg',
@@ -36,7 +36,7 @@ const SKIP_FILES = new Set([
 ])
 
 const STANDARD_WIDTHS = [640, 1024, 1600, 2000]
-const SERVICE_CARD_PRESET = { widths: [480, 768, 1200, 1600], avifQ: 58, webpQ: 78 }
+const SERVICE_CARD_PRESET = { widths: [320, 480, 640, 768, 800, 960, 1200, 1600], avifQ: 58, webpQ: 78 }
 const CUSTOM_PRESETS = {
   '/img/hero-palm-villa-mobile-9x16-v2.jpg': { widths: [480, 768, 1125], avifQ: 64, webpQ: 82 },
   '/img/hero-palm-villa-tablet-3x4-v2.jpg': { widths: [900, 1200, 1500], avifQ: 66, webpQ: 82 },
@@ -76,9 +76,14 @@ async function walkImages(dir, base = ROOT_IMG_DIR, acc = []) {
   return acc
 }
 
-async function sha256File(filePath) {
-  const buf = await readFile(filePath)
-  return crypto.createHash('sha256').update(buf).digest('hex')
+function sha256File(filePath) {
+  return new Promise((resolve, reject) => {
+    const hash = crypto.createHash('sha256')
+    const stream = fs.createReadStream(filePath)
+    stream.on('data', (chunk) => hash.update(chunk))
+    stream.on('end', () => resolve(hash.digest('hex')))
+    stream.on('error', reject)
+  })
 }
 
 async function runPool(items, concurrency, worker) {

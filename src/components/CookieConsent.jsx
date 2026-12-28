@@ -1,30 +1,62 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import useLocale from '../hooks/useLocale'
-import { initAnalytics } from '../lib/analytics'
+import { initAnalytics, revokeAnalytics } from '../lib/analytics'
 
 export default function CookieConsent() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const { lp } = useLocale()
   const [show, setShow] = useState(false)
+  const cookieRef = useRef(null)
 
   useEffect(() => {
     const choice = localStorage.getItem('cookie-consent')
     if (choice === 'accepted') initAnalytics()
+    else if (choice === 'declined') revokeAnalytics()
     if (!choice) setShow(true)
   }, [])
 
-  // Lets CSS lift the floating dock so the two don't overlap on mobile.
+  // Measures the rendered cookie banner height dynamically across all 4 languages & viewports
+  // so FloatingDock lifts cleanly without overlap and animates smoothly back on close.
   useEffect(() => {
+    const root = document.documentElement
     document.body.classList.toggle('cookie-open', show)
-    return () => document.body.classList.remove('cookie-open')
-  }, [show])
+    if (!show) {
+      root.style.removeProperty('--twb-cookie-h')
+      return () => document.body.classList.remove('cookie-open')
+    }
+
+    const syncHeight = () => {
+      const el = cookieRef.current
+      if (!el) return
+      const h = Math.ceil(el.getBoundingClientRect().height)
+      if (h > 0) root.style.setProperty('--twb-cookie-h', `${h}px`)
+    }
+
+    syncHeight()
+    const raf = requestAnimationFrame(syncHeight)
+    let ro = null
+    if (typeof ResizeObserver !== 'undefined' && cookieRef.current) {
+      ro = new ResizeObserver(syncHeight)
+      ro.observe(cookieRef.current)
+    }
+    window.addEventListener('resize', syncHeight, { passive: true })
+
+    return () => {
+      cancelAnimationFrame(raf)
+      if (ro) ro.disconnect()
+      window.removeEventListener('resize', syncHeight)
+      document.body.classList.remove('cookie-open')
+      root.style.removeProperty('--twb-cookie-h')
+    }
+  }, [show, i18n.language])
 
   const decide = (accepted) => {
     localStorage.setItem('cookie-consent', accepted ? 'accepted' : 'declined')
     if (accepted) initAnalytics()
+    else revokeAnalytics()
     setShow(false)
   }
 
@@ -32,6 +64,7 @@ export default function CookieConsent() {
     <AnimatePresence>
       {show && (
         <motion.div
+          ref={cookieRef}
           className="cookie"
           role="dialog"
           aria-label="Cookies"

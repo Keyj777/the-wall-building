@@ -111,15 +111,37 @@ function pickDisciplineKey(catSlug = '') {
   return 'living'
 }
 
+export function BrandPlateSprite() {
+  return (
+    <svg
+      aria-hidden="true"
+      focusable="false"
+      style={{ position: 'absolute', width: 0, height: 0, overflow: 'hidden', pointerEvents: 'none' }}
+    >
+      <defs>
+        {Object.entries(DISCIPLINE_SHAPES).map(([key, shape]) => (
+          <g id={`twb-plate-${key}`} key={key}>
+            <line x1="22" y1="22" x2="278" y2="22" stroke="currentColor" strokeWidth="0.5" strokeOpacity="0.22" />
+            <line x1="22" y1="138" x2="278" y2="138" stroke="currentColor" strokeWidth="0.5" strokeOpacity="0.22" />
+            {shape}
+          </g>
+        ))}
+      </defs>
+    </svg>
+  )
+}
+
 export default function BrandVisualPlate({
   brand,
   variant = 'card', // 'card' | 'hero' | 'panel-1' | 'panel-2' | 'panel-3'
   caption = '',
   className = '',
+  useSprite = false,
 }) {
   const { loc } = useLocale()
   const catSlug = brand?.category || brand?.categories?.[0] || 'premium-furniture'
-  const schematic = DISCIPLINE_SHAPES[pickDisciplineKey(catSlug)] || DISCIPLINE_SHAPES.living
+  const disciplineKey = pickDisciplineKey(catSlug)
+  const schematic = DISCIPLINE_SHAPES[disciplineKey] || DISCIPLINE_SHAPES.living
 
   const ariaLabel = loc({
     uk: `Архітектурний профіль комплектації ${brand?.name || ''}`,
@@ -158,9 +180,15 @@ export default function BrandVisualPlate({
           </div>
 
           <svg className="brand-plate__svg" viewBox="0 0 300 156" fill="none" aria-hidden="true">
-            <line x1="22" y1="22" x2="278" y2="22" stroke="currentColor" strokeWidth="0.5" strokeOpacity="0.22" />
-            <line x1="22" y1="138" x2="278" y2="138" stroke="currentColor" strokeWidth="0.5" strokeOpacity="0.22" />
-            {schematic}
+            {useSprite ? (
+              <use href={`#twb-plate-${disciplineKey}`} />
+            ) : (
+              <>
+                <line x1="22" y1="22" x2="278" y2="22" stroke="currentColor" strokeWidth="0.5" strokeOpacity="0.22" />
+                <line x1="22" y1="138" x2="278" y2="138" stroke="currentColor" strokeWidth="0.5" strokeOpacity="0.22" />
+                {schematic}
+              </>
+            )}
           </svg>
 
           <div className="brand-plate__bottom">

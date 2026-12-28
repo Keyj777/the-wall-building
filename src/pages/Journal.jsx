@@ -76,7 +76,7 @@ export default function Journal() {
                 >
                   <Link className="post-card__link" to={lp(`/journal/${p.slug}`)}>
                     <div className="post-card__media">
-                      <Img className="post-card__img" src={p.cover} alt={p.title} sizes="(min-width:1024px) 33vw, (min-width:480px) 50vw, 100vw" />
+                      <Img className="post-card__img" src={p.cover} alt={p.title} sizes="(min-width:1280px) 384px, (min-width:1024px) 29vw, (min-width:480px) 44vw, calc(100vw - 42px)" />
                     </div>
                     <div className="post-card__body">
                       <span className="post-card__meta">{p.category} · {p.read} {t('labels.minRead')}</span>

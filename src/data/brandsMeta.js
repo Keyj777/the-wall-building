@@ -28,7 +28,7 @@ export const brandsCatalog = {
       description: 'Підбір, специфікація, закупівля, логістика в ОАЕ та монтаж інтерʼєрних і інженерних рішень світових виробників для вілл у Дубаї.',
     },
     en: {
-      title: 'Brands & Materials — Luxury Villa Procurement & Fit-Out in Dubai',
+      title: 'Brands & Materials in Dubai, UAE',
       description: 'Turnkey architectural specification, sourcing, UAE logistics and installation across global luxury interior and engineering manufacturers in Dubai.',
     },
     ru: {

@@ -11,6 +11,7 @@ export default function BrandCard({
   delay = 0,
   variant = 'default', // 'default' | 'procurement'
   headingTag = 'h3',
+  useSprite = false,
 }) {
   const { lp } = useLocale()
   const Heading = headingTag
@@ -26,11 +27,11 @@ export default function BrandCard({
               className="brand-card__img"
               src={mediaSrc}
               alt={brand.name}
-              sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"
+              sizes="(min-width:1280px) 384px, (min-width:1024px) 29vw, (min-width:640px) 44vw, calc(100vw - 42px)"
               style={brand.cardPosition ? { objectPosition: brand.cardPosition } : undefined}
             />
           ) : (
-            <BrandVisualPlate brand={brand} variant="card" />
+            <BrandVisualPlate brand={brand} variant="card" useSprite={useSprite} />
           )}
           {!isCompact && (
             <>
