@@ -7,7 +7,8 @@ Security guarantees:
 - Verifies task JSON schema, allowlisted mode, and trusted Git commit author/email.
 - NEVER executes arbitrary shell strings from task files.
 - Uses a local lockfile + processed-task SHA-256 ledger to prevent duplicate runs.
-- Uses only documented Conversations API env vars (ANTIGRAVITY_LS_ADDRESS, ANTIGRAVITY_CSRF_TOKEN).
+- Uses only documented Conversations API env vars (ANTIGRAVITY_LS_ADDRESS, ANTIGRAVITY_CSRF_TOKEN)
+  and documented Antigravity `agentapi` CLI when available.
 """
 from __future__ import annotations
 
@@ -18,6 +19,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import urllib.error
@@ -27,7 +29,9 @@ from pathlib import Path
 DEFAULT_CONFIG_PATH = Path.home() / ".gemini/config/agent-bridge/the-wall-building.json"
 DEFAULT_LEDGER_PATH = Path.home() / ".gemini/config/agent-bridge/processed_tasks.json"
 DEFAULT_LOCK_PATH = Path.home() / ".gemini/config/agent-bridge/the-wall-building.lock"
+DEFAULT_AGENTAPI_PATH = Path.home() / ".gemini/antigravity/bin/agentapi"
 TASK_ID_RE = re.compile(r"^[A-Za-z0-9_-]{3,64}$")
+UUID_RE = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}")
 VALID_STATUSES = {"PENDING", "RUNNING", "COMPLETED", "FAILED", "BLOCKED"}
 
 
@@ -61,6 +65,7 @@ def write_status(
     task_id: str,
     status: str,
     *,
+    branch: str = "integration/agent-bridge",
     reason: str = "",
     conversation_id: str = "",
     task_sha256: str = "",
@@ -78,7 +83,7 @@ def write_status(
         "updated_at": utc_now(),
         "started_at": existing.get("started_at") or (utc_now() if status == "RUNNING" else ""),
         "completed_at": utc_now() if status in {"COMPLETED", "FAILED", "BLOCKED"} else "",
-        "branch": existing.get("branch") or "integration/agent-bridge",
+        "branch": existing.get("branch") or branch,
         "task_sha256": task_sha256 or existing.get("task_sha256", ""),
         "commit_sha": commit_sha or existing.get("commit_sha", ""),
         "conversation_id": conversation_id or existing.get("conversation_id", ""),
@@ -121,8 +126,12 @@ def verify_task(repo: Path, task_file: Path, cfg: dict) -> tuple[bool, str, dict
     if data.get("mode") not in cfg["allowed_modes"]:
         return False, f"Disallowed mode '{data.get('mode')}'", data
 
-    if data.get("trusted_owner") not in cfg["trusted_git_authors"]:
+    trusted_names = set(cfg.get("trusted_git_authors", []))
+    if data.get("trusted_owner") not in trusted_names:
         return False, f"Untrusted owner '{data.get('trusted_owner')}'", data
+
+    if data.get("author") and data.get("author") not in trusted_names:
+        return False, f"Untrusted author field '{data.get('author')}'", data
 
     instructions = data.get("instructions")
     if not isinstance(instructions, list) or not instructions or not all(isinstance(x, str) for x in instructions):
@@ -135,7 +144,6 @@ def verify_task(repo: Path, task_file: Path, cfg: dict) -> tuple[bool, str, dict
     if commit_line:
         commit_sha, author_name, author_email = (commit_line.split("|", 2) + ["", "", ""])[:3]
         data["_commit_sha"] = commit_sha
-        trusted_names = set(cfg.get("trusted_git_authors", []))
         trusted_emails = set(cfg.get("trusted_git_emails", []))
         if author_name not in trusted_names and author_email not in trusted_emails:
             return False, f"Untrusted Git commit author '{author_name} <{author_email}>'", data
@@ -165,21 +173,113 @@ def build_safe_prompt(repo: Path, task_file: Path, task: dict) -> str:
     )
 
 
-def create_antigravity_conversation(title: str, prompt: str, model: str) -> tuple[bool, str, str]:
+def auth_available() -> tuple[bool, str]:
     ls_addr = os.environ.get("ANTIGRAVITY_LS_ADDRESS", "").strip()
     csrf = os.environ.get("ANTIGRAVITY_CSRF_TOKEN", "").strip()
     if not ls_addr or not csrf:
-        return False, "", "AUTH_UNAVAILABLE: ANTIGRAVITY_LS_ADDRESS or ANTIGRAVITY_CSRF_TOKEN is not set in this environment"
+        return False, (
+            "AUTH_UNAVAILABLE: ANTIGRAVITY_LS_ADDRESS or ANTIGRAVITY_CSRF_TOKEN is not set in this environment "
+            "(enable 'The Wall Building Agent Bridge' sidecar in Antigravity Automations for automatic dispatch)"
+        )
+    return True, ""
 
+
+def _extract_conv_id(payload: object) -> str:
+    if isinstance(payload, dict):
+        for key in ("conversationId", "conversation_id"):
+            val = payload.get(key)
+            if isinstance(val, str) and val.strip():
+                return val.strip()
+        conv = payload.get("conversation")
+        if isinstance(conv, dict) and isinstance(conv.get("id"), str) and conv["id"].strip():
+            return conv["id"].strip()
+        for val in payload.values():
+            found = _extract_conv_id(val)
+            if found:
+                return found
+    elif isinstance(payload, list):
+        for item in payload:
+            found = _extract_conv_id(item)
+            if found:
+                return found
+    return ""
+
+
+def _find_agentapi() -> str | None:
+    found = shutil.which("agentapi")
+    if found:
+        return found
+    if DEFAULT_AGENTAPI_PATH.exists() and os.access(DEFAULT_AGENTAPI_PATH, os.X_OK):
+        return str(DEFAULT_AGENTAPI_PATH)
+    return None
+
+
+def create_antigravity_conversation(title: str, prompt: str, model: str) -> tuple[bool, str, str]:
+    ok_auth, auth_err = auth_available()
+    if not ok_auth:
+        return False, "", auth_err
+
+    # Prefer `agentapi new-conversation` when available so sidecar projectId,
+    # agent_permissions, and Automations Runs (events/) are wired automatically.
+    agentapi_bin = _find_agentapi()
+    if agentapi_bin:
+        cmd = [agentapi_bin, "new-conversation"]
+        if model:
+            cmd.append(f"--model={model}")
+        if title:
+            cmd.append(f"--title={title}")
+        cmd.extend(["--", prompt])
+        env = os.environ.copy()
+        env.setdefault("NO_PROXY", "localhost,127.0.0.1")
+        env.setdefault("no_proxy", "localhost,127.0.0.1")
+        try:
+            proc = subprocess.run(cmd, env=env, text=True, capture_output=True, timeout=30, check=False)
+        except Exception as exc:
+            return False, "", f"agentapi execution failed: {exc}"
+
+        raw_out = (proc.stdout or "").strip()
+        raw_err = (proc.stderr or "").strip()
+        parsed: dict | None = None
+        if raw_out:
+            try:
+                maybe = json.loads(raw_out)
+                if isinstance(maybe, dict):
+                    parsed = maybe
+            except Exception:
+                parsed = None
+
+        if proc.returncode != 0 or (parsed and parsed.get("error")):
+            detail = ""
+            if parsed and parsed.get("error"):
+                detail = str(parsed["error"])
+            else:
+                detail = raw_err or raw_out or f"exit {proc.returncode}"
+            return False, "", f"agentapi failed: {detail[:300]}"
+
+        conv_id = _extract_conv_id(parsed) if parsed else ""
+        if not conv_id and raw_out:
+            m = UUID_RE.search(raw_out)
+            if m:
+                conv_id = m.group(0)
+        return True, conv_id, ""
+
+    ls_addr = os.environ.get("ANTIGRAVITY_LS_ADDRESS", "").strip()
+    csrf = os.environ.get("ANTIGRAVITY_CSRF_TOKEN", "").strip()
     url = f"http://{ls_addr}/product.v1.ConversationService/CreateConversation"
-    body = json.dumps(
-        {
-            "title": title,
-            "model": model,
-            "tags": ["agent-bridge", "the-wall-building"],
-            "prompt": [{"text": prompt}],
-        }
-    ).encode("utf-8")
+    payload: dict = {
+        "title": title,
+        "model": model,
+        "tags": ["agent-bridge", "the-wall-building"],
+        "prompt": [{"text": prompt}],
+    }
+    project_id = os.environ.get("ANTIGRAVITY_PROJECT_ID", "").strip()
+    if project_id:
+        payload["projectId"] = project_id
+    env_id = os.environ.get("ANTIGRAVITY_ENVIRONMENT_ID", "").strip()
+    if project_id and env_id:
+        payload["environmentId"] = env_id
+
+    body = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(
         url,
         data=body,
@@ -194,8 +294,8 @@ def create_antigravity_conversation(title: str, prompt: str, model: str) -> tupl
     try:
         with opener.open(req, timeout=15) as resp:
             raw = resp.read().decode("utf-8", errors="replace")
-            parsed = json.loads(raw)
-            conv_id = parsed.get("conversation", {}).get("id", "")
+            parsed_http = json.loads(raw)
+            conv_id = _extract_conv_id(parsed_http)
             return True, conv_id, ""
     except urllib.error.HTTPError as exc:
         err_body = exc.read().decode("utf-8", errors="replace")
@@ -215,6 +315,17 @@ def commit_and_push_handoff(repo: Path, branch: str, message: str, auto_push: bo
     if auto_push:
         p = run_git(repo, ["push", "origin", branch], check=False)
         if p.returncode != 0:
+            # Retry once via clean rebase if origin advanced while dispatching
+            dirty_tracked = run_git(repo, ["status", "--untracked-files=no", "--porcelain"], check=False).stdout.strip()
+            if not dirty_tracked:
+                run_git(repo, ["fetch", "origin", branch], check=False)
+                reb = run_git(repo, ["rebase", f"origin/{branch}"], check=False)
+                if reb.returncode == 0:
+                    p2 = run_git(repo, ["push", "origin", branch], check=False)
+                    if p2.returncode == 0:
+                        return True, "Committed, rebased, and pushed"
+                    return False, f"git push failed after rebase: {p2.stderr.strip()}"
+                run_git(repo, ["rebase", "--abort"], check=False)
             return False, f"git push failed: {p.stderr.strip()}"
     return True, "Committed and pushed" if auto_push else "Committed locally"
 
@@ -222,6 +333,7 @@ def commit_and_push_handoff(repo: Path, branch: str, message: str, auto_push: bo
 def poll_once(cfg: dict, *, dry_run: bool = False, skip_fetch: bool = False, runner_name: str = "manual") -> dict:
     repo = Path(cfg["repo_path"])
     branch = cfg["branch"]
+    remote = cfg.get("remote", "origin")
     summary: dict = {"timestamp": utc_now(), "runner": runner_name, "dry_run": dry_run, "actions": []}
 
     if not repo.exists():
@@ -234,11 +346,18 @@ def poll_once(cfg: dict, *, dry_run: bool = False, skip_fetch: bool = False, run
         return summary
 
     if not skip_fetch:
-        run_git(repo, ["fetch", cfg.get("remote", "origin"), branch], check=False)
-        # Fast-forward only if working tree is clean
-        dirty = run_git(repo, ["status", "--porcelain"]).stdout.strip()
-        if not dirty:
-            run_git(repo, ["merge", "--ff-only", f"{cfg.get('remote', 'origin')}/{branch}"], check=False)
+        fetch_res = run_git(repo, ["fetch", remote, branch], check=False)
+        if fetch_res.returncode != 0:
+            summary.setdefault("warnings", []).append(f"git fetch failed: {fetch_res.stderr.strip()}")
+        else:
+            # Fast-forward only if tracked working tree is clean (untracked files won't stall fetch/merge)
+            dirty_tracked = run_git(repo, ["status", "--untracked-files=no", "--porcelain"]).stdout.strip()
+            if not dirty_tracked:
+                merge_res = run_git(repo, ["merge", "--ff-only", f"{remote}/{branch}"], check=False)
+                if merge_res.returncode != 0:
+                    summary.setdefault("warnings", []).append(f"git merge --ff-only skipped: {merge_res.stderr.strip()}")
+            else:
+                summary.setdefault("warnings", []).append("git merge --ff-only skipped: tracked working tree has uncommitted changes")
 
     ledger = load_json(DEFAULT_LEDGER_PATH, {})
     tasks_dir = repo / ".handoff/tasks"
@@ -260,35 +379,65 @@ def poll_once(cfg: dict, *, dry_run: bool = False, skip_fetch: bool = False, run
         ok, reason, task_data = verify_task(repo, task_file, cfg)
         if not ok:
             if not dry_run:
-                write_status(repo, task_id, "BLOCKED", reason=reason, task_sha256=task_sha, runner=runner_name)
+                write_status(repo, task_id, "BLOCKED", branch=branch, reason=reason, task_sha256=task_sha, runner=runner_name)
                 commit_and_push_handoff(repo, branch, f"chore(bridge): mark {task_id} BLOCKED", cfg.get("auto_push", True))
             summary["actions"].append({"task_id": task_id, "action": "blocked", "reason": reason})
             continue
 
         prompt = build_safe_prompt(repo, task_file, task_data)
+        ok_auth, auth_err = auth_available()
         if dry_run:
             summary["actions"].append(
                 {
                     "task_id": task_id,
                     "action": "dry_run_ready",
                     "mode": task_data["mode"],
-                    "auth_available": bool(os.environ.get("ANTIGRAVITY_LS_ADDRESS") and os.environ.get("ANTIGRAVITY_CSRF_TOKEN")),
+                    "auth_available": ok_auth,
+                    "agentapi_available": bool(_find_agentapi()),
                 }
             )
             continue
 
-        # Attempt real session creation via Antigravity Conversations API
+        if not ok_auth:
+            # Do not mark COMPLETED/processed if auth is unavailable in standalone launchd
+            summary["actions"].append(
+                {
+                    "task_id": task_id,
+                    "action": "deferred_auth_unavailable",
+                    "reason": auth_err,
+                }
+            )
+            continue
+
+        # Write RUNNING status before spawning so the new conversation sees RUNNING immediately
+        prev_status_bytes = status_file.read_bytes() if status_file.exists() else None
+        write_status(
+            repo,
+            task_id,
+            "RUNNING",
+            branch=branch,
+            reason="Dispatching to Antigravity Conversations API",
+            task_sha256=task_sha,
+            commit_sha=task_data.get("_commit_sha", ""),
+            runner=runner_name,
+        )
+
+        # Attempt real session creation via agentapi / Antigravity Conversations API
         ok_api, conv_id, api_err = create_antigravity_conversation(
             title=f"[Bridge] {task_id}: {task_data['goal'][:60]}",
             prompt=prompt,
             model=cfg.get("model", "flash"),
         )
         if not ok_api:
-            # Do not mark COMPLETED/processed if auth is unavailable in standalone launchd
+            # Restore previous status file on failed dispatch so task can retry cleanly
+            if prev_status_bytes is None:
+                status_file.unlink(missing_ok=True)
+            else:
+                status_file.write_bytes(prev_status_bytes)
             summary["actions"].append(
                 {
                     "task_id": task_id,
-                    "action": "deferred_auth_unavailable" if "AUTH_UNAVAILABLE" in api_err else "api_error",
+                    "action": "api_error",
                     "reason": api_err,
                 }
             )
@@ -298,6 +447,7 @@ def poll_once(cfg: dict, *, dry_run: bool = False, skip_fetch: bool = False, run
             repo,
             task_id,
             "RUNNING",
+            branch=branch,
             reason="Dispatched to Antigravity Conversations API",
             conversation_id=conv_id,
             task_sha256=task_sha,
@@ -306,8 +456,13 @@ def poll_once(cfg: dict, *, dry_run: bool = False, skip_fetch: bool = False, run
         )
         ledger[task_id] = {"sha256": task_sha, "conversation_id": conv_id, "dispatched_at": utc_now()}
         save_json(DEFAULT_LEDGER_PATH, ledger)
-        commit_and_push_handoff(repo, branch, f"chore(bridge): mark {task_id} RUNNING", cfg.get("auto_push", True))
-        summary["actions"].append({"task_id": task_id, "action": "dispatched", "conversation_id": conv_id})
+        ok_git, git_msg = commit_and_push_handoff(
+            repo, branch, f"chore(bridge): mark {task_id} RUNNING", cfg.get("auto_push", True)
+        )
+        action_entry: dict = {"task_id": task_id, "action": "dispatched", "conversation_id": conv_id}
+        if not ok_git:
+            action_entry["git_warning"] = git_msg
+        summary["actions"].append(action_entry)
 
     return summary
 
