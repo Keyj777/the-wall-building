@@ -1,0 +1,13 @@
+{
+  "task_id": "TASK-001-audit",
+  "status": "RUNNING",
+  "updated_at": "2026-12-28T07:23:35Z",
+  "started_at": "2026-12-28T07:23:35Z",
+  "completed_at": "",
+  "branch": "integration/agent-bridge",
+  "task_sha256": "6bfb1e09ec829cf4ff51ec706b44774fd2428d542834085d5c4b2acb766e0bd8",
+  "commit_sha": "7b0bf1fad3c44f37c447bb433af54d66c6a280df",
+  "conversation_id": "9f89708b-1264-41b3-b6ef-f9ee879aa286",
+  "runner": "antigravity-sidecar",
+  "reason": "Dispatched to Antigravity Conversations API"
+}
