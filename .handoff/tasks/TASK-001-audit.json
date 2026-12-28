@@ -1,0 +1,30 @@
+{
+  "task_id": "TASK-001-audit",
+  "project": "the-wall-building",
+  "trusted_owner": "Keyj777",
+  "author": "chatgpt-codex",
+  "mode": "readonly_audit",
+  "branch": "integration/agent-bridge",
+  "goal": "Verify the bridge and audit live performance, SEO and latest optimization changes without modifying the site.",
+  "instructions": [
+    "Record RUNNING in .handoff/status/TASK-001-audit.json and push promptly to the bridge branch only.",
+    "Read-only review of main commit 066ee76 vs b265488 without switching branches. Check font loading, image pipeline and brand bundles. Distinguish deployed evidence from code.",
+    "Use normal browser visits to https://thewallbuilding.com/ , /ru/procurement, /ru/brands and /ru/brands/minotti on mobile and desktop. Report measured TTFB, LCP, CLS, transfer size where available, method, viewport, HTTP status, title, canonical, hreflang, H1, robots and sitemap checks. No form submissions. Mark missing data explicitly.",
+    "Write concise Russian report with findings and priorities to .handoff/reports/TASK-001-audit.md. Push only this report and matching final status JSON to integration/agent-bridge. No source edits, branch changes, secrets, deployments or changes to other work."
+  ],
+  "allowed_paths": [
+    ".handoff/",
+    "src/",
+    "scripts/",
+    "package.json",
+    "index.html",
+    "public/robots.txt"
+  ],
+  "forbidden_actions": [
+    "deploy",
+    "modify_main",
+    "modify_production",
+    "modify_source_code"
+  ],
+  "created_at": "2026-12-28T07:13:15Z"
+}
