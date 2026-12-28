@@ -1,0 +1,28 @@
+{
+  "task_id": "TASK-005-google-business-profile",
+  "project": "the-wall-building",
+  "trusted_owner": "Keyj777",
+  "author": "chatgpt-codex",
+  "mode": "readonly_audit",
+  "branch": "integration/agent-bridge",
+  "goal": "Возобновить подготовку Google Business Profile THE WALL BUILDING в Дубае по существующему GBP_SETUP_BLUEPRINT.md до ввода отдельного телефона.",
+  "instructions": [
+    "Используй имеющийся план. Проверь доступные данные и дубли по названию, адресу и домену. Если профиль уже существует, укажи ссылку и статус доступа. Не создавать дубль.",
+    "Владелец подтвердил офис 3303, I-Rise Tower, Barsha Heights, Dubai, приём клиентов, вывеску, наличие лицензии и готовность к верификации. Сайт https://thewallbuilding.com/. Не приписывать LLC или часы работы без фактических данных.",
+    "Подготовь в отчёте поля для Google Maps, основная категория Construction company, услуги по данным сайта, описание EN, ссылку с UTM и порядок верификации. Для телефона будет отдельный номер. Не использовать номер автопроката или номер с сайта. Отметить места расхождения контактов.",
+    "Пока только чтение и отчёт. Не отправлять данные Google, не создавать и не публиковать профиль, не менять сайт. Без Bing, IndexNow, рекламы и платежей. Верни статус и отчёт через Agent Bridge без документов и секретов."
+  ],
+  "allowed_paths": [
+    ".handoff/",
+    "SEO_AUDIT/GBP_SETUP_BLUEPRINT.md",
+    "src/data/"
+  ],
+  "forbidden_actions": [
+    "deploy",
+    "modify_main",
+    "modify_production",
+    "publish_profile",
+    "modify_google_accounts"
+  ],
+  "created_at": "2026-12-28T13:26:52.718Z"
+}
