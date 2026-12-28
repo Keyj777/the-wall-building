@@ -449,9 +449,8 @@ export default function Procurement() {
                         <Img
                           className="procurement-cat__img"
                           src={cat.image}
-                          alt={cat.title}
+                          alt=""
                           sizes="(min-width:1280px) 384px, (min-width:1024px) 29vw, (min-width:640px) 44vw, calc(100vw - 42px)"
-                          eager={expandedCats || isSearching}
                           style={cat.imagePosition ? { objectPosition: cat.imagePosition } : undefined}
                         />
                         <div className="procurement-cat__shade" />

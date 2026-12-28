@@ -27,7 +27,7 @@ const CACHE_FILE = path.join(ROOT, '.image-opt-cache.json')
 const FORCE = process.argv.includes('--force')
 
 // Derived variant pattern matching so variants are never re-treated as source masters.
-const GENERATED_VARIANT_RE = /-(?:320|420|480|640|768|800|828|840|900|960|1024|1125|1200|1440|1500|1600|1920|2000|2048)(?:-v\d+)?\.(avif|webp|jpe?g|png)$/i
+const GENERATED_VARIANT_RE = /-(?:320|420|480|640|768|800|828|840|900|960|1024|1125|1200|1440|1500|1536|1600|1920|2000|2048)(?:-v\d+)?\.(avif|webp|jpe?g|png)$/i
 const SKIP_FILES = new Set([
   'og-thewallbuilding-dubai.jpg',
   'brand-emblem.svg',
@@ -37,6 +37,13 @@ const SKIP_FILES = new Set([
 
 const STANDARD_WIDTHS = [640, 1024, 1600, 2000]
 const SERVICE_CARD_PRESET = { widths: [320, 480, 640, 768, 800, 960, 1200, 1600], avifQ: 58, webpQ: 78 }
+const PROCUREMENT_CATEGORY_PRESET = {
+  widths: [480, 768, 1024, 1536],
+  avifQ: 68,
+  webpQ: 85,
+  effort: 6,
+  budgetByWidth: { 480: 60, 768: 110, 1024: 180, 1536: 350 },
+}
 const CUSTOM_PRESETS = {
   '/img/hero-palm-villa-mobile-9x16-v2.jpg': { widths: [480, 768, 1125], avifQ: 64, webpQ: 82 },
   '/img/hero-palm-villa-tablet-3x4-v2.jpg': { widths: [900, 1200, 1500], avifQ: 66, webpQ: 82 },
@@ -125,7 +132,12 @@ async function main() {
   let skippedCount = 0
 
   await runPool(sources, 4, async ({ abs, relFromImg, webPath }) => {
-    const preset = CUSTOM_PRESETS[webPath] || { widths: STANDARD_WIDTHS, avifQ: 54, webpQ: 76 }
+    const isProcurementCategory = webPath.startsWith('/img/procurement/categories/')
+    const preset =
+      CUSTOM_PRESETS[webPath] ||
+      (isProcurementCategory
+        ? PROCUREMENT_CATEGORY_PRESET
+        : { widths: STANDARD_WIDTHS, avifQ: 54, webpQ: 76 })
     const st = await stat(abs)
     const hash = await sha256File(abs)
     const cacheKey = `${hash}|${preset.widths.join(',')}|${preset.avifQ}|${preset.webpQ}`
@@ -154,7 +166,7 @@ async function main() {
 
     const avif = []
     const webp = []
-    const avifOpts = { quality: preset.avifQ, effort: 5 }
+    const avifOpts = { quality: preset.avifQ, effort: preset.effort || 5 }
     const webpOpts = {
       quality: preset.webpQ,
       alphaQuality: preset.keepAlpha ? 100 : undefined,
@@ -172,7 +184,7 @@ async function main() {
       const avifOut = path.join(outDir, avifName)
       const webpOut = path.join(outDir, webpName)
 
-      const pipelineBase = sharp(abs).rotate().resize({ width: w, withoutEnlargement: true })
+      const pipelineBase = sharp(abs).rotate().toColorspace('srgb').resize({ width: w, withoutEnlargement: true })
       await pipelineBase.clone().avif(avifOpts).toFile(avifOut)
       await pipelineBase.clone().webp(webpOpts).toFile(webpOut)
 
@@ -182,7 +194,9 @@ async function main() {
       webp.push(`${prefix}/${webpName} ${w}w`)
 
       const avifSizeKB = (await stat(avifOut)).size / 1024
-      const budget = w <= 640 ? BUDGETS_KB.mobile : w <= 1200 ? BUDGETS_KB.tablet : BUDGETS_KB.desktop
+      const budget =
+        preset.budgetByWidth?.[w] ||
+        (w <= 640 ? BUDGETS_KB.mobile : w <= 1200 ? BUDGETS_KB.tablet : BUDGETS_KB.desktop)
       if (avifSizeKB > budget) {
         warnings.push(`${prefix}/${avifName}: ${avifSizeKB.toFixed(1)}KB > ${budget}KB budget`)
       }
