@@ -1,13 +1,52 @@
 {
   "task_id": "TASK-002-performance-seo",
-  "status": "RUNNING",
-  "updated_at": "2026-12-28T07:31:35Z",
+  "status": "COMPLETED",
+  "updated_at": "2026-12-28T08:12:47Z",
   "started_at": "2026-12-28T07:31:35Z",
-  "completed_at": "",
+  "completed_at": "2026-12-28T08:12:47Z",
   "branch": "integration/agent-bridge",
   "task_sha256": "b3eace0987bd96d5b0cbbafceba8bcfdb61f1334cfd79df86ecb9468648a7219",
-  "commit_sha": "edf998b03f292f53e2b88fb486a424134809b2cc",
+  "commit_sha": "8747c55d926e1116b696cbab74c22d0714171c3b",
   "conversation_id": "a9bfdc21-a309-4347-aadd-4491d9e647f0",
   "runner": "antigravity-sidecar",
-  "reason": "Dispatched to Antigravity Conversations API"
+  "reason": "Implemented English default on /, unified / and /en/ canonical/hreflang SEO, shortened /en/brands title, fixed procurement-hero__media preload and critical CSS, added 320..1600w service card image variants, fixed dynamic CookieConsent/FloatingDock offset (LTR & RTL), deferred Meta Pixel safely with consent respect, verified 1032 sitemap URLs (0 errors), 303/303 cross-browser QA assertions (Chromium/WebKit/Firefox across 8 viewports), and 3x before/after Lighthouse benchmarks without modifying main or deploying.",
+  "test_results": {
+    "git_branch_verified": "integration/agent-bridge",
+    "baseline_commit": "8747c55d926e1116b696cbab74c22d0714171c3b",
+    "deployed_to_production": false,
+    "live_leads_sent": 0,
+    "build_status": "passed (1290 prerendered HTML pages, 258 /ar/* RTL)",
+    "sitemap_url_count": 1032,
+    "sitemap_audit_errors": 0,
+    "en_brands_title": "Brands & Materials in Dubai, UAE — The Wall Building",
+    "cross_browser_qa": "303/303 passed across chromium, webkit, firefox on 320x568, 375x667, 390x844, 430x932, 768x1024, 1024x768, 1440x900, 1920x1080",
+    "lighthouse_runs_per_profile": 3,
+    "lighthouse_local_medians_after": {
+      "home_mobile": { "perf": 71, "a11y": 100, "bp": 100, "seo": 100, "fcp_ms": 4268, "lcp_ms": 5110, "tbt_ms": 18, "cls": 0.0188 },
+      "home_desktop": { "perf": 92, "a11y": 100, "bp": 100, "seo": 100, "fcp_ms": 1006, "lcp_ms": 1584, "tbt_ms": 0, "cls": 0 },
+      "procurement_mobile": { "perf": 62, "a11y": 100, "bp": 100, "seo": 100, "fcp_ms": 5346, "lcp_ms": 9051, "tbt_ms": 55, "cls": 0.0003 },
+      "procurement_desktop": { "perf": 93, "a11y": 100, "bp": 100, "seo": 100, "fcp_ms": 1038, "lcp_ms": 1406, "tbt_ms": 0, "cls": 0 },
+      "brands_mobile": { "perf": 59, "a11y": 100, "bp": 100, "seo": 100, "fcp_ms": 6324, "lcp_ms": 10765, "tbt_ms": 58, "cls": 0.0003 },
+      "brands_desktop": { "perf": 88, "a11y": 100, "bp": 100, "seo": 100, "fcp_ms": 1137, "lcp_ms": 1959, "tbt_ms": 0, "cls": 0 },
+      "brand_minotti_mobile": { "perf": 63, "a11y": 100, "bp": 100, "seo": 100, "fcp_ms": 5204, "lcp_ms": 7930, "tbt_ms": 22, "cls": 0.0003 },
+      "brand_minotti_desktop": { "perf": 91, "a11y": 100, "bp": 100, "seo": 100, "fcp_ms": 1072, "lcp_ms": 1610, "tbt_ms": 0, "cls": 0 },
+      "en_brands_mobile": { "perf": 63, "a11y": 100, "bp": 100, "seo": 100, "fcp_ms": 5417, "lcp_ms": 6778, "tbt_ms": 26, "cls": 0.0003 },
+      "en_brands_desktop": { "perf": 86, "a11y": 100, "bp": 100, "seo": 100, "fcp_ms": 1363, "lcp_ms": 1909, "tbt_ms": 0, "cls": 0 }
+    }
+  },
+  "artifacts": {
+    "report": ".handoff/reports/TASK-002-performance-seo.md",
+    "screenshots": [
+      ".handoff/screenshots/TASK-002-performance-seo/home-desktop.png",
+      ".handoff/screenshots/TASK-002-performance-seo/home-mobile.png",
+      ".handoff/screenshots/TASK-002-performance-seo/home-ar-rtl-desktop.png",
+      ".handoff/screenshots/TASK-002-performance-seo/home-ar-rtl-mobile.png",
+      ".handoff/screenshots/TASK-002-performance-seo/procurement-desktop.png",
+      ".handoff/screenshots/TASK-002-performance-seo/procurement-mobile.png",
+      ".handoff/screenshots/TASK-002-performance-seo/brands-desktop.png",
+      ".handoff/screenshots/TASK-002-performance-seo/brands-mobile.png",
+      ".handoff/screenshots/TASK-002-performance-seo/brand-minotti-desktop.png",
+      ".handoff/screenshots/TASK-002-performance-seo/brand-minotti-mobile.png"
+    ]
+  }
 }
