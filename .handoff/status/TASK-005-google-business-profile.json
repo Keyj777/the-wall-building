@@ -1,0 +1,13 @@
+{
+  "task_id": "TASK-005-google-business-profile",
+  "status": "RUNNING",
+  "updated_at": "2026-12-29T07:38:02Z",
+  "started_at": "2026-12-29T07:38:02Z",
+  "completed_at": "",
+  "branch": "integration/agent-bridge",
+  "task_sha256": "f97a9c1d6bd5425a19b459141f85499a764bad6f30cdc42deb90707209f84e70",
+  "commit_sha": "ea6f03fedf6b8486b2119ddde5f8bf2a5715c6cb",
+  "conversation_id": "c91df4d8-fcf0-4571-b87c-1e50eb989dc9",
+  "runner": "antigravity-sidecar",
+  "reason": "Dispatched to Antigravity Conversations API"
+}
