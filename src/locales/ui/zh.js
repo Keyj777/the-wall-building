@@ -270,7 +270,7 @@ export default {
     "Contacts": {
       "L12_0": "联系我们",
       "L17_1": "联系迪拜办公室 · Barsha Heights",
-      "L23_2": "联系 The Wall Building 迪拜办公室（Office 3303, I-Rise Tower, Barsha Heights）：电话 +971 58 534 6063，亦可通过电子邮件及 WhatsApp 洽谈别墅建造、翻新改造与采购业务。",
+      "L23_2": "联系 The Wall Building 迪拜办公室（Office 3303, I-Rise Tower, Barsha Heights）：电话 +971 58 532 0771，亦可通过电子邮件及 WhatsApp 洽谈别墅建造、翻新改造与采购业务。",
       "L34_3": "联系我们",
       "L35_4": "与我们探讨您的项目",
       "L36_5": "请提交您的需求或直接与我们联系——我们将在一个工作日内回复。",

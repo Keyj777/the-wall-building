@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion'
-import { isInitialHydration } from '../lib/hydration'
 
 /**
  * Declarative scroll-reveal. Fades + lifts children into view once.
@@ -17,7 +16,7 @@ export default function Reveal({
   return (
     <Tag
       className={className}
-      initial={isInitialHydration() ? false : { opacity: 0, y }}
+      initial={typeof window === 'undefined' ? false : { opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-80px' }}
       transition={{ duration, delay, ease: [0.16, 1, 0.3, 1] }}

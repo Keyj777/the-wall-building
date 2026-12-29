@@ -1,4 +1,4 @@
-import { startTransition, useEffect, useLayoutEffect, useState } from 'react'
+import { useEffect, useLayoutEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import LoaderLogo from './LoaderLogo'
@@ -10,30 +10,24 @@ const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffec
  */
 export default function Loader() {
   const { t } = useTranslation()
-  const [show, setShow] = useState(false)
+  const reduced =
+    typeof window !== 'undefined' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  let seen = false
+  try {
+    seen = typeof sessionStorage !== 'undefined' && Boolean(sessionStorage.getItem('intro'))
+  } catch {
+    seen = false
+  }
+  const [show, setShow] = useState(typeof window !== 'undefined' && !seen && !reduced)
   const [loaded, setLoaded] = useState(false)
   const [exiting, setExiting] = useState(false)
   const hasEarlySplash = typeof window !== 'undefined' && typeof window.__twbSplashAt === 'number'
 
-  useEffect(() => {
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    let seen = false
-    try {
-      seen = Boolean(sessionStorage.getItem('intro'))
-    } catch {
-      seen = false
-    }
-    if (!seen && !reduced) {
-      startTransition(() => setShow(true))
-      return
-    }
-    document.getElementById('twb-early-loader')?.remove()
-  }, [])
-
   useIsomorphicLayoutEffect(() => {
-    if (!show) return
-    document.getElementById('twb-early-loader')?.remove()
-  }, [show])
+    const early = typeof document !== 'undefined' ? document.getElementById('twb-early-loader') : null
+    if (early) early.remove()
+  }, [])
 
   useEffect(() => {
     if (!show) return

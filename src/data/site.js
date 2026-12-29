@@ -21,7 +21,7 @@ export const nav = [
 ]
 
 export const contact = {
-  phone: '+971 58 534 6063',
+  phone: '+971 58 532 0771',
   whatsappNumber: '971585320771',
   email: 'info@thewallbuilding.com',
   addressUrl: 'https://www.google.com/maps/search/?api=1&query=I-Rise+Tower,+Barsha+Heights,+Dubai,+UAE',

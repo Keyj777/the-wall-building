@@ -8,7 +8,6 @@ import Seo from '../components/Seo'
 import CTA from '../components/CTA'
 import Img from '../components/Img'
 import useLocale from '../hooks/useLocale'
-import { isInitialHydration } from '../lib/hydration'
 import { posts, journalCategories } from '../data/journal'
 
 export default function Journal() {
@@ -55,7 +54,7 @@ export default function Journal() {
                   className="post-card"
                   key={p.slug}
                   layout
-                  initial={isInitialHydration() ? false : { opacity: 0, scale: 0.96 }}
+                  initial={typeof window === 'undefined' ? false : { opacity: 0, scale: 0.96 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.96 }}
                   transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}

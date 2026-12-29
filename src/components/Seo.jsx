@@ -215,7 +215,7 @@ export const orgJsonLdNode = {
     width: 1200,
     height: 630,
   },
-  telephone: '+971585346063',
+  telephone: '+971585320771',
   email: 'info@thewallbuilding.com',
   address: {
     '@type': 'PostalAddress',
