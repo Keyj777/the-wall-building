@@ -15,7 +15,7 @@ export default function Contacts() {
     <PageWrap>
       <Seo
         title={loc({ _k: "jsx.Contacts.L17_1", en: "Contact Dubai Office · Barsha Heights" })}
-        description={loc({ _k: "jsx.Contacts.L23_2", en: "Contact The Wall Building in Dubai (Office 3303, I-Rise Tower, Barsha Heights): +971 58 532 0771, email & WhatsApp for villa builds, renovation and procurement." })}
+        description={loc({ _k: "jsx.Contacts.L23_2", en: "Contact The Wall Building in Dubai (Office 3303, I-Rise Tower, Barsha Heights): +971 58 534 6063, email & WhatsApp for villa builds, renovation and procurement." })}
         path="/contacts"
         crumbs={crumbs}
         jsonLd={orgJsonLd}

@@ -335,7 +335,7 @@ export default {
     "Contacts": {
       "L12_0": "Контакты",
       "L17_1": "Контакты офиса в Дубае · Barsha Heights",
-      "L23_2": "Свяжитесь с офисом The Wall Building в Дубае (Office 3303, I-Rise Tower, Barsha Heights): телефон +971 58 532 0771, email и WhatsApp.",
+      "L23_2": "Свяжитесь с офисом The Wall Building в Дубае (Office 3303, I-Rise Tower, Barsha Heights): телефон +971 58 534 6063, email и WhatsApp.",
       "L34_3": "Контакты",
       "L35_4": "Поговорим о вашем проекте",
       "L36_5": "Оставьте заявку или свяжитесь напрямую — ответим в течение одного рабочего дня.",

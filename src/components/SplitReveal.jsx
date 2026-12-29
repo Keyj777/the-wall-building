@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { isInitialHydration } from '../lib/hydration'
 
 /**
  * Word-by-word masked reveal for headings (premium "kinetic" feel).
@@ -10,7 +11,7 @@ export default function SplitReveal({ text, as = 'h2', className, delay = 0 }) {
   return (
     <Tag
       className={className}
-      initial={typeof window === 'undefined' ? false : 'hidden'}
+      initial={isInitialHydration() ? false : 'hidden'}
       whileInView="show"
       viewport={{ once: true, margin: '-60px' }}
       transition={{ staggerChildren: 0.06, delayChildren: delay }}

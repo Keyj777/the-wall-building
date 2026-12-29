@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import { renderToString } from 'react-dom/server'
 import { Route, Routes } from 'react-router-dom'
 import { StaticRouter } from 'react-router-dom/server'
@@ -142,14 +143,16 @@ export async function render(url, i18nLang = 'en') {
             <a className="skip-link" href="#main">{skipText}</a>
             <Layout>
               <ErrorBoundary>
-                <Routes>
-                  {URL_LANGS.map((prefix) => (
-                    <Route key={prefix} path={`/${prefix}`}>
-                      {renderInnerRoutes()}
-                    </Route>
-                  ))}
-                  <Route path="/">{renderInnerRoutes()}</Route>
-                </Routes>
+                <Suspense fallback={<div className="route-fallback" aria-busy="true" />}>
+                  <Routes>
+                    {URL_LANGS.map((prefix) => (
+                      <Route key={prefix} path={`/${prefix}`}>
+                        {renderInnerRoutes()}
+                      </Route>
+                    ))}
+                    <Route path="/">{renderInnerRoutes()}</Route>
+                  </Routes>
+                </Suspense>
               </ErrorBoundary>
             </Layout>
             <FloatingDock />

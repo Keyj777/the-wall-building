@@ -19,6 +19,7 @@ import {
   syncDocumentLocale,
 } from './lib/locale'
 import { ensureLocaleLoaded } from './lib/localeStore'
+import { markHydrated } from './lib/hydration'
 import { trackPageView } from './lib/analytics'
 import Home from './pages/Home'
 import NotFound from './pages/NotFound'
@@ -127,6 +128,9 @@ function renderInnerRoutes() {
 
 export default function App() {
   useLenis()
+  useEffect(() => {
+    markHydrated()
+  }, [])
   const location = useLocation()
   const { t } = useTranslation()
   // Keep Procurement page mounted when switching category filters (/procurement/:slug)

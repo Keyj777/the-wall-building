@@ -73,9 +73,7 @@ function FooterAccordionSection({ id, title, isMobile, isOpen, onToggle, childre
 export default function Footer() {
   const { t } = useTranslation()
   const { lang, loc, lp } = useLocale()
-  const [isMobile, setIsMobile] = useState(() =>
-    typeof window !== 'undefined' ? window.matchMedia('(max-width: 767px)').matches : false
-  )
+  const [isMobile, setIsMobile] = useState(false)
   const [openAcc, setOpenAcc] = useState({ company: false, services: false })
 
   useEffect(() => {

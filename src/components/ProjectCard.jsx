@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import useLocale from '../hooks/useLocale'
+import { isInitialHydration } from '../lib/hydration'
 import Img from './Img'
 
 export default function ProjectCard({ project }) {
@@ -9,7 +10,7 @@ export default function ProjectCard({ project }) {
     <motion.li
       className="project-card"
       layout
-      initial={typeof window === 'undefined' ? false : { opacity: 0, scale: 0.96 }}
+      initial={isInitialHydration() ? false : { opacity: 0, scale: 0.96 }}
       animate={{ opacity: 1, scale: 1 }}
       exit={{ opacity: 0, scale: 0.96 }}
       transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}

@@ -55,6 +55,64 @@ function pickCriticalVariant(basePath = '/') {
   return 'page'
 }
 
+function matchRouteManifestKey(basePath = '/') {
+  const clean = basePath === '/' ? '/' : String(basePath).replace(/\/+$/, '')
+  if (clean === '/') return null
+  if (clean === '/about') return 'src/pages/About.jsx'
+  if (clean === '/services') return 'src/pages/Services.jsx'
+  if (clean.startsWith('/services/')) return 'src/pages/ServiceDetail.jsx'
+  if (clean === '/projects') return 'src/pages/Projects.jsx'
+  if (clean.startsWith('/projects/')) return 'src/pages/ProjectDetail.jsx'
+  if (clean === '/team') return 'src/pages/Team.jsx'
+  if (clean === '/journal') return 'src/pages/Journal.jsx'
+  if (clean.startsWith('/journal/')) return 'src/pages/JournalPost.jsx'
+  if (clean === '/procurement' || clean.startsWith('/procurement/')) return 'src/pages/Procurement.jsx'
+  if (clean === '/brands') return 'src/pages/Brands.jsx'
+  if (clean.startsWith('/brands/')) return 'src/pages/BrandDetail.jsx'
+  if (clean === '/estimate') return 'src/pages/Estimate.jsx'
+  if (clean === '/guarantees') return 'src/pages/Guarantees.jsx'
+  if (clean === '/contacts') return 'src/pages/Contacts.jsx'
+  if (clean === '/privacy' || clean === '/cookies') return 'src/pages/Legal.jsx'
+  return null
+}
+
+function collectModulePreloads(manifest, basePath, i18nLang, preloadedBrand) {
+  if (!manifest) return []
+  const keys = []
+
+  if (i18nLang && i18nLang !== 'en') {
+    keys.push(`src/locales/ui/${i18nLang}.js`, `src/locales/core/${i18nLang}.js`)
+    const lower = String(basePath || '/').toLowerCase()
+    if (lower.startsWith('/procurement') || lower.startsWith('/brands') || lower.startsWith('/services')) {
+      keys.push(`src/locales/catalog/${i18nLang}.js`)
+    }
+    const brandCat = preloadedBrand?.detailModule || preloadedBrand?.category
+    if (lower.startsWith('/brands/') && brandCat) {
+      keys.push(`src/locales/brandDetails/${brandCat}/${i18nLang}.js`)
+    }
+  }
+
+  const routeKey = matchRouteManifestKey(basePath)
+  if (routeKey) keys.push(routeKey)
+
+  const seen = new Set()
+  const files = []
+  const pushFile = (k) => {
+    const entry = manifest[k]
+    if (!entry?.file || seen.has(entry.file)) return
+    seen.add(entry.file)
+    files.push(entry.file)
+    // Only cascade static imports for route chunks and small UI/core bundles to avoid over-preloading.
+    if (k.startsWith('src/pages/') && Array.isArray(entry.imports)) {
+      for (const imp of entry.imports) {
+        if (!imp.startsWith('src/main')) pushFile(imp)
+      }
+    }
+  }
+  for (const k of keys) pushFile(k)
+  return files
+}
+
 function stripFallbackHeadTags(html) {
   return html
     .replace(/<html\b[^>]*>/i, '<html>')
@@ -65,7 +123,7 @@ function stripFallbackHeadTags(html) {
     .replace(/<!-- twb-dev-hero-preload -->[\s\S]*?<!-- \/twb-dev-hero-preload -->\s*/i, '')
 }
 
-function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet, preloadedBrand, criticalCss }) {
+function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet, preloadedBrand, criticalCss, manifest }) {
   const htmlAttrs = helmet?.htmlAttributes?.toString() || `lang="${toHtmlLangAttr(i18nLang)}" dir="${i18nLang === 'ar' ? 'rtl' : 'ltr'}"`
   const headParts = [
     helmet?.title?.toString() || '',
@@ -109,6 +167,11 @@ function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet
         }
       }
     }
+  }
+
+  const modulePreloads = collectModulePreloads(manifest, basePath, i18nLang, preloadedBrand)
+  for (const chunkFile of modulePreloads) {
+    headParts.push(`<link rel="modulepreload" crossorigin href="/${chunkFile}" />`)
   }
 
   const headMarkup = headParts.filter(Boolean).join('\n    ')
@@ -170,6 +233,8 @@ async function main() {
   }
 
   const criticalVariants = compileCriticalCssVariants()
+  const manifestPath = path.join(DIST, '.vite', 'manifest.json')
+  const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) : null
   const rawTemplate = fs.readFileSync(templatePath, 'utf-8')
   const templateClean = stripFallbackHeadTags(rawTemplate)
 
@@ -191,6 +256,7 @@ async function main() {
       helmet,
       preloadedBrand,
       criticalCss,
+      manifest,
     })
 
     const outFile = routeToFilePath(route.url)

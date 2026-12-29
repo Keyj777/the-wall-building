@@ -335,7 +335,7 @@ export default {
     "Contacts": {
       "L12_0": "Contacts",
       "L17_1": "Contact Dubai Office · Barsha Heights",
-      "L23_2": "Contact The Wall Building in Dubai (Office 3303, I-Rise Tower, Barsha Heights): +971 58 532 0771, email & WhatsApp for villa builds, renovation and procurement.",
+      "L23_2": "Contact The Wall Building in Dubai (Office 3303, I-Rise Tower, Barsha Heights): +971 58 534 6063, email & WhatsApp for villa builds, renovation and procurement.",
       "L34_3": "Contacts",
       "L35_4": "Let’s talk about your project",
       "L36_5": "Leave a request or reach us directly — we’ll reply within one business day.",
