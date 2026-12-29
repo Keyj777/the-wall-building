@@ -14,73 +14,38 @@ import { buildFaqJsonLd } from '../data/faq'
 const formats = [
   {
     n: '01',
-    title: { uk: 'Окрема послуга', en: 'A single service', ru: 'Отдельная услуга', ar: 'خدمة متخصصة مستقلة' },
-    text: {
-      uk: 'Беремо лише потрібний етап — наприклад, технагляд чи дизайн інтерʼєру.',
-      en: 'We take just the stage you need — say, supervision or interior design.',
-      ru: 'Берём только нужный этап — например, технадзор или дизайн интерьера.',
-      ar: 'ننفذ المرحلة التي تحتاجونها فقط، مثل الإشراف الفني المستقل أو التصميم الداخلي أو التوريد.',
-    },
+    title: { _k: "jsx.Services.L17_0", en: "A single service" },
+    text: { _k: "jsx.Services.L18_1", en: "We take just the stage you need — say, supervision or interior design." },
   },
   {
     n: '02',
-    title: { uk: 'Комплекс під ключ', en: 'Full turnkey', ru: 'Комплекс под ключ', ar: 'التنفيذ الشامل على المفتاح' },
-    text: {
-      uk: 'Повний цикл від проєкту до ключів з одним центром відповідальності.',
-      en: 'The full cycle from project to keys, with one point of responsibility.',
-      ru: 'Полный цикл от проекта до ключей с одним центром ответственности.',
-      ar: 'إدارة وتنفيذ المشروع كاملاً من التخطيط الهندسي حتى تسليم المفاتيح عبر مسؤولية موحدة.',
-    },
+    title: { _k: "jsx.Services.L27_2", en: "Full turnkey" },
+    text: { _k: "jsx.Services.L28_3", en: "The full cycle from project to keys, with one point of responsibility." },
   },
   {
     n: '03',
-    title: { uk: 'Супровід та сервіс', en: 'Support & service', ru: 'Сопровождение и сервис', ar: 'الدعم وخدمة ما بعد التسليم' },
-    text: {
-      uk: 'Гарантійне обслуговування, доукомплектація та авторський нагляд.',
-      en: 'Warranty service, finishing touches and designer supervision.',
-      ru: 'Гарантийное обслуживание, доукомплектация и авторский надзор.',
-      ar: 'الصيانة الضمانية واستكمال التأثيث والإشراف الميداني للمصمم بعد التسليم.',
-    },
+    title: { _k: "jsx.Services.L37_4", en: "Support & service" },
+    text: { _k: "jsx.Services.L38_5", en: "Warranty service, finishing touches and designer supervision." },
   },
 ]
 
 export default function Services() {
   const { lang, loc } = useLocale()
-  const crumbs = [{ label: loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги', ar: 'الخدمات' }) }]
+  const crumbs = [{ label: loc({ _k: "jsx.Services.L49_6", en: "Services" }) }]
 
   return (
     <PageWrap>
       <Seo
-        title={loc({
-          uk: 'Послуги будівництва, дизайну й ремонту в Дубаї',
-          en: 'Construction, Fit-Out & Furnishing Dubai',
-          ru: 'Услуги строительства, дизайна и ремонта в Дубае',
-          ar: 'خدمات البناء والتصميم الداخلي والتأثيث في دبي',
-        })}
-        description={loc({
-          uk: 'Повний цикл послуг у Дубаї та Європі: управління проєктами PMC, будівництво й ремонт вілл під ключ, дизайн інтерʼєру, інженерія, технагляд і комплектація.',
-          en: 'Full-cycle services in Dubai & Europe: construction management, turnkey villa building & renovation, interior design, MEP engineering, supervision and furnishing.',
-          ru: 'Полный цикл услуг в Дубае и Европе: управление строительством, ремонт и строительство вилл под ключ, дизайн интерьера, ОВК, технадзор и комплектация.',
-          ar: 'خدمات متكاملة في دبي وأوروبا: إدارة المشاريع الهندسية، بناء وتجديد الفلل على المفتاح، التصميم الداخلي، الأنظمة الهندسية، الإشراف وتوريد الأثاث.',
-        })}
+        title={loc({ _k: "jsx.Services.L54_7", en: "Construction, Fit-Out & Furnishing Dubai" })}
+        description={loc({ _k: "jsx.Services.L60_8", en: "Full-cycle services in Dubai & Europe: construction management, turnkey villa building & renovation, interior design, MEP engineering, supervision and furnishing." })}
         path="/services"
         crumbs={crumbs}
         jsonLd={buildFaqJsonLd(lang)}
       />
       <PageHero
-        kicker={loc({ uk: 'Послуги', en: 'Services', ru: 'Услуги', ar: 'خدماتنا' })}
-        title={loc({
-          uk: 'Повний цикл — від ідеї до ключів',
-          en: 'The full cycle — from idea to keys',
-          ru: 'Полный цикл — от идеи до ключей',
-          ar: 'دورة متكاملة من الفكرة حتى تسليم المفاتيح',
-        })}
-        text={loc({
-          uk: 'Сім напрямів, які можна замовити окремо або як комплекс під ключ.',
-          en: 'Seven services you can order on their own or as a full turnkey package.',
-          ru: 'Семь направлений, которые можно заказать отдельно или как комплекс под ключ.',
-          ar: 'سبعة تخصصات مترابطة يمكنكم طلب كل منها بشكل مستقل أو كباقة تنفيذ شاملة على المفتاح.',
-        })}
+        kicker={loc({ _k: "jsx.Services.L71_9", en: "Services" })}
+        title={loc({ _k: "jsx.Services.L72_10", en: "The full cycle — from idea to keys" })}
+        text={loc({ _k: "jsx.Services.L78_11", en: "Seven services you can order on their own or as a full turnkey package." })}
         image="/img/hero-build.jpg"
         crumbs={crumbs}
       />
@@ -97,8 +62,8 @@ export default function Services() {
       <section className="section section--alt">
         <div className="container">
           <SectionHead
-            kicker={loc({ uk: 'Формати співпраці', en: 'Ways to work with us', ru: 'Форматы сотрудничества', ar: 'صيغ التعاون' })}
-            title={loc({ uk: 'Як з нами працювати', en: 'How to work with us', ru: 'Как с нами работать', ar: 'آليات العمل المتاحة' })}
+            kicker={loc({ _k: "jsx.Services.L100_12", en: "Ways to work with us" })}
+            title={loc({ _k: "jsx.Services.L101_13", en: "How to work with us" })}
           />
           <ul className="formats">
             {formats.map((f, i) => (

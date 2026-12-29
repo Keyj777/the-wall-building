@@ -12,7 +12,7 @@ import Seo, { orgJsonLdNode } from '../components/Seo'
 import useLocale from '../hooks/useLocale'
 import { scrollToElement } from '../hooks/useLenis'
 import { trackQuoteRequest } from '../lib/analytics'
-import { SITE_URL } from '../lib/locale'
+import { SITE_URL, toHtmlLangAttr } from '../lib/locale'
 import {
   getProcurementCategory,
   primaryProcurementCategories,
@@ -119,17 +119,17 @@ export default function Procurement() {
 
   const searchHits = useMemo(() => {
     if (!isSearching) return { categories: procurementCategories, published: procurementBrands, drafts: [] }
-    if (searchEngine?.search) return searchEngine.search(query)
+    if (searchEngine?.search) return searchEngine.search(query, lang)
     const q = query.trim().toLowerCase()
     const matchedPub = procurementBrands.filter(
-      (b) => b.name.toLowerCase().includes(q) || JSON.stringify(b.cardMeta || '').toLowerCase().includes(q),
+      (b) => b.name.toLowerCase().includes(q) || String(loc(b.cardMeta) || '').toLowerCase().includes(q) || String(b.cardMeta?.en || '').toLowerCase().includes(q),
     )
     const matchedCatSlugs = new Set(matchedPub.flatMap((b) => b.categories))
     const matchedCats = procurementCategories.filter(
-      (c) => matchedCatSlugs.has(c.slug) || JSON.stringify(c.title || '').toLowerCase().includes(q),
+      (c) => matchedCatSlugs.has(c.slug) || String(loc(c.title) || '').toLowerCase().includes(q) || String(c.title?.en || '').toLowerCase().includes(q),
     )
     return { categories: matchedCats, published: matchedPub, drafts: [] }
-  }, [isSearching, query, searchEngine])
+  }, [isSearching, query, searchEngine, lang, loc])
 
   const visibleCategories = useMemo(() => {
     if (isSearching) {
@@ -164,7 +164,7 @@ export default function Procurement() {
         type: 'category',
         id: `sug-cat-${c.slug}`,
         label: `${c.code} · ${c.title}`,
-        sub: loc({ uk: 'Категорія каталогу', en: 'Catalog category', ru: 'Категория каталога', ar: 'فئة في الكتالوج' }),
+        sub: loc({ _k: "jsx.Procurement.L167_0", en: "Catalog category" }),
         slug: c.slug,
       })
     }
@@ -182,7 +182,7 @@ export default function Procurement() {
         type: 'draft',
         id: `sug-draft-${d.slug}`,
         label: d.name,
-        sub: `${d.cardMeta || d.country} · ${loc({ uk: 'Під замовлення', en: 'By request', ru: 'Под запрос', ar: 'توريد حسب الطلب' })}`,
+        sub: `${d.cardMeta || d.country} · ${loc({ _k: "jsx.Procurement.L185_1", en: "By request" })}`,
         name: d.name,
         catSlug: d.category,
       })
@@ -228,7 +228,7 @@ export default function Procurement() {
         name: seoTitle,
         description: seoDescription,
         url: canonicalUrl,
-        inLanguage: lang,
+        inLanguage: toHtmlLangAttr(lang),
         isPartOf: { '@type': 'WebSite', name: 'The Wall Building', url: canonicalHomeUrl },
         about: orgJsonLdNode,
       },
@@ -385,7 +385,7 @@ export default function Procurement() {
                   <button
                     type="button"
                     className="procurement-search__clear"
-                    aria-label={loc({ uk: 'Очистити пошук', en: 'Clear search', ru: 'Очистить поиск', ar: 'مسح البحث' })}
+                    aria-label={loc({ _k: "jsx.Procurement.L388_2", en: "Clear search" })}
                     onClick={() => {
                       setQuery('')
                       setSuggestOpen(false)
@@ -489,14 +489,7 @@ export default function Procurement() {
             </ul>
           ) : (
             <div className="procurement-empty-cats">
-              <p>
-                {loc({
-                  uk: `За запитом «${query}» категорії не знайдено.`,
-                  en: `No categories matched “${query}”.`,
-                  ru: `По запросу «${query}» категории не найдены.`,
-                  ar: `لم يتم العثور على فئات مطابقة لعبارة «${query}».`,
-                })}
-              </p>
+              <p>{t('dyn.Procurement.noCatMatch', { query })}</p>
             </div>
           )}
 
@@ -531,12 +524,7 @@ export default function Procurement() {
               <span className="section-head__kicker">{meta.brandsSection.kicker}</span>
               <BrandsHeading className="procurement-brands__title">
                 {isSearching
-                  ? loc({
-                      uk: `Результати за запитом «${query}»`,
-                      en: `Search results for “${query}”`,
-                      ru: `Результаты поиска: «${query}»`,
-                      ar: `نتائج البحث عن «${query}»`,
-                    })
+                  ? t('dyn.Procurement.searchResults', { query })
                   : activeCategory
                     ? activeCategory.title
                     : meta.brandsSection.defaultTitle}
@@ -551,14 +539,7 @@ export default function Procurement() {
 
           {noSearchMatches && (
             <div className="brands-empty procurement-brands__empty">
-              <p>
-                {loc({
-                  uk: `За запитом «${query}» виробників не знайдено. Можемо знайти й привезти позицію за вашою специфікацією.`,
-                  en: `No listed brands matched “${query}”. Share your exact specification and our team will source directly.`,
-                  ru: `По запросу «${query}» прямых совпадений нет — отправьте артикул или файл, и мы подберём фабрику под ваш проект.`,
-                  ar: `لم نعثر على نتائج مباشرة لـ «${query}» — أرسل لنا المواصفات وسنوفر البديل أو المصنّع المطلوب.`,
-                })}
-              </p>
+              <p>{t('dyn.Procurement.noBrandMatch', { query })}</p>
               <div className="procurement-brands__empty-actions">
                 <button
                   type="button"
@@ -568,7 +549,7 @@ export default function Procurement() {
                     setSuggestOpen(false)
                   }}
                 >
-                  {loc({ uk: 'Скинути пошук', en: 'Clear search', ru: 'Сбросить поиск', ar: 'إعادة ضبط البحث' })}
+                  {loc({ _k: "jsx.Procurement.L571_6", en: "Clear search" })}
                 </button>
                 <button
                   type="button"
@@ -603,12 +584,7 @@ export default function Procurement() {
             <div className="procurement-sourcing">
               {displayedPublished.length > 0 && (
                 <p className="procurement-sourcing__label">
-                  {loc({
-                    uk: 'Інші виробники цього напряму під індивідуальне замовлення в ОАЕ:',
-                    en: 'Additional European manufacturers sourced by project specification:',
-                    ru: 'Дополнительные производители категории под заказ по спецификации:',
-                    ar: 'مصانع إضافية نوفرها بالطلب وفق جدول المواصفات:',
-                  })}
+                  {loc({ _k: "jsx.Procurement.L606_7", en: "Additional European manufacturers sourced by project specification:" })}
                 </p>
               )}
 
@@ -618,12 +594,7 @@ export default function Procurement() {
                     <li className="sourcing-card" key={d.slug}>
                       <div className="sourcing-card__top">
                         <span className="sourcing-card__badge">
-                          {loc({
-                            uk: 'Поставка під проєкт · ОАЕ',
-                            en: 'Project sourcing · UAE',
-                            ru: 'Поставка под проект · ОАЭ',
-                            ar: 'توريد حسب المشروع · الإمارات',
-                          })}
+                          {loc({ _k: "jsx.Procurement.L621_8", en: "Project sourcing · UAE" })}
                         </span>
                         <span className="sourcing-card__country">{d.country}</span>
                       </div>
@@ -636,12 +607,7 @@ export default function Procurement() {
                         className="sourcing-card__cta"
                         onClick={() => openSpecModal(d.category || categorySlug, d.name)}
                       >
-                        {loc({
-                          uk: 'Запросити пропозицію',
-                          en: 'Request quote',
-                          ru: 'Запросить расчёт',
-                          ar: 'طلب عرض أسعار',
-                        })}{' '}
+                        {loc({ _k: "jsx.Procurement.L639_9", en: "Request quote" })}{' '}
                         <span aria-hidden="true">↗</span>
                       </button>
                     </li>

@@ -15,8 +15,10 @@ import {
   URL_LANGS,
   extractLocaleRoute,
   getSavedLtrLang,
+  normalizeI18nLang,
   syncDocumentLocale,
 } from './lib/locale'
+import { ensureLocaleLoaded } from './lib/localeStore'
 import { trackPageView } from './lib/analytics'
 import Home from './pages/Home'
 import NotFound from './pages/NotFound'
@@ -61,25 +63,33 @@ function LocaleRouteSync() {
   const { pathname, search } = useLocation()
   const { i18n } = useTranslation()
 
-  const applySync = () => {
+  const resolveTargetLang = () => {
     const { isPrefixed, i18nLang } = extractLocaleRoute(pathname)
-    if (isPrefixed && i18nLang) {
-      if (i18n.language !== i18nLang) {
-        i18n.changeLanguage(i18nLang)
-      }
-      syncDocumentLocale(i18nLang)
-      return
-    }
-    if (i18n.language === 'ar') {
-      const ltr = getSavedLtrLang()
-      i18n.changeLanguage(ltr)
-      syncDocumentLocale(ltr)
-    } else {
-      syncDocumentLocale(i18n.language)
-    }
+    if (isPrefixed && i18nLang) return i18nLang
+    if (i18n.language === 'ar') return getSavedLtrLang()
+    return normalizeI18nLang(i18n.language)
   }
 
-  useIsomorphicLayoutEffect(applySync, [pathname, i18n])
+  useIsomorphicLayoutEffect(() => {
+    syncDocumentLocale(resolveTargetLang())
+  }, [pathname, i18n.language])
+
+  useEffect(() => {
+    let active = true
+    const target = resolveTargetLang()
+    ensureLocaleLoaded(target, pathname)
+      .catch(() => {})
+      .finally(() => {
+        if (!active) return
+        if (i18n.language !== target) {
+          i18n.changeLanguage(target)
+        }
+        syncDocumentLocale(target)
+      })
+    return () => {
+      active = false
+    }
+  }, [pathname, i18n])
 
   useEffect(() => {
     const { i18nLang } = extractLocaleRoute(pathname)
@@ -121,7 +131,7 @@ export default function App() {
   const { t } = useTranslation()
   // Keep Procurement page mounted when switching category filters (/procurement/:slug)
   const routeKey = location.pathname.replace(
-    /^(\/(?:ua|en|ru|ar))?\/procurement(?:\/.*)?$/,
+    /^(\/(?:ua|ru|en|ar|de|fr|nl|zh|tr))?\/procurement(?:\/.*)?$/,
     (_, prefix) => `${prefix || ''}/procurement`,
   )
 

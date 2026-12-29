@@ -1,5 +1,7 @@
 import { createContext, useContext, useEffect, useState } from 'react'
 import { getProcurementBrand } from './procurementBrandsIndex'
+import { ensureBrandCategoryLocale } from '../lib/localeStore'
+import { normalizeI18nLang } from '../lib/locale'
 
 const BrandDetailContext = createContext(null)
 
@@ -31,35 +33,51 @@ function readHydratedScriptBrand(slug) {
   return null
 }
 
-export async function loadBrandDetailAsync(slug) {
+export async function loadBrandDetailAsync(slug, lang = 'en') {
   if (!slug) return null
-  if (CACHE.has(slug)) return CACHE.get(slug)
+  const normLang = normalizeI18nLang(lang)
+  const indexEntry = getProcurementBrand(slug)
+  const hintedCat = indexEntry ? (indexEntry.detailModule || indexEntry.category) : null
+  const localePromise = hintedCat && normLang !== 'en'
+    ? ensureBrandCategoryLocale(normLang, hintedCat)
+    : Promise.resolve()
 
+  if (CACHE.has(slug)) {
+    await localePromise
+    return CACHE.get(slug)
+  }
+
+  let loaded = null
   if (PILOT_LOADERS[slug]) {
-    const mod = await PILOT_LOADERS[slug]()
+    const [mod] = await Promise.all([PILOT_LOADERS[slug](), localePromise])
     const item = mod.default || mod
     if (item?.slug) {
       CACHE.set(slug, item)
-      return item
+      loaded = item
     }
+  } else if (hintedCat) {
+    const matchPath = Object.keys(CAT_LOADERS).find((p) => p.endsWith(`/${hintedCat}.js`))
+    if (matchPath) {
+      const [mod] = await Promise.all([CAT_LOADERS[matchPath](), localePromise])
+      const map = mod.default || mod.brandsMap || {}
+      for (const [k, obj] of Object.entries(map)) {
+        if (obj?.slug) CACHE.set(obj.slug, obj)
+        else CACHE.set(k, obj)
+      }
+      loaded = CACHE.get(slug) || indexEntry
+    } else {
+      await localePromise
+      loaded = indexEntry
+    }
+  } else {
+    await localePromise
   }
 
-  const indexEntry = getProcurementBrand(slug)
-  if (!indexEntry) return null
-
-  const catKey = indexEntry.detailModule || indexEntry.category
-  const matchPath = Object.keys(CAT_LOADERS).find((p) => p.endsWith(`/${catKey}.js`))
-  if (matchPath) {
-    const mod = await CAT_LOADERS[matchPath]()
-    const map = mod.default || mod.brandsMap || {}
-    for (const [k, obj] of Object.entries(map)) {
-      if (obj?.slug) CACHE.set(obj.slug, obj)
-      else CACHE.set(k, obj)
-    }
-    if (CACHE.has(slug)) return CACHE.get(slug)
+  const finalCat = loaded?.detailModule || loaded?.category
+  if (finalCat && finalCat !== hintedCat && normLang !== 'en') {
+    await ensureBrandCategoryLocale(normLang, finalCat)
   }
-
-  return indexEntry
+  return loaded || indexEntry
 }
 
 export function BrandDetailProvider({ value, children }) {
@@ -70,9 +88,11 @@ export function BrandDetailProvider({ value, children }) {
   )
 }
 
-export function useBrandDetail(slug) {
+export function useBrandDetail(slug, lang = 'en') {
   const ssrBrand = useContext(BrandDetailContext)
   const indexFallback = getProcurementBrand(slug)
+  const normLang = normalizeI18nLang(lang)
+  const [, setLocaleVersion] = useState(0)
 
   const [detail, setDetail] = useState(() => {
     if (ssrBrand && ssrBrand.slug === slug) return ssrBrand
@@ -84,29 +104,36 @@ export function useBrandDetail(slug) {
 
   useEffect(() => {
     let active = true
-    if (ssrBrand && ssrBrand.slug === slug) {
-      setDetail(ssrBrand)
-      return undefined
-    }
-    const hydrated = readHydratedScriptBrand(slug)
-    if (hydrated) {
-      setDetail(hydrated)
-      return undefined
-    }
-    if (CACHE.has(slug)) {
-      setDetail(CACHE.get(slug))
-      return undefined
+    const ssrMatch = ssrBrand && ssrBrand.slug === slug ? ssrBrand : null
+    const hydrated = !ssrMatch ? readHydratedScriptBrand(slug) : null
+    const cached = !ssrMatch && !hydrated && CACHE.has(slug) ? CACHE.get(slug) : null
+    const known = ssrMatch || hydrated || cached
+
+    if (known) {
+      setDetail(known)
+      const catKey = known.detailModule || known.category || indexFallback?.category
+      if (catKey && normLang !== 'en') {
+        ensureBrandCategoryLocale(normLang, catKey).then(() => {
+          if (active) setLocaleVersion((v) => v + 1)
+        })
+      }
+      return () => {
+        active = false
+      }
     }
 
     setDetail(null)
-    loadBrandDetailAsync(slug).then((loaded) => {
-      if (active && loaded) setDetail(loaded)
+    loadBrandDetailAsync(slug, normLang).then((loaded) => {
+      if (active && loaded) {
+        setDetail(loaded)
+        setLocaleVersion((v) => v + 1)
+      }
     })
 
     return () => {
       active = false
     }
-  }, [slug, ssrBrand])
+  }, [slug, ssrBrand, normLang, indexFallback?.category])
 
   return {
     detail: detail || indexFallback,

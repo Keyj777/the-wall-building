@@ -8,6 +8,7 @@ import {
   buildLocalePath,
   extractLocaleRoute,
   normalizeI18nLang,
+  toHtmlLangAttr,
 } from '../lib/locale'
 
 const SITE = SITE_URL
@@ -21,6 +22,11 @@ const DEFAULT_TITLES = {
   uk: 'The Wall Building — Преміальне будівництво та дизайн інтерʼєрів у Дубаї',
   ru: 'The Wall Building — Премиальное строительство и ремонт в Дубае',
   ar: 'The Wall Building — مقاولات وبناء وتأثيث الفلل في دبي',
+  de: 'The Wall Building — Luxus-Villenbau & Innenausbau in Dubai',
+  fr: 'The Wall Building — Construction de villas de luxe & agencement à Dubaï',
+  nl: 'The Wall Building — Luxe villabouw & interieurafbouw in Dubai',
+  zh: 'The Wall Building — 迪拜高端别墅建造、精装与室内设计',
+  tr: 'The Wall Building — Dubai Lüks Villa İnşaatı ve İç Mimari',
 }
 
 const DEFAULT_DESCRIPTIONS = {
@@ -28,6 +34,11 @@ const DEFAULT_DESCRIPTIONS = {
   uk: 'Будівництво й ремонт вілл, дизайн інтерʼєру та комплектація під ключ у Дубаї та Європі — фіксований кошторис і гарантія 5 років.',
   ru: 'Строительство и ремонт вилл, дизайн интерьера и комплектация объектов под ключ в Дубае и Европе — фиксированная смета и гарантия 5 лет.',
   ar: 'شركة مقاولات وتصميم داخلي وتأثيث متكامل للفلل والشقق الفاخرة في دبي وأوروبا — إشراف هندسي وميزانية ثابتة وضمان 5 سنوات.',
+  de: 'Schlüsselfertiger Villenbau, Renovierung, luxuriöser Innenausbau & FF&E-Beschaffung in Dubai & Europa — Festpreis und 5 Jahre Garantie.',
+  fr: 'Construction clé en main de villas, rénovation, agencement intérieur sur mesure & approvisionnement FF&E à Dubaï et en Europe — devis fixe et garantie 5 ans.',
+  nl: 'Sleutelklare villabouw, renovatie, hoogwaardig interieur & FF&E-inkoop in Dubai en Europa — vaste begroting en 5 jaar garantie.',
+  zh: '迪拜与欧洲高端别墅总包施工、奢华精装改造及全球建材家居FF&E一体化采购——固定报价与5年工程质保。',
+  tr: 'Dubai ve Avrupa’da anahtar teslim villa inşaatı, renovasyon, lüks iç mekan uygulaması ve FF&E tedariki — sabit bütçe ve 5 yıl garanti.',
 }
 
 const HOME_LABELS = {
@@ -35,10 +46,15 @@ const HOME_LABELS = {
   uk: 'Головна',
   ru: 'Главная',
   ar: 'الرئيسية',
+  de: 'Startseite',
+  fr: 'Accueil',
+  nl: 'Home',
+  zh: '首页',
+  tr: 'Ana Sayfa',
 }
 
 /**
- * Per-page SEO: title, description, canonical, reciprocal 4-lang hreflang alternates,
+ * Per-page SEO: title, description, canonical, reciprocal 9-lang hreflang alternates,
  * Open Graph, Twitter Card, BreadcrumbList & structured Schema.org JSON-LD.
  */
 export default function Seo({
@@ -145,7 +161,7 @@ export default function Seo({
   }
 
   return (
-    <Helmet htmlAttributes={{ lang: activeLang, dir: effectiveDir }}>
+    <Helmet htmlAttributes={{ lang: toHtmlLangAttr(activeLang), dir: effectiveDir }}>
       <title>{fullTitle}</title>
       <meta name="description" content={desc} />
       {gscVerification && canonical && <meta name="google-site-verification" content={gscVerification} />}

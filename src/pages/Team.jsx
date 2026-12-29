@@ -12,79 +12,39 @@ import { team } from '../data/team'
 
 const culture = [
   {
-    title: { uk: 'Майстерність', en: 'Craft', ru: 'Мастерство', ar: 'الإتقان الحرفي' },
-    text: {
-      uk: 'Ми пишаємось деталями, яких не видно, але які тримають якість.',
-      en: 'We take pride in the details no one sees — the ones that hold the quality together.',
-      ru: 'Мы гордимся деталями, которых не видно, но которые держат качество.',
-      ar: 'نفخر بدقة التفاصيل المخفية التي تصنع متانة البناء واستدامته الفعلية.',
-    },
+    title: { _k: "jsx.Team.L15_0", en: "Craft" },
+    text: { _k: "jsx.Team.L16_1", en: "We take pride in the details no one sees — the ones that hold the quality together." },
   },
   {
-    title: { uk: 'Чесність', en: 'Honesty', ru: 'Честность', ar: 'النزاهة والوضوح' },
-    text: {
-      uk: 'Прозорі бюджети та реальні строки — навіть коли це незручно.',
-      en: 'Transparent budgets and realistic timelines — even when that’s inconvenient.',
-      ru: 'Прозрачные бюджеты и реальные сроки — даже когда это неудобно.',
-      ar: 'ميزانيات واضحة وجداول زمنية واقعية منذ البداية دون وعود غير مدروسة.',
-    },
+    title: { _k: "jsx.Team.L24_2", en: "Honesty" },
+    text: { _k: "jsx.Team.L25_3", en: "Transparent budgets and realistic timelines — even when that’s inconvenient." },
   },
   {
-    title: { uk: 'Турбота', en: 'Care', ru: 'Забота', ar: 'العناية بالمشروع' },
-    text: {
-      uk: 'Ставимось до обʼєкта клієнта так, ніби будуємо для себе.',
-      en: 'We treat a client’s project as if we were building it for ourselves.',
-      ru: 'Относимся к объекту клиента так, будто строим для себя.',
-      ar: 'نتعامل مع عقار كل عميل بالعناية والدقة نفسها كما لو كنا نبنيه لأنفسنا.',
-    },
+    title: { _k: "jsx.Team.L33_4", en: "Care" },
+    text: { _k: "jsx.Team.L34_5", en: "We treat a client’s project as if we were building it for ourselves." },
   },
   {
-    title: { uk: 'Розвиток', en: 'Growth', ru: 'Развитие', ar: 'التطور والابتكار' },
-    text: {
-      uk: 'Вчимось, тестуємо матеріали й технології, ростемо разом.',
-      en: 'We learn, test materials and tech, and grow together.',
-      ru: 'Учимся, тестируем материалы и технологии, растём вместе.',
-      ar: 'نواكب أحدث تقنيات البناء والمواد المعمارية ونختبرها ميدانياً باستمرار.',
-    },
+    title: { _k: "jsx.Team.L42_6", en: "Growth" },
+    text: { _k: "jsx.Team.L43_7", en: "We learn, test materials and tech, and grow together." },
   },
 ]
 
 export default function Team() {
   const { loc } = useLocale()
-  const crumbs = [{ label: loc({ uk: 'Команда', en: 'Team', ru: 'Команда', ar: 'الفريق' }) }]
+  const crumbs = [{ label: loc({ _k: "jsx.Team.L54_8", en: "Team" }) }]
 
   return (
     <PageWrap>
       <Seo
-        title={loc({
-          uk: 'Команда архітекторів та інженерів',
-          en: 'Team of Architects & Engineers',
-          ru: 'Команда инженеров и архитекторов',
-          ar: 'فريق العمل الهندسي والمعماري',
-        })}
-        description={loc({
-          uk: 'Інженери, архітектори та менеджери, що ведуть ваш проєкт від ідеї до ключів.',
-          en: 'Engineers, architects and managers who take your project from idea to keys.',
-          ru: 'Инженеры, архитекторы и менеджеры, которые ведут ваш проект от идеи до ключей.',
-          ar: 'مهندسون ومعماريون ومديرو مشاريع يقودون مشروعكم من الفكرة الأولية حتى استلام المفاتيح.',
-        })}
+        title={loc({ _k: "jsx.Team.L59_9", en: "Team of Architects & Engineers" })}
+        description={loc({ _k: "jsx.Team.L65_10", en: "Engineers, architects and managers who take your project from idea to keys." })}
         path="/team"
         crumbs={crumbs}
       />
       <PageHero
-        kicker={loc({ uk: 'Команда', en: 'Team', ru: 'Команда', ar: 'فريق العمل' })}
-        title={loc({
-          uk: 'Люди, які будують The Wall Building',
-          en: 'The people who build The Wall Building',
-          ru: 'Люди, которые строят The Wall Building',
-          ar: 'الخبراء الذين يصنعون مشاريع The Wall Building',
-        })}
-        text={loc({
-          uk: 'Інженери, архітектори та менеджери, що ведуть ваш проєкт від ідеї до ключів.',
-          en: 'Engineers, architects and managers who take your project from idea to keys.',
-          ru: 'Инженеры, архитекторы и менеджеры, которые ведут ваш проект от идеи до ключей.',
-          ar: 'فريق متكامل من المهندسين والمعماريين ومديري المشاريع من الفكرة حتى التسليم.',
-        })}
+        kicker={loc({ _k: "jsx.Team.L75_11", en: "Team" })}
+        title={loc({ _k: "jsx.Team.L76_12", en: "The people who build The Wall Building" })}
+        text={loc({ _k: "jsx.Team.L82_13", en: "Engineers, architects and managers who take your project from idea to keys." })}
         image="/img/office-prohub.jpg"
         crumbs={crumbs}
       />
@@ -103,13 +63,13 @@ export default function Team() {
       <section className="section section--alt">
         <div className="container">
           <SectionHead
-            kicker={loc({ uk: 'Культура', en: 'Culture', ru: 'Культура', ar: 'ثقافة العمل' })}
-            title={loc({ uk: 'У що ми віримо', en: 'What we believe', ru: 'Во что мы верим', ar: 'المبادئ التي نعمل بها' })}
+            kicker={loc({ _k: "jsx.Team.L106_14", en: "Culture" })}
+            title={loc({ _k: "jsx.Team.L107_15", en: "What we believe" })}
             align="center"
           />
           <ul className="values-grid">
             {culture.map((c, i) => (
-              <Reveal as="li" className="value-card" key={c.title.uk} delay={(i % 4) * 0.07}>
+              <Reveal as="li" className="value-card" key={c.title?.en || i} delay={(i % 4) * 0.07}>
                 <span className="value-card__mark" aria-hidden="true">✦</span>
                 <h3 className="value-card__title">{loc(c.title)}</h3>
                 <p className="value-card__text">{loc(c.text)}</p>
@@ -120,15 +80,10 @@ export default function Team() {
       </section>
 
       <Banner
-        kicker={loc({ uk: 'Карʼєра', en: 'Careers', ru: 'Карьера', ar: 'الفرص الوظيفية' })}
-        title={loc({ uk: 'Шукаємо тих, хто будує краще', en: 'We’re looking for people who build better', ru: 'Ищем тех, кто строит лучше', ar: 'نبحث عن الكفاءات الهندسية المتميزة' })}
-        text={loc({
-          uk: 'Відкриті до інженерів, прорабів і дизайнерів, які люблять свою справу. Надішліть резюме — поспілкуємось.',
-          en: 'Open to engineers, site managers and designers who love what they do. Send your CV — let’s talk.',
-          ru: 'Открыты для инженеров, прорабов и дизайнеров, которые любят своё дело. Пришлите резюме — пообщаемся.',
-          ar: 'نرحب بانضمام المهندسين ومديري المواقع والمصممين الشغوفين بإتقان التفاصيل. أرسلوا سيرتكم الذاتية للتواصل.',
-        })}
-        btn={loc({ uk: 'Надіслати резюме', en: 'Send your CV', ru: 'Отправить резюме', ar: 'إرسال السيرة الذاتية' })}
+        kicker={loc({ _k: "jsx.Team.L123_16", en: "Careers" })}
+        title={loc({ _k: "jsx.Team.L124_17", en: "We’re looking for people who build better" })}
+        text={loc({ _k: "jsx.Team.L125_18", en: "Open to engineers, site managers and designers who love what they do. Send your CV — let’s talk." })}
+        btn={loc({ _k: "jsx.Team.L131_19", en: "Send your CV" })}
         to="/contacts"
       />
 

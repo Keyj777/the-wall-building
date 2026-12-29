@@ -1,4 +1,4 @@
-import useLocale from '../hooks/useLocale'
+import { useTranslation } from 'react-i18next'
 
 const DISCIPLINE_SHAPES = {
   kitchens: (
@@ -138,24 +138,21 @@ export default function BrandVisualPlate({
   className = '',
   useSprite = false,
 }) {
-  const { loc } = useLocale()
+  const { t } = useTranslation()
   const catSlug = brand?.category || brand?.categories?.[0] || 'premium-furniture'
   const disciplineKey = pickDisciplineKey(catSlug)
   const schematic = DISCIPLINE_SHAPES[disciplineKey] || DISCIPLINE_SHAPES.living
 
-  const ariaLabel = loc({
-    uk: `Архітектурний профіль комплектації ${brand?.name || ''}`,
-    en: `Architectural specification profile for ${brand?.name || ''}`,
-    ru: `Архитектурный профиль комплектации ${brand?.name || ''}`,
-    ar: `الملف المعماري والتقني للعلامة ${brand?.name || ''}`,
-  })
+  const ariaLabel = t('dyn.BrandVisualPlate.ariaLabel', { brand: brand?.name || '' })
 
-  const queueTag = loc({
-    uk: variant === 'panel-1' ? 'Композиційний сценарій · ОАЕ' : variant === 'panel-2' ? 'Специфікація матеріалів і вузлів' : variant === 'panel-3' ? 'Монтаж та сервісна інтеграція' : 'Специфікація · ОАЕ',
-    en: variant === 'panel-1' ? 'Spatial Composition · UAE' : variant === 'panel-2' ? 'Material & Technical Tolerance' : variant === 'panel-3' ? 'Site Fit-Out & MEP Plan' : 'Architectural Spec · UAE',
-    ru: variant === 'panel-1' ? 'Пространственный сценарий · ОАЭ' : variant === 'panel-2' ? 'Материалы и технические узлы' : variant === 'panel-3' ? 'Интеграция в стройку под ключ' : 'Спецификация · ОАЭ',
-    ar: variant === 'panel-1' ? 'التنسيق المكاني · الإمارات' : variant === 'panel-2' ? 'المواد والدقة الهندسية' : variant === 'panel-3' ? 'التكامل الهندسي في الموقع' : 'مواصفات التوريد · الإمارات',
-  })
+  const queueTag =
+    variant === 'panel-1'
+      ? t('dyn.BrandVisualPlate.panel1')
+      : variant === 'panel-2'
+        ? t('dyn.BrandVisualPlate.panel2')
+        : variant === 'panel-3'
+          ? t('dyn.BrandVisualPlate.panel3')
+          : t('dyn.BrandVisualPlate.defaultTag')
 
   const isPanel = variant.startsWith('panel-')
   const isHero = variant === 'hero'

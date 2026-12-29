@@ -1,12 +1,13 @@
 import { publishedCatalogIndex } from './publishedIndex.js'
 import { draftBrands } from './brandDrafts.js'
 import { procurementCategories } from './procurementCategories.js'
+import { localize } from '../lib/localize.js'
 export { brandsCatalog } from './brandsMeta.js'
 
 /**
  * Lightweight central index of all published manufacturers (scales 7 -> 25 -> 50 -> 100 -> 196).
- * Full 4-language editorial bodies load cleanly on demand via brandDetailContext.jsx
- * so client entry bundles stay small and core web vitals stay fast.
+ * Full editorial bodies & per-language dictionaries load on demand via brandDetailContext.jsx + localeStore.js
+ * so client entry bundles stay lean and Core Web Vitals stay fast.
  */
 export const publishedBrands = publishedCatalogIndex.filter((b) => b.publicationStatus === 'published')
 
@@ -27,7 +28,7 @@ export const getBrand = (slug) => publishedBrands.find((b) => b.slug === slug)
 export const brandCategories = [
   {
     id: 'all',
-    label: { uk: 'Усі напрями', en: 'All categories', ru: 'Все направления', ar: 'جميع الفئات' },
+    label: { _k: 'core.brandsMeta.brandCategories[0].label', en: 'All categories' },
   },
   ...procurementCategories.map((c) => ({
     id: c.slug,
@@ -52,18 +53,29 @@ export function getManufacturersByCategory(categorySlug) {
 /**
  * Instant search across categories, subcategories, localized keywords, published & draft manufacturers.
  */
-export function searchProcurementCatalog(rawQuery = '') {
+export function searchProcurementCatalog(rawQuery = '', lang = 'en') {
   const q = String(rawQuery || '').trim().toLowerCase()
   if (!q) {
     return { categories: procurementCategories, published: publishedBrands, drafts: [] }
   }
 
-  const matchesTextList = (val) => {
+  const checkRawOrLoc = (val) => {
     if (!val) return false
     if (typeof val === 'string') return val.toLowerCase().includes(q)
-    if (Array.isArray(val)) return val.some(matchesTextList)
-    if (typeof val === 'object') return Object.values(val).some(matchesTextList)
+    if (Array.isArray(val)) return val.some(checkRawOrLoc)
+    if (typeof val === 'object') return Object.values(val).some(checkRawOrLoc)
     return false
+  }
+
+  const matchesTextList = (val) => {
+    if (!val) return false
+    const localized = localize(val, lang)
+    if (checkRawOrLoc(localized)) return true
+    if (lang !== 'en') {
+      const enVal = localize(val, 'en')
+      if (checkRawOrLoc(enVal)) return true
+    }
+    return checkRawOrLoc(val)
   }
 
   const matchedPublished = publishedBrands.filter(

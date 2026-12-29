@@ -50,20 +50,10 @@ export default function SpecificationModal({
         <div className="spec-modal__head">
           <div>
             <span className="section-head__kicker">
-              {loc({
-                uk: 'Запит комплектації',
-                en: 'Procurement specification',
-                ru: 'Коммерческий запрос',
-                ar: 'طلب عرض أسعار ومواصفات',
-              })}
+              {loc({ _k: "jsx.SpecificationModal.L53_0", en: "Procurement specification" })}
             </span>
             <h2 id="spec-modal-title" className="spec-modal__title">
-              {loc({
-                uk: 'Надіслати специфікацію або запит',
-                en: 'Send a specification or request a quote',
-                ru: 'Отправить спецификацию или запросить расчёт',
-                ar: 'إرسال جدول المواصفات أو طلب تسعير',
-              })}
+              {loc({ _k: "jsx.SpecificationModal.L61_1", en: "Send a specification or request a quote" })}
             </h2>
           </div>
           <button

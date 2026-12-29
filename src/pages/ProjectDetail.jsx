@@ -31,17 +31,17 @@ export default function ProjectDetail() {
   const crumbs = [{ label: t('nav.projects'), to: '/projects' }, { label: project.title }]
 
   const facts = [
-    { label: loc({ uk: 'Локація', en: 'Location', ru: 'Локация', ar: 'الموقع' }), value: project.location },
-    { label: loc({ uk: 'Рік', en: 'Year', ru: 'Год', ar: 'سنة الإنجاز' }), value: project.year },
-    { label: loc({ uk: 'Площа', en: 'Area', ru: 'Площадь', ar: 'المساحة' }), value: project.area },
-    { label: loc({ uk: 'Категорія', en: 'Category', ru: 'Категория', ar: 'التصنيف' }), value: project.tag },
+    { label: loc({ _k: "jsx.ProjectDetail.L34_0", en: "Location" }), value: project.location },
+    { label: loc({ _k: "jsx.ProjectDetail.L35_1", en: "Year" }), value: project.year },
+    { label: loc({ _k: "jsx.ProjectDetail.L36_2", en: "Area" }), value: project.area },
+    { label: loc({ _k: "jsx.ProjectDetail.L37_3", en: "Category" }), value: project.tag },
   ]
 
   return (
     <PageWrap>
       <Seo title={project.title} description={project.summary} path={`/projects/${project.slug}`} image={project.cover} crumbs={crumbs} />
       <PageHero
-        kicker={loc({ uk: 'Проєкт', en: 'Project', ru: 'Проект', ar: 'دراسة مشروع' })}
+        kicker={loc({ _k: "jsx.ProjectDetail.L44_4", en: "Project" })}
         title={project.title}
         text={project.summary}
         image={project.cover}
@@ -64,26 +64,26 @@ export default function ProjectDetail() {
             <div className="case__story">
               {project.challenge && (
                 <Reveal className="case__block">
-                  <span className="case__label">{loc({ uk: 'Задача', en: 'Challenge', ru: 'Задача', ar: 'التحدي الهندسي' })}</span>
+                  <span className="case__label">{loc({ _k: "jsx.ProjectDetail.L67_5", en: "Challenge" })}</span>
                   <p className="case__text">{project.challenge}</p>
                 </Reveal>
               )}
               {project.solution && (
                 <Reveal className="case__block" delay={0.06}>
-                  <span className="case__label">{loc({ uk: 'Рішення', en: 'Solution', ru: 'Решение', ar: 'الحل المعماري' })}</span>
+                  <span className="case__label">{loc({ _k: "jsx.ProjectDetail.L73_6", en: "Solution" })}</span>
                   <p className="case__text">{project.solution}</p>
                 </Reveal>
               )}
               {project.result && (
                 <Reveal className="case__block" delay={0.12}>
-                  <span className="case__label">{loc({ uk: 'Результат', en: 'Result', ru: 'Результат', ar: 'النتيجة النهائية' })}</span>
+                  <span className="case__label">{loc({ _k: "jsx.ProjectDetail.L79_7", en: "Result" })}</span>
                   <p className="case__text">{project.result}</p>
                 </Reveal>
               )}
             </div>
             {project.scope && (
               <Reveal className="case__scope" delay={0.08}>
-                <h2 className="case__scope-title">{loc({ uk: 'Обсяг робіт', en: 'Scope of work', ru: 'Объём работ', ar: 'نطاق الأعمال المنفذة' })}</h2>
+                <h2 className="case__scope-title">{loc({ _k: "jsx.ProjectDetail.L86_8", en: "Scope of work" })}</h2>
                 <ul className="case__scope-list">
                   {project.scope.map((s) => (
                     <li className="case__scope-item" key={s}>
@@ -106,12 +106,12 @@ export default function ProjectDetail() {
 
           {/* Before / after */}
           <Reveal className="ba-block">
-            <span className="ba-block__label">{loc({ uk: 'До / Після', en: 'Before / After', ru: 'До / После', ar: 'قبل / بعد التنفيذ' })}</span>
+            <span className="ba-block__label">{loc({ _k: "jsx.ProjectDetail.L109_9", en: "Before / After" })}</span>
             <BeforeAfter
               before={project.gallery[1]}
               after={project.gallery[0]}
-              labelBefore={loc({ uk: 'До', en: 'Before', ru: 'До', ar: 'قبل' })}
-              labelAfter={loc({ uk: 'Після', en: 'After', ru: 'После', ar: 'بعد' })}
+              labelBefore={loc({ _k: "jsx.ProjectDetail.L113_10", en: "Before" })}
+              labelAfter={loc({ _k: "jsx.ProjectDetail.L114_11", en: "After" })}
             />
           </Reveal>
 
@@ -119,7 +119,7 @@ export default function ProjectDetail() {
           <div className="gallery">
             {project.gallery.map((src, i) => (
               <Reveal className={`gallery__item${i % 3 === 0 ? ' gallery__item--wide' : ''}`} key={src + i} delay={(i % 2) * 0.08}>
-                <button className="gallery__btn" onClick={() => setLb(i)} aria-label={`${loc({ uk: 'Відкрити фото', en: 'Open photo', ru: 'Открыть фото', ar: 'عرض الصورة' })} ${i + 1}`}>
+                <button className="gallery__btn" onClick={() => setLb(i)} aria-label={`${loc({ _k: "jsx.ProjectDetail.L122_12", en: "Open photo" })} ${i + 1}`}>
                   <Img className="gallery__img" src={src} alt={`${project.title} — ${i + 1}`} sizes="(min-width:768px) 50vw, 100vw" />
                   <span className="gallery__zoom" aria-hidden="true">⤢</span>
                 </button>
@@ -135,8 +135,8 @@ export default function ProjectDetail() {
         <section className="section">
           <div className="container">
             <SectionHead
-              kicker={loc({ uk: 'Схожі роботи', en: 'Similar work', ru: 'Похожие работы', ar: 'أعمال مشابهة' })}
-              title={loc({ uk: 'Інші проєкти', en: 'Other projects', ru: 'Другие проекты', ar: 'مشاريع أخرى من أعمالنا' })}
+              kicker={loc({ _k: "jsx.ProjectDetail.L138_13", en: "Similar work" })}
+              title={loc({ _k: "jsx.ProjectDetail.L139_14", en: "Other projects" })}
             />
             <ul className="projects-grid">
               {related.map((p) => <ProjectCard key={p.slug} project={p} />)}

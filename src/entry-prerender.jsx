@@ -32,7 +32,8 @@ import { posts } from './data/journal'
 import { procurementCategories } from './data/procurementCategories'
 import { publishedBrands } from './data/brands'
 import { BrandDetailProvider, loadBrandDetailAsync } from './data/brandDetailContext'
-import { URL_LANGS, URL_TO_I18N, buildLocalePath, extractLocaleRoute, syncDocumentLocale } from './lib/locale'
+import { URL_LANGS, URL_TO_I18N, buildLocalePath, extractLocaleRoute, normalizeI18nLang, syncDocumentLocale } from './lib/locale'
+import { ensureLocaleLoaded } from './lib/localeStore'
 
 function renderInnerRoutes() {
   return (
@@ -96,7 +97,7 @@ export function getPrerenderRoutes() {
     })
   }
 
-  // All 4 indexable language trees (/ua, /ru, /en, /ar); /en/ home defers to canonical `/`
+  // All 9 indexable language trees (/ua, /ru, /en, /ar, /de, /fr, /nl, /zh, /tr); /en/ home defers to canonical `/`
   for (const prefix of URL_LANGS) {
     const i18nLang = URL_TO_I18N[prefix]
     for (const r of baseRoutes) {
@@ -115,17 +116,21 @@ export function getPrerenderRoutes() {
 }
 
 export async function render(url, i18nLang = 'en') {
-  if (i18n.language !== i18nLang) {
-    await i18n.changeLanguage(i18nLang)
-  }
-  syncDocumentLocale(i18nLang)
-
+  const normLang = normalizeI18nLang(i18nLang)
   const { basePath } = extractLocaleRoute(url)
   const brandMatch = basePath.match(/^\/brands\/([^/]+)$/i)
-  const preloadedBrand = brandMatch ? await loadBrandDetailAsync(brandMatch[1]) : null
+
+  await ensureLocaleLoaded(normLang, url, { withCatalog: Boolean(brandMatch || basePath.startsWith('/procurement') || basePath.startsWith('/brands') || basePath.startsWith('/services')) })
+
+  if (i18n.language !== normLang) {
+    await i18n.changeLanguage(normLang)
+  }
+  syncDocumentLocale(normLang)
+
+  const preloadedBrand = brandMatch ? await loadBrandDetailAsync(brandMatch[1], normLang) : null
 
   const helmetContext = {}
-  const skipText = i18n.t('labels.skipToContent', { lng: i18nLang })
+  const skipText = i18n.t('labels.skipToContent', { lng: normLang })
 
   const appHtml = renderToString(
     <HelmetProvider context={helmetContext}>

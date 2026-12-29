@@ -17,7 +17,7 @@ import { procurementCategories } from '../data/procurementCategories'
 import { brandsCatalog } from '../data/brandsMeta'
 import { services } from '../data/services'
 import { contact, getWhatsappUrl } from '../data/site'
-import { SITE_URL } from '../lib/locale'
+import { SITE_URL, toHtmlLangAttr } from '../lib/locale'
 
 export default function Brands() {
   const { t } = useTranslation()
@@ -109,7 +109,7 @@ export default function Brands() {
         name: catalog.seo.title,
         description: catalog.seo.description,
         url: canonicalUrl,
-        inLanguage: lang,
+        inLanguage: toHtmlLangAttr(lang),
         isPartOf: { '@type': 'WebSite', name: 'The Wall Building', url: canonicalHomeUrl },
         about: orgJsonLdNode,
       },
@@ -162,21 +162,21 @@ export default function Brands() {
               href="#catalog-inquiry"
               onClick={() => trackQuoteRequest('brands_strip', { category })}
             >
-              {loc({ uk: 'Запросити комплектацію', en: 'Request quote', ru: 'Запросить расчёт', ar: 'طلب عرض أسعار للتوريد' })}
+              {loc({ _k: "jsx.Brands.L165_0", en: "Request quote" })}
             </a>
             <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', 'brands_strip')}>
-              {loc({ uk: 'WhatsApp · Dubai', en: 'WhatsApp · Dubai', ru: 'WhatsApp · Dubai', ar: 'واتساب · دبي' })}
+              {loc({ _k: "jsx.Brands.L168_1", en: "WhatsApp · Dubai" })}
             </a>
           </div>
           <div className="brand-cta-strip__links">
             <Link className="link-arrow" to={lp('/procurement')}>
-              {loc({ uk: 'Усі 25 категорій комплектації', en: 'All 25 procurement categories', ru: 'Все 25 категорий комплектации', ar: 'جميع فئات التوريد (25)' })} <span aria-hidden="true">→</span>
+              {loc({ _k: "jsx.Brands.L173_2", en: "All 25 procurement categories" })} <span aria-hidden="true">→</span>
             </Link>
             <Link className="link-arrow" to={lp('/estimate')}>
-              {loc({ uk: 'Калькулятор вартості', en: 'Budget calculator', ru: 'Калькулятор бюджета', ar: 'حاسبة الميزانية' })} <span aria-hidden="true">→</span>
+              {loc({ _k: "jsx.Brands.L176_3", en: "Budget calculator" })} <span aria-hidden="true">→</span>
             </Link>
             <Link className="link-arrow" to={lp('/services/procurement')}>
-              {loc({ uk: 'Послуга комплектації', en: 'Procurement service', ru: 'Услуга комплектации', ar: 'خدمة التوريد والتأثيث' })} <span aria-hidden="true">→</span>
+              {loc({ _k: "jsx.Brands.L179_4", en: "Procurement service" })} <span aria-hidden="true">→</span>
             </Link>
           </div>
         </div>
@@ -186,24 +186,14 @@ export default function Brands() {
         <div className="container">
           <div className="section__top">
             <SectionHead
-              kicker={loc({
-                uk: `Каталог фабрик · ${String(directoryBrands.length).padStart(2, '0')} виробників`,
-                en: `Published directory · ${String(directoryBrands.length).padStart(2, '0')} houses`,
-                ru: `Опубликованные бренды · ${String(directoryBrands.length).padStart(2, '0')} фабрик`,
-                ar: `الدليل المعتمد · ${String(directoryBrands.length).padStart(2, '0')} مصانع`,
-              })}
-              title={loc({ uk: 'Рішення для вілл і пентхаусів у Дубаї', en: 'Architectural brands we source & install', ru: 'Производители для вилл и резиденций', ar: 'علامات معمارية نوفرها ونركبها في دبي' })}
-              lead={loc({
-                uk: 'Оберіть бренд, щоб переглянути інженерну специфікацію, застосування в резиденціях та схему доставки й монтажу через The Wall Building.',
-                en: 'Select a brand below to review material tolerances, UAE procurement workflows, lead times and turnkey site installation.',
-                ru: 'Выберите производителя, чтобы изучить коллекции, технические требования к ремонту в ОАЭ и этапы установки под ключ.',
-                ar: 'اختر علامة تجارية أدناه للاطلاع على المواصفات الفنية والتطبيقات السكنية وآلية الشحن والتركيب عبر The Wall Building.',
-              })}
+              kicker={t('dyn.Brands.directoryLead', { count: String(directoryBrands.length).padStart(2, '0') })}
+              title={loc({ _k: "jsx.Brands.L195_6", en: "Architectural brands we source & install" })}
+              lead={loc({ _k: "jsx.Brands.L196_7", en: "Select a brand below to review material tolerances, UAE procurement workflows, lead times and turnkey site installation." })}
             />
           </div>
 
           <div className="brands-toolbar">
-            <div className="projects-bar brands-toolbar__filters" role="group" aria-label={loc({ uk: 'Категорії брендів', en: 'Brand categories', ru: 'Категории брендов', ar: 'تصنيفات العلامات التجارية' })}>
+            <div className="projects-bar brands-toolbar__filters" role="group" aria-label={loc({ _k: "jsx.Brands.L206_8", en: "Brand categories" })}>
               {categories.map((cat) => (
                 <button
                   key={cat.id}
@@ -217,13 +207,13 @@ export default function Brands() {
             </div>
 
             <label className="brands-toolbar__search">
-              <span className="visually-hidden">{loc({ uk: 'Пошук виробника або категорії', en: 'Search brand or category', ru: 'Поиск бренда или категории', ar: 'البحث عن علامة أو تصنيف' })}</span>
+              <span className="visually-hidden">{loc({ _k: "jsx.Brands.L220_9", en: "Search brand or category" })}</span>
               <input
                 className="form__input brands-toolbar__input"
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder={loc({ uk: 'Пошук по бренду…', en: 'Search brands…', ru: 'Поиск по бренду…', ar: 'ابحث عن علامة تجارية…' })}
+                placeholder={loc({ _k: "jsx.Brands.L226_10", en: "Search brands…" })}
               />
             </label>
           </div>
@@ -235,7 +225,7 @@ export default function Brands() {
                   key={b.slug}
                   brand={b}
                   to={`/brands/${b.slug}`}
-                  ctaLabel={loc({ uk: 'Специфікація і монтаж', en: 'Specs & procurement', ru: 'Спецификация и монтаж', ar: 'المواصفات والتنفيذ' })}
+                  ctaLabel={loc({ _k: "jsx.Brands.L238_11", en: "Specs & procurement" })}
                   delay={(i % 3) * 0.06}
                   useSprite
                 />
@@ -243,7 +233,7 @@ export default function Brands() {
             </ul>
           ) : (
             <div className="brands-empty">
-              <p>{loc({ uk: 'За вашим запитом виробників не знайдено.', en: 'No brands match the active filter.', ru: 'По вашему запросу бренды не найдены.', ar: 'لم يتم العثور على علامات مطابقة لبحثكم.' })}</p>
+              <p>{loc({ _k: "jsx.Brands.L246_12", en: "No brands match the active filter." })}</p>
               <button
                 type="button"
                 className="btn btn--outline"
@@ -252,7 +242,7 @@ export default function Brands() {
                   setQuery('')
                 }}
               >
-                {loc({ uk: 'Скинути фільтр', en: 'Reset filters', ru: 'Сбросить фильтр', ar: 'إعادة ضبط التصفية' })}
+                {loc({ _k: "jsx.Brands.L255_13", en: "Reset filters" })}
               </button>
             </div>
           )}
@@ -260,12 +250,7 @@ export default function Brands() {
           {filteredDrafts.length > 0 && (
             <div className="procurement-sourcing">
               <p className="procurement-sourcing__label">
-                {loc({
-                  uk: 'Додаткові фабрики в базі (постачання за специфікацією):',
-                  en: 'Additional registered houses sourced by specification:',
-                  ru: 'Дополнительные производители из базы под заказ:',
-                  ar: 'مصانع إضافية متاحة بالتوريد حسب المواصفات:',
-                })}
+                {loc({ _k: "jsx.Brands.L263_14", en: "Additional registered houses sourced by specification:" })}
               </p>
               <ul className="procurement-sourcing__chips">
                 {filteredDrafts.map((d) => (
@@ -288,14 +273,9 @@ export default function Brands() {
       <section className="section section--alt">
         <div className="container">
           <SectionHead
-            kicker={loc({ uk: 'Комплектація без розривів', en: 'Single-contract execution', ru: 'Единая ответственность', ar: 'مسؤولية عقد موحدة' })}
-            title={loc({ uk: 'Як ми організуємо закупівлю та монтаж у Дубаї', en: 'How The Wall Building handles procurement & fit-out', ru: 'Как устроена комплектация через The Wall Building', ar: 'كيف ندير التوريد والتركيب في دبي' })}
-            lead={loc({
-              uk: 'На відміну від окремих посередників, ми самі відповідаємо за креслення, приховані закладні, логістику до ОАЕ і чистову установку на обʼєкті.',
-              en: 'Your project team bridges architectural blueprints, MEP rough-ins, European factory ordering, UAE customs and site installation.',
-              ru: 'В отличие от разрозненных поставщиков, мы совмещаем строительный фитаут, инженерные расчёты, логистику и сборку в одних руках.',
-              ar: 'على عكس الوسطاء المنفصلين، يربط فريقنا بين المخططات الهندسية والتأسيس الميكانيكي والشراء الأوروبي والتخليص والتركيب في الموقع.',
-            })}
+            kicker={loc({ _k: "jsx.Brands.L291_15", en: "Single-contract execution" })}
+            title={loc({ _k: "jsx.Brands.L292_16", en: "How The Wall Building handles procurement & fit-out" })}
+            lead={loc({ _k: "jsx.Brands.L293_17", en: "Your project team bridges architectural blueprints, MEP rough-ins, European factory ordering, UAE customs and site installation." })}
           />
 
           <ul className="pillars-grid">
@@ -313,8 +293,8 @@ export default function Brands() {
       <section className="section">
         <div className="container">
           <SectionHead
-            kicker={loc({ uk: 'Супутні напрями', en: 'Integrated services', ru: 'Связанные услуги', ar: 'خدمات مترابطة' })}
-            title={loc({ uk: 'Послуги студії для повної реалізації', en: 'Capabilities supporting brand fit-outs', ru: 'Услуги для комплексной реализации', ar: 'خدماتنا الداعمة لتنفيذ التجهيزات الفاخرة' })}
+            kicker={loc({ _k: "jsx.Brands.L316_18", en: "Integrated services" })}
+            title={loc({ _k: "jsx.Brands.L317_19", en: "Capabilities supporting brand fit-outs" })}
           />
 
           <ul className="services-grid">
@@ -341,14 +321,9 @@ export default function Brands() {
         <div className="container brand-inquiry">
           <div className="brand-inquiry__copy">
             <SectionHead
-              kicker={loc({ uk: 'Заявка на підбір', en: 'Procurement inquiry', ru: 'Запрос комплектации', ar: 'طلب دراسة وتوريد' })}
-              title={loc({ uk: 'Розрахуємо бюджет комплектації під ваш обʼєкт', en: 'Request a tailored procurement & fit-out schedule', ru: 'Рассчитаем смету подбора и установки под ваш объект', ar: 'نعدّ ميزانية التوريد والتركيب لمشروعكم بدقة' })}
-              lead={loc({
-                uk: 'Надішліть планування або специфікацію — підготуємо графік поставок, перевіримо технічну сумісність з ремонтом і звʼяжемось за робочий день.',
-                en: 'Share your floor plan or designer schedule—we prepare an itemized timeline, MEP check and fixed installation plan within one business day.',
-                ru: 'Отправьте планировку или запрос — подготовим ориентиры по срокам поставки, техническим закладным и стоимости монтажа в Дубае.',
-                ar: 'شاركونا المخطط الهندسي أو جدول التصميم لنعد لكم جدول التوريد والمطابقة الفنية وخطة التركيب خلال يوم عمل واحد.',
-              })}
+              kicker={loc({ _k: "jsx.Brands.L344_20", en: "Procurement inquiry" })}
+              title={loc({ _k: "jsx.Brands.L345_21", en: "Request a tailored procurement & fit-out schedule" })}
+              lead={loc({ _k: "jsx.Brands.L346_22", en: "Share your floor plan or designer schedule—we prepare an itemized timeline, MEP check and fixed installation plan within one business day." })}
             />
             <div className="brand-inquiry__links">
               <a className="btn btn--outline" href={waHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', 'brands_inquiry')}>
@@ -358,7 +333,7 @@ export default function Brands() {
                 {contact.phone}
               </a>
               <Link className="btn btn--ghost" to={lp('/estimate')}>
-                {loc({ uk: 'Калькулятор ремонту', en: 'Project calculator', ru: 'Калькулятор стоимости', ar: 'حاسبة التكلفة' })} <span className="btn__arrow" aria-hidden="true">→</span>
+                {loc({ _k: "jsx.Brands.L361_23", en: "Project calculator" })} <span className="btn__arrow" aria-hidden="true">→</span>
               </Link>
               <Link className="btn btn--ghost" to={lp('/contacts')}>
                 {t('nav.contacts')} <span className="btn__arrow" aria-hidden="true">→</span>

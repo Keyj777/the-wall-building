@@ -1,14 +1,19 @@
 export const SITE_URL = 'https://thewallbuilding.com'
 
-export const URL_LANGS = ['ua', 'ru', 'en', 'ar']
-export const VALID_I18N_LANGS = ['uk', 'ru', 'en', 'ar']
-export const LTR_I18N_LANGS = ['uk', 'ru', 'en']
+export const URL_LANGS = ['ua', 'ru', 'en', 'ar', 'de', 'fr', 'nl', 'zh', 'tr']
+export const VALID_I18N_LANGS = ['uk', 'ru', 'en', 'ar', 'de', 'fr', 'nl', 'zh', 'tr']
+export const LTR_I18N_LANGS = ['uk', 'ru', 'en', 'de', 'fr', 'nl', 'zh', 'tr']
 
 export const URL_TO_I18N = {
   ua: 'uk',
   ru: 'ru',
   en: 'en',
   ar: 'ar',
+  de: 'de',
+  fr: 'fr',
+  nl: 'nl',
+  zh: 'zh',
+  tr: 'tr',
 }
 
 export const I18N_TO_URL = {
@@ -16,6 +21,23 @@ export const I18N_TO_URL = {
   ru: 'ru',
   en: 'en',
   ar: 'ar',
+  de: 'de',
+  fr: 'fr',
+  nl: 'nl',
+  zh: 'zh',
+  tr: 'tr',
+}
+
+export const HTML_LANG_MAP = {
+  uk: 'uk',
+  ru: 'ru',
+  en: 'en',
+  ar: 'ar',
+  de: 'de',
+  fr: 'fr',
+  nl: 'nl',
+  zh: 'zh-Hans',
+  tr: 'tr',
 }
 
 export const OG_LOCALES = {
@@ -23,6 +45,11 @@ export const OG_LOCALES = {
   ru: 'ru_RU',
   en: 'en_AE',
   ar: 'ar_AE',
+  de: 'de_DE',
+  fr: 'fr_FR',
+  nl: 'nl_NL',
+  zh: 'zh_CN',
+  tr: 'tr_TR',
 }
 
 export const HREFLANG_MAP = {
@@ -30,13 +57,35 @@ export const HREFLANG_MAP = {
   ru: 'ru',
   en: 'en',
   ar: 'ar-AE',
+  de: 'de',
+  fr: 'fr',
+  nl: 'nl',
+  zh: 'zh-Hans',
+  tr: 'tr',
 }
+
+export const LANGUAGE_OPTIONS = [
+  { code: 'en', urlLang: 'en', shortLabel: 'EN', nativeName: 'English', dir: 'ltr' },
+  { code: 'ru', urlLang: 'ru', shortLabel: 'RU', nativeName: 'Русский', dir: 'ltr' },
+  { code: 'uk', urlLang: 'ua', shortLabel: 'UA', nativeName: 'Українська', dir: 'ltr' },
+  { code: 'ar', urlLang: 'ar', shortLabel: 'AR', nativeName: 'العربية', dir: 'rtl' },
+  { code: 'de', urlLang: 'de', shortLabel: 'DE', nativeName: 'Deutsch', dir: 'ltr' },
+  { code: 'fr', urlLang: 'fr', shortLabel: 'FR', nativeName: 'Français', dir: 'ltr' },
+  { code: 'nl', urlLang: 'nl', shortLabel: 'NL', nativeName: 'Nederlands', dir: 'ltr' },
+  { code: 'zh', urlLang: 'zh', shortLabel: 'ZH', nativeName: '简体中文', dir: 'ltr' },
+  { code: 'tr', urlLang: 'tr', shortLabel: 'TR', nativeName: 'Türkçe', dir: 'ltr' },
+]
 
 export function normalizeI18nLang(lang) {
   const code = String(lang || '').toLowerCase()
   if (code.startsWith('ar')) return 'ar'
   if (code.startsWith('uk') || code.startsWith('ua')) return 'uk'
   if (code.startsWith('ru')) return 'ru'
+  if (code.startsWith('de')) return 'de'
+  if (code.startsWith('fr')) return 'fr'
+  if (code.startsWith('nl')) return 'nl'
+  if (code.startsWith('zh')) return 'zh'
+  if (code.startsWith('tr')) return 'tr'
   if (code.startsWith('en')) return 'en'
   return 'en'
 }
@@ -55,13 +104,18 @@ export function i18nToUrlLang(i18nLang) {
   return I18N_TO_URL[normalizeI18nLang(i18nLang)] || 'en'
 }
 
+export function toHtmlLangAttr(i18nLang) {
+  const norm = normalizeI18nLang(i18nLang)
+  return HTML_LANG_MAP[norm] || 'en'
+}
+
 /**
- * Parses a router pathname into optional language prefix ('ua' | 'ru' | 'en' | 'ar')
+ * Parses a router pathname into optional language prefix ('ua' | 'ru' | 'en' | 'ar' | 'de' | 'fr' | 'nl' | 'zh' | 'tr')
  * and unprefixed normalized base path ('/', '/about', '/services/turnkey', etc.).
  */
 export function extractLocaleRoute(pathname = '/') {
   const clean = String(pathname || '/').split('?')[0].split('#')[0] || '/'
-  const match = clean.match(/^\/(ua|ru|en|ar)(\/.*)?$/i)
+  const match = clean.match(/^\/(ua|ru|en|ar|de|fr|nl|zh|tr)(\/.*)?$/i)
   if (!match) {
     const base = clean === '/' ? '/' : clean.replace(/\/+$/, '') || '/'
     return {
@@ -104,7 +158,7 @@ export function buildLocalePath(rawTarget = '/', urlPrefix = null) {
 }
 
 /**
- * Builds canonical reciprocal hreflang alternates for all 4 indexable languages + x-default.
+ * Builds canonical reciprocal hreflang alternates for all 9 indexable languages + x-default.
  */
 export function buildHreflangAlternates(basePath = '/') {
   const cleanBase = basePath === '/' || !basePath ? '/' : `/${String(basePath).replace(/^\/+|\/+$/g, '')}`
@@ -127,13 +181,13 @@ export function buildHreflangAlternates(basePath = '/') {
 
 /**
  * Synchronizes <html lang dir> and lazily injects the local IBM Plex Sans Arabic CSS
- * ONLY when Arabic ('ar') is active so UA / RU / EN incur zero Arabic font downloads.
+ * ONLY when Arabic ('ar') is active so other 8 languages incur zero Arabic font downloads.
  */
 export function syncDocumentLocale(lang) {
   if (typeof document === 'undefined') return
   const norm = normalizeI18nLang(lang)
   const isRtl = norm === 'ar'
-  document.documentElement.lang = norm
+  document.documentElement.lang = toHtmlLangAttr(norm)
   document.documentElement.dir = isRtl ? 'rtl' : 'ltr'
 
   if (isRtl) {

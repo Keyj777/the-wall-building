@@ -1,6 +1,7 @@
 import { normalizeI18nLang } from '../lib/locale.js'
+import { localize } from '../lib/localize.js'
 
-// Translatable strings are { uk, en, ru, ar } leaves resolved via useLocale().loc().
+// Translatable strings use { _k, en } refs resolved via dynamic per-language modules in src/locales/.
 // Plain values (slugs, phone, images, numbers) stay as-is.
 
 export const brand = {
@@ -24,42 +25,30 @@ export const contact = {
   whatsappNumber: '971585320771',
   email: 'info@thewallbuilding.com',
   addressUrl: 'https://www.google.com/maps/search/?api=1&query=I-Rise+Tower,+Barsha+Heights,+Dubai,+UAE',
-  address: {
-    uk: 'Office 3303, I-Rise Tower,\nBarsha Heights, Dubai, UAE',
-    en: 'Office 3303, I-Rise Tower,\nBarsha Heights, Dubai, UAE',
-    ru: 'Office 3303, I-Rise Tower,\nBarsha Heights, Dubai, UAE',
-    ar: 'Office 3303, I-Rise Tower,\nBarsha Heights, Dubai, UAE',
-  },
-  hours: {
-    uk: 'Пн–Пт, 10:00–20:00 · Сб, 10:00–18:00 · Нд — вихідний',
-    en: 'Mon–Fri, 10:00–20:00 · Sat, 10:00–18:00 · Sun — closed',
-    ru: 'Пн–Пт, 10:00–20:00 · Сб, 10:00–18:00 · Вс — выходной',
-    ar: 'الإثنين – الجمعة، 10:00–20:00 · السبت، 10:00–18:00 · الأحد — عطلة',
-  },
+  address: { _k: "core.site.contact.address", en: "Office 3303, I-Rise Tower,\nBarsha Heights, Dubai, UAE" },
+  hours: { _k: "core.site.contact.hours", en: "Mon–Fri, 10:00–20:00 · Sat, 10:00–18:00 · Sun — closed" },
   socials: [
     { label: 'Telegram', short: 'TG', href: 'https://t.me/The_Wall_Building' },
     { label: 'WhatsApp', short: 'WA', href: 'https://wa.me/971585320771' },
   ],
 }
 
-const WHATSAPP_DEFAULTS = {
-  uk: 'Вітаю! Хочу обговорити проєкт будівництва чи інтерʼєру в Дубаї з The Wall Building.',
+const WHATSAPP_DEFAULT_REF = {
+  _k: 'extra.whatsapp.default',
   en: 'Hello! I would like to discuss a construction or interior fit-out project in Dubai with The Wall Building.',
-  ru: 'Здравствуйте! Хочу обсудить проект строительства или дизайна в Дубае с The Wall Building.',
-  ar: 'مرحباً، أرغب في مناقشة مشروع بناء أو تجديد أو تصميم داخلي في دبي مع شركة The Wall Building.',
 }
 
 export function getWhatsappUrl(lang = 'en', customText = '') {
   const code = normalizeI18nLang(lang)
-  const text = customText || WHATSAPP_DEFAULTS[code] || WHATSAPP_DEFAULTS.en
+  const text = customText || localize(WHATSAPP_DEFAULT_REF, code) || WHATSAPP_DEFAULT_REF.en
   return `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(text)}`
 }
 
 export const stats = [
-  { value: 13, suffix: '', label: { uk: 'років на ринку', en: 'years in business', ru: 'лет на рынке', ar: 'عاماً من الخبرة الهندسية' } },
-  { value: 700, suffix: '+', label: { uk: 'завершених обʼєктів', en: 'projects delivered', ru: 'завершённых объектов', ar: 'مشروعاً مُسلَّماً بالكامل' } },
-  { value: 480, suffix: 'k', label: { uk: 'м² збудовано', en: 'm² built', ru: 'м² построено', ar: 'م² تم بناؤها وتنفيذها' } },
-  { value: 64, suffix: '', label: { uk: 'людей у команді', en: 'people on the team', ru: 'человек в команде', ar: 'متخصصاً ومهندساً في الفريق' } },
+  { value: 13, suffix: '', label: { _k: "core.site.stats[0].label", en: "years in business" } },
+  { value: 700, suffix: '+', label: { _k: "core.site.stats[1].label", en: "projects delivered" } },
+  { value: 480, suffix: 'k', label: { _k: "core.site.stats[2].label", en: "m² built" } },
+  { value: 64, suffix: '', label: { _k: "core.site.stats[3].label", en: "people on the team" } },
 ]
 
 export const clients = [
@@ -68,57 +57,22 @@ export const clients = [
 
 export const home = {
   hero: {
-    kicker: {
-      uk: 'Будівельна студія повного циклу · Дубай',
-      en: 'Full-cycle construction studio · Dubai',
-      ru: 'Строительная студия полного цикла · Дубай',
-      ar: 'استوديو بناء وتصميم متكامل الخدمات · دبي',
-    },
-    title: {
-      uk: ['Організація, управління', 'та нагляд за будівництвом'],
-      en: ['Planning, management', 'and supervision of construction'],
-      ru: ['Организация, управление', 'и надзор за строительством'],
-      ar: ['تخطيط وإدارة المشاريع', 'والإشراف الهندسي على البناء'],
-    },
-    text: {
-      uk: 'Будуємо житло й комерцію під ключ — і самі контролюємо якість, щоб вам не доводилось перевіряти за нами.',
-      en: 'We build homes and commercial spaces turnkey — and check the quality ourselves, so you don’t have to.',
-      ru: 'Строим жильё и коммерцию под ключ — и сами контролируем качество, чтобы вам не приходилось перепроверять за нами.',
-      ar: 'نبني الفلل والوحدات السكنية والمشاريع التجارية تسليم على المفتاح، ونتولى ضبط الجودة بأنفسنا بأعلى المعايير.',
-    },
+    kicker: { _k: "core.site.home.hero.kicker", en: "Full-cycle construction studio · Dubai" },
+    title: { _k: "core.site.home.hero.title", en: ["Planning, management","and supervision of construction"] },
+    text: { _k: "core.site.home.hero.text", en: "We build homes and commercial spaces turnkey — and check the quality ourselves, so you don’t have to." },
     image: '/img/hero-palm-villa-1920-v1.webp',
-    alt: {
-      uk: 'Розкішна вілла на Palm Jumeirah у сутінках із панорамним басейном та видом на Dubai Marina',
-      en: 'Palm Jumeirah luxury villa at twilight with infinity pool and Dubai Marina skyline',
-      ru: 'Роскошная вилла на Palm Jumeirah в сумерках с панорамным бассейном и видом на Dubai Marina',
-      ar: 'فيلا فاخرة في نخلة جميرا بدبي عند الغسق مع مسبح إنفينيتي وإطلالة على دبي مارينا',
-    },
+    alt: { _k: "core.site.home.hero.alt", en: "Palm Jumeirah luxury villa at twilight with infinity pool and Dubai Marina skyline" },
   },
   aboutTeaser: {
-    kicker: { uk: 'Про студію', en: 'About the studio', ru: 'О студии', ar: 'عن الاستوديو' },
-    title: {
-      uk: 'Будуємо так, щоб не соромно було повернутись через 10 років',
-      en: 'We build so it still holds up ten years later',
-      ru: 'Строим так, чтобы не было стыдно вернуться через 10 лет',
-      ar: 'نبني بجودة واستدامة تدومان لسنوات طويلة دون تنازلات',
-    },
-    text: {
-      uk: 'The Wall Building — інженери, архітектори й будівельники в Дубаї та Європі, які ведуть будівництво, ремонт і комплектацію вілл від ескізу до ключів з фіксованим бюджетом.',
-      en: 'The Wall Building brings together architects, MEP engineers and builders in Dubai and Europe to deliver turnkey villa construction, renovation and bespoke interiors under one contract.',
-      ru: 'The Wall Building — инженеры, архитекторы и строители в Дубае и Европе, ведущие строительство, ремонт вилл и интерьеры от концепции до ключей с фиксированной сметой.',
-      ar: 'تجمع The Wall Building مهندسين ومعماريين ومقاولين في دبي وأوروبا لإدارة وتنفيذ بناء الفلل وتجديدها وتأثيثها على المفتاح بميزانية تعاقدية ثابتة.',
-    },
+    kicker: { _k: "core.site.home.aboutTeaser.kicker", en: "About the studio" },
+    title: { _k: "core.site.home.aboutTeaser.title", en: "We build so it still holds up ten years later" },
+    text: { _k: "core.site.home.aboutTeaser.text", en: "The Wall Building brings together architects, MEP engineers and builders in Dubai and Europe to deliver turnkey villa construction, renovation and bespoke interiors under one contract." },
     image: '/img/int-1.jpg',
   },
 }
 
 export const cta = {
-  kicker: { uk: 'Є проєкт на думці?', en: 'Got a project in mind?', ru: 'Есть проект на примете?', ar: 'هل تخططون لمشروع جديد؟' },
-  title: { uk: 'Розкажіть, що плануєте', en: 'Tell us what you’re planning', ru: 'Расскажите, что планируете', ar: 'شاركونا رؤية مشروعكم القادم' },
-  text: {
-    uk: 'Залиште заявку — передзвонимо протягом робочого дня, без довгих анкет і навʼязливих менеджерів.',
-    en: 'Leave a request — we’ll call back within a business day. No long forms, no pushy sales.',
-    ru: 'Оставьте заявку — перезвоним в течение рабочего дня, без длинных анкет и навязчивых менеджеров.',
-    ar: 'أرسلوا طلبكم وسنتواصل معكم خلال يوم عمل واحد لمناقشة المشروع بكل وضوح ومهنية ودون التزامات معقدة.',
-  },
+  kicker: { _k: "core.site.cta.kicker", en: "Got a project in mind?" },
+  title: { _k: "core.site.cta.title", en: "Tell us what you’re planning" },
+  text: { _k: "core.site.cta.text", en: "Leave a request — we’ll call back within a business day. No long forms, no pushy sales." },
 }

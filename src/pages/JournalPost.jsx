@@ -9,7 +9,7 @@ import Share from '../components/Share'
 import ReadingProgress from '../components/ReadingProgress'
 import CTA from '../components/CTA'
 import useLocale from '../hooks/useLocale'
-import { SITE_URL } from '../lib/locale'
+import { SITE_URL, toHtmlLangAttr } from '../lib/locale'
 import { getPost, posts } from '../data/journal'
 
 export default function JournalPost() {
@@ -36,7 +36,7 @@ export default function JournalPost() {
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'Article',
-          inLanguage: lang,
+          inLanguage: toHtmlLangAttr(lang),
           headline: post.title,
           datePublished: post.date,
           image: post.cover?.startsWith('http') ? post.cover : `${SITE_URL}${post.cover}`,

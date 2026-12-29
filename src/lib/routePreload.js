@@ -1,5 +1,8 @@
 import { createElement, lazy } from 'react'
 
+import { extractLocaleRoute, normalizeI18nLang } from './locale'
+import { ensureBrandCategoryLocale, ensureLocaleLoaded } from './localeStore'
+
 // Lazy wrapper that synchronously renders once `.preload()` finishes,
 // eliminating React.lazy's initial throw and Suspense fallback CLS on hydration/mount.
 export function lazyWithPreload(loader) {
@@ -48,7 +51,7 @@ export const PageLegal = lazyWithPreload(() => import('../pages/Legal'))
 
 export function matchRouteLoader(pathname = '/') {
   const clean = String(pathname || '/')
-    .replace(/^\/(?:ua|ru|en|ar)(?=\/|$)/i, '')
+    .replace(/^\/(?:ua|ru|en|ar|de|fr|nl|zh|tr)(?=\/|$)/i, '')
     .replace(/\/+$/, '') || '/'
 
   // Home and NotFound are bundled in the main entry for zero-abort Googlebot/SSR resilience.
@@ -71,20 +74,45 @@ export function matchRouteLoader(pathname = '/') {
   return null
 }
 
-export async function preloadRouteChunk(pathname) {
+export async function preloadRouteChunk(pathname, activeLang) {
+  const route = extractLocaleRoute(pathname)
+  const targetLang = normalizeI18nLang(activeLang || route.i18nLang || 'en')
+
+  const loadTasks = [ensureLocaleLoaded(targetLang, pathname)]
+
+  if (route.basePath.startsWith('/brands/') && targetLang !== 'en') {
+    const slug = route.basePath.slice('/brands/'.length).replace(/\/+$/, '')
+    if (slug) {
+      loadTasks.push(
+        import('../data/procurementBrandsIndex')
+          .then(({ getProcurementBrand }) => {
+            const entry = getProcurementBrand(slug)
+            if (entry) {
+              return ensureBrandCategoryLocale(targetLang, entry.detailModule || entry.category)
+            }
+          })
+          .catch(() => {}),
+      )
+    }
+  }
+
   const Comp = matchRouteLoader(pathname)
-  if (!Comp?.preload) return true
-  try {
-    await Comp.preload()
-    return true
-  } catch {
-    // Retry once cleanly in case of transient WRS/mobile fetch reset before deciding fallback.
+  const runCompPreload = async () => {
+    if (!Comp?.preload) return true
     try {
-      await new Promise((r) => setTimeout(r, 150))
       await Comp.preload()
       return true
     } catch {
-      return false
+      try {
+        await new Promise((r) => setTimeout(r, 150))
+        await Comp.preload()
+        return true
+      } catch {
+        return false
+      }
     }
   }
+
+  const [compOk] = await Promise.all([runCompPreload(), ...loadTasks])
+  return compOk
 }

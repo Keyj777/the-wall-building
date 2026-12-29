@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import * as sass from 'sass'
-import { buildHreflangAlternates, SITE_URL } from '../src/lib/locale.js'
+import { buildHreflangAlternates, SITE_URL, toHtmlLangAttr } from '../src/lib/locale.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
@@ -66,7 +66,7 @@ function stripFallbackHeadTags(html) {
 }
 
 function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet, preloadedBrand, criticalCss }) {
-  const htmlAttrs = helmet?.htmlAttributes?.toString() || `lang="${i18nLang}" dir="${i18nLang === 'ar' ? 'rtl' : 'ltr'}"`
+  const htmlAttrs = helmet?.htmlAttributes?.toString() || `lang="${toHtmlLangAttr(i18nLang)}" dir="${i18nLang === 'ar' ? 'rtl' : 'ltr'}"`
   const headParts = [
     helmet?.title?.toString() || '',
     helmet?.meta?.toString() || '',
@@ -81,6 +81,9 @@ function buildPageHtml(templateClean, { url, basePath, i18nLang, appHtml, helmet
     headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-latin.woff2" crossorigin />')
   } else if (i18nLang === 'uk' || i18nLang === 'ru') {
     headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-cyrillic.woff2" crossorigin />')
+    headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-latin.woff2" crossorigin />')
+  } else if (i18nLang === 'tr' || i18nLang === 'fr') {
+    headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-latin-ext.woff2" crossorigin />')
     headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-latin.woff2" crossorigin />')
   } else {
     headParts.push('<link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat/montserrat-normal-latin.woff2" crossorigin />')
@@ -175,7 +178,7 @@ async function main() {
   const { targets } = ssr.getPrerenderRoutes()
 
   let renderedCount = 0
-  let arCount = 0
+  const byPrefix = {}
 
   for (const route of targets) {
     const { appHtml, helmet, preloadedBrand } = await ssr.render(route.url, route.i18nLang)
@@ -194,7 +197,7 @@ async function main() {
     fs.mkdirSync(path.dirname(outFile), { recursive: true })
     fs.writeFileSync(outFile, html, 'utf-8')
     renderedCount += 1
-    if (route.prefix === 'ar') arCount += 1
+    if (route.prefix) byPrefix[route.prefix] = (byPrefix[route.prefix] || 0) + 1
   }
 
   // Render dedicated styled 404.html fallback (noindex, nofollow, zero canonical) instead of copying homepage
@@ -230,7 +233,7 @@ async function main() {
   }
 
   const sitemapCount = targets.filter((t) => t.inSitemap).length
-  console.log(`Prerendered ${renderedCount} static HTML pages (${arCount} /ar/* RTL pages). Critical CSS home=${Buffer.byteLength(criticalVariants.home)}B, procurement=${Buffer.byteLength(criticalVariants.procurement)}B, brands=${Buffer.byteLength(criticalVariants.brands)}B.`)
+  console.log(`Prerendered ${renderedCount} static HTML pages (${JSON.stringify(byPrefix)}). Critical CSS home=${Buffer.byteLength(criticalVariants.home)}B, procurement=${Buffer.byteLength(criticalVariants.procurement)}B, brands=${Buffer.byteLength(criticalVariants.brands)}B.`)
   console.log(`Generated sitemap.xml with ${sitemapCount} localized URLs + mutual hreflang links.`)
 }
 

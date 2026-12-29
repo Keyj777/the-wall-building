@@ -127,3 +127,82 @@ html[dir="rtl"] {
     font-family: $font-body;
   }
 }
+
+// ── Simplified Chinese Typography (zh-Hans) ─────────────────────
+html[lang^="zh"] {
+  --twb-font-zh: 'Montserrat', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'WenQuanYi Micro Hei', sans-serif;
+  font-family: var(--twb-font-zh);
+
+  body,
+  button,
+  input,
+  select,
+  textarea,
+  h1, h2, h3, h4,
+  .section-head__title,
+  .page-hero__title,
+  .cta__title,
+  .footer__col-title,
+  .service-card__title,
+  .faq__q,
+  .faq__cta-title,
+  .footer__cta,
+  .header__link {
+    font-family: var(--twb-font-zh);
+  }
+
+  h1, h2, h3 {
+    line-height: 1.24;
+    letter-spacing: 0.01em;
+  }
+
+  .section-head__kicker,
+  .page-hero__kicker,
+  .cta__kicker,
+  .footer__col-title,
+  .faq__geo-title,
+  .project-card__tag,
+  .post-card__meta,
+  .clients__caption,
+  .detail__price-label,
+  .facts__label,
+  .case__label,
+  .package__note,
+  .ba-block__label,
+  .share__label,
+  .estimate__result-label,
+  .guarantee__unit,
+  .next-project__label,
+  .brand-card__cat,
+  .brand-card__origin,
+  .collection-card__focus,
+  .loader__tagline,
+  .form__label {
+    letter-spacing: 0.06em;
+    text-transform: none;
+  }
+
+  .section-head__lead { line-height: 1.72; }
+}
+
+// ── Compound-Word Safe Wrapping (German & Dutch at narrow viewports) ──
+html[lang="de"],
+html[lang="nl"] {
+  h1, h2, h3, h4,
+  .section-head__title,
+  .page-hero__title,
+  .home-hero__title,
+  .service-card__title,
+  .detail__scope-title,
+  .faq__q-text,
+  .cta__title,
+  .guarantee__title,
+  .collection-card__title,
+  .procurement-cat__title,
+  .brand-card__meta,
+  .post-card__title {
+    overflow-wrap: break-word;
+    word-break: normal;
+    hyphens: auto;
+  }
+}

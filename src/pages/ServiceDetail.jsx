@@ -17,37 +17,38 @@ import { projects } from '../data/projects'
 import { serviceRelatedBrands } from '../data/serviceRelatedBrands'
 import { buildFaqPageNode } from '../data/faq'
 import { getWhatsappUrl } from '../data/site'
+import { toHtmlLangAttr } from '../lib/locale'
 import { trackContactClick } from '../lib/analytics'
 
 const packages = [
   {
-    name: { uk: 'Базовий', en: 'Basic', ru: 'Базовый', ar: 'الباقة الأساسية' },
-    note: { uk: 'Окремий етап', en: 'Single stage', ru: 'Отдельный этап', ar: 'مرحلة محددة' },
+    name: { _k: "jsx.ServiceDetail.L24_0", en: "Basic" },
+    note: { _k: "jsx.ServiceDetail.L25_1", en: "Single stage" },
     features: [
-      { uk: 'Один напрям робіт', en: 'One type of work', ru: 'Одно направление работ', ar: 'تخصص أو مسار عمل واحد' },
-      { uk: 'Кошторис і графік', en: 'Estimate and schedule', ru: 'Смета и график', ar: 'مقايسة مالية وجدول زمني' },
-      { uk: 'Звітність', en: 'Reporting', ru: 'Отчётность', ar: 'تقارير تقدم دورية' },
+      { _k: "jsx.ServiceDetail.L27_2", en: "One type of work" },
+      { _k: "jsx.ServiceDetail.L28_3", en: "Estimate and schedule" },
+      { _k: "jsx.ServiceDetail.L29_4", en: "Reporting" },
     ],
   },
   {
-    name: { uk: 'Оптимальний', en: 'Standard', ru: 'Оптимальный', ar: 'الباقة المتكاملة' },
-    note: { uk: 'Найпопулярніший', en: 'Most popular', ru: 'Самый популярный', ar: 'الأكثر طلباً' },
+    name: { _k: "jsx.ServiceDetail.L33_5", en: "Standard" },
+    note: { _k: "jsx.ServiceDetail.L34_6", en: "Most popular" },
     popular: true,
     features: [
-      { uk: 'Кілька напрямів', en: 'Several services', ru: 'Несколько направлений', ar: 'دمج عدة خدمات مترابطة' },
-      { uk: 'Управління проєктом', en: 'Project management', ru: 'Управление проектом', ar: 'إدارة هندسية شاملة للمشروع' },
-      { uk: 'Технагляд', en: 'Supervision', ru: 'Технадзор', ar: 'إشراف فني وضبط جودة' },
-      { uk: 'Щотижневі звіти', en: 'Weekly reports', ru: 'Еженедельные отчёты', ar: 'تقارير أسبوعية بالصور والفيديو' },
+      { _k: "jsx.ServiceDetail.L37_7", en: "Several services" },
+      { _k: "jsx.ServiceDetail.L38_8", en: "Project management" },
+      { _k: "jsx.ServiceDetail.L39_9", en: "Supervision" },
+      { _k: "jsx.ServiceDetail.L40_10", en: "Weekly reports" },
     ],
   },
   {
-    name: { uk: 'Преміум', en: 'Premium', ru: 'Премиум', ar: 'باقة كبار الشخصيات (VIP)' },
-    note: { uk: 'Під ключ', en: 'Turnkey', ru: 'Под ключ', ar: 'تسليم على المفتاح' },
+    name: { _k: "jsx.ServiceDetail.L44_11", en: "Premium" },
+    note: { _k: "jsx.ServiceDetail.L45_12", en: "Turnkey" },
     features: [
-      { uk: 'Повний цикл', en: 'Full cycle', ru: 'Полный цикл', ar: 'دورة التنفيذ الكاملة من الألف إلى الياء' },
-      { uk: 'Дизайн + виробництво', en: 'Design + manufacturing', ru: 'Дизайн + производство', ar: 'التصميم الداخلي وتصنيع الأثاث المخصص' },
-      { uk: 'Авторський нагляд', en: 'Designer supervision', ru: 'Авторский надзор', ar: 'متابعة وإشراف المصمم بالموقع' },
-      { uk: 'Гарантія 5 років', en: '5-year warranty', ru: 'Гарантия 5 лет', ar: 'ضمان تعاقدي لمدة 5 سنوات' },
+      { _k: "jsx.ServiceDetail.L47_13", en: "Full cycle" },
+      { _k: "jsx.ServiceDetail.L48_14", en: "Design + manufacturing" },
+      { _k: "jsx.ServiceDetail.L49_15", en: "Designer supervision" },
+      { _k: "jsx.ServiceDetail.L50_16", en: "5-year warranty" },
     ],
   },
 ]
@@ -65,12 +66,7 @@ export default function ServiceDetail() {
   const others = loc(services.filter((s) => s.slug !== slug).slice(0, 3))
   const waProcurementHref = getWhatsappUrl(
     lang,
-    loc({
-      uk: 'Вітаю! Хочу надіслати специфікацію та замовити комплектацію обʼєкта в Дубаї.',
-      en: 'Hello The Wall Building! I would like to share a specification and order turnkey procurement in Dubai.',
-      ru: 'Здравствуйте! Хочу отправить спецификацию и заказать комплектацию объекта под ключ в Дубае.',
-      ar: 'مرحباً فريق The Wall Building، أرغب في إرسال جدول المواصفات وطلب توريد وتأثيث مشروعي في دبي.',
-    }),
+    loc({ _k: "jsx.ServiceDetail.L68_17", en: "Hello The Wall Building! I would like to share a specification and order turnkey procurement in Dubai." }),
   )
   const crumbs = [{ label: t('nav.services'), to: '/services' }, { label: service.title }]
 
@@ -86,7 +82,7 @@ export default function ServiceDetail() {
           {
             '@context': 'https://schema.org',
             '@type': 'Service',
-            inLanguage: lang,
+            inLanguage: toHtmlLangAttr(lang),
             name: service.title,
             description: service.seoDescription || service.excerpt,
             provider: orgJsonLdNode,
@@ -97,7 +93,7 @@ export default function ServiceDetail() {
         ]}
       />
       <PageHero
-        kicker={loc({ uk: 'Послуга', en: 'Service', ru: 'Услуга', ar: 'خدمة متخصصة' })}
+        kicker={loc({ _k: "jsx.ServiceDetail.L100_18", en: "Service" })}
         title={service.title}
         text={service.excerpt}
         image={service.image}
@@ -141,12 +137,7 @@ export default function ServiceDetail() {
             {Array.isArray(service.crossLinks) && service.crossLinks.length > 0 && (
               <nav
                 className="detail__links"
-                aria-label={loc({
-                  uk: 'Повʼязані послуги й розділи',
-                  en: 'Related services & tools',
-                  ru: 'Связанные услуги и разделы',
-                  ar: 'خدمات وأقسام ذات صلة',
-                })}
+                aria-label={loc({ _k: "jsx.ServiceDetail.L144_19", en: "Related services & tools" })}
               >
                 {service.crossLinks.map((linkItem) => (
                   <Link className="detail__link-pill" key={linkItem.to} to={lp(linkItem.to)}>
@@ -163,16 +154,11 @@ export default function ServiceDetail() {
               {service.priceFrom && (
                 <>
                   <div className="detail__price">
-                    <span className="detail__price-label">{loc({ uk: 'Вартість', en: 'Cost', ru: 'Стоимость', ar: 'التكلفة التقديرية' })}</span>
+                    <span className="detail__price-label">{loc({ _k: "jsx.ServiceDetail.L166_20", en: "Cost" })}</span>
                     <span className="detail__price-value" dir="auto">{service.priceFrom}</span>
                   </div>
                   <p className="detail__price-note">
-                    {loc({
-                      uk: 'Ціни орієнтовні. Точну вартість погоджуємо індивідуально залежно від країни та обʼєкта.',
-                      en: 'Prices are indicative. The exact cost is agreed individually depending on the country and project.',
-                      ru: 'Цены ориентировочные. Точную стоимость согласуем индивидуально в зависимости от страны и объекта.',
-                      ar: 'الأسعار المعروضة تقديرية؛ يتم اعتماد التكلفة النهائية بدقة وفق الدولة ومواصفات المشروع.',
-                    })}
+                    {loc({ _k: "jsx.ServiceDetail.L170_21", en: "Prices are indicative. The exact cost is agreed individually depending on the country and project." })}
                   </p>
                 </>
               )}
@@ -194,14 +180,14 @@ export default function ServiceDetail() {
       <section className="section section--alt">
         <div className="container">
           <SectionHead
-            kicker={loc({ uk: 'Пакети', en: 'Packages', ru: 'Пакеты', ar: 'الباقات' })}
-            title={loc({ uk: 'Оберіть формат', en: 'Pick a format', ru: 'Выберите формат', ar: 'اختر صيغة التنفيذ المناسبة' })}
+            kicker={loc({ _k: "jsx.ServiceDetail.L197_22", en: "Packages" })}
+            title={loc({ _k: "jsx.ServiceDetail.L198_23", en: "Pick a format" })}
             align="center"
           />
           <ul className="packages">
             {loc(packages).map((p, i) => (
               <Reveal as="li" className={`package${p.popular ? ' package--popular' : ''}`} key={p.name} delay={(i % 3) * 0.08}>
-                {p.popular && <span className="package__badge">{loc({ uk: 'Популярний', en: 'Popular', ru: 'Популярный', ar: 'الأكثر اختياراً' })}</span>}
+                {p.popular && <span className="package__badge">{loc({ _k: "jsx.ServiceDetail.L204_24", en: "Popular" })}</span>}
                 <span className="package__note">{p.note}</span>
                 <h3 className="package__name">{p.name}</h3>
                 <ul className="package__list">
@@ -209,7 +195,7 @@ export default function ServiceDetail() {
                     <li className="package__item" key={f}><span className="package__check" aria-hidden="true">✓</span>{f}</li>
                   ))}
                 </ul>
-                <Link className={`btn ${p.popular ? 'btn--accent' : 'btn--outline'} btn--block`} to={lp('/contacts')}>{loc({ uk: 'Обрати', en: 'Choose', ru: 'Выбрать', ar: 'اختيار الباقة' })}</Link>
+                <Link className={`btn ${p.popular ? 'btn--accent' : 'btn--outline'} btn--block`} to={lp('/contacts')}>{loc({ _k: "jsx.ServiceDetail.L212_25", en: "Choose" })}</Link>
               </Reveal>
             ))}
           </ul>
@@ -220,8 +206,8 @@ export default function ServiceDetail() {
       <section className="section">
         <div className="container">
           <SectionHead
-            kicker={loc({ uk: 'Реалізації', en: 'In practice', ru: 'Реализации', ar: 'نماذج منفذة' })}
-            title={loc({ uk: 'Проєкти з цією послугою', en: 'Projects with this service', ru: 'Проекты с этой услугой', ar: 'مشاريع اعتمدت هذه الخدمة' })}
+            kicker={loc({ _k: "jsx.ServiceDetail.L223_26", en: "In practice" })}
+            title={loc({ _k: "jsx.ServiceDetail.L224_27", en: "Projects with this service" })}
           />
           <ul className="projects-grid">
             {loc(projects).slice(0, 3).map((p) => <ProjectCard key={p.slug} project={p} />)}
@@ -234,48 +220,12 @@ export default function ServiceDetail() {
           <div className="container">
             <div className="section__top">
               <SectionHead
-                kicker={loc({
-                  uk: isProcurement ? 'Напрям «Комплектація»' : 'Повʼязана комплектація',
-                  en: isProcurement ? 'Procurement division' : 'Specified manufacturers',
-                  ru: isProcurement ? 'Раздел «Комплектация»' : 'Производители направления',
-                  ar: isProcurement ? 'قسم التوريد والتجهيز' : 'العلامات المرتبطة بالخدمة',
-                })}
-                title={loc({
-                  uk: isProcurement
-                    ? '25 категорій та перевірені виробники'
-                    : 'Виробники, з якими ми працюємо в рамках цієї послуги',
-                  en: isProcurement
-                    ? '25 sourcing categories & architectural houses'
-                    : 'Featured brands for this discipline',
-                  ru: isProcurement
-                    ? 'Каталог комплектации и производители в Дубае'
-                    : 'Производители, интегрируемые в рамках этой услуги',
-                  ar: isProcurement
-                    ? 'كتالوج من 25 فئة وأبرز المصانع العالمية في دبي'
-                    : 'علامات تجارية ننفذها ضمن نطاق هذه الخدمة',
-                })}
-                lead={loc({
-                  uk: isProcurement
-                    ? 'Перегляньте інтерактивний каталог із 25 категорій, знайдіть фабрики за проєктом або завантажте готову специфікацію на розрахунок.'
-                    : 'Підбираємо оригінальну продукцію за вашим проєктом, узгоджуємо інженерні закладні й монтуємо на обʼєкті під єдину гарантію.',
-                  en: isProcurement
-                    ? 'Browse 25 structured product categories, explore verified European factories or submit a CAD/PDF/XLS specification schedule.'
-                    : 'All specified collections are verified directly against construction drawings, MEP rough-ins and turnkey fit-out milestones.',
-                  ru: isProcurement
-                    ? 'Переходите в основной каталог направления «Комплектация»: 25 категорий, умный поиск по брендам и мгновенная отправка спецификации.'
-                    : 'Все позиции согласуются с рабочими чертежами, инженерными закладными и общим графиком строительства под ключ.',
-                  ar: isProcurement
-                    ? 'استعرض كتالوج التوريد والتجهيز بـ 25 فئة مع بحث ذكي وإمكانية رفع جدول المواصفات مباشرة.'
-                    : 'تُنسّق جميع المنتجات مباشرة مع المخططات التنفيذية ونقاط التأسيس الهندسي ضمن جدول التنفيذ الموحد.',
-                })}
+                kicker={t(isProcurement ? 'dyn.ServiceDetail.kickerProc' : 'dyn.ServiceDetail.kickerOther')}
+                title={t(isProcurement ? 'dyn.ServiceDetail.titleProc' : 'dyn.ServiceDetail.titleOther')}
+                lead={t(isProcurement ? 'dyn.ServiceDetail.leadProc' : 'dyn.ServiceDetail.leadOther')}
               />
               <Link className="link-arrow" to={lp('/procurement')}>
-                {loc({
-                  uk: 'Перейти до «Комплектації»',
-                  en: 'Open Procurement catalog',
-                  ru: 'Перейти в раздел «Комплектация»',
-                  ar: 'فتح قسم التوريد والتجهيز',
-                })}{' '}
+                {loc({ _k: "jsx.ServiceDetail.L273_31", en: "Open Procurement catalog" })}{' '}
                 <span aria-hidden="true">→</span>
               </Link>
             </div>
@@ -286,12 +236,7 @@ export default function ServiceDetail() {
                   key={b.slug}
                   brand={b}
                   to={`/brands/${b.slug}`}
-                  ctaLabel={loc({
-                    uk: 'Специфікація і монтаж',
-                    en: 'Specs & procurement',
-                    ru: 'Подробнее',
-                    ar: 'المواصفات والتوريد',
-                  })}
+                  ctaLabel={loc({ _k: "jsx.ServiceDetail.L289_32", en: "Specs & procurement" })}
                   delay={(i % 3) * 0.06}
                   variant="procurement"
                 />
@@ -300,12 +245,7 @@ export default function ServiceDetail() {
 
             <div className="service-brands__actions">
               <Link className="btn btn--accent" to={lp('/procurement')}>
-                {loc({
-                  uk: 'Каталог комплектації · 25 категорій',
-                  en: 'Procurement catalog · 25 categories',
-                  ru: 'Каталог комплектации · 25 категорий',
-                  ar: 'كتالوج التوريد · 25 فئة',
-                })}
+                {loc({ _k: "jsx.ServiceDetail.L303_33", en: "Procurement catalog · 25 categories" })}
               </Link>
               <a
                 className="btn btn--outline"
@@ -314,20 +254,10 @@ export default function ServiceDetail() {
                 rel="noopener noreferrer"
                 onClick={() => trackContactClick('whatsapp', 'service_procurement')}
               >
-                {loc({
-                  uk: 'WhatsApp · Комплектація в Дубаї',
-                  en: 'WhatsApp · Dubai Procurement',
-                  ru: 'WhatsApp · Запрос по комплектации',
-                  ar: 'واتساب · قسم التوريد في دبي',
-                })}
+                {loc({ _k: "jsx.ServiceDetail.L317_34", en: "WhatsApp · Dubai Procurement" })}
               </a>
               <Link className="btn btn--ghost" to={lp('/brands')}>
-                {loc({
-                  uk: 'Усі бренди та фабрики',
-                  en: 'All brands & factories',
-                  ru: 'Все бренды и фабрики',
-                  ar: 'جميع العلامات والمصانع',
-                })}{' '}
+                {loc({ _k: "jsx.ServiceDetail.L325_35", en: "All brands & factories" })}{' '}
                 <span className="btn__arrow" aria-hidden="true">↗</span>
               </Link>
             </div>
@@ -366,7 +296,7 @@ export default function ServiceDetail() {
       {Array.isArray(raw.faq) && raw.faq.length > 0 && (
         <FAQ
           items={raw.faq}
-          kicker={loc({ uk: 'FAQ напряму', en: 'Service FAQ', ru: 'Частые вопросы', ar: 'أسئلة الخدمة' })}
+          kicker={loc({ _k: "jsx.ServiceDetail.L369_36", en: "Service FAQ" })}
           title={service.title}
           altBg={relatedBrands.length > 0}
         />

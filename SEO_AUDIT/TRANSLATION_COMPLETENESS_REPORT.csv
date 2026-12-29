@@ -1,0 +1,37 @@
+Section,Language,Total_Keys,Translated_Keys,Missing_Or_Empty,Untranslated_Prose_Fallback,Script_Contamination,Placeholder_Mismatches,Completeness_Pct,Status
+UI Chrome + Forms + JSX Static,EN,489,489,0,0,0,0,100.00%,BASE_SOURCE
+UI Chrome + Forms + JSX Static,UK,489,489,0,0,0,0,100.00%,PASS
+UI Chrome + Forms + JSX Static,RU,489,489,0,0,0,0,100.00%,PASS
+UI Chrome + Forms + JSX Static,AR,489,489,0,0,0,0,100.00%,PASS
+UI Chrome + Forms + JSX Static,DE,489,489,0,0,0,0,100.00%,PASS
+UI Chrome + Forms + JSX Static,FR,489,489,0,0,0,0,100.00%,PASS
+UI Chrome + Forms + JSX Static,NL,489,489,0,0,0,0,100.00%,PASS
+UI Chrome + Forms + JSX Static,ZH,489,489,0,0,0,0,100.00%,PASS
+UI Chrome + Forms + JSX Static,TR,489,489,0,0,0,0,100.00%,PASS
+"Core Content (Services, Projects, FAQ, Journal, Team, Categories)",EN,870,870,0,0,0,0,100.00%,BASE_SOURCE
+"Core Content (Services, Projects, FAQ, Journal, Team, Categories)",UK,870,870,0,0,0,0,100.00%,PASS
+"Core Content (Services, Projects, FAQ, Journal, Team, Categories)",RU,870,870,0,0,0,0,100.00%,PASS
+"Core Content (Services, Projects, FAQ, Journal, Team, Categories)",AR,870,870,0,0,0,0,100.00%,PASS
+"Core Content (Services, Projects, FAQ, Journal, Team, Categories)",DE,870,870,0,0,0,0,100.00%,PASS
+"Core Content (Services, Projects, FAQ, Journal, Team, Categories)",FR,870,870,0,0,0,0,100.00%,PASS
+"Core Content (Services, Projects, FAQ, Journal, Team, Categories)",NL,870,870,0,0,0,0,100.00%,PASS
+"Core Content (Services, Projects, FAQ, Journal, Team, Categories)",ZH,870,870,0,0,0,0,100.00%,PASS
+"Core Content (Services, Projects, FAQ, Journal, Team, Categories)",TR,870,870,0,0,0,0,100.00%,PASS
+Procurement Catalog (196 Brand Cards + 189 Drafts),EN,2360,2360,0,0,0,0,100.00%,BASE_SOURCE
+Procurement Catalog (196 Brand Cards + 189 Drafts),UK,2360,2360,0,0,0,0,100.00%,PASS
+Procurement Catalog (196 Brand Cards + 189 Drafts),RU,2360,2360,0,0,0,0,100.00%,PASS
+Procurement Catalog (196 Brand Cards + 189 Drafts),AR,2360,2360,0,0,0,0,100.00%,PASS
+Procurement Catalog (196 Brand Cards + 189 Drafts),DE,2360,2360,0,0,0,0,100.00%,PASS
+Procurement Catalog (196 Brand Cards + 189 Drafts),FR,2360,2360,0,0,0,0,100.00%,PASS
+Procurement Catalog (196 Brand Cards + 189 Drafts),NL,2360,2360,0,0,0,0,100.00%,PASS
+Procurement Catalog (196 Brand Cards + 189 Drafts),ZH,2360,2360,0,0,0,0,100.00%,PASS
+Procurement Catalog (196 Brand Cards + 189 Drafts),TR,2360,2360,0,0,0,0,100.00%,PASS
+Brand Detail Editorial Pages (196 Factories x 25 Categories),EN,10489,10489,0,0,0,0,100.00%,BASE_SOURCE
+Brand Detail Editorial Pages (196 Factories x 25 Categories),UK,10489,10489,0,0,0,0,100.00%,PASS
+Brand Detail Editorial Pages (196 Factories x 25 Categories),RU,10489,10489,0,0,0,0,100.00%,PASS
+Brand Detail Editorial Pages (196 Factories x 25 Categories),AR,10489,10489,0,0,0,0,100.00%,PASS
+Brand Detail Editorial Pages (196 Factories x 25 Categories),DE,10489,10489,0,0,0,0,100.00%,PASS
+Brand Detail Editorial Pages (196 Factories x 25 Categories),FR,10489,10489,0,0,0,0,100.00%,PASS
+Brand Detail Editorial Pages (196 Factories x 25 Categories),NL,10489,10489,0,0,0,0,100.00%,PASS
+Brand Detail Editorial Pages (196 Factories x 25 Categories),ZH,10489,10489,0,0,0,0,100.00%,PASS
+Brand Detail Editorial Pages (196 Factories x 25 Categories),TR,10489,10489,0,0,0,0,100.00%,PASS

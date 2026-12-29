@@ -65,7 +65,7 @@ export default function FAQ({ items: customItems, kicker, title, altBg = false }
 
   const renderItem = (item, index) => {
     const isOpen = open === index
-    const paragraphs = item.paragraphs ? (item.paragraphs[lang] || item.paragraphs.en || item.paragraphs.uk) : null
+    const paragraphs = item.paragraphs ? loc(item.paragraphs) : null
     const simpleAnswer = !paragraphs && item.a ? loc(item.a) : null
     const itemId = item.id || `custom-${index}`
     const panelId = `faq-answer-${itemId}`

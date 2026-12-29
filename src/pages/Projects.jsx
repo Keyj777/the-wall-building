@@ -20,30 +20,20 @@ export default function Projects() {
   const visible = loc(filtered.slice(0, count))
 
   const changeFilter = (id) => { setFilter(id); setCount(STEP) }
-  const crumbs = [{ label: loc({ uk: 'Проєкти', en: 'Projects', ru: 'Проекты', ar: 'المشاريع' }) }]
+  const crumbs = [{ label: loc({ _k: "jsx.Projects.L23_0", en: "Projects" }) }]
 
   return (
     <PageWrap>
       <Seo
-        title={loc({
-          uk: 'Портфоліо проєктів · Вілли й інтерʼєри в ОАЕ',
-          en: 'Portfolio · Luxury Villas & Interiors in UAE',
-          ru: 'Портфолио проектов · Виллы и интерьеры в Дубае',
-          ar: 'معرض المشاريع · فلل وشقق فاخرة في دبي وأوروبا',
-        })}
-        description={loc({
-          uk: 'Реалізовані вілли, пентхауси та комерційні обʼєкти в ОАЕ та Європі — портфоліо будівництва, дизайну й ремонту під ключ The Wall Building.',
-          en: 'Completed luxury villas, penthouses and commercial interiors in Dubai, Abu Dhabi & Europe by The Wall Building.',
-          ru: 'Реализованные виллы, апартаменты и коммерческие объекты в Дубае, Абу-Даби и Европе — портфолио студии The Wall Building.',
-          ar: 'معرض أعمال الفلل الفاخرة والبنتهاوس والمساحات التجارية المنجزة في دبي وأبوظبي وأوروبا بإدارة شركة The Wall Building.',
-        })}
+        title={loc({ _k: "jsx.Projects.L28_1", en: "Portfolio · Luxury Villas & Interiors in UAE" })}
+        description={loc({ _k: "jsx.Projects.L34_2", en: "Completed luxury villas, penthouses and commercial interiors in Dubai, Abu Dhabi & Europe by The Wall Building." })}
         path="/projects"
         crumbs={crumbs}
       />
       <PageHero
-        kicker={loc({ uk: 'Портфоліо', en: 'Portfolio', ru: 'Портфолио', ar: 'معرض الأعمال' })}
-        title={loc({ uk: 'Проєкти, якими пишаємось', en: 'Projects we’re proud of', ru: 'Проекты, которыми гордимся', ar: 'مشاريع نفخر بإنجازها' })}
-        text={loc({ uk: 'Приватні резиденції та комерційні обʼєкти в ОАЕ та Європі.', en: 'Private residences and commercial spaces in the UAE and across Europe.', ru: 'Частные резиденции и коммерческие объекты в ОАЭ и Европе.', ar: 'فلل سكنية خاصة ومساحات تجارية رائدة في الإمارات وأوروبا.' })}
+        kicker={loc({ _k: "jsx.Projects.L44_3", en: "Portfolio" })}
+        title={loc({ _k: "jsx.Projects.L45_4", en: "Projects we’re proud of" })}
+        text={loc({ _k: "jsx.Projects.L46_5", en: "Private residences and commercial spaces in the UAE and across Europe." })}
         image="/img/hero-construction.jpg"
         crumbs={crumbs}
       />
@@ -52,14 +42,9 @@ export default function Projects() {
         <div className="container">
           <div className="section__top">
             <SectionHead
-              kicker={loc({ uk: '700+ обʼєктів', en: '700+ projects', ru: '700+ объектов', ar: 'أكثر من 700 مشروع' })}
-              title={loc({ uk: 'Кожен проєкт — окрема історія', en: 'Every project is its own story', ru: 'Каждый проект — отдельная история', ar: 'كل مشروع يحمل بصمته الهندسية الخاصة' })}
-              lead={loc({
-                uk: 'Від приватних резиденцій до штаб-квартир: ми відповідаємо за результат на кожному метрі.',
-                en: 'From private residences to headquarters: we’re accountable for every metre.',
-                ru: 'От частных резиденций до штаб-квартир: мы отвечаем за результат на каждом метре.',
-                ar: 'من القصور الخاصة إلى المقار الإدارية الكبرى؛ نضمن جودة التنفيذ في كل متر مربع.',
-              })}
+              kicker={loc({ _k: "jsx.Projects.L55_6", en: "700+ projects" })}
+              title={loc({ _k: "jsx.Projects.L56_7", en: "Every project is its own story" })}
+              lead={loc({ _k: "jsx.Projects.L57_8", en: "From private residences to headquarters: we’re accountable for every metre." })}
             />
           </div>
 
@@ -84,7 +69,7 @@ export default function Projects() {
           {count < filtered.length && (
             <div className="load-more">
               <button className="btn btn--outline btn--lg" onClick={() => setCount((c) => c + STEP)}>
-                {loc({ uk: 'Показати ще', en: 'Show more', ru: 'Показать ещё', ar: 'عرض المزيد' })}
+                {loc({ _k: "jsx.Projects.L87_9", en: "Show more" })}
               </button>
             </div>
           )}

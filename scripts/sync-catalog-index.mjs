@@ -11,43 +11,49 @@ const OUT_INDEX_PATH = path.join(ROOT, 'src', 'data', 'publishedIndex.js')
 const OUT_PROC_INDEX_PATH = path.join(ROOT, 'src', 'data', 'procurementBrandsIndex.js')
 const OUT_DIR_INDEX_PATH = path.join(ROOT, 'src', 'data', 'brandsDirIndex.js')
 
-const LANGS = ['uk', 'en', 'ru', 'ar']
+const NON_EN_LANGS = ['uk', 'ru', 'ar', 'de', 'fr', 'nl', 'zh', 'tr']
 
-function locPick(obj, lang) {
-  if (!obj) return ''
-  if (typeof obj === 'string') return obj
-  return obj[lang] || obj.en || obj.uk || ''
+function enVal(node) {
+  if (!node) return ''
+  if (typeof node === 'string' || Array.isArray(node)) return node
+  if (typeof node === 'object') {
+    if ('en' in node) return node.en
+    if ('uk' in node) return node.uk
+  }
+  return ''
 }
 
 function buildMetaFromDetail(raw, catMap) {
   const cat = catMap.get(raw.category)
-  const country = raw.country || { uk: '', en: '', ru: '', ar: '' }
-  const categoryLabel = raw.categoryLabel || cat?.title || { uk: '', en: '', ru: '', ar: '' }
+  const slug = raw.slug
 
-  // Derive concise non-redundant cardMeta if omitted on brand module
-  const cardMeta = raw.cardMeta || Object.fromEntries(
-    LANGS.map((l) => {
-      const cName = locPick(country, l)
-      const firstCol = raw.collections?.[0]?.name
-      const colTxt = locPick(firstCol, l).replace(/\s*\([^)]*\)/g, '').trim()
-      return [l, cName && colTxt ? `${cName} · ${colTxt}` : locPick(raw.origin, l)]
-    }),
-  )
+  const country = raw.country || { _k: `brand.${slug}.country`, en: '' }
+  const categoryLabel = raw.categoryLabel || {
+    _k: `brand.${slug}.categoryLabel`,
+    en: enVal(cat?.title) || '',
+  }
 
-  const summary = raw.summary || Object.fromEntries(
-    LANGS.map((l) => {
-      const ht = locPick(raw.heroText, l)
-      return [l, ht.length > 165 ? `${ht.slice(0, 162).replace(/\s+\S*$/, '')}…` : ht]
-    }),
-  )
+  const cEn = String(enVal(country) || '').trim()
+  const col0En = String(enVal(raw.collections?.[0]?.name) || '').replace(/\s*\([^)]*\)/g, '').trim()
+  const cardMeta = raw.cardMeta || {
+    _k: `brand.${slug}.cardMeta`,
+    en: cEn && col0En ? `${cEn} · ${col0En}` : String(enVal(raw.origin) || ''),
+  }
 
-  const productTypes = raw.productTypes || Object.fromEntries(
-    LANGS.map((l) => [l, (raw.collections || []).map((c) => locPick(c.name, l)).filter(Boolean)]),
-  )
+  const htEn = String(enVal(raw.heroText) || '').trim()
+  const summary = raw.summary || {
+    _k: `brand.${slug}.summary`,
+    en: htEn.length > 165 ? `${htEn.slice(0, 162).replace(/\s+\S*$/, '')}…` : htEn,
+  }
+
+  const productTypes = raw.productTypes || {
+    _k: `brand.${slug}.productTypes`,
+    en: (raw.collections || []).map((c) => String(enVal(c.name) || '')).filter(Boolean),
+  }
 
   return {
     id: raw.id,
-    slug: raw.slug,
+    slug,
     code: raw.code,
     name: raw.name,
     aliases: raw.aliases || [raw.name],
@@ -75,11 +81,37 @@ function buildMetaFromDetail(raw, catMap) {
   }
 }
 
+async function loadLocaleMaps() {
+  const catalog = {}
+  const details = {}
+  for (const l of NON_EN_LANGS) {
+    const catMod = await import(pathToFileURL(path.join(ROOT, 'src', 'locales', 'catalog', `${l}.js`)).href)
+    catalog[l] = catMod.default || {}
+    details[l] = {}
+  }
+  const bdRoot = path.join(ROOT, 'src', 'locales', 'brandDetails')
+  if (fs.existsSync(bdRoot)) {
+    for (const catSlug of fs.readdirSync(bdRoot)) {
+      const catDir = path.join(bdRoot, catSlug)
+      if (!fs.statSync(catDir).isDirectory()) continue
+      for (const l of NON_EN_LANGS) {
+        const f = path.join(catDir, `${l}.js`)
+        if (fs.existsSync(f)) {
+          const mod = await import(pathToFileURL(f).href)
+          Object.assign(details[l], mod.default || {})
+        }
+      }
+    }
+  }
+  return { catalog, details }
+}
+
 async function main() {
   const { procurementCategories } = await import(
     pathToFileURL(path.join(ROOT, 'src', 'data', 'procurementCategories.js')).href
   )
   const catMap = new Map(procurementCategories.map((c) => [c.slug, c]))
+  const { catalog, details } = await loadLocaleMaps()
 
   const allDetails = []
   const seenSlugs = new Set()
@@ -94,7 +126,7 @@ async function main() {
     allDetails.push(buildMetaFromDetail({ ...item, detailModule: null }, catMap))
   }
 
-  // 2. Load category detail modules
+  // 2. Load 25 category detail modules
   if (fs.existsSync(DETAIL_DIR)) {
     const catFiles = fs.readdirSync(DETAIL_DIR).filter((f) => f.endsWith('.js')).sort()
     for (const fname of catFiles) {
@@ -110,24 +142,26 @@ async function main() {
         }
         seenSlugs.add(slug)
 
-        // Strict content quality validation per brand across all 4 languages
         if (b.publicationStatus === 'published') {
-          for (const l of LANGS) {
-            if (!locPick(b.seo?.[l]?.title, l) && !b.seo?.[l]?.title) {
-              throw new Error(`Missing seo.${l}.title for ${slug}`)
-            }
-            if (!locPick(b.seo?.[l]?.description, l) && !b.seo?.[l]?.description) {
-              throw new Error(`Missing seo.${l}.description for ${slug}`)
-            }
-            if (!locPick(b.history?.body, l)) {
-              throw new Error(`Missing history.body.${l} for ${slug}`)
-            }
+          if (!enVal(b.seo)?.title || !enVal(b.seo)?.description) {
+            throw new Error(`Missing seo.en for ${slug}`)
+          }
+          if (!enVal(b.history?.body)) {
+            throw new Error(`Missing history.body.en for ${slug}`)
           }
           if (!Array.isArray(b.collections) || b.collections.length < 3) {
             throw new Error(`Need at least 3 collections for ${slug}`)
           }
           if (!Array.isArray(b.faq) || b.faq.length < 3) {
             throw new Error(`Need at least 3 FAQs for ${slug}`)
+          }
+          for (const l of NON_EN_LANGS) {
+            const det = details[l]
+            const cat = catalog[l]
+            if (!det[`brand.${slug}.seo`]?.title) throw new Error(`Missing ${l} brand.${slug}.seo.title`)
+            if (!det[`brand.${slug}.seo`]?.description) throw new Error(`Missing ${l} brand.${slug}.seo.description`)
+            if (!det[`brand.${slug}.history.body`]) throw new Error(`Missing ${l} brand.${slug}.history.body`)
+            if (!cat[`brand.${slug}.cardMeta`]) throw new Error(`Missing ${l} brand.${slug}.cardMeta`)
           }
         }
 
@@ -136,10 +170,18 @@ async function main() {
     }
   }
 
+  // Validate 7 pilots against all 8 non-English locale bundles too
+  for (const b of allDetails.filter((x) => x.detailModule === null)) {
+    for (const l of NON_EN_LANGS) {
+      if (!details[l][`brand.${b.slug}.seo`]?.title) throw new Error(`Missing ${l} pilot seo for ${b.slug}`)
+      if (!catalog[l][`brand.${b.slug}.cardMeta`]) throw new Error(`Missing ${l} pilot cardMeta for ${b.slug}`)
+    }
+  }
+
   // Sort numerically by code ascending
   allDetails.sort((a, b) => Number(a.code || 999) - Number(b.code || 999))
 
-  // Assert zero duplicate photos among published records that have raster images
+  // Assert zero duplicate photos among published records
   const usedCards = new Map()
   const usedHeroes = new Map()
   const usedMobileHeroes = new Map()
@@ -164,10 +206,11 @@ async function main() {
     }
   }
 
-  const outContent = `// AUTO-GENERATED BY scripts/sync-catalog-index.mjs — DO NOT EDIT MANUALLY
-export const publishedCatalogIndex = ${JSON.stringify(allDetails, null, 2)}
-`
-  fs.writeFileSync(OUT_INDEX_PATH, outContent, 'utf-8')
+  fs.writeFileSync(
+    OUT_INDEX_PATH,
+    `// AUTO-GENERATED BY scripts/sync-catalog-index.mjs — DO NOT EDIT MANUALLY\nexport const publishedCatalogIndex = ${JSON.stringify(allDetails, null, 2)}\n`,
+    'utf-8',
+  )
 
   const procList = allDetails.map((b) => ({
     slug: b.slug,
@@ -189,14 +232,11 @@ export const publishedCatalogIndex = ${JSON.stringify(allDetails, null, 2)}
     detailModule: b.detailModule,
     alternativeSlugs: b.alternativeSlugs,
   }))
-  const procContent = `export const procurementBrands = ${JSON.stringify(procList)};
-export const getProcurementBrand = (slug) => procurementBrands.find(b => b.slug === slug);
-export function getProcurementByCategory(catSlug) {
-  if (!catSlug) return { published: procurementBrands };
-  return { published: procurementBrands.filter(b => b.categories.includes(catSlug)) };
-}
-`
-  fs.writeFileSync(OUT_PROC_INDEX_PATH, procContent, 'utf-8')
+  fs.writeFileSync(
+    OUT_PROC_INDEX_PATH,
+    `export const procurementBrands = ${JSON.stringify(procList)};\nexport const getProcurementBrand = (slug) => procurementBrands.find(b => b.slug === slug);\nexport function getProcurementByCategory(catSlug) {\n  if (!catSlug) return { published: procurementBrands };\n  return { published: procurementBrands.filter(b => b.categories.includes(catSlug)) };\n}\n`,
+    'utf-8',
+  )
 
   const dirList = allDetails.map((b) => ({
     slug: b.slug,
@@ -214,12 +254,13 @@ export function getProcurementByCategory(catSlug) {
     alternativeSlugs: b.alternativeSlugs,
     detailModule: b.detailModule,
   }))
-  const dirContent = `export const directoryBrands = ${JSON.stringify(dirList)};
-export const getDirectoryBrand = (slug) => directoryBrands.find(b => b.slug === slug);
-`
-  fs.writeFileSync(OUT_DIR_INDEX_PATH, dirContent, 'utf-8')
+  fs.writeFileSync(
+    OUT_DIR_INDEX_PATH,
+    `export const directoryBrands = ${JSON.stringify(dirList)};\nexport const getDirectoryBrand = (slug) => directoryBrands.find(b => b.slug === slug);\n`,
+    'utf-8',
+  )
 
-  console.log(`Synced publishedCatalogIndex, procurementBrandsIndex, and brandsDirIndex: ${allDetails.length} published brands verified (zero duplicates, full 4-lang integrity).`)
+  console.log(`Synced publishedCatalogIndex, procurementBrandsIndex, and brandsDirIndex: ${allDetails.length} published brands verified across all 9 languages (zero duplicates).`)
 }
 
 main().catch((err) => {

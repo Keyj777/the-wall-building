@@ -22,51 +22,31 @@ import { buildFaqPageNode } from '../data/faq'
 const PROCESS = [
   {
     step: '01',
-    title: { uk: 'Знайомство', en: 'Getting to know you', ru: 'Знакомство', ar: 'التعارف ودراسة المتطلبات' },
-    text: {
-      uk: 'Зустріч, бриф, аналіз ділянки та вхідних умов.',
-      en: 'A meeting, a brief, and a look at the site and constraints.',
-      ru: 'Встреча, бриф, анализ участка и вводных условий.',
-      ar: 'اجتماع تمهيدي، واستعراض الرؤية، ومعاينة الموقع والظروف الهندسية.',
-    },
+    title: { _k: "jsx.Home.L25_0", en: "Getting to know you" },
+    text: { _k: "jsx.Home.L26_1", en: "A meeting, a brief, and a look at the site and constraints." },
   },
   {
     step: '02',
-    title: { uk: 'Проєкт і кошторис', en: 'Design & estimate', ru: 'Проект и смета', ar: 'التصميم والمقايسة' },
-    text: {
-      uk: 'Концепція, документація, фіксована вартість.',
-      en: 'Concept, documentation, a fixed price.',
-      ru: 'Концепция, документация, фиксированная стоимость.',
-      ar: 'إعداد التصور المعماري، والمخططات التنفيذية، وتثبيت الميزانية.',
-    },
+    title: { _k: "jsx.Home.L35_2", en: "Design & estimate" },
+    text: { _k: "jsx.Home.L36_3", en: "Concept, documentation, a fixed price." },
   },
   {
     step: '03',
-    title: { uk: 'Будівництво', en: 'Construction', ru: 'Строительство', ar: 'التنفيذ والبناء' },
-    text: {
-      uk: 'Поетапна реалізація під технічним наглядом.',
-      en: 'Stage-by-stage work under supervision.',
-      ru: 'Поэтапная реализация под техническим надзором.',
-      ar: 'تنفيذ مرحلي منضبط تحت إشراف هندسي وفني مستمر في الموقع.',
-    },
+    title: { _k: "jsx.Home.L45_4", en: "Construction" },
+    text: { _k: "jsx.Home.L46_5", en: "Stage-by-stage work under supervision." },
   },
   {
     step: '04',
-    title: { uk: 'Здача під ключ', en: 'Turnkey handover', ru: 'Сдача под ключ', ar: 'التسليم على المفتاح' },
-    text: {
-      uk: 'Передача обʼєкта, документації та гарантійний сервіс.',
-      en: 'Handover of the site, documents and warranty service.',
-      ru: 'Передача объекта, документации и гарантийный сервис.',
-      ar: 'تسليم العقار مكتمل التجهيز مع الوثائق الفنية وتفعيل خدمة الضمان.',
-    },
+    title: { _k: "jsx.Home.L55_6", en: "Turnkey handover" },
+    text: { _k: "jsx.Home.L56_7", en: "Handover of the site, documents and warranty service." },
   },
 ]
 
 const AWARDS = [
-  { y: '2024', t: { uk: 'PinWin — Обʼєкт року', en: 'PinWin — Project of the Year', ru: 'PinWin — Объект года', ar: 'جائزة PinWin — مشروع العام' } },
-  { y: '2023', t: { uk: 'Ukrainian Design Awards', en: 'Ukrainian Design Awards', ru: 'Ukrainian Design Awards', ar: 'جوائز التصميم Ukrainian Design Awards' } },
-  { y: '2022', t: { uk: 'Best Office Interior', en: 'Best Office Interior', ru: 'Best Office Interior', ar: 'أفضل تصميم داخلي للمقار الإدارية' } },
-  { y: '2021', t: { uk: 'ISO 9001 — якість', en: 'ISO 9001 — quality', ru: 'ISO 9001 — качество', ar: 'شهادة الجودة العالمية ISO 9001' } },
+  { y: '2024', t: { _k: "jsx.Home.L66_8", en: "PinWin — Project of the Year" } },
+  { y: '2023', t: { _k: "jsx.Home.L67_9", en: "Ukrainian Design Awards" } },
+  { y: '2022', t: { _k: "jsx.Home.L68_10", en: "Best Office Interior" } },
+  { y: '2021', t: { _k: "jsx.Home.L69_11", en: "ISO 9001 — quality" } },
 ]
 
 export default function Home() {
@@ -86,14 +66,9 @@ export default function Home() {
         <div className="container">
           <div className="section__top">
             <SectionHead
-              kicker={loc({ uk: 'Що ми робимо', en: 'What we do', ru: 'Что мы делаем', ar: 'ماذا نقدم' })}
-              title={loc({ uk: 'Послуги повного циклу', en: 'Full-cycle services', ru: 'Услуги полного цикла', ar: 'خدمات متكاملة من الفكرة حتى التسليم' })}
-              lead={loc({
-                uk: 'Сім напрямів, що закривають весь шлях обʼєкта — від ідеї до експлуатації.',
-                en: 'Seven services covering the whole journey — from idea to a working building.',
-                ru: 'Семь направлений, покрывающих весь путь объекта — от идеи до эксплуатации.',
-                ar: 'سبعة مسارات هندسية وتنفيذية مترابطة تغطي رحلة مشروعكم بالكامل.',
-              })}
+              kicker={loc({ _k: "jsx.Home.L89_12", en: "What we do" })}
+              title={loc({ _k: "jsx.Home.L90_13", en: "Full-cycle services" })}
+              lead={loc({ _k: "jsx.Home.L91_14", en: "Seven services covering the whole journey — from idea to a working building." })}
             />
             <Reveal className="section__top-link">
               <Link className="link-arrow" to={lp('/services')}>{t('cta.allServices')} <span aria-hidden="true">→</span></Link>
@@ -110,8 +85,8 @@ export default function Home() {
         <div className="container">
           <div className="section__top">
             <SectionHead
-              kicker={loc({ uk: 'Портфоліо', en: 'Portfolio', ru: 'Портфолио', ar: 'معرض الأعمال' })}
-              title={loc({ uk: 'Вибрані проєкти', en: 'Selected projects', ru: 'Избранные проекты', ar: 'مشاريع مختارة' })}
+              kicker={loc({ _k: "jsx.Home.L113_15", en: "Portfolio" })}
+              title={loc({ _k: "jsx.Home.L114_16", en: "Selected projects" })}
             />
             <Reveal className="section__top-link">
               <Link className="link-arrow" to={lp('/projects')}>{t('cta.allProjects')} <span aria-hidden="true">→</span></Link>
@@ -132,12 +107,7 @@ export default function Home() {
             <Img
               className="about-teaser__img"
               src={home.aboutTeaser.image}
-              alt={loc({
-                uk: 'Інтерʼєр проєкту The Wall Building',
-                en: 'The Wall Building project interior',
-                ru: 'Интерьер проекта The Wall Building',
-                ar: 'تصميم داخلي منفذ بواسطة The Wall Building',
-              })}
+              alt={loc({ _k: "jsx.Home.L135_17", en: "The Wall Building project interior" })}
               sizes="(min-width:1024px) 560px, 100vw"
             />
           </Reveal>
@@ -155,8 +125,8 @@ export default function Home() {
       <section className="section section--alt">
         <div className="container">
           <SectionHead
-            kicker={loc({ uk: 'Процес', en: 'Process', ru: 'Процесс', ar: 'آلية العمل' })}
-            title={loc({ uk: 'Чотири кроки до результату', en: 'Four steps to the result', ru: 'Четыре шага к результату', ar: 'أربع خطوات واضحة نحو النتيجة' })}
+            kicker={loc({ _k: "jsx.Home.L158_18", en: "Process" })}
+            title={loc({ _k: "jsx.Home.L159_19", en: "Four steps to the result" })}
           />
           <ol className="process">
             {PROCESS.map((p, i) => (

@@ -20,30 +20,15 @@ export default function Journal() {
   return (
     <PageWrap>
       <Seo
-        title={loc({
-          uk: 'Журнал — Архітектура та будівництво',
-          en: 'Journal — Architecture & Fit-Out Insights',
-          ru: 'Журнал — Строительство и дизайн в Дубае',
-          ar: 'المجلة الهندسية ومقالات التصميم',
-        })}
-        description={loc({
-          uk: 'Думки та інсайти про будівництво, дизайн і управління проєктами від студії The Wall Building.',
-          en: 'Thoughts and insights on construction, design and project management from The Wall Building.',
-          ru: 'Мысли и инсайты о строительстве, дизайне и управлении проектами от студии The Wall Building.',
-          ar: 'مقالات ورؤى هندسية حول البناء الفاخر والتصميم الداخلي وإدارة المشاريع من فريق The Wall Building.',
-        })}
+        title={loc({ _k: "jsx.Journal.L23_0", en: "Journal — Architecture & Fit-Out Insights" })}
+        description={loc({ _k: "jsx.Journal.L29_1", en: "Thoughts and insights on construction, design and project management from The Wall Building." })}
         path="/journal"
         crumbs={crumbs}
       />
       <PageHero
         kicker={t('sections.journalKicker')}
-        title={loc({ uk: 'Думки та інсайти', en: 'Thoughts & insights', ru: 'Мысли и инсайты', ar: 'رؤى ومقالات هندسية' })}
-        text={loc({
-          uk: 'Як ми будуємо, проєктуємо та контролюємо якість — без води, по суті.',
-          en: 'How we build, design and control quality — no fluff, straight to the point.',
-          ru: 'Как мы строим, проектируем и контролируем качество — без воды, по существу.',
-          ar: 'كيف نخطط ونبني ونضبط الجودة في المشاريع الفاخرة — بوضوح وواقعية هندسية.',
-        })}
+        title={loc({ _k: "jsx.Journal.L40_2", en: "Thoughts & insights" })}
+        text={loc({ _k: "jsx.Journal.L41_3", en: "How we build, design and control quality — no fluff, straight to the point." })}
         image="/img/int-3.jpg"
         crumbs={crumbs}
       />

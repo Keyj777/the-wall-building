@@ -9,19 +9,19 @@ import { trackCalculatorComplete, trackCalculatorStart, trackQuoteRequest } from
 
 // Rates are in USD per m² (base, "standard" finish, turnkey scope).
 const types = [
-  { id: 'house', label: { uk: 'Приватний будинок', en: 'Private house', ru: 'Частный дом', ar: 'فيلا أو منزل خاص' }, rate: 680 },
-  { id: 'apartment', label: { uk: 'Квартира', en: 'Apartment', ru: 'Квартира', ar: 'شقة سكنية أو بنتهاوس' }, rate: 540 },
-  { id: 'commercial', label: { uk: 'Комерційний обʼєкт', en: 'Commercial', ru: 'Коммерческий объект', ar: 'مشروع تجاري أو مكتبي' }, rate: 580 },
+  { id: 'house', label: { _k: "jsx.Estimate.L12_0", en: "Private house" }, rate: 680 },
+  { id: 'apartment', label: { _k: "jsx.Estimate.L13_1", en: "Apartment" }, rate: 540 },
+  { id: 'commercial', label: { _k: "jsx.Estimate.L14_2", en: "Commercial" }, rate: 580 },
 ]
 const finishes = [
-  { id: 'rough', label: { uk: 'Чорнове', en: 'Shell', ru: 'Черновая', ar: 'أساس وإنشائي (Shell)' }, k: 0.55 },
-  { id: 'standard', label: { uk: 'Стандарт', en: 'Standard', ru: 'Стандарт', ar: 'تشطيب قياسي فاخر' }, k: 1 },
-  { id: 'premium', label: { uk: 'Преміум', en: 'Premium', ru: 'Премиум', ar: 'تشطيب بريميوم مخصص' }, k: 1.55 },
+  { id: 'rough', label: { _k: "jsx.Estimate.L17_3", en: "Shell" }, k: 0.55 },
+  { id: 'standard', label: { _k: "jsx.Estimate.L18_4", en: "Standard" }, k: 1 },
+  { id: 'premium', label: { _k: "jsx.Estimate.L19_5", en: "Premium" }, k: 1.55 },
 ]
 const scopes = [
-  { id: 'build', label: { uk: 'Лише будівництво', en: 'Construction only', ru: 'Только строительство', ar: 'أعمال البناء فقط' }, k: 0.85 },
-  { id: 'turnkey', label: { uk: 'Під ключ', en: 'Turnkey', ru: 'Под ключ', ar: 'تسليم على المفتاح' }, k: 1 },
-  { id: 'full', label: { uk: 'Під ключ + меблі', en: 'Turnkey + furniture', ru: 'Под ключ + мебель', ar: 'على المفتاح + التأثيث' }, k: 1.2 },
+  { id: 'build', label: { _k: "jsx.Estimate.L22_6", en: "Construction only" }, k: 0.85 },
+  { id: 'turnkey', label: { _k: "jsx.Estimate.L23_7", en: "Turnkey" }, k: 1 },
+  { id: 'full', label: { _k: "jsx.Estimate.L24_8", en: "Turnkey + furniture" }, k: 1.2 },
 ]
 
 const fmt = (n) => '$' + new Intl.NumberFormat('en-US').format(Math.round(n / 500) * 500)
@@ -70,36 +70,21 @@ export default function Estimate() {
     })
   }
 
-  const m2 = loc({ uk: 'м²', en: 'm²', ru: 'м²', ar: 'م²' })
-  const crumbs = [{ label: loc({ uk: 'Калькулятор', en: 'Estimate', ru: 'Калькулятор', ar: 'حاسبة التكلفة' }) }]
+  const m2 = loc({ _k: "jsx.Estimate.L73_9", en: "m²" })
+  const crumbs = [{ label: loc({ _k: "jsx.Estimate.L74_10", en: "Estimate" }) }]
 
   return (
     <PageWrap>
       <Seo
-        title={loc({
-          uk: 'Калькулятор вартості будівництва та ремонту',
-          en: 'Villa Build & Fit-Out Cost Calculator Dubai',
-          ru: 'Калькулятор стоимости строительства и ремонта',
-          ar: 'حاسبة تكلفة بناء وتجديد الفلل في دبي',
-        })}
-        description={loc({
-          uk: 'Онлайн-розрахунок орієнтовного бюджету на будівництво, ремонт вілли або фітаут під ключ у Дубаї за площею та рівнем оздоблення.',
-          en: 'Estimate indicative villa construction, renovation or luxury interior fit-out budgets in Dubai in under a minute by area and finishing tier.',
-          ru: 'Онлайн-расчёт ориентировочного бюджета строительства, ремонта виллы или интерьера под ключ в Дубае с учётом площади и класса отделки.',
-          ar: 'احسب الميزانية التقديرية لبناء أو تجديد فيلا أو شقة تسليم على المفتاح في دبي خلال دقيقة واحدة وفق المساحة ومستوى التشطيب.',
-        })}
+        title={loc({ _k: "jsx.Estimate.L79_11", en: "Villa Build & Fit-Out Cost Calculator Dubai" })}
+        description={loc({ _k: "jsx.Estimate.L85_12", en: "Estimate indicative villa construction, renovation or luxury interior fit-out budgets in Dubai in under a minute by area and finishing tier." })}
         path="/estimate"
         crumbs={crumbs}
       />
       <PageHero
-        kicker={loc({ uk: 'Калькулятор', en: 'Estimate', ru: 'Калькулятор', ar: 'حاسبة التكلفة' })}
-        title={loc({ uk: 'Орієнтовна вартість за хвилину', en: 'A ballpark figure in a minute', ru: 'Ориентировочная стоимость за минуту', ar: 'تقدير مبدئي للميزانية خلال دقيقة' })}
-        text={loc({
-          uk: 'Налаштуйте параметри — і отримайте діапазон бюджету. Точний кошторис складемо після зустрічі.',
-          en: 'Set the parameters and get a budget range. We’ll prepare an exact estimate after a meeting.',
-          ru: 'Настройте параметры — и получите диапазон бюджета. Точную смету составим после встречи.',
-          ar: 'حددوا معطيات المشروع للحصول على النطاق التقديري للتكلفة، ونُعد المقايسة النهائية الدقيقة بعد المعاينة.',
-        })}
+        kicker={loc({ _k: "jsx.Estimate.L95_13", en: "Estimate" })}
+        title={loc({ _k: "jsx.Estimate.L96_14", en: "A ballpark figure in a minute" })}
+        text={loc({ _k: "jsx.Estimate.L97_15", en: "Set the parameters and get a budget range. We’ll prepare an exact estimate after a meeting." })}
         image="/img/hero-build.jpg"
         crumbs={crumbs}
       />
@@ -108,7 +93,7 @@ export default function Estimate() {
         <div className="container estimate">
           <div className="estimate__controls">
             <Reveal className="estimate__group">
-              <span className="estimate__label">{loc({ uk: 'Тип обʼєкта', en: 'Property type', ru: 'Тип объекта', ar: 'نوع العقار' })}</span>
+              <span className="estimate__label">{loc({ _k: "jsx.Estimate.L111_16", en: "Property type" })}</span>
               <div className="chips">
                 {types.map((o) => (
                   <button
@@ -126,7 +111,7 @@ export default function Estimate() {
             </Reveal>
 
             <Reveal className="estimate__group" delay={0.05}>
-              <label className="estimate__label" htmlFor="estimate-area">{loc({ uk: 'Площа', en: 'Area', ru: 'Площадь', ar: 'المساحة الإجمالية' })} — <b>{area} {m2}</b></label>
+              <label className="estimate__label" htmlFor="estimate-area">{loc({ _k: "jsx.Estimate.L129_17", en: "Area" })} — <b>{area} {m2}</b></label>
               <input
                 id="estimate-area"
                 className="estimate__range"
@@ -135,7 +120,7 @@ export default function Estimate() {
                 max="800"
                 step="10"
                 value={area}
-                aria-label={loc({ uk: 'Площа обʼєкта у квадратних метрах', en: 'Property area in square metres', ru: 'Площадь объекта в квадратных метрах', ar: 'المساحة الإجمالية بالمتر المربع' })}
+                aria-label={loc({ _k: "jsx.Estimate.L138_18", en: "Property area in square metres" })}
                 onChange={(e) => {
                   const val = +e.target.value
                   setArea(val)
@@ -148,7 +133,7 @@ export default function Estimate() {
             </Reveal>
 
             <Reveal className="estimate__group" delay={0.1}>
-              <span className="estimate__label">{loc({ uk: 'Рівень оздоблення', en: 'Finish level', ru: 'Уровень отделки', ar: 'مستوى التشطيب' })}</span>
+              <span className="estimate__label">{loc({ _k: "jsx.Estimate.L151_19", en: "Finish level" })}</span>
               <div className="chips">
                 {finishes.map((o) => (
                   <button
@@ -166,7 +151,7 @@ export default function Estimate() {
             </Reveal>
 
             <Reveal className="estimate__group" delay={0.15}>
-              <span className="estimate__label">{loc({ uk: 'Обсяг робіт', en: 'Scope of work', ru: 'Объём работ', ar: 'نطاق التنفيذ' })}</span>
+              <span className="estimate__label">{loc({ _k: "jsx.Estimate.L169_20", en: "Scope of work" })}</span>
               <div className="chips">
                 {scopes.map((o) => (
                   <button
@@ -186,7 +171,7 @@ export default function Estimate() {
 
           <Reveal className="estimate__result" delay={0.1}>
             <div className="estimate__glow" aria-hidden="true" />
-            <span className="estimate__result-label">{loc({ uk: 'Орієнтовний бюджет', en: 'Estimated budget', ru: 'Ориентировочный бюджет', ar: 'الميزانية التقديرية' })}</span>
+            <span className="estimate__result-label">{loc({ _k: "jsx.Estimate.L189_21", en: "Estimated budget" })}</span>
             <div className="estimate__amount" aria-live="polite">
               <bdi dir="ltr">{fmt(estimate.low)} – {fmt(estimate.high)} <span className="estimate__cur">USD</span></bdi>
             </div>
@@ -194,12 +179,7 @@ export default function Estimate() {
               <bdi dir="ltr">≈ {fmt(estimate.perM)}</bdi> / {m2} · <bdi dir="ltr">{area}</bdi> {m2}
             </span>
             <p className="estimate__note">
-              {loc({
-                uk: 'Ціни орієнтовні для планування. Точну вартість погоджуємо індивідуально залежно від країни та обʼєкта — фіксований кошторис складаємо після зустрічі. Для вілл і пентхаусів у Дубаї також враховуємо погодження (NOC), інженерні розділи та графік комплектації.',
-                en: 'Prices are indicative for planning purposes. The exact cost is agreed individually depending on the country and project — we prepare a fixed estimate after a meeting, including regulatory NOCs, MEP specifications and procurement scheduling.',
-                ru: 'Цены ориентировочные для планирования. Точную стоимость согласуем индивидуально в зависимости от страны и объекта — фиксированную смету и ведомость объёмов работ (BOQ) составляем после аудита планировки или выезда инженера на объект в Дубае.',
-                ar: 'هذه الأرقام استرشادية لأغراض التخطيط الأولي؛ وتُحدد التكلفة التعاقدية الثابتة بدقة بعد دراسة المخططات ومعاينة العقار مع إدراج متطلبات التراخيص الهندسية والأعمال الميكانيكية.',
-              })}
+              {loc({ _k: "jsx.Estimate.L197_22", en: "Prices are indicative for planning purposes. The exact cost is agreed individually depending on the country and project — we prepare a fixed estimate after a meeting, including regulatory NOCs, MEP specifications and procurement scheduling." })}
             </p>
             <Link
               className="btn btn--accent btn--block btn--lg"
@@ -209,7 +189,7 @@ export default function Estimate() {
                 trackQuoteRequest('estimate', { area, finish, scope, type })
               }}
             >
-              {loc({ uk: 'Отримати точний кошторис', en: 'Get an exact estimate', ru: 'Получить точную смету', ar: 'طلب مقايسة دقيقة ومفصلة' })}
+              {loc({ _k: "jsx.Estimate.L212_23", en: "Get an exact estimate" })}
             </Link>
           </Reveal>
         </div>

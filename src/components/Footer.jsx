@@ -10,31 +10,31 @@ import SocialIcon from './SocialIcon'
 const SERVICE_LINKS = [
   {
     to: '/services/project-management',
-    label: { uk: 'Управління проєктом', en: 'Project Management', ru: 'Управление проектом', ar: 'إدارة المشاريع الهندسية' },
+    label: { _k: "jsx.Footer.L13_0", en: "Project Management" },
   },
   {
     to: '/services/turnkey-construction',
-    label: { uk: 'Будівництво під ключ', en: 'Turnkey Construction', ru: 'Строительство под ключ', ar: 'البناء والتنفيذ على المفتاح' },
+    label: { _k: "jsx.Footer.L17_1", en: "Turnkey Construction" },
   },
   {
     to: '/services/interior-design',
-    label: { uk: 'Дизайн інтерʼєру', en: 'Interior Design', ru: 'Дизайн интерьера', ar: 'التصميم الداخلي الفاخر' },
+    label: { _k: "jsx.Footer.L21_2", en: "Interior Design" },
   },
   {
     to: '/services/engineering',
-    label: { uk: 'Інженерні системи', en: 'Engineering Systems', ru: 'Инженерные системы', ar: 'الأنظمة الهندسية' },
+    label: { _k: "jsx.Footer.L25_3", en: "Engineering Systems" },
   },
   {
     to: '/services/supervision',
-    label: { uk: 'Технічний нагляд', en: 'Technical Supervision', ru: 'Технический надзор', ar: 'الإشراف الفني والهندسي' },
+    label: { _k: "jsx.Footer.L29_4", en: "Technical Supervision" },
   },
   {
     to: '/services/furniture',
-    label: { uk: 'Виробництво меблів', en: 'Custom Furniture', ru: 'Производство мебели', ar: 'تصنيع الأثاث حسب الطلب' },
+    label: { _k: "jsx.Footer.L33_5", en: "Custom Furniture" },
   },
   {
     to: '/services/procurement',
-    label: { uk: 'Меблювання та комплектація', en: 'Furnishing & Procurement', ru: 'Меблировка и комплектация', ar: 'التأثيث والتوريد المتكامل' },
+    label: { _k: "jsx.Footer.L37_6", en: "Furnishing & Procurement" },
   },
 ]
 
