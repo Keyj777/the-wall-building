@@ -1,13 +1,49 @@
 {
   "task_id": "TASK-004-premium-furniture",
-  "status": "RUNNING",
-  "updated_at": "2026-12-29T07:37:35Z",
+  "status": "COMPLETED",
+  "updated_at": "2026-12-29T07:53:23Z",
   "started_at": "2026-12-29T07:37:35Z",
-  "completed_at": "",
+  "completed_at": "2026-12-29T07:53:23Z",
   "branch": "integration/agent-bridge",
   "task_sha256": "cd77fde35feecd31314b10ec7f4895fd674d1b8ab79ad80ad9e7344894f7e517",
   "commit_sha": "93de27b4af1191cff8553c895b86b805d7bb239a",
   "conversation_id": "8a8d9a23-f6ea-4389-9b0d-fad939736df6",
   "runner": "antigravity-sidecar",
-  "reason": "Dispatched to Antigravity Conversations API"
+  "reason": "Verified pre-existing 34 Premium Furniture brand integration (commit 9a8c0f5) and SEO Phase 03 / 25-category preservation (commit ca2c111), rebuilt local dist/ (1290 HTML pages, 1032 sitemap URLs) served at http://127.0.0.1:4199/, confirmed 34/34 cards (1200x750), 34/34 desktop heroes (2560x1080), 34/34 mobile heroes (1200x1600), 0 SHA-256 duplicates, full AVIF/WebP optimization, visual match across all 34 brands, and Playwright QA across 34 brand pages, 8 viewports, EN/RU/UK/AR (RTL) and F5 reloads without deploying.",
+  "test_results": {
+    "git_branch_verified": "integration/agent-bridge",
+    "deployed_to_production": false,
+    "local_preview_url": "http://127.0.0.1:4199/",
+    "cards_installed": "34/34",
+    "desktop_heroes_installed": "34/34",
+    "mobile_heroes_installed": "34/34",
+    "missing_photos_within_34_brands": 0,
+    "duplicate_sha256_masters": 0,
+    "optimize_images_status": "192 sources scanned | encoded=0 | skipped(cached)=192 | manifest=193",
+    "build_status": "passed (1290 prerendered HTML pages, 258 /ar/* RTL, 1032 sitemap URLs)",
+    "chromium_34_brands_desktop_and_mobile": "68/68 passed (0 console errors, 0 page errors, 0 HTTP >= 400, 0 overflow, strict hero-desktop/hero-mobile isolation)",
+    "viewports_8_checked": "8/8 passed (320x568, 375x667, 390x844, 430x932, 768x1024, 1024x768, 1440x900, 1920x1080)",
+    "locales_and_f5_checked": "EN, RU, UK (/ua/), AR (RTL) passed (25 categories, 34 PF cards, F5 reload 200 OK)",
+    "webkit_check": "passed currentSrc check (hero-mobile-480.avif on 390x844, hero-desktop-1600.avif on 1440x900); note: WebKit speculative preloader also fetched fallback <img src> hero-desktop.webp",
+    "firefox_check": "skipped (local firefox-1589 binary failed to launch)",
+    "downloads_source_folder_present": false
+  },
+  "artifacts": {
+    "report": ".handoff/reports/TASK-004-premium-furniture.md",
+    "screenshots": [
+      ".handoff/screenshots/TASK-004-premium-furniture/brands-catalog-desktop-en.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/brands-catalog-mobile-en.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/procurement-pf-desktop-en.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/procurement-pf-mobile-en.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/procurement-pf-desktop-ar-rtl.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/brand-minotti-desktop-en.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/brand-minotti-mobile-en.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/brand-baxter-desktop-en.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/brand-baxter-mobile-en.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/brand-armani-casa-desktop-ar-rtl.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/brand-armani-casa-mobile-ar-rtl.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/brand-poliform-desktop-ru.png",
+      ".handoff/screenshots/TASK-004-premium-furniture/brand-cassina-mobile-ua.png"
+    ]
+  }
 }
