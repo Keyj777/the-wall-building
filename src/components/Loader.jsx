@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useState } from 'react'
+import { startTransition, useEffect, useLayoutEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import LoaderLogo from './LoaderLogo'
@@ -15,7 +15,7 @@ export default function Loader() {
   const [exiting, setExiting] = useState(false)
   const hasEarlySplash = typeof window !== 'undefined' && typeof window.__twbSplashAt === 'number'
 
-  useIsomorphicLayoutEffect(() => {
+  useEffect(() => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     let seen = false
     try {
@@ -24,7 +24,7 @@ export default function Loader() {
       seen = false
     }
     if (!seen && !reduced) {
-      setShow(true)
+      startTransition(() => setShow(true))
       return
     }
     document.getElementById('twb-early-loader')?.remove()

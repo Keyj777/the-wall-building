@@ -39,7 +39,9 @@ preloadRouteChunk(window.location.pathname, activeLang).then((ok) => {
 
   const canHydrateInPlace = hasPrerenderedDom && normalizeI18nLang(activeLang) === expectedSsrLang
   if (canHydrateInPlace) {
-    ReactDOM.hydrateRoot(rootEl, appTree)
+    React.startTransition(() => {
+      ReactDOM.hydrateRoot(rootEl, appTree)
+    })
   } else {
     ReactDOM.createRoot(rootEl).render(appTree)
   }
