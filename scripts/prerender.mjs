@@ -81,7 +81,8 @@ function collectModulePreloads(manifest, basePath, i18nLang, preloadedBrand) {
   const keys = []
 
   if (i18nLang && i18nLang !== 'en') {
-    keys.push(`src/locales/ui/${i18nLang}.js`, `src/locales/core/${i18nLang}.js`)
+    // Preload lightweight UI copy only (~10 KB); deferring 98 KB core dicts avoids V8 parse bloat during FCP while hydrateRoot preserves SSR LCP.
+    keys.push(`src/locales/ui/${i18nLang}.js`)
     const lower = String(basePath || '/').toLowerCase()
     if (lower.startsWith('/procurement') || lower.startsWith('/brands') || lower.startsWith('/services')) {
       keys.push(`src/locales/catalog/${i18nLang}.js`)

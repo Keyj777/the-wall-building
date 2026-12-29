@@ -6,7 +6,6 @@ import useLenis from './hooks/useLenis'
 import Layout from './layout/Layout'
 import ScrollToTop from './layout/ScrollToTop'
 import ErrorBoundary from './components/ErrorBoundary'
-import Loader from './components/Loader'
 import Grain from './components/Grain'
 import BlueprintGrid from './components/BlueprintGrid'
 import CookieConsent from './components/CookieConsent'
@@ -19,6 +18,7 @@ import {
   syncDocumentLocale,
 } from './lib/locale'
 import { ensureLocaleLoaded } from './lib/localeStore'
+import { markHydrated } from './lib/hydration'
 import { trackPageView } from './lib/analytics'
 import Home from './pages/Home'
 import NotFound from './pages/NotFound'
@@ -127,6 +127,9 @@ function renderInnerRoutes() {
 
 export default function App() {
   useLenis()
+  useEffect(() => {
+    markHydrated()
+  }, [])
   const location = useLocation()
   const { t } = useTranslation()
   // Keep Procurement page mounted when switching category filters (/procurement/:slug)
@@ -138,7 +141,6 @@ export default function App() {
   return (
     <>
       <LocaleRouteSync />
-      <Loader />
       <BlueprintGrid />
       <Grain />
       <a className="skip-link" href="#main">{t('labels.skipToContent')}</a>
