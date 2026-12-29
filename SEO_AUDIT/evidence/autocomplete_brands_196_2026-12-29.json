@@ -1,0 +1,4044 @@
+{
+  "captured_at": "2026-12-29T11:42:36.418746+00:00",
+  "source": "Google Autocomplete Suggest API (en / gl=ae)",
+  "cost_aed": 0,
+  "total_brands_probed": 196,
+  "total_seeds": 241,
+  "errors": 0,
+  "results": [
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Fendi Casa dubai",
+      "status": 200,
+      "suggestions": [
+        "fendi casa dubai",
+        "armani casa dubai",
+        "fendi furniture dubai",
+        "armani casa dubai mall",
+        "fendi home dubai",
+        "armani casa dubai photos",
+        "fendi dubai price",
+        "fendi uae price"
+      ],
+      "error": null,
+      "brand_slug": "fendi-casa",
+      "brand_name": "Fendi Casa",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Gessi dubai",
+      "status": 200,
+      "suggestions": [
+        "gessi dubai",
+        "gessi dubai showroom",
+        "gessi dubai contact number",
+        "gessi dubai design district",
+        "casa gessi dubai",
+        "gessi sanitary dubai",
+        "atelier gessi dubai",
+        "casa gessi dubai photos",
+        "gessi careers dubai",
+        "casa gessi dubai reviews"
+      ],
+      "error": null,
+      "brand_slug": "gessi",
+      "brand_name": "Gessi",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Flos dubai",
+      "status": 200,
+      "suggestions": [
+        "flos dubai",
+        "dubai flag",
+        "flo dubai mall",
+        "flo dubai hills",
+        "dubai floss",
+        "flos lighting dubai",
+        "flo vida dubai mall",
+        "flo shoes dubai",
+        "flo rida dubai",
+        "flo mattress dubai"
+      ],
+      "error": null,
+      "brand_slug": "flos",
+      "brand_name": "Flos",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Minotti dubai",
+      "status": 200,
+      "suggestions": [
+        "minotti dubai",
+        "minotti dubai showroom",
+        "minotti dubai jumeirah",
+        "minotti dubai store",
+        "minotti dubai careers",
+        "minotti furniture dubai",
+        "minotti sofa dubai"
+      ],
+      "error": null,
+      "brand_slug": "minotti",
+      "brand_name": "Minotti",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Blum dubai",
+      "status": 200,
+      "suggestions": [
+        "blum dubai",
+        "blume dubai mall",
+        "blum dubai marina",
+        "blume dubai marina",
+        "blume dubai",
+        "blume dubai menu",
+        "blume dubai marina reviews",
+        "blume dubai mall prices",
+        "blume dubai marina parking",
+        "blume dubai mall location"
+      ],
+      "error": null,
+      "brand_slug": "blum",
+      "brand_name": "Blum",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Häfele dubai",
+      "status": 200,
+      "suggestions": [
+        "häfele dubai",
+        "hafele dubai warehouse",
+        "hafele dubai office",
+        "hafele dubai careers",
+        "hafele dubai showroom",
+        "hafele ironmongery dubai",
+        "hafele hinges dubai",
+        "hafele supplier in dubai",
+        "hafele retail shop dubai",
+        "hafele middle east dubai"
+      ],
+      "error": null,
+      "brand_slug": "hafele",
+      "brand_name": "Häfele",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Molteni&C dubai",
+      "status": 200,
+      "suggestions": [
+        "molteni&c dubai",
+        "molteni&c dubai flagship store",
+        "potato wholesale price in dubai"
+      ],
+      "error": null,
+      "brand_slug": "molteni-c",
+      "brand_name": "Molteni&C",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Hettich dubai",
+      "status": 200,
+      "suggestions": [
+        "hettich dubai",
+        "hettich dubai office",
+        "hettich dubai careers",
+        "hettich hinges dubai",
+        "hettich showroom dubai",
+        "hettich supplier in dubai"
+      ],
+      "error": null,
+      "brand_slug": "hettich",
+      "brand_name": "Hettich",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Boffi dubai",
+      "status": 200,
+      "suggestions": [
+        "boffi dubai",
+        "boffi kitchen dubai",
+        "boffi depadova dubai",
+        "owner of burj khalifa dubai",
+        "liposuction cost in dubai"
+      ],
+      "error": null,
+      "brand_slug": "boffi",
+      "brand_name": "Boffi",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Poliform dubai",
+      "status": 200,
+      "suggestions": [
+        "poliform dubai",
+        "poliform dubai photos",
+        "poliform dubai showroom",
+        "poliform dubai reviews",
+        "poliform furniture dubai",
+        "poliform kitchen dubai",
+        "poliform dubai фото",
+        "dubai customs clearance procedure",
+        "dubai customs clearance charges"
+      ],
+      "error": null,
+      "brand_slug": "poliform",
+      "brand_name": "Poliform",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "B&B Italia dubai",
+      "status": 200,
+      "suggestions": [
+        "b&b italia dubai",
+        "b&b italia dubai showroom",
+        "b&b italia dubai jumeirah",
+        "b&b italia furniture dubai",
+        "b&b italia locations",
+        "b&b italia headquarters"
+      ],
+      "error": null,
+      "brand_slug": "bb-italia",
+      "brand_name": "B&B Italia",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Bulthaup dubai",
+      "status": 200,
+      "suggestions": [
+        "bulthaup dubai",
+        "bulthaup kitchen dubai"
+      ],
+      "error": null,
+      "brand_slug": "bulthaup",
+      "brand_name": "Bulthaup",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Artemide dubai",
+      "status": 200,
+      "suggestions": [
+        "artemide dubai",
+        "artemide recruitment dubai",
+        "artemide lighting dubai",
+        "artemide lamp dubai"
+      ],
+      "error": null,
+      "brand_slug": "artemide",
+      "brand_name": "Artemide",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Occhio dubai",
+      "status": 200,
+      "suggestions": [
+        "occhio dubai",
+        "occhio dubai lighting",
+        "occhio store dubai",
+        "occhio di dubai",
+        "occhio di falco dubai",
+        "dubai eye restaurants",
+        "is ain dubai operating"
+      ],
+      "error": null,
+      "brand_slug": "occhio",
+      "brand_name": "Occhio",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Valcucine dubai",
+      "status": 200,
+      "suggestions": [
+        "valcucine dubai",
+        "valcucine dubai merise italian kitchen",
+        "valcucine kitchen dubai",
+        "poor areas in dubai"
+      ],
+      "error": null,
+      "brand_slug": "valcucine",
+      "brand_name": "Valcucine",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Lutron dubai",
+      "status": 200,
+      "suggestions": [
+        "lutron dubai",
+        "lutron dubai office",
+        "lutron dubai design district",
+        "lutron electronics dubai",
+        "lutron company dubai",
+        "lutron distributor dubai",
+        "lutron dealer dubai",
+        "lutron home automation dubai",
+        "lutron gl ltd dubai",
+        "lutron experience center dubai"
+      ],
+      "error": null,
+      "brand_slug": "lutron",
+      "brand_name": "Lutron",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Dornbracht dubai",
+      "status": 200,
+      "suggestions": [
+        "dornbracht dubai",
+        "dornbracht middle east dubai"
+      ],
+      "error": null,
+      "brand_slug": "dornbracht",
+      "brand_name": "Dornbracht",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "TOTO dubai",
+      "status": 200,
+      "suggestions": [
+        "toto dubai",
+        "toto dubai restaurant",
+        "toto dubai toilet",
+        "toto dubai downtown",
+        "toto dubai showroom",
+        "toto dubai owner",
+        "toto dubai sanitary",
+        "toto dubai boulevard",
+        "toto dubai careers",
+        "toto dubai mall"
+      ],
+      "error": null,
+      "brand_slug": "toto",
+      "brand_name": "TOTO",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Grass dubai",
+      "status": 200,
+      "suggestions": [
+        "grass dubai",
+        "dubai grass fed beef",
+        "dubai grass carpet",
+        "dubai grass seeds",
+        "dubai grass plant",
+        "dubai grass fed meat",
+        "maze grass dubai",
+        "lemon grass dubai",
+        "cat grass dubai",
+        "artificial grass dubai price"
+      ],
+      "error": null,
+      "brand_slug": "grass",
+      "brand_name": "Grass",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "AXOR dubai",
+      "status": 200,
+      "suggestions": [
+        "axor dubai",
+        "axor hansgrohe dubai",
+        "axor helmet dubai",
+        "axor construction dubai",
+        "axor showroom dubai",
+        "axor gold dubai",
+        "gold fm uae contact number",
+        "dubai duty free head office contact number"
+      ],
+      "error": null,
+      "brand_slug": "axor",
+      "brand_name": "AXOR",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Cosentino dubai",
+      "status": 200,
+      "suggestions": [
+        "cosentino dubai",
+        "cosentino dubai photos",
+        "cosentino dubai design district",
+        "cosentino dubai reviews",
+        "cosentino city dubai",
+        "cosentino city dubai photos",
+        "cosentino showroom dubai",
+        "gabriele cosentino dubai",
+        "cosentino dekton dubai",
+        "mik cosentino dubai"
+      ],
+      "error": null,
+      "brand_slug": "cosentino",
+      "brand_name": "Cosentino",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Antolini dubai",
+      "status": 200,
+      "suggestions": [
+        "antolini dubai",
+        "antolini marble dubai"
+      ],
+      "error": null,
+      "brand_slug": "antolini",
+      "brand_name": "Antolini",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Armani/Casa dubai",
+      "status": 200,
+      "suggestions": [
+        "armani casa dubai",
+        "armani casa dubai mall",
+        "armani casa dubai photos",
+        "armani home dubai",
+        "armani home dubai mall",
+        "armani casa wallpaper dubai",
+        "armani casa residences dubai",
+        "armani casa furniture dubai",
+        "armani hotel dubai price",
+        "armani hotel dubai price per night"
+      ],
+      "error": null,
+      "brand_slug": "armani-casa",
+      "brand_name": "Armani/Casa",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Rimadesio dubai",
+      "status": 200,
+      "suggestions": [
+        "rimadesio dubai",
+        "rimadesio dubai showroom",
+        "rimadesio doors dubai"
+      ],
+      "error": null,
+      "brand_slug": "rimadesio",
+      "brand_name": "Rimadesio",
+      "category": "dressing-systems"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Gaggenau dubai",
+      "status": 200,
+      "suggestions": [
+        "gaggenau dubai",
+        "gaggenau dubai reviews",
+        "gaggenau dubai photos",
+        "gaggenau dubai price",
+        "gaggenau dubai price list",
+        "gaggenau showroom dubai photos",
+        "gaggenau fridge dubai",
+        "gaggenau appliances dubai",
+        "gaggenau service dubai",
+        "gaggenau oven dubai"
+      ],
+      "error": null,
+      "brand_slug": "gaggenau",
+      "brand_name": "Gaggenau",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Cassina dubai",
+      "status": 200,
+      "suggestions": [
+        "cassina dubai",
+        "cassina dubai showroom",
+        "cassina store dubai photos",
+        "cassina store dubai reviews"
+      ],
+      "error": null,
+      "brand_slug": "cassina",
+      "brand_name": "Cassina",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Flexform dubai",
+      "status": 200,
+      "suggestions": [
+        "flexform dubai",
+        "flexform furniture dubai",
+        "flexform sofa dubai",
+        "continental chef salary in dubai",
+        "is there a rotating building in dubai"
+      ],
+      "error": null,
+      "brand_slug": "flexform",
+      "brand_name": "Flexform",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Giorgetti dubai",
+      "status": 200,
+      "suggestions": [
+        "giorgetti dubai",
+        "giorgetti showroom.dubai",
+        "giorgetti furniture dubai",
+        "does dubai have an underground",
+        "national fruit of dubai"
+      ],
+      "error": null,
+      "brand_slug": "giorgetti",
+      "brand_name": "Giorgetti",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Baxter dubai",
+      "status": 200,
+      "suggestions": [
+        "baxter dubai",
+        "baxter dubai office",
+        "baxter dubai careers",
+        "baxter furniture dubai",
+        "baxter international dubai",
+        "baxter shipping dubai",
+        "ross baxter dubai",
+        "jason baxter dubai",
+        "baxter ag dubai",
+        "baxter healthcare dubai"
+      ],
+      "error": null,
+      "brand_slug": "baxter",
+      "brand_name": "Baxter",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Living Divani dubai",
+      "status": 200,
+      "suggestions": [
+        "living divani dubai",
+        "living conditions in dubai"
+      ],
+      "error": null,
+      "brand_slug": "living-divani",
+      "brand_name": "Living Divani",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Porro dubai",
+      "status": 200,
+      "suggestions": [
+        "porro dubai",
+        "la farine dubai menu",
+        "basta dubai menu"
+      ],
+      "error": null,
+      "brand_slug": "porro",
+      "brand_name": "Porro",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Maxalto dubai",
+      "status": 200,
+      "suggestions": [
+        "maxalto dubai",
+        "is 500 aed enough in dubai"
+      ],
+      "error": null,
+      "brand_slug": "maxalto",
+      "brand_name": "Maxalto",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Riva 1920 dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "riva-1920",
+      "brand_name": "Riva 1920",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "SieMatic dubai",
+      "status": 200,
+      "suggestions": [
+        "siematic dubai",
+        "siematic kitchen dubai",
+        "is 5000 aed enough in dubai",
+        "is 500 aed enough in dubai",
+        "is 6000 aed enough in dubai"
+      ],
+      "error": null,
+      "brand_slug": "siematic",
+      "brand_name": "SieMatic",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Scavolini dubai",
+      "status": 200,
+      "suggestions": [
+        "scavolini dubai",
+        "scavolini store dubai",
+        "scavolini store dubai photos",
+        "scavolini kitchen dubai",
+        "why is dubai so dangerous",
+        "is dubai falling apart",
+        "is dubai a bad country",
+        "is dubai poor"
+      ],
+      "error": null,
+      "brand_slug": "scavolini",
+      "brand_name": "Scavolini",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Poggenpohl dubai",
+      "status": 200,
+      "suggestions": [
+        "poggenpohl dubai",
+        "poggenpohl dubai photos",
+        "poggenpohl kitchen dubai",
+        "dubai activities price list"
+      ],
+      "error": null,
+      "brand_slug": "poggenpohl",
+      "brand_name": "Poggenpohl",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Arclinea dubai",
+      "status": 200,
+      "suggestions": [
+        "arclinea dubai",
+        "arclinea kitchen dubai",
+        "arcadia school dubai fees"
+      ],
+      "error": null,
+      "brand_slug": "arclinea",
+      "brand_name": "Arclinea",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Dada dubai",
+      "status": 200,
+      "suggestions": [
+        "dada dubai",
+        "dubai dada biryani",
+        "nader dada dubai",
+        "amin dada dubai",
+        "dadabhai dubai",
+        "du telecom dubai salary",
+        "dubai currency rate in dubai"
+      ],
+      "error": null,
+      "brand_slug": "dada",
+      "brand_name": "Dada",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Ernestomeda dubai",
+      "status": 200,
+      "suggestions": [
+        "ernestomeda dubai"
+      ],
+      "error": null,
+      "brand_slug": "ernestomeda",
+      "brand_name": "Ernestomeda",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Pedini dubai",
+      "status": 200,
+      "suggestions": [
+        "pedini dubai",
+        "pedini kitchen dubai",
+        "dubai aed rate",
+        "can international students work in dubai",
+        "affordable international schools in dubai",
+        "fintech courses in dubai",
+        "dubai aed to pounds"
+      ],
+      "error": null,
+      "brand_slug": "pedini",
+      "brand_name": "Pedini",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Vibia dubai",
+      "status": 200,
+      "suggestions": [
+        "vibia dubai",
+        "vibia lighting dubai",
+        "dubai famous market",
+        "browz dubai price list"
+      ],
+      "error": null,
+      "brand_slug": "vibia",
+      "brand_name": "Vibia",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Delta Light dubai",
+      "status": 200,
+      "suggestions": [
+        "delta light dubai",
+        "delta lighting design dubai",
+        "delta lighting solutions dubai",
+        "delta light price list",
+        "delta light price",
+        "delta economy light baggage allowance",
+        "what is economy light on delta",
+        "does delta fly to dubai"
+      ],
+      "error": null,
+      "brand_slug": "delta-light",
+      "brand_name": "Delta Light",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "iGuzzini dubai",
+      "status": 200,
+      "suggestions": [
+        "iguzzini dubai",
+        "iguzzini lighting dubai"
+      ],
+      "error": null,
+      "brand_slug": "iguzzini",
+      "brand_name": "iGuzzini",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Foscarini dubai",
+      "status": 200,
+      "suggestions": [
+        "foscarini dubai",
+        "art director salary in dubai"
+      ],
+      "error": null,
+      "brand_slug": "foscarini",
+      "brand_name": "Foscarini",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Bocci dubai",
+      "status": 200,
+      "suggestions": [
+        "bocci dubai",
+        "bolci dubai chocolate",
+        "bocci meaning"
+      ],
+      "error": null,
+      "brand_slug": "bocci",
+      "brand_name": "Bocci",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Lasvit dubai",
+      "status": 200,
+      "suggestions": [
+        "lasvit dubai",
+        "lasvit dubai opera",
+        "lasvit dubai design week",
+        "lasvit dubai metro",
+        "buddha bar dubai age limit"
+      ],
+      "error": null,
+      "brand_slug": "lasvit",
+      "brand_name": "Lasvit",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Tom Dixon dubai",
+      "status": 200,
+      "suggestions": [
+        "tom dixon dubai",
+        "tom dixon lighting dubai",
+        "ian thomas dixon dubai"
+      ],
+      "error": null,
+      "brand_slug": "tom-dixon",
+      "brand_name": "Tom Dixon",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Preciosa dubai",
+      "status": 200,
+      "suggestions": [
+        "preciosa dubai",
+        "preciosa lighting dubai",
+        "preciosa crystals dubai"
+      ],
+      "error": null,
+      "brand_slug": "preciosa",
+      "brand_name": "Preciosa",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Louis Poulsen dubai",
+      "status": 200,
+      "suggestions": [
+        "louis poulsen dubai",
+        "louis poulsen lamp dubai"
+      ],
+      "error": null,
+      "brand_slug": "louis-poulsen",
+      "brand_name": "Louis Poulsen",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Davide Groppi dubai",
+      "status": 200,
+      "suggestions": [
+        "davide groppi dubai",
+        "davide groppi origine"
+      ],
+      "error": null,
+      "brand_slug": "davide-groppi",
+      "brand_name": "Davide Groppi",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Grohe dubai",
+      "status": 200,
+      "suggestions": [
+        "grohe dubai",
+        "grohe dubai showroom",
+        "grohe dubai office",
+        "grohe dubai online",
+        "grohe dubai office photos",
+        "grohe dubai supplier",
+        "grohe dubai price list",
+        "grohe dubai location",
+        "grohe dubai careers",
+        "grohe dubai office reviews"
+      ],
+      "error": null,
+      "brand_slug": "grohe",
+      "brand_name": "Grohe",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Hansgrohe dubai",
+      "status": 200,
+      "suggestions": [
+        "hansgrohe dubai",
+        "hansgrohe dubai showroom",
+        "hansgrohe dubai contact number",
+        "hansgrohe dubai dealer",
+        "hansgrohe dubai supplier",
+        "hansgrohe dubai office",
+        "axor hansgrohe dubai",
+        "hansgrohe shop dubai",
+        "hansgrohe shower dubai"
+      ],
+      "error": null,
+      "brand_slug": "hansgrohe",
+      "brand_name": "Hansgrohe",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Fantini dubai",
+      "status": 200,
+      "suggestions": [
+        "fantini dubai",
+        "fantini restaurant dubai",
+        "fantini price list"
+      ],
+      "error": null,
+      "brand_slug": "fantini",
+      "brand_name": "Fantini",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "VOLA dubai",
+      "status": 200,
+      "suggestions": [
+        "vola dubai",
+        "vola bucuresti dubai",
+        "si vola dubai",
+        "vola bilete dubai",
+        "vola tourism dubai",
+        "fly dubai vola",
+        "vape cost in dubai",
+        "is vpn legal in dubai",
+        "vodka price in dubai",
+        "why is alcohol so expensive in dubai"
+      ],
+      "error": null,
+      "brand_slug": "vola",
+      "brand_name": "VOLA",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Kohler dubai",
+      "status": 200,
+      "suggestions": [
+        "kohler dubai",
+        "kohler dubai showroom",
+        "kohler dubai design week",
+        "kohler dubai careers",
+        "kohler dubai office",
+        "kohler dubai price list",
+        "kohler dubai toilet",
+        "kohler dubai contact number",
+        "kohler dubai sheikh zayed road",
+        "kohler generator dubai"
+      ],
+      "error": null,
+      "brand_slug": "kohler",
+      "brand_name": "Kohler",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "THG Paris dubai",
+      "status": 200,
+      "suggestions": [
+        "thg paris dubai",
+        "thg paris atelier dubai",
+        "thg paris price list",
+        "dubai paris time",
+        "paris and dubai which is more beautiful"
+      ],
+      "error": null,
+      "brand_slug": "thg-paris",
+      "brand_name": "THG Paris",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Duravit dubai",
+      "status": 200,
+      "suggestions": [
+        "duravit dubai",
+        "duravit dubai showroom",
+        "duravit supplier dubai",
+        "duravit toilet dubai",
+        "duravit middle east dubai",
+        "duravit middle east dubai photos",
+        "duravit toilet seat dubai",
+        "duravit dealer in dubai"
+      ],
+      "error": null,
+      "brand_slug": "duravit",
+      "brand_name": "Duravit",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Villeroy & Boch dubai",
+      "status": 200,
+      "suggestions": [
+        "villeroy & boch dubai",
+        "villeroy & boch dubai outlet mall",
+        "villeroy & boch dubai mall",
+        "villeroy & boch dubai outlet mall photos",
+        "villeroy boch dubai hills mall",
+        "villeroy boch dubai outlet",
+        "villeroy & boch dubai online",
+        "villeroy & boch the dubai mall photos",
+        "villeroy and boch dubai hills",
+        "villeroy and boch dubai outlet mall reviews"
+      ],
+      "error": null,
+      "brand_slug": "villeroy-boch",
+      "brand_name": "Villeroy & Boch",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Agape dubai",
+      "status": 200,
+      "suggestions": [
+        "agape dubai",
+        "4 kinds of love agape",
+        "what is agape"
+      ],
+      "error": null,
+      "brand_slug": "agape",
+      "brand_name": "Agape",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Antoniolupi dubai",
+      "status": 200,
+      "suggestions": [
+        "antoniolupi dubai"
+      ],
+      "error": null,
+      "brand_slug": "antoniolupi",
+      "brand_name": "Antoniolupi",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "CEA Design dubai",
+      "status": 200,
+      "suggestions": [
+        "ceadesign dubai",
+        "cad designer salary in dubai",
+        "design schools in dubai",
+        "dubai design district contact number"
+      ],
+      "error": null,
+      "brand_slug": "cea-design",
+      "brand_name": "CEA Design",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Salice dubai",
+      "status": 200,
+      "suggestions": [
+        "salice dubai",
+        "salice hinges dubai",
+        "salice paolo dubai"
+      ],
+      "error": null,
+      "brand_slug": "salice",
+      "brand_name": "Salice",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "FGV dubai",
+      "status": 200,
+      "suggestions": [
+        "fgv dubai",
+        "fgv hinges dubai",
+        "fgv full form",
+        "fgv means",
+        "fgv contact number",
+        "fgv address"
+      ],
+      "error": null,
+      "brand_slug": "fgv",
+      "brand_name": "FGV",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Kesseböhmer dubai",
+      "status": 200,
+      "suggestions": [
+        "kessebohmer dubai"
+      ],
+      "error": null,
+      "brand_slug": "kessebohmer",
+      "brand_name": "Kesseböhmer",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Vauth-Sagel dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "vauth-sagel",
+      "brand_name": "Vauth-Sagel",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Sugatsune dubai",
+      "status": 200,
+      "suggestions": [
+        "sugatsune dubai"
+      ],
+      "error": null,
+      "brand_slug": "sugatsune",
+      "brand_name": "Sugatsune",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Dekton dubai",
+      "status": 200,
+      "suggestions": [
+        "dekton dubai",
+        "dekton dubai gold",
+        "dekton supplier dubai",
+        "dekton stone dubai",
+        "cosentino dekton dubai",
+        "is dekton expensive",
+        "is dekton any good",
+        "is dekton expensive uk"
+      ],
+      "error": null,
+      "brand_slug": "dekton",
+      "brand_name": "Dekton",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Silestone dubai",
+      "status": 200,
+      "suggestions": [
+        "silestone dubai",
+        "silestone supplier in dubai",
+        "is silestone a good brand",
+        "is silestone expensive",
+        "is silestone good quality"
+      ],
+      "error": null,
+      "brand_slug": "silestone",
+      "brand_name": "Silestone",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Neolith dubai",
+      "status": 200,
+      "suggestions": [
+        "neolith dubai",
+        "neolith stone dubai",
+        "encimera neolith dubai",
+        "neolith stone near me"
+      ],
+      "error": null,
+      "brand_slug": "neolith",
+      "brand_name": "Neolith",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Caesarstone dubai",
+      "status": 200,
+      "suggestions": [
+        "caesarstone dubai",
+        "is caesarstone expensive",
+        "caesarstone locations",
+        "caesarstone cost"
+      ],
+      "error": null,
+      "brand_slug": "caesarstone",
+      "brand_name": "Caesarstone",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "SapienStone dubai",
+      "status": 200,
+      "suggestions": [
+        "sapienstone dubai",
+        "cheapest gems school in dubai"
+      ],
+      "error": null,
+      "brand_slug": "sapienstone",
+      "brand_name": "SapienStone",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Lapitec dubai",
+      "status": 200,
+      "suggestions": [
+        "lapitec dubai",
+        "how much is dubai stone"
+      ],
+      "error": null,
+      "brand_slug": "lapitec",
+      "brand_name": "Lapitec",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Technistone dubai",
+      "status": 200,
+      "suggestions": [
+        "technistone dubai",
+        "dubai theatre list",
+        "visit dubai contact",
+        "biggest screen in dubai"
+      ],
+      "error": null,
+      "brand_slug": "technistone",
+      "brand_name": "Technistone",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Bentley Home dubai",
+      "status": 200,
+      "suggestions": [
+        "bentley home dubai",
+        "bentley home dubai mall",
+        "bentley house dubai",
+        "bentley home villas dubai",
+        "bentley dubai careers",
+        "bentley in dubai price"
+      ],
+      "error": null,
+      "brand_slug": "bentley-home",
+      "brand_name": "Bentley Home",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Visionnaire dubai",
+      "status": 200,
+      "suggestions": [
+        "visionnaire dubai",
+        "visionnaire furniture dubai",
+        "visionnaire showroom dubai",
+        "visionnaire home philosophy dubai",
+        "visionnaire home philosophy dubai photos",
+        "visa dubai berapa"
+      ],
+      "error": null,
+      "brand_slug": "visionnaire",
+      "brand_name": "Visionnaire",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Roberto Cavalli Home Interiors dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "roberto-cavalli-home",
+      "brand_name": "Roberto Cavalli Home Interiors",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Versace Home dubai",
+      "status": 200,
+      "suggestions": [
+        "versace home dubai",
+        "versace home dubai mall",
+        "versace home dubai mall zabeel",
+        "versace home dubai photos",
+        "versace house dubai",
+        "versace hotels in the world"
+      ],
+      "error": null,
+      "brand_slug": "versace-home",
+      "brand_name": "Versace Home",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Dolce&Gabbana Casa dubai",
+      "status": 200,
+      "suggestions": [
+        "dolce gabbana casa dubai",
+        "casa dolce phone number",
+        "casa mia dubai menu",
+        "perfume dubai vs original",
+        "perfumes to buy in dubai"
+      ],
+      "error": null,
+      "brand_slug": "dolce-gabbana-casa",
+      "brand_name": "Dolce&Gabbana Casa",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Henge dubai",
+      "status": 200,
+      "suggestions": [
+        "henge dubai",
+        "henge dubai photos",
+        "henge dubai reviews",
+        "henge furniture dubai",
+        "how many skyscrapers in dubai"
+      ],
+      "error": null,
+      "brand_slug": "henge",
+      "brand_name": "Henge",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Boca do Lobo dubai",
+      "status": 200,
+      "suggestions": [
+        "boca do lobo dubai",
+        "boca do lobo dubai beach club",
+        "boca do lobo showroom dubai",
+        "boca do lobo furniture dubai"
+      ],
+      "error": null,
+      "brand_slug": "boca-do-lobo",
+      "brand_name": "Boca do Lobo",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Turri dubai",
+      "status": 200,
+      "suggestions": [
+        "turri dubai",
+        "turri vive dubai",
+        "turri furniture dubai",
+        "alberto turri dubai",
+        "close country to dubai"
+      ],
+      "error": null,
+      "brand_slug": "turri",
+      "brand_name": "Turri",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Longhi dubai",
+      "status": 200,
+      "suggestions": [
+        "longhi dubai",
+        "de longhi dubai mall",
+        "de'longhi customer care"
+      ],
+      "error": null,
+      "brand_slug": "longhi",
+      "brand_name": "Longhi",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Rugiano dubai",
+      "status": 200,
+      "suggestions": [
+        "rugiano dubai",
+        "rugiano furniture dubai",
+        "ist dubai teuer"
+      ],
+      "error": null,
+      "brand_slug": "rugiano",
+      "brand_name": "Rugiano",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Poltrona Frau dubai",
+      "status": 200,
+      "suggestions": [
+        "poltrona frau dubai",
+        "poltrona frau dubai showroom",
+        "poltrona frau dubai mall",
+        "poltrona frau furniture dubai",
+        "poltrona frau contact",
+        "anti-fraud meaning"
+      ],
+      "error": null,
+      "brand_slug": "poltrona-frau",
+      "brand_name": "Poltrona Frau",
+      "category": "designer-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Edra dubai",
+      "status": 200,
+      "suggestions": [
+        "edra dubai",
+        "edra furniture dubai",
+        "edra sofa dubai",
+        "ded dubai timings",
+        "emirates driving school dubai timing"
+      ],
+      "error": null,
+      "brand_slug": "edra",
+      "brand_name": "Edra",
+      "category": "designer-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Roche Bobois dubai",
+      "status": 200,
+      "suggestions": [
+        "roche bobois dubai",
+        "roche bobois dubai reviews",
+        "roche bobois dubai photos",
+        "roche bobois dubai showroom",
+        "roche bobois dubai price",
+        "roche bobois dubai owner",
+        "roche bobois furniture dubai",
+        "roche bobois sofa dubai",
+        "products offered by roche bobois dubai"
+      ],
+      "error": null,
+      "brand_slug": "roche-bobois",
+      "brand_name": "Roche Bobois",
+      "category": "designer-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Cappellini dubai",
+      "status": 200,
+      "suggestions": [
+        "cappellini dubai",
+        "can you buy fakes in dubai"
+      ],
+      "error": null,
+      "brand_slug": "cappellini",
+      "brand_name": "Cappellini",
+      "category": "designer-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Knoll dubai",
+      "status": 200,
+      "suggestions": [
+        "knoll dubai",
+        "miller knoll dubai",
+        "walter knoll dubai",
+        "knoll furniture dubai",
+        "knolldoll dubai",
+        "ivana knoll dubai",
+        "beatriz knoll dubai",
+        "dubai famous area"
+      ],
+      "error": null,
+      "brand_slug": "knoll",
+      "brand_name": "Knoll",
+      "category": "designer-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Vitra dubai",
+      "status": 200,
+      "suggestions": [
+        "vitra dubai",
+        "vitra dubai showroom",
+        "vitra dubai design district",
+        "vitra dubai office",
+        "vitra dubai black",
+        "vitra furniture dubai",
+        "vitra chair dubai",
+        "vitra tiles dubai",
+        "vitra bathrooms dubai showroom",
+        "vitra sanitary dubai"
+      ],
+      "error": null,
+      "brand_slug": "vitra",
+      "brand_name": "Vitra",
+      "category": "designer-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Walter Knoll dubai",
+      "status": 200,
+      "suggestions": [
+        "walter knoll dubai"
+      ],
+      "error": null,
+      "brand_slug": "walter-knoll",
+      "brand_name": "Walter Knoll",
+      "category": "designer-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Ligne Roset dubai",
+      "status": 200,
+      "suggestions": [
+        "ligne roset dubai",
+        "ligne roset dubai showroom",
+        "ligne roset dubai green",
+        "ligne roset togo dubai green",
+        "ligne roset togo dubai"
+      ],
+      "error": null,
+      "brand_slug": "ligne-roset",
+      "brand_name": "Ligne Roset",
+      "category": "designer-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Lema dubai",
+      "status": 200,
+      "suggestions": [
+        "lema dubai",
+        "lema clinic dubai",
+        "lema furniture dubai",
+        "lema de dubai",
+        "life expectancy in dubai",
+        "close country to dubai",
+        "lagos to dubai how many hours"
+      ],
+      "error": null,
+      "brand_slug": "lema",
+      "brand_name": "Lema",
+      "category": "dressing-systems"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "MisuraEmme dubai",
+      "status": 200,
+      "suggestions": [
+        "misuraemme dubai"
+      ],
+      "error": null,
+      "brand_slug": "misuraemme",
+      "brand_name": "MisuraEmme",
+      "category": "dressing-systems"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Pianca dubai",
+      "status": 200,
+      "suggestions": [
+        "pianca dubai",
+        "dubai phone stores"
+      ],
+      "error": null,
+      "brand_slug": "pianca",
+      "brand_name": "Pianca",
+      "category": "dressing-systems"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Miele dubai",
+      "status": 200,
+      "suggestions": [
+        "miele dubai",
+        "miele dubai careers",
+        "miele dubai photos",
+        "miele dubai office",
+        "miele dubai showroom",
+        "miele dubai reviews",
+        "miele dubai cars",
+        "miele dubai mall",
+        "miele dubai service center",
+        "miele dubai contact number"
+      ],
+      "error": null,
+      "brand_slug": "miele",
+      "brand_name": "Miele",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Sub-Zero dubai",
+      "status": 200,
+      "suggestions": [
+        "sub zero dubai",
+        "sub zero dubai chocolate",
+        "absolute zero dubai",
+        "below zero dubai",
+        "absolute zero dubai menu",
+        "absolute zero dubai reviews",
+        "sub zero fridge dubai",
+        "sub zero wolf dubai",
+        "sub zero motorsports dubai",
+        "sub zero codes"
+      ],
+      "error": null,
+      "brand_slug": "sub-zero",
+      "brand_name": "Sub-Zero",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Wolf dubai",
+      "status": 200,
+      "suggestions": [
+        "wolf dubai",
+        "wolf dubai mall",
+        "squat wolf dubai",
+        "wolf of dubai youtube",
+        "squat wolf dubai mall",
+        "wolf spider dubai",
+        "wolf of dubai bmnr",
+        "wolf kids dubai",
+        "wolf cut dubai",
+        "wolf of dubai reviews"
+      ],
+      "error": null,
+      "brand_slug": "wolf",
+      "brand_name": "Wolf",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "V-ZUG dubai",
+      "status": 200,
+      "suggestions": [
+        "v zug dubai",
+        "zug vs dubai",
+        "v zug contact number",
+        "v zug price",
+        "is v-zug a good brand"
+      ],
+      "error": null,
+      "brand_slug": "v-zug",
+      "brand_name": "V-ZUG",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Smeg dubai",
+      "status": 200,
+      "suggestions": [
+        "smeg dubai",
+        "smeg dubai mall",
+        "smeg dubai online",
+        "smeg dubai price",
+        "smeg dubai hills mall",
+        "smeg dubai sale",
+        "smeg dubai hills",
+        "smeg dubai shop",
+        "smeg dubai fridge",
+        "smeg dubai coffee machine"
+      ],
+      "error": null,
+      "brand_slug": "smeg",
+      "brand_name": "Smeg",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Liebherr dubai",
+      "status": 200,
+      "suggestions": [
+        "liebherr dubai",
+        "liebherr dubai careers",
+        "liebherr dubai office",
+        "liebherr dubai fridge",
+        "liebherr dubai jobs",
+        "liebherr aerospace dubai",
+        "liebherr group dubai",
+        "liebherr appliances dubai",
+        "liebherr crane dubai",
+        "liebherr service center dubai"
+      ],
+      "error": null,
+      "brand_slug": "liebherr",
+      "brand_name": "Liebherr",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Siemens dubai",
+      "status": 200,
+      "suggestions": [
+        "siemens dubai",
+        "siemens dubai careers",
+        "siemens dubai office",
+        "siemens dubai jobs",
+        "siemens dubai contact number",
+        "siemens dubai service center",
+        "siemens dubai expo office",
+        "siemens dubai internship",
+        "siemens dubai head office",
+        "siemens dubai office address"
+      ],
+      "error": null,
+      "brand_slug": "siemens",
+      "brand_name": "Siemens",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Bosch dubai",
+      "status": 200,
+      "suggestions": [
+        "bosch dubai",
+        "bosch dubai office",
+        "bosch dubai careers",
+        "bosch dubai hills mall",
+        "bosch dubai contact number",
+        "bosch dubai jobs",
+        "bosch dubai service center",
+        "bosch dubai mall",
+        "bosch dubai customer service",
+        "bosch dubai showroom"
+      ],
+      "error": null,
+      "brand_slug": "bosch",
+      "brand_name": "Bosch",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Fisher & Paykel dubai",
+      "status": 200,
+      "suggestions": [
+        "fisher paykel dubai",
+        "fisher paykel service center dubai",
+        "fisher and paykel fridge dubai",
+        "fisher and paykel.healthcare dubai"
+      ],
+      "error": null,
+      "brand_slug": "fisher-paykel",
+      "brand_name": "Fisher & Paykel",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Florim dubai",
+      "status": 200,
+      "suggestions": [
+        "florim dubai",
+        "florim tiles dubai"
+      ],
+      "error": null,
+      "brand_slug": "florim",
+      "brand_name": "Florim",
+      "category": "tiles-porcelain"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Atlas Concorde dubai",
+      "status": 200,
+      "suggestions": [
+        "atlas concorde dubai",
+        "atlas concorde studio dubai",
+        "atlas concorde tiles dubai",
+        "atlas concorde studio dubai photos",
+        "atlas concorde italy address"
+      ],
+      "error": null,
+      "brand_slug": "atlas-concorde",
+      "brand_name": "Atlas Concorde",
+      "category": "tiles-porcelain"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Porcelanosa dubai",
+      "status": 200,
+      "suggestions": [
+        "porcelanosa dubai",
+        "porcelanosa dubai white",
+        "porcelanosa dubai bronze",
+        "dubai silver porcelanosa",
+        "porcelanosa dubai design district",
+        "porcelanosa dubai showroom",
+        "porcelanosa dubai white tiles",
+        "porcelanosa dubai tile",
+        "porcelanosa dubai gold",
+        "porcelanosa associate dubai"
+      ],
+      "error": null,
+      "brand_slug": "porcelanosa",
+      "brand_name": "Porcelanosa",
+      "category": "tiles-porcelain"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Marazzi dubai",
+      "status": 200,
+      "suggestions": [
+        "marazzi dubai",
+        "marazzi tiles dubai",
+        "marazzi showroom dubai",
+        "marazzi showroom dubai photos",
+        "marazzi group dubai",
+        "kerama marazzi dubai"
+      ],
+      "error": null,
+      "brand_slug": "marazzi",
+      "brand_name": "Marazzi",
+      "category": "tiles-porcelain"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Laminam dubai",
+      "status": 200,
+      "suggestions": [
+        "laminam dubai",
+        "laminam dubai gold",
+        "laminam tiles dubai",
+        "laminam marmo dubai gold",
+        "laminam supplier dubai",
+        "laminam marmo dubai",
+        "al diyafah school dubai fees",
+        "dubai water canal ticket price"
+      ],
+      "error": null,
+      "brand_slug": "laminam",
+      "brand_name": "Laminam",
+      "category": "tiles-porcelain"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Mirage dubai",
+      "status": 200,
+      "suggestions": [
+        "mirage dubai",
+        "mirage dubai company",
+        "mirage dubai office",
+        "mirage dubai careers",
+        "mirage dubai hotel",
+        "mirage dubai resort",
+        "mirage dubai centara",
+        "mirage dubai design district",
+        "mirage dubai mall",
+        "mirage dubai photos"
+      ],
+      "error": null,
+      "brand_slug": "mirage",
+      "brand_name": "Mirage",
+      "category": "tiles-porcelain"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Mutina dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "mutina",
+      "brand_name": "Mutina",
+      "category": "tiles-porcelain"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Fiandre dubai",
+      "status": 200,
+      "suggestions": [
+        "fiandre dubai",
+        "graniti fiandre dubai"
+      ],
+      "error": null,
+      "brand_slug": "fiandre",
+      "brand_name": "Fiandre",
+      "category": "tiles-porcelain"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Refin dubai",
+      "status": 200,
+      "suggestions": [
+        "refinance dubai",
+        "refineries in uae",
+        "largest gold refinery in dubai"
+      ],
+      "error": null,
+      "brand_slug": "refin",
+      "brand_name": "Refin",
+      "category": "tiles-porcelain"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "RAK Ceramics dubai",
+      "status": 200,
+      "suggestions": [
+        "rak ceramics dubai",
+        "rak ceramics dubai sheikh zayed road",
+        "rak ceramics dubai job vacancy",
+        "rak ceramics dubai showroom",
+        "rak ceramics dubai contact number",
+        "rak ceramics dubai office",
+        "rak ceramics dubai careers",
+        "rak ceramics dubai job vacancy salary",
+        "rak ceramics dubai hills mall",
+        "rak ceramics dubai salary"
+      ],
+      "error": null,
+      "brand_slug": "rak-ceramics",
+      "brand_name": "RAK Ceramics",
+      "category": "tiles-porcelain"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Listone Giordano dubai",
+      "status": 200,
+      "suggestions": [
+        "listone giordano dubai",
+        "giordano discount code uae",
+        "giordano coupon code uae",
+        "giordano promo code uae"
+      ],
+      "error": null,
+      "brand_slug": "listone-giordano",
+      "brand_name": "Listone Giordano",
+      "category": "parquet-flooring"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Bauwerk dubai",
+      "status": 200,
+      "suggestions": [
+        "bauwerk dubai",
+        "bauwerk paint dubai",
+        "bauwerk limewash dubai",
+        "höchstes bauwerk dubai",
+        "hardest school in uae"
+      ],
+      "error": null,
+      "brand_slug": "bauwerk",
+      "brand_name": "Bauwerk",
+      "category": "parquet-flooring"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "mafi dubai",
+      "status": 200,
+      "suggestions": [
+        "mafi mall dubai",
+        "mafi mushkil dubai",
+        "mai dubai price",
+        "mai dubai salary",
+        "dangers of dubai",
+        "emirati schools in dubai"
+      ],
+      "error": null,
+      "brand_slug": "mafi",
+      "brand_name": "mafi",
+      "category": "parquet-flooring"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Kährs dubai",
+      "status": 200,
+      "suggestions": [
+        "kahrs dubai",
+        "kahrs flooring dubai"
+      ],
+      "error": null,
+      "brand_slug": "kahrs",
+      "brand_name": "Kährs",
+      "category": "parquet-flooring"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "BOEN dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "boen",
+      "brand_name": "BOEN",
+      "category": "parquet-flooring"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Berti dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "berti",
+      "brand_name": "Berti",
+      "category": "parquet-flooring"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "CP Parquet dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "cp-parquet",
+      "brand_name": "CP Parquet",
+      "category": "parquet-flooring"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Tarkett dubai",
+      "status": 200,
+      "suggestions": [
+        "tarkett dubai",
+        "tarkett dubai office",
+        "tarkett flooring dubai",
+        "tarkett middle east dubai",
+        "what is tarkett flooring",
+        "tarkett locations",
+        "is tarkett laminate flooring good"
+      ],
+      "error": null,
+      "brand_slug": "tarkett",
+      "brand_name": "Tarkett",
+      "category": "parquet-flooring"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Lualdi dubai",
+      "status": 200,
+      "suggestions": [
+        "lualdi dubai",
+        "lualdi doors dubai"
+      ],
+      "error": null,
+      "brand_slug": "lualdi",
+      "brand_name": "Lualdi",
+      "category": "doors-partitions"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Barausse dubai",
+      "status": 200,
+      "suggestions": [
+        "barausse dubai",
+        "barausse doors dubai",
+        "what happened to uae exchange in dubai"
+      ],
+      "error": null,
+      "brand_slug": "barausse",
+      "brand_name": "Barausse",
+      "category": "doors-partitions"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Garofoli dubai",
+      "status": 200,
+      "suggestions": [
+        "garofoli dubai",
+        "daniel garofoli dubai",
+        "daniel garofoli dubai immobilien",
+        "garofoli immobilien dubai"
+      ],
+      "error": null,
+      "brand_slug": "garofoli",
+      "brand_name": "Garofoli",
+      "category": "doors-partitions"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "ADL dubai",
+      "status": 200,
+      "suggestions": [
+        "adl dubai",
+        "adl dubai mall",
+        "adl dubai online",
+        "adl dubai marina mall",
+        "adl dubai office",
+        "adl dubai mall photos",
+        "adl dubai hills mall",
+        "adl dubai mall reviews",
+        "adl dubai hills",
+        "adl dubai festival city mall"
+      ],
+      "error": null,
+      "brand_slug": "adl",
+      "brand_name": "ADL",
+      "category": "doors-partitions"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Eclisse dubai",
+      "status": 200,
+      "suggestions": [
+        "eclipse dubai",
+        "special gas price in uae",
+        "expensive cars abandoned in dubai"
+      ],
+      "error": null,
+      "brand_slug": "eclisse",
+      "brand_name": "Eclisse",
+      "category": "doors-partitions"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Scrigno dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "scrigno",
+      "brand_name": "Scrigno",
+      "category": "doors-partitions"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Olivari dubai",
+      "status": 200,
+      "suggestions": [
+        "olivari dubai",
+        "olivari handles dubai",
+        "olivari door handles dubai",
+        "difference between uae and dubai",
+        "cheapest ib school in dubai"
+      ],
+      "error": null,
+      "brand_slug": "olivari",
+      "brand_name": "Olivari",
+      "category": "door-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "FSB dubai",
+      "status": 200,
+      "suggestions": [
+        "fsb dubai",
+        "does the fsb still exist",
+        "fsb what is it",
+        "fsb locations"
+      ],
+      "error": null,
+      "brand_slug": "fsb",
+      "brand_name": "FSB",
+      "category": "door-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Colombo Design dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "colombo-design",
+      "brand_name": "Colombo Design",
+      "category": "door-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Valli dubai",
+      "status": 200,
+      "suggestions": [
+        "valli dubai",
+        "osman valli dubai",
+        "giambattista valli dubai",
+        "massimiliano valli dubai",
+        "gioia valli dubai",
+        "value of dubai",
+        "difference between uae and dubai"
+      ],
+      "error": null,
+      "brand_slug": "valli",
+      "brand_name": "Valli",
+      "category": "door-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "d line dubai",
+      "status": 200,
+      "suggestions": [
+        "d'line dubai",
+        "nike d'line watch dubai",
+        "dp world dubai address",
+        "dp world dubai contact number",
+        "du contact dubai",
+        "du dubai contact number"
+      ],
+      "error": null,
+      "brand_slug": "d-line",
+      "brand_name": "d line",
+      "category": "door-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "ASSA ABLOY dubai",
+      "status": 200,
+      "suggestions": [
+        "assa abloy dubai",
+        "assa abloy dubai office",
+        "assa abloy dubai careers",
+        "assa abloy dubai contact number",
+        "assa abloy dubai jobs",
+        "assa abloy dubai address",
+        "assa abloy dubai linkedin",
+        "assa abloy group dubai",
+        "assa abloy bur dubai",
+        "assa abloy doors dubai"
+      ],
+      "error": null,
+      "brand_slug": "assa-abloy",
+      "brand_name": "ASSA ABLOY",
+      "category": "door-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "dormakaba dubai",
+      "status": 200,
+      "suggestions": [
+        "dormakaba dubai",
+        "dormakaba dubai office",
+        "dormakaba dubai careers",
+        "dormakaba dubai contact number",
+        "dormakaba dubai jobs",
+        "dormakaba gulf fze dubai",
+        "dormakaba supplier in dubai"
+      ],
+      "error": null,
+      "brand_slug": "dormakaba",
+      "brand_name": "dormakaba",
+      "category": "door-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Schüco dubai",
+      "status": 200,
+      "suggestions": [
+        "schuco dubai",
+        "schueco dubai office",
+        "schuco windows dubai",
+        "schuco supplier dubai",
+        "schueco aluminium dubai",
+        "schueco showroom dubai",
+        "schuco middle east dubai"
+      ],
+      "error": null,
+      "brand_slug": "schuco",
+      "brand_name": "Schüco",
+      "category": "windows-facades"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Reynaers dubai",
+      "status": 200,
+      "suggestions": [
+        "reynaers dubai",
+        "reynaers aluminium dubai",
+        "reynaers middle east dubai"
+      ],
+      "error": null,
+      "brand_slug": "reynaers",
+      "brand_name": "Reynaers",
+      "category": "windows-facades"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Aluprof dubai",
+      "status": 200,
+      "suggestions": [
+        "aluprof dubai",
+        "difference between uae and dubai"
+      ],
+      "error": null,
+      "brand_slug": "aluprof",
+      "brand_name": "Aluprof",
+      "category": "windows-facades"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Technal dubai",
+      "status": 200,
+      "suggestions": [
+        "technal dubai",
+        "technical dubai",
+        "technical dubai company",
+        "technal showroom dubai",
+        "can i get work in dubai"
+      ],
+      "error": null,
+      "brand_slug": "technal",
+      "brand_name": "Technal",
+      "category": "windows-facades"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Cortizo dubai",
+      "status": 200,
+      "suggestions": [
+        "cortizo dubai",
+        "cortizo windows dubai",
+        "dubai sona rate",
+        "is xiaomi available in dubai",
+        "dubai prosecution contact number"
+      ],
+      "error": null,
+      "brand_slug": "cortizo",
+      "brand_name": "Cortizo",
+      "category": "windows-facades"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Jansen dubai",
+      "status": 200,
+      "suggestions": [
+        "janssen dubai",
+        "jansen harris dubai",
+        "jansen furniture dubai",
+        "rita jansen dubai",
+        "monifa jansen dubai",
+        "john jansen dubai",
+        "andrea jansen dubai",
+        "helena jansen dubai",
+        "theo jansen dubai",
+        "dr andrea jansen dubai"
+      ],
+      "error": null,
+      "brand_slug": "jansen",
+      "brand_name": "Jansen",
+      "category": "windows-facades"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Sky-Frame dubai",
+      "status": 200,
+      "suggestions": [
+        "sky frame dubai",
+        "sky deck dubai frame",
+        "sky walk dubai frame",
+        "sky deck access dubai frame"
+      ],
+      "error": null,
+      "brand_slug": "sky-frame",
+      "brand_name": "Sky-Frame",
+      "category": "windows-facades"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Vitrocsa dubai",
+      "status": 200,
+      "suggestions": [
+        "vitrocsa dubai",
+        "is it safe to walk around dubai",
+        "dental clinics in jumeirah dubai"
+      ],
+      "error": null,
+      "brand_slug": "vitrocsa",
+      "brand_name": "Vitrocsa",
+      "category": "windows-facades"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Kettal dubai",
+      "status": 200,
+      "suggestions": [
+        "kettal dubai",
+        "kettal dubai showroom",
+        "kettal dubai showroom photos",
+        "kettal dubai office",
+        "kettal dubai location",
+        "kettal dubai contact",
+        "kettal showroom dubai location",
+        "kettal store dubai"
+      ],
+      "error": null,
+      "brand_slug": "kettal",
+      "brand_name": "Kettal",
+      "category": "outdoor-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "minimal windows dubai",
+      "status": 200,
+      "suggestions": [
+        "minimal window dubai",
+        "mini pc price in dubai",
+        "mini laptop price in dubai",
+        "minimum expenses in dubai",
+        "minimum cost of living in dubai"
+      ],
+      "error": null,
+      "brand_slug": "minimal-windows",
+      "brand_name": "minimal windows",
+      "category": "windows-facades"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Roda dubai",
+      "status": 200,
+      "suggestions": [
+        "roda dubai",
+        "roda dubai hotel",
+        "roda dubai marina",
+        "roda dubai carbon",
+        "dubai roda amwaj suites",
+        "dubai roda beach resort",
+        "dubai roda al murooj residences",
+        "dubai roda al murooj hotel",
+        "dubai roda amwaj",
+        "roda beach dubai"
+      ],
+      "error": null,
+      "brand_slug": "roda",
+      "brand_name": "Roda",
+      "category": "outdoor-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Tribù dubai",
+      "status": 200,
+      "suggestions": [
+        "tribu dubai",
+        "tribes dubai mall",
+        "tribu furniture dubai",
+        "restaurante tribu dubai"
+      ],
+      "error": null,
+      "brand_slug": "tribu",
+      "brand_name": "Tribù",
+      "category": "outdoor-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Dedon dubai",
+      "status": 200,
+      "suggestions": [
+        "dedon dubai",
+        "dedon furniture dubai",
+        "dedon outdoor furniture dubai",
+        "dewa dubai salary",
+        "ded means in dubai"
+      ],
+      "error": null,
+      "brand_slug": "dedon",
+      "brand_name": "Dedon",
+      "category": "outdoor-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Paola Lenti dubai",
+      "status": 200,
+      "suggestions": [
+        "paola lenti dubai"
+      ],
+      "error": null,
+      "brand_slug": "paola-lenti",
+      "brand_name": "Paola Lenti",
+      "category": "outdoor-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Talenti dubai",
+      "status": 200,
+      "suggestions": [
+        "talenti dubai",
+        "talenti dubai chocolate",
+        "talenti dubai chocolate ice cream",
+        "talenti dubai ice cream",
+        "talenti gelato dubai",
+        "talenti gelato dubai chocolate",
+        "talenti furniture dubai",
+        "talenti outdoor furniture dubai",
+        "is talenti healthy",
+        "why is talenti so expensive"
+      ],
+      "error": null,
+      "brand_slug": "talenti",
+      "brand_name": "Talenti",
+      "category": "outdoor-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Royal Botania dubai",
+      "status": 200,
+      "suggestions": [
+        "royal botania dubai"
+      ],
+      "error": null,
+      "brand_slug": "royal-botania",
+      "brand_name": "Royal Botania",
+      "category": "outdoor-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Ethimo dubai",
+      "status": 200,
+      "suggestions": [
+        "ethimo dubai",
+        "in dubai or at dubai which is correct",
+        "dubai accounting rules"
+      ],
+      "error": null,
+      "brand_slug": "ethimo",
+      "brand_name": "Ethimo",
+      "category": "outdoor-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Gandia Blasco dubai",
+      "status": 200,
+      "suggestions": [
+        "gandia blasco dubai",
+        "marhaba promo code dubai"
+      ],
+      "error": null,
+      "brand_slug": "gandia-blasco",
+      "brand_name": "Gandia Blasco",
+      "category": "outdoor-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Crestron dubai",
+      "status": 200,
+      "suggestions": [
+        "crestron dubai",
+        "crestron office dubai",
+        "crestron dealer dubai",
+        "crestron home automation dubai",
+        "crestron distributors in dubai"
+      ],
+      "error": null,
+      "brand_slug": "crestron",
+      "brand_name": "Crestron",
+      "category": "smart-home"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Control4 dubai",
+      "status": 200,
+      "suggestions": [
+        "control4 dubai",
+        "control4 not working",
+        "control4 contact",
+        "control4 contact number"
+      ],
+      "error": null,
+      "brand_slug": "control4",
+      "brand_name": "Control4",
+      "category": "smart-home"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Savant dubai",
+      "status": 200,
+      "suggestions": [
+        "savant dubai",
+        "savant dubai photos",
+        "savant dubai menu",
+        "savant dubai reviews",
+        "savant uptown dubai",
+        "savant 6 dubai",
+        "savant bar dubai",
+        "savant restaurant dubai",
+        "savant so uptown dubai",
+        "savant locations"
+      ],
+      "error": null,
+      "brand_slug": "savant",
+      "brand_name": "Savant",
+      "category": "smart-home"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Gira dubai",
+      "status": 200,
+      "suggestions": [
+        "dubai girl",
+        "gira sa dubai",
+        "grattacielo che gira dubai",
+        "hotel che gira dubai",
+        "west dubai gira",
+        "predio que gira dubai",
+        "ristorante che gira dubai",
+        "dubai tour cost",
+        "does dubai have a ghetto",
+        "difference between uae and dubai"
+      ],
+      "error": null,
+      "brand_slug": "gira",
+      "brand_name": "Gira",
+      "category": "smart-home"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "JUNG dubai",
+      "status": 200,
+      "suggestions": [
+        "jung dubai",
+        "jung switches dubai",
+        "jung kook dubai",
+        "jung saem mool dubai",
+        "jung hae in dubai",
+        "iran dubai jung",
+        "go youn jung dubai chocolate",
+        "jung home automation dubai",
+        "jung kwan jang dubai",
+        "ralf jung dubai"
+      ],
+      "error": null,
+      "brand_slug": "jung",
+      "brand_name": "JUNG",
+      "category": "smart-home"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Schneider Electric dubai",
+      "status": 200,
+      "suggestions": [
+        "schneider electric dubai",
+        "schneider electric dubai careers",
+        "schneider electric dubai office",
+        "schneider electric dubai distributor",
+        "schneider electric dubai address",
+        "schneider electric dubai salary",
+        "schneider electric dubai jobs",
+        "schneider electric dubai email address",
+        "schneider electric dubai contact",
+        "schneider electric in how many countries"
+      ],
+      "error": null,
+      "brand_slug": "schneider-electric",
+      "brand_name": "Schneider Electric",
+      "category": "electrical"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "ABB dubai",
+      "status": 200,
+      "suggestions": [
+        "abb dubai",
+        "abb dubai office",
+        "abb dubai careers",
+        "abb dubai company",
+        "abb dubai address",
+        "abb dubai salary",
+        "abb dubai jobs",
+        "abb dubai contact number",
+        "abb dubai al quoz",
+        "abb dubai burj khalifa"
+      ],
+      "error": null,
+      "brand_slug": "abb",
+      "brand_name": "ABB",
+      "category": "electrical"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Legrand dubai",
+      "status": 200,
+      "suggestions": [
+        "legrand dubai",
+        "legrand dubai contact number",
+        "legrand dubai supplier",
+        "legrand dubai careers",
+        "legrand dubai showroom",
+        "legrand socket dubai",
+        "legrand deira dubai",
+        "legrand snc fze dubai",
+        "legrand light switches dubai",
+        "legrand agent in dubai"
+      ],
+      "error": null,
+      "brand_slug": "legrand",
+      "brand_name": "Legrand",
+      "category": "electrical"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "BTicino dubai",
+      "status": 200,
+      "suggestions": [
+        "bticino dubai"
+      ],
+      "error": null,
+      "brand_slug": "bticino",
+      "brand_name": "BTicino",
+      "category": "electrical"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Daikin dubai",
+      "status": 200,
+      "suggestions": [
+        "daikin dubai",
+        "daikin dubai office",
+        "daikin dubai careers",
+        "daikin dubai contact number",
+        "daikin dubai ramen",
+        "daikin dubai jobs",
+        "daikin dubai mall",
+        "daikin dubai menu",
+        "daikin dubai salary",
+        "daikan dubai festival city"
+      ],
+      "error": null,
+      "brand_slug": "daikin",
+      "brand_name": "Daikin",
+      "category": "hvac"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Carrier dubai",
+      "status": 200,
+      "suggestions": [
+        "carrier dubai",
+        "carrier dubai office",
+        "carrier dubai jobs",
+        "carrier dubai careers",
+        "carrier dubai contact number",
+        "careers dubaiairports ae",
+        "cartier dubai mall",
+        "carrier dubai duty free",
+        "carrier dubai airport",
+        "dubai carrier ae"
+      ],
+      "error": null,
+      "brand_slug": "carrier",
+      "brand_name": "Carrier",
+      "category": "hvac"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Mitsubishi Electric dubai",
+      "status": 200,
+      "suggestions": [
+        "mitsubishi electric dubai",
+        "mitsubishi electric dubai office",
+        "mitsubishi electric dubai careers",
+        "mitsubishi electric corporation dubai branch",
+        "mitsubishi electric corporation dubai",
+        "mitsubishi electric corporation dubai branch reviews",
+        "mitsubishi electric corporation dubai branch photos",
+        "mitsubishi electric ac dubai",
+        "mitsubishi electric europe bv dubai branch",
+        "mitsubishi electric corporation co dubai brh"
+      ],
+      "error": null,
+      "brand_slug": "mitsubishi-electric",
+      "brand_name": "Mitsubishi Electric",
+      "category": "hvac"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Trane dubai",
+      "status": 200,
+      "suggestions": [
+        "trane dubai",
+        "trane dubai careers",
+        "trane dubai contact number",
+        "trane technologies dubai",
+        "trane bvba dubai",
+        "trane ac dubai",
+        "trane technologies dubai office",
+        "trane technologies dubai careers",
+        "trane company dubai",
+        "trane chiller dubai"
+      ],
+      "error": null,
+      "brand_slug": "trane",
+      "brand_name": "Trane",
+      "category": "hvac"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "LG dubai",
+      "status": 200,
+      "suggestions": [
+        "lg dubai",
+        "lg dubai mall",
+        "lg dubai careers",
+        "lg dubai office",
+        "lg dubai service center",
+        "lj dubai bling",
+        "lg dubai tv",
+        "lg dubai washing machine",
+        "lg dubai customer service",
+        "lg dubai jobs"
+      ],
+      "error": null,
+      "brand_slug": "lg",
+      "brand_name": "LG",
+      "category": "hvac"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Geberit dubai",
+      "status": 200,
+      "suggestions": [
+        "geberit dubai",
+        "geberit dubai office",
+        "geberit dubai shop",
+        "geberit dubai dealers",
+        "geberit dubai design district",
+        "geberit showroom dubai",
+        "geberit toilet dubai",
+        "geberit supplier dubai",
+        "geberit+wc dubai",
+        "geberit sanitary dubai"
+      ],
+      "error": null,
+      "brand_slug": "geberit",
+      "brand_name": "Geberit",
+      "category": "plumbing-water"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "REHAU dubai",
+      "status": 200,
+      "suggestions": [
+        "rehau dubai"
+      ],
+      "error": null,
+      "brand_slug": "rehau",
+      "brand_name": "REHAU",
+      "category": "plumbing-water"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Viega dubai",
+      "status": 200,
+      "suggestions": [
+        "viega dubai",
+        "viega suppliers in dubai"
+      ],
+      "error": null,
+      "brand_slug": "viega",
+      "brand_name": "Viega",
+      "category": "plumbing-water"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Uponor dubai",
+      "status": 200,
+      "suggestions": [
+        "uponor dubai",
+        "what is uponor",
+        "uponor locations",
+        "uponor contact number"
+      ],
+      "error": null,
+      "brand_slug": "uponor",
+      "brand_name": "Uponor",
+      "category": "plumbing-water"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "TECE dubai",
+      "status": 200,
+      "suggestions": [
+        "tece dubai",
+        "ist to uae",
+        "dubai south email",
+        "ist to dubai"
+      ],
+      "error": null,
+      "brand_slug": "tece",
+      "brand_name": "TECE",
+      "category": "plumbing-water"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Knauf dubai",
+      "status": 200,
+      "suggestions": [
+        "knauf dubai",
+        "knauf dubai office",
+        "knauf dubai chocolate",
+        "knauf jobs dubai",
+        "knauf llc dubai",
+        "knauf gcc dubai",
+        "knauf insulation dubai",
+        "knauf company dubai",
+        "knauf gypsum dubai",
+        "knauf supplier in dubai"
+      ],
+      "error": null,
+      "brand_slug": "knauf",
+      "brand_name": "Knauf",
+      "category": "construction-materials"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Sika dubai",
+      "status": 200,
+      "suggestions": [
+        "sika dubai",
+        "sika dubai investment park",
+        "sika dubai office",
+        "sika dubai careers",
+        "sika dubai industrial city",
+        "sika dubai jobs",
+        "sika dubai address",
+        "sika dubai contact",
+        "sika company dubai",
+        "sikka festival dubai"
+      ],
+      "error": null,
+      "brand_slug": "sika",
+      "brand_name": "Sika",
+      "category": "construction-materials"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Mapei dubai",
+      "status": 200,
+      "suggestions": [
+        "mapei dubai",
+        "mapei dubai office",
+        "mapei dubai careers",
+        "mapei dubai address",
+        "mapei dubai location",
+        "mapei distributor dubai",
+        "mapei grout dubai",
+        "mapei supplier dubai",
+        "mapei company dubai",
+        "mapei dealer dubai"
+      ],
+      "error": null,
+      "brand_slug": "mapei",
+      "brand_name": "Mapei",
+      "category": "construction-materials"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Saint-Gobain dubai",
+      "status": 200,
+      "suggestions": [
+        "saint-gobain dubai careers",
+        "saint gobain dubai",
+        "saint gobain dubai office",
+        "saint gobain dubai investment park",
+        "saint gobain dubai jobs",
+        "saint gobain glass dubai",
+        "weber saint gobain dubai",
+        "saint gobain gyproc dubai",
+        "saint gobain pam dubai",
+        "vetrotech saint gobain dubai"
+      ],
+      "error": null,
+      "brand_slug": "saint-gobain",
+      "brand_name": "Saint-Gobain",
+      "category": "construction-materials"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Weber dubai",
+      "status": 200,
+      "suggestions": [
+        "weber dubai",
+        "weber dubai contact",
+        "weber dubai uae saint gobain com",
+        "weber shandwick dubai",
+        "weber bbq dubai",
+        "gerry weber dubai",
+        "weber grill dubai",
+        "weber shandwick dubai careers",
+        "gerry weber dubai mall",
+        "weber shandwick dubai jobs"
+      ],
+      "error": null,
+      "brand_slug": "weber",
+      "brand_name": "Weber",
+      "category": "construction-materials"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Oikos dubai",
+      "status": 200,
+      "suggestions": [
+        "oikos dubai",
+        "oikos atelier dubai",
+        "oikos paint dubai",
+        "oikos atelier dubai photos",
+        "oikos doors dubai",
+        "oikos yogurt dubai",
+        "oikos greek yogurt dubai",
+        "oikos where to buy",
+        "oikos zero ingredients"
+      ],
+      "error": null,
+      "brand_slug": "oikos",
+      "brand_name": "Oikos",
+      "category": "decorative-coatings"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Novacolor dubai",
+      "status": 200,
+      "suggestions": [
+        "novacolor dubai",
+        "why are there no waves in dubai",
+        "next dubai discount code"
+      ],
+      "error": null,
+      "brand_slug": "novacolor",
+      "brand_name": "Novacolor",
+      "category": "decorative-coatings"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Giorgio Graesan dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "giorgio-graesan",
+      "brand_name": "Giorgio Graesan",
+      "category": "decorative-coatings"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "San Marco dubai",
+      "status": 200,
+      "suggestions": [
+        "san marco dubai",
+        "san marco dubai chocolate ice cream",
+        "san marco dubai chocolate",
+        "san marco dubai hotel",
+        "san marco paints dubai",
+        "san marco paints dubai photos",
+        "san marco perfumes dubai",
+        "san marco hotel dubai prices",
+        "san marco hotel dubai location",
+        "san marco hotel dubai reviews"
+      ],
+      "error": null,
+      "brand_slug": "san-marco",
+      "brand_name": "San Marco",
+      "category": "decorative-coatings"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Dedar dubai",
+      "status": 200,
+      "suggestions": [
+        "dedar dubai",
+        "dedar dubai showroom",
+        "dedar dubai design district"
+      ],
+      "error": null,
+      "brand_slug": "dedar",
+      "brand_name": "Dedar",
+      "category": "wallpaper-textiles"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Élitis dubai",
+      "status": 200,
+      "suggestions": [
+        "elitis dubai"
+      ],
+      "error": null,
+      "brand_slug": "elitis",
+      "brand_name": "Élitis",
+      "category": "wallpaper-textiles"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Rubelli dubai",
+      "status": 200,
+      "suggestions": [
+        "rubelli dubai",
+        "rubelli studio dubai",
+        "rubelli fabrics dubai",
+        "rubelli studio dubai photos",
+        "iphone dealer in dubai",
+        "invest in dubai contact number",
+        "why is dubai so cheap"
+      ],
+      "error": null,
+      "brand_slug": "rubelli",
+      "brand_name": "Rubelli",
+      "category": "wallpaper-textiles"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Zoffany dubai",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "zoffany",
+      "brand_name": "Zoffany",
+      "category": "wallpaper-textiles"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Pierre Frey dubai",
+      "status": 200,
+      "suggestions": [
+        "pierre frey dubai",
+        "pierre frey showroom dubai",
+        "pierre frey fabric dubai"
+      ],
+      "error": null,
+      "brand_slug": "pierre-frey",
+      "brand_name": "Pierre Frey",
+      "category": "wallpaper-textiles"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Arte dubai",
+      "status": 200,
+      "suggestions": [
+        "arte dubai",
+        "arte dubai mall",
+        "arte dubai museum",
+        "arte dubai tickets",
+        "arte dubai market",
+        "dubai arte museum tickets",
+        "dubai arte immersive museum",
+        "dubai arte museum ticket price",
+        "dubai arte museum reviews",
+        "arte museum dubai mall"
+      ],
+      "error": null,
+      "brand_slug": "arte",
+      "brand_name": "Arte",
+      "category": "wallpaper-textiles"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Jacuzzi dubai",
+      "status": 200,
+      "suggestions": [
+        "jacuzzi dubai",
+        "dubai jacuzzi massage",
+        "outdoor jacuzzi dubai",
+        "jacuzzi spa dubai",
+        "jacuzzi bath dubai",
+        "hotels in dubai with jacuzzi in room"
+      ],
+      "error": null,
+      "brand_slug": "jacuzzi",
+      "brand_name": "Jacuzzi",
+      "category": "pools-spa"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "AstralPool dubai",
+      "status": 200,
+      "suggestions": [
+        "astralpool dubai",
+        "astralpool dubai photos",
+        "astral pool dubai contact",
+        "astralpool supplier in dubai",
+        "how hot is the sea in dubai",
+        "is the sea warm in dubai"
+      ],
+      "error": null,
+      "brand_slug": "astralpool",
+      "brand_name": "AstralPool",
+      "category": "pools-spa"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Hayward dubai",
+      "status": 200,
+      "suggestions": [
+        "hayward dubai",
+        "hayward dubai chocolate",
+        "hayward dubai chocolate strawberries",
+        "paul hayward dubai",
+        "david hayward dubai",
+        "hayward-pool authorized dealers"
+      ],
+      "error": null,
+      "brand_slug": "hayward",
+      "brand_name": "Hayward",
+      "category": "pools-spa"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Pentair dubai",
+      "status": 200,
+      "suggestions": [
+        "pentair dubai",
+        "pentair dubai office",
+        "pentair oil & gas dubai",
+        "pentair water filter dubai",
+        "pentair middle east dubai",
+        "pentair pool phone number"
+      ],
+      "error": null,
+      "brand_slug": "pentair",
+      "brand_name": "Pentair",
+      "category": "pools-spa"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "KLAFS dubai",
+      "status": 200,
+      "suggestions": [
+        "klafs dubai",
+        "klafs.sauna dubai",
+        "is dubai eye working",
+        "dubai eye restaurants"
+      ],
+      "error": null,
+      "brand_slug": "klafs",
+      "brand_name": "KLAFS",
+      "category": "pools-spa"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Bang & Olufsen dubai",
+      "status": 200,
+      "suggestions": [
+        "bang & olufsen dubai",
+        "bang olufsen dubai mall",
+        "bang & olufsen dubai price",
+        "bang & olufsen dubai mall showroom",
+        "bang and olufsen dubai mall photos",
+        "bang and olufsen dubai mall reviews",
+        "bang and olufsen dubai airport",
+        "bang & olufsen speakers dubai",
+        "bang and olufsen dubai duty free",
+        "bang and.olufsen dubai hills.mall"
+      ],
+      "error": null,
+      "brand_slug": "bang-olufsen",
+      "brand_name": "Bang & Olufsen",
+      "category": "audio-home-cinema"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Bowers & Wilkins dubai",
+      "status": 200,
+      "suggestions": [
+        "bowers & wilkins dubai",
+        "bowers wilkins dubai mall",
+        "bowers & wilkins dubai reviews",
+        "bowers & wilkins pi8 dubai",
+        "bowers & wilkins px8 dubai",
+        "bowers and wilkins dubai duty free",
+        "bowers and wilkins dubai airport",
+        "bowers & wilkins px8 s2 dubai",
+        "bowers & wilkins px7 s3 dubai",
+        "bowers and wilkins headphones dubai"
+      ],
+      "error": null,
+      "brand_slug": "bowers-wilkins",
+      "brand_name": "Bowers & Wilkins",
+      "category": "audio-home-cinema"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Sonos dubai",
+      "status": 200,
+      "suggestions": [
+        "sonos dubai",
+        "sonos dubai mall",
+        "sonos dubai hills mall",
+        "sonos dubai photos",
+        "sonos dubai store",
+        "sonos dubai reviews",
+        "sonos dubai duty free",
+        "sony dubai airport",
+        "sonos dubai hills",
+        "sonos dubai price"
+      ],
+      "error": null,
+      "brand_slug": "sonos",
+      "brand_name": "Sonos",
+      "category": "audio-home-cinema"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Bose dubai",
+      "status": 200,
+      "suggestions": [
+        "bose dubai",
+        "bose dubai mall",
+        "bose dubai hills mall",
+        "bose dubai mall contact number",
+        "bose dubai reviews",
+        "bose dubai website",
+        "bose dubai airport",
+        "bose dubai duty free",
+        "bose dubai hills",
+        "bose dubai store"
+      ],
+      "error": null,
+      "brand_slug": "bose",
+      "brand_name": "Bose",
+      "category": "audio-home-cinema"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Focal dubai",
+      "status": 200,
+      "suggestions": [
+        "focal dubai",
+        "focal dubai mall",
+        "focal speakers dubai",
+        "focal engineering dubai",
+        "focal bathys dubai",
+        "focal shipping dubai",
+        "focal pm dubai",
+        "focal point dubai",
+        "focal audio dubai",
+        "focal company dubai"
+      ],
+      "error": null,
+      "brand_slug": "focal",
+      "brand_name": "Focal",
+      "category": "audio-home-cinema"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Minotti abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "minotti abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "minotti",
+      "brand_name": "Minotti",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Fendi Casa abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "armani casa abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "fendi-casa",
+      "brand_name": "Fendi Casa",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Gessi abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "gessi abu dhabi",
+        "is gold cheap in abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "gessi",
+      "brand_name": "Gessi",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Flos abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "flo abu dhabi mall",
+        "flo abu dhabi",
+        "flo studio abu dhabi",
+        "flo shoes abu dhabi",
+        "flo pilates abu dhabi",
+        "flo shoes abu dhabi mall",
+        "flo fitness abu dhabi",
+        "flo rida abu dhabi",
+        "flo fitness studio abu dhabi",
+        "is it foggy today in abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "flos",
+      "brand_name": "Flos",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Blum abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "blum abu dhabi",
+        "bloom abu dhabi",
+        "bloom abu dhabi office",
+        "bloom abu dhabi projects",
+        "bloom abu dhabi careers",
+        "bloom abu dhabi apartments",
+        "bloom abu dhabi rent",
+        "bloom abu dhabi location",
+        "bloom abu dhabi villa",
+        "bloom abu dhabi logo"
+      ],
+      "error": null,
+      "brand_slug": "blum",
+      "brand_name": "Blum",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Hettich abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "hettich abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "hettich",
+      "brand_name": "Hettich",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Häfele abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "hafele abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "hafele",
+      "brand_name": "Häfele",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Molteni&C abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "molteni-c",
+      "brand_name": "Molteni&C",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Poliform abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "poliform abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "poliform",
+      "brand_name": "Poliform",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "B&B Italia abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "b&b italia abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "bb-italia",
+      "brand_name": "B&B Italia",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Boffi abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "boffi abu dhabi",
+        "liposuction abu dhabi cost"
+      ],
+      "error": null,
+      "brand_slug": "boffi",
+      "brand_name": "Boffi",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Bulthaup abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "bulthaup",
+      "brand_name": "Bulthaup",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Valcucine abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "valcucine",
+      "brand_name": "Valcucine",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Artemide abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "artemide",
+      "brand_name": "Artemide",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Occhio abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "occhio",
+      "brand_name": "Occhio",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Lutron abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "lutron abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "lutron",
+      "brand_name": "Lutron",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Dornbracht abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "dornbracht",
+      "brand_name": "Dornbracht",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "AXOR abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "axor abu dhabi",
+        "hansgrohe abu dhabi",
+        "acc abu dhabi head office location",
+        "emirates post contact number abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "axor",
+      "brand_name": "AXOR",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "TOTO abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "toto abu dhabi",
+        "toto abu dhabi restaurant",
+        "totó abu dhabi menu",
+        "toto abu dhabi owner",
+        "toto abu dhabi toilet",
+        "toto abu dhabi 2021",
+        "toto abu dhabi reservation",
+        "toto abu dhabi business lunch",
+        "toto abu dhabi saadiyat",
+        "toto abu dhabi cristiano ronaldo"
+      ],
+      "error": null,
+      "brand_slug": "toto",
+      "brand_name": "TOTO",
+      "category": "sanitaryware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Grass abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "grass abu dhabi",
+        "artificial grass abu dhabi",
+        "lemon grass abu dhabi",
+        "artificial grass abu dhabi price",
+        "grass carpet abu dhabi",
+        "bermuda grass abu dhabi",
+        "cat grass abu dhabi",
+        "natural grass abu dhabi",
+        "desert grass abu dhabi",
+        "tencate grass abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "grass",
+      "brand_name": "Grass",
+      "category": "furniture-hardware"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Cosentino abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "cosentino abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "cosentino",
+      "brand_name": "Cosentino",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Antolini abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "antolini",
+      "brand_name": "Antolini",
+      "category": "stone-surfaces"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Armani/Casa abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "armani casa abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "armani-casa",
+      "brand_name": "Armani/Casa",
+      "category": "ultra-luxury"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Rimadesio abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "rimadesio",
+      "brand_name": "Rimadesio",
+      "category": "dressing-systems"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Gaggenau abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "gaggenau abu dhabi",
+        "is gaggenau expensive",
+        "is gaggenau a good brand"
+      ],
+      "error": null,
+      "brand_slug": "gaggenau",
+      "brand_name": "Gaggenau",
+      "category": "home-appliances"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Flexform abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "flexform",
+      "brand_name": "Flexform",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Cassina abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "cassina",
+      "brand_name": "Cassina",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Giorgetti abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "giorgetti",
+      "brand_name": "Giorgetti",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Baxter abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "baxter abu dhabi",
+        "hannah baxter abu dhabi",
+        "jake baxter abu dhabi",
+        "ross baxter abu dhabi"
+      ],
+      "error": null,
+      "brand_slug": "baxter",
+      "brand_name": "Baxter",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Maxalto abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "maxalto",
+      "brand_name": "Maxalto",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Living Divani abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "living-divani",
+      "brand_name": "Living Divani",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Porro abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "porro",
+      "brand_name": "Porro",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Riva 1920 abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "riva-1920",
+      "brand_name": "Riva 1920",
+      "category": "premium-furniture"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "SieMatic abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "siematic",
+      "brand_name": "SieMatic",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Poggenpohl abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "poggenpohl",
+      "brand_name": "Poggenpohl",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Scavolini abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "scavolini",
+      "brand_name": "Scavolini",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Arclinea abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "arclinea",
+      "brand_name": "Arclinea",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Dada abu dhabi",
+      "status": 200,
+      "suggestions": [
+        "dada abu dhabi",
+        "nader dada abu dhabi",
+        "dada morero contact details",
+        "dada abu meaning in english"
+      ],
+      "error": null,
+      "brand_slug": "dada",
+      "brand_name": "Dada",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Ernestomeda abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "ernestomeda",
+      "brand_name": "Ernestomeda",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Pedini abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "pedini",
+      "brand_name": "Pedini",
+      "category": "kitchens"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Vibia abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "vibia",
+      "brand_name": "Vibia",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Delta Light abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "delta-light",
+      "brand_name": "Delta Light",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "iGuzzini abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "iguzzini",
+      "brand_name": "iGuzzini",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Foscarini abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "foscarini",
+      "brand_name": "Foscarini",
+      "category": "lighting"
+    },
+    {
+      "hl": "en",
+      "gl": "ae",
+      "seed": "Tom Dixon abu dhabi",
+      "status": 200,
+      "suggestions": [],
+      "error": null,
+      "brand_slug": "tom-dixon",
+      "brand_name": "Tom Dixon",
+      "category": "lighting"
+    }
+  ]
+}

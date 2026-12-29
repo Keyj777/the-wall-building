@@ -1,0 +1,70 @@
+{
+  "captured_at": "2026-12-29T11:47:58Z",
+  "source": "Google Trends Explore (trends.google.com)",
+  "cost_aed": 0,
+  "note": "Relative search interest index normalized 0-100; NOT absolute search volume, traffic, or conversion rate.",
+  "worldwide_12m": {
+    "url": "https://trends.google.com/trends/explore?q=villa%20renovation%20dubai,fit%20out%20company%20dubai,luxury%20furniture%20dubai,interior%20design%20dubai,construction%20company%20dubai&date=today%2012-m",
+    "period": "2025-12-29 to 2026-12-29",
+    "compared_share_by_country": {
+      "UAE": {"villa renovation dubai": "5%", "fit out company dubai": "4%", "luxury furniture dubai": "5%", "interior design dubai": "48%", "construction company dubai": "38%"},
+      "Pakistan": {"villa renovation dubai": "7%", "fit out company dubai": "6%", "luxury furniture dubai": null, "interior design dubai": "43%", "construction company dubai": "44%"},
+      "United Kingdom": {"villa renovation dubai": "2%", "fit out company dubai": "3%", "luxury furniture dubai": "6%", "interior design dubai": "51%", "construction company dubai": "38%"},
+      "Germany": {"villa renovation dubai": "2%", "fit out company dubai": "2%", "luxury furniture dubai": "6%", "interior design dubai": "51%", "construction company dubai": "39%"},
+      "India": {"villa renovation dubai": "1%", "fit out company dubai": "2%", "luxury furniture dubai": "1%", "interior design dubai": "32%", "construction company dubai": "64%"},
+      "United States": {"villa renovation dubai": "1%", "fit out company dubai": "1%", "luxury furniture dubai": "6%", "interior design dubai": "43%", "construction company dubai": "49%"}
+    },
+    "per_term_country_index_0_100": {
+      "villa renovation dubai": {"UAE": 100, "Pakistan": "<1", "United Kingdom": "<1", "Germany": "<1", "India": "<1", "United States": "<1"},
+      "fit out company dubai": {"UAE": 100, "St. Helena": 17, "Pakistan": "<1", "Netherlands": "<1", "United Kingdom": "<1", "India": "<1", "Germany": "<1", "United States": "<1"},
+      "luxury furniture dubai": {"UAE": 100, "Kuwait": 35, "St. Helena": 17, "Netherlands": 5, "United Kingdom": "<1", "Germany": "<1", "Turkey": "<1", "United States": "<1", "Spain": "<1", "France": "<1", "Canada": "<1", "India": "<1", "Japan": "<1"},
+      "interior design dubai": {"UAE": 100, "St. Helena": 11, "Netherlands": 5, "Qatar": 5, "Israel": 2, "United Kingdom": 2, "Switzerland": 2, "Pakistan": 2, "Bulgaria": 2, "Singapore": 2, "Germany": 2, "Sri Lanka": 2, "South Korea": 2, "Saudi Arabia": 1, "France": 1, "Spain": 1, "Italy": 1, "Poland": 1, "United States": 1, "Turkey": 1, "Belgium": 1, "Austria": 1, "Norway": 1, "Czechia": 1, "Ukraine": "<1", "Russia": "<1", "Iran": "<1"},
+      "construction company dubai": {"UAE": 100, "Qatar": 10, "Nepal": 8, "St. Helena": 6, "Netherlands": 5, "India": 4, "Kuwait": 4, "South Korea": 3, "Pakistan": 3, "Singapore": 3, "Saudi Arabia": 3, "United Kingdom": 2, "Switzerland": 2, "Israel": 2, "Germany": 2, "Sweden": 2, "Finland": 2, "United States": 1, "Austria": 1, "Belgium": 1, "Kazakhstan": 1, "France": "<1", "Spain": "<1", "Italy": "<1", "Poland": "<1", "Turkey": "<1"}
+    },
+    "related_queries_top": {
+      "villa renovation dubai": [{"query": "kitchen renovation dubai", "score": 100}],
+      "fit out company dubai": [
+        {"query": "fit out company in dubai", "score": 100},
+        {"query": "interior fit out company dubai", "score": 74},
+        {"query": "interior fit out company in dubai", "score": 39},
+        {"query": "commercial fit out company in dubai", "score": 12},
+        {"query": "fit out companies in dubai", "score": 12},
+        {"query": "interior fit out companies in dubai", "score": 3}
+      ],
+      "luxury furniture dubai": [
+        {"query": "luxury furniture in dubai", "score": 100},
+        {"query": "luxury office furniture dubai", "score": 18},
+        {"query": "luxury furniture stores in dubai", "score": 15}
+      ],
+      "interior design dubai": [
+        {"query": "interior design in dubai", "score": 100},
+        {"query": "interior design company dubai", "score": 28},
+        {"query": "dubai interior design companies", "score": 20},
+        {"query": "interior design company in dubai", "score": 16},
+        {"query": "interior companies in dubai", "score": 15},
+        {"query": "interior designer dubai", "score": 9},
+        {"query": "villa interior design dubai", "score": 8},
+        {"query": "commercial interior design dubai", "score": 7}
+      ],
+      "construction company dubai": [
+        {"query": "construction company in dubai", "score": 100},
+        {"query": "dubai construction company list", "score": 16},
+        {"query": "general construction company dubai", "score": 9},
+        {"query": "construction companies in dubai", "score": 9},
+        {"query": "dubai contracting company", "score": 8}
+      ]
+    }
+  },
+  "uae_12m": {
+    "url": "https://trends.google.com/trends/explore?geo=AE&q=villa%20construction%20dubai,apartment%20renovation%20dubai,turnkey%20furnishing%20dubai,office%20fit%20out%20dubai,bespoke%20furniture%20dubai&date=today%2012-m",
+    "period": "2025-12-29 to 2026-12-29",
+    "compared_share_by_emirate": {
+      "Dubai": {"villa construction dubai": "43%", "apartment renovation dubai": "24%", "turnkey furnishing dubai": null, "office fit out dubai": "24%", "bespoke furniture dubai": "9%"},
+      "Abu Dhabi": {"villa construction dubai": "52%", "apartment renovation dubai": "48%", "turnkey furnishing dubai": null, "office fit out dubai": null, "bespoke furniture dubai": null}
+    },
+    "related_queries_top": {
+      "office fit out dubai": [{"query": "office fit out companies in dubai", "score": 100}]
+    },
+    "insufficient_data_related_queries": ["villa construction dubai", "apartment renovation dubai", "turnkey furnishing dubai", "bespoke furniture dubai"]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "captured_at": "2026-12-29T11:46:00Z",
+  "source": "Google Web Search SERP & Competitor Verification (0 AED)",
+  "queries_checked": [
+    {
+      "topic": "Palm Jumeirah / Emirates Hills / Dubai Hills Approvals",
+      "query": "\"Palm Jumeirah\" OR \"Emirates Hills\" OR \"Dubai Hills Estate\" villa renovation Nakheel Emaar ECM Trakhees NOC",
+      "observed_authorities": ["Nakheel NOC", "Trakhees CED", "Emaar Community Management (ECM)", "Dubai Municipality (DM)", "Al Sa'fat green building regulations"],
+      "observed_domains": ["daralnaseeb.com", "unicornrenovations.com", "mignonbuild.ae", "f4.ae"]
+    },
+    {
+      "topic": "District One / Jumeirah Bay / Al Barari / Saadiyat Island Permits",
+      "query": "\"District One\" OR \"Jumeirah Bay Island\" OR \"Al Barari\" OR \"Saadiyat Island\" villa construction renovation permit UAE",
+      "observed_authorities": ["Al Barari Community Management", "Dubai Development Authority (DDA)", "Meydan / Nakheel", "Meraas", "Aldar Properties", "Abu Dhabi DMT (TAMM / Binaa)", "Abu Dhabi Civil Defence"],
+      "observed_domains": ["ganggaan.com", "algedra.ae", "ritz-interiors.com", "leif-group.com", "editionliving.ae", "eastbridgestrategicpartners.com", "amiralce.com", "vhc.ae"]
+    },
+    {
+      "topic": "B2B FF&E / OS&E & UAE Civil Defence",
+      "query": "\"FF&E\" \"OS&E\" procurement dubai hospitality hotel residential turnkey furnishing Civil Defence",
+      "observed_terms": ["FF&E procurement", "OS&E procurement", "BS 5852 Crib 5 fire-retardancy", "Jebel Ali port clearance", "bonded warehousing", "mock-up rooms", "white-glove delivery"],
+      "observed_domains": ["bulklinergroup.com", "ihgbrands.com", "doma.ae", "goldendecor.ae", "interni.ae", "diandme.ae"]
+    },
+    {
+      "topic": "Owner's Representative, FIDIC & Snagging",
+      "query": "\"owner's representative\" construction dubai villa project management snagging FIDIC",
+      "observed_terms": ["Owner's Representative", "FIDIC Red Book / Green Book", "BOQ vetting", "variation control", "5% retention", "Decennial Liability", "MEP snagging", "pre-handover audit"],
+      "observed_domains": ["alroqi.ae", "tanmupms.com", "dubaipropertysnagging.ae", "eastbridgestrategicpartners.com", "yorkville.group", "k4.ae", "fidudubai.com"]
+    },
+    {
+      "topic": "Turnkey Furnishing & Furniture Packages",
+      "query": "\"turnkey furnishing dubai\" OR \"furniture packages dubai\" OR \"villa furnishing dubai\" OR \"apartment furnishing dubai\"",
+      "observed_terms": ["turnkey furnishing", "furniture packages dubai", "apartment furnishing", "villa furnishing packages", "air-bnb / holiday home ready", "custom joinery"],
+      "observed_domains": ["xenainteriordesign.com", "tukadubai.com", "beyondhome.ae", "icfurnishing.com", "zeninteriors.net", "toptima.ae", "movin.ae"]
+    },
+    {
+      "topic": "German (DE) SERP Demand",
+      "query": "\"deutsche bauunternehmen in dubai\" OR \"innenarchitekt dubai\" OR \"villa renovieren dubai\"",
+      "observed_domains": ["bauart.ae", "german-handyman-dubai.com", "germanrenovation.ae", "lindner-group.com", "musedesign.ae", "villarenovations.ae", "darnarenovations.ae"]
+    },
+    {
+      "topic": "French (FR) SERP Demand",
+      "query": "\"architecte d'intérieur dubai\" OR \"rénovation villa dubai\" OR \"rénovation appartement dubai\"",
+      "observed_domains": ["prestige-immobilier-dubai.com", "latelierclint.com", "dubaimadame.com", "saintobjets.com"]
+    },
+    {
+      "topic": "Dutch (NL) SERP Demand",
+      "query": "\"interieurarchitect dubai\" OR \"villa verbouwen dubai\" OR \"bouwbedrijf dubai\" OR \"meubels dubai\"",
+      "observed_domains": ["bocadolobo.com", "elliotjames.com", "antonovich-design.ae", "grand-builder.com", "almujassam.ae", "novaplex.ae", "wsliving.ae"]
+    },
+    {
+      "topic": "Turkish (TR) SERP Demand",
+      "query": "\"dubai türk inşaat firmaları\" OR \"dubai iç mimarlık\" OR \"dubai tadilat\"",
+      "observed_domains": ["tavconstruction.com", "diligenciagroup.com", "algedra.com.tr"]
+    },
+    {
+      "topic": "Chinese (ZH-Hans) SERP Demand",
+      "query": "\"迪拜 装修 公司\" OR \"迪拜 室内设计\" OR \"迪拜 别墅 装修\" OR \"迪拜 家具\"",
+      "observed_domains": ["almagroup.ae", "xenainteriordesign.com", "fitoutcompany.ae", "modeneseinteriors.com", "haocontracting.ae", "tarmeer.com", "artagroup.ae"]
+    },
+    {
+      "topic": "Russian (RU) SERP Demand",
+      "query": "\"ремонт вилл в дубае\" OR \"строительство вилл в дубае\" OR \"меблировка под ключ дубай\" OR \"комплектация интерьеров дубай\"",
+      "observed_domains": ["remontbureau.ae", "ammaraone.ae", "diandme.ae", "antonovich-design.ae", "d5renovationdubai.com", "cyfr.ae", "furni.ae"]
+    },
+    {
+      "topic": "Ukrainian (UK) SERP Demand",
+      "query": "\"будівництво вілл дубай\" OR \"ремонт квартир дубай\" OR \"дизайн інтер'єру дубай\" OR \"меблювання дубай\"",
+      "observed_domains": ["thecapitaldubai.com", "furni.ae", "irinsover.com", "lcinteriors.ae", "remontbureau.ae", "d5renovationdubai.com", "aristocraft.ae", "antonovich-design.ae"]
+    },
+    {
+      "topic": "Arabic (AR) SERP Demand",
+      "query": "\"تصميم داخلي فلل دبي\" OR \"شركات مقاولات بناء فلل دبي\" OR \"تأثيث فلل دبي\" OR \"تجهيز فنادق دبي\"",
+      "observed_domains": ["sitesdxb.com", "k4.ae", "favoritehome.ae", "falconinterior.com"]
+    }
+  ]
+}
