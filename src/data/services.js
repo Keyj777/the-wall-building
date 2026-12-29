@@ -1,4 +1,6 @@
-export const services = [
+import { serviceSeoContent } from './serviceSeoContent'
+
+const rawServices = [
   {
     slug: 'project-management',
     priceFrom: {
@@ -287,5 +289,10 @@ export const services = [
     ],
   },
 ]
+
+export const services = rawServices.map((service) => ({
+  ...service,
+  ...(serviceSeoContent[service.slug] || {}),
+}))
 
 export const getService = (slug) => services.find((s) => s.slug === slug)

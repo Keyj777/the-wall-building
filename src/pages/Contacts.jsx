@@ -14,12 +14,17 @@ export default function Contacts() {
   return (
     <PageWrap>
       <Seo
-        title={loc({ uk: 'Контакти офісу в Дубаї', en: 'Contacts', ru: 'Контакты в Дубае', ar: 'تواصل معنا' })}
+        title={loc({
+          uk: 'Контакти офісу в Дубаї · Barsha Heights',
+          en: 'Contact Dubai Office · Barsha Heights',
+          ru: 'Контакты офиса в Дубае · Barsha Heights',
+          ar: 'تواصل مع مكتب دبي · برج I-Rise برشا هايتس',
+        })}
         description={loc({
-          uk: 'Звʼяжіться зі студією The Wall Building у Дубаї (I-Rise Tower, Barsha Heights): телефон, email, WhatsApp. Відповідаємо протягом дня.',
-          en: 'Get in touch with The Wall Building in Dubai (I-Rise Tower, Barsha Heights): phone, email, WhatsApp. We reply within one business day.',
-          ru: 'Свяжитесь со студией The Wall Building в Дубае (I-Rise Tower, Barsha Heights): телефон, email, WhatsApp. Отвечаем в течение рабочего дня.',
-          ar: 'تواصلوا مع شركة The Wall Building في دبي (برشا هايتس، برج I-Rise): الهاتف، البريد الإلكتروني، عنوان المكتب، واتساب.',
+          uk: 'Звʼяжіться з The Wall Building у Дубаї (Office 3303, I-Rise Tower, Barsha Heights): +971 58 532 0771, email, WhatsApp. Консультації щодо будівництва й ремонту.',
+          en: 'Contact The Wall Building in Dubai (Office 3303, I-Rise Tower, Barsha Heights): +971 58 532 0771, email & WhatsApp for villa builds, renovation and procurement.',
+          ru: 'Свяжитесь с офисом The Wall Building в Дубае (Office 3303, I-Rise Tower, Barsha Heights): телефон +971 58 532 0771, email и WhatsApp.',
+          ar: 'تواصلوا مع شركة The Wall Building في دبي (مكتب 3303، برج I-Rise، برشا هايتس): +971585320771، البريد الإلكتروني وواتساب.',
         })}
         path="/contacts"
         crumbs={crumbs}

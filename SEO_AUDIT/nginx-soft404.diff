@@ -1,0 +1,41 @@
+--- /Users/mr.sazonov/.gemini/antigravity/brain/52e77ae4-d2e1-4075-ae94-4660e63958ee/scratch/backup-pre-phase01/thewallbuilding.com.conf.remote.bak	2026-12-28 14:57:30
++++ /Users/mr.sazonov/.gemini/antigravity/scratch/the-wall-building/SEO_AUDIT/nginx-thewallbuilding.com.conf.proposed	2026-12-28 15:04:56
+@@ -1,3 +1,10 @@
++# PROPOSED Nginx virtual host configuration for thewallbuilding.com (DO NOT DEPLOY WITHOUT APPROVAL)
++# Diff vs live /etc/nginx/conf.d/thewallbuilding.com.conf (backed up before Phase 01):
++#  1. Added `error_page 404 /404.html;` and `location = /404.html` (`internal`, `noindex, nofollow`).
++#  2. Updated `location /` `try_files` from `try_files $uri $uri/index.html /index.html;` to `try_files $uri $uri/index.html =404;`
++#     so missing routes return genuine HTTP 404 (eliminating sitewide Soft 404) while all pre-rendered static HTML routes
++#     (all 4 languages + unprefixed routes) resolve cleanly with HTTP 200.
++
+ server {
+     listen 443 ssl http2;
+     listen [::]:443 ssl http2;
+@@ -24,8 +31,18 @@
+     index index.html;
+     etag on;
+ 
++    error_page 404 /404.html;
++
+     include /etc/nginx/twb-security-headers.conf;
+ 
++    location = /404.html {
++        internal;
++        add_header Cache-Control "no-cache, must-revalidate" always;
++        add_header X-Robots-Tag "noindex, nofollow" always;
++        include /etc/nginx/twb-security-headers.conf;
++        try_files /404.html =404;
++    }
++
+     location /.well-known/acme-challenge/ {
+         allow all;
+     }
+@@ -101,7 +118,7 @@
+     location / {
+         add_header Cache-Control "no-cache, must-revalidate" always;
+         include /etc/nginx/twb-security-headers.conf;
+-        try_files $uri $uri/index.html /index.html;
++        try_files $uri $uri/index.html =404;
+     }
+ 
+     ssl_certificate /etc/letsencrypt/live/thewallbuilding.com/fullchain.pem; # managed by Certbot

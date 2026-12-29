@@ -5,6 +5,7 @@ import PageWrap from '../components/PageWrap'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
 import CTA from '../components/CTA'
+import FAQ from '../components/FAQ'
 import Seo, { orgJsonLdNode } from '../components/Seo'
 import SectionHead from '../components/SectionHead'
 import ProjectCard from '../components/ProjectCard'
@@ -14,6 +15,7 @@ import useLocale from '../hooks/useLocale'
 import { getService, services } from '../data/services'
 import { projects } from '../data/projects'
 import { serviceRelatedBrands } from '../data/serviceRelatedBrands'
+import { buildFaqPageNode } from '../data/faq'
 import { getWhatsappUrl } from '../data/site'
 import { trackContactClick } from '../lib/analytics'
 
@@ -75,19 +77,24 @@ export default function ServiceDetail() {
   return (
     <PageWrap>
       <Seo
-        title={service.title}
-        description={service.excerpt}
+        title={service.seoTitle || service.title}
+        description={service.seoDescription || service.excerpt}
         path={`/services/${service.slug}`}
         image={service.image}
         crumbs={crumbs}
-        jsonLd={{
-          '@context': 'https://schema.org',
-          '@type': 'Service',
-          inLanguage: lang,
-          name: service.title,
-          description: service.excerpt,
-          provider: orgJsonLdNode,
-        }}
+        jsonLd={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            inLanguage: lang,
+            name: service.title,
+            description: service.seoDescription || service.excerpt,
+            provider: orgJsonLdNode,
+          },
+          ...(Array.isArray(raw.faq) && raw.faq.length > 0
+            ? [{ '@context': 'https://schema.org', ...buildFaqPageNode(lang, raw.faq) }]
+            : []),
+        ]}
       />
       <PageHero
         kicker={loc({ uk: 'Послуга', en: 'Service', ru: 'Услуга', ar: 'خدمة متخصصة' })}
@@ -114,6 +121,41 @@ export default function ServiceDetail() {
                 </Reveal>
               ))}
             </ol>
+
+            {Array.isArray(service.scopes) && service.scopes.length > 0 && (
+              <div className="detail__scopes">
+                <Reveal as="h2" className="detail__subtitle" delay={0.05}>
+                  {service.scopeHeading}
+                </Reveal>
+                <div className="detail__scope-list">
+                  {service.scopes.map((item, i) => (
+                    <Reveal as="article" className="detail__scope-card" key={item.title} delay={(i % 3) * 0.06}>
+                      <h3 className="detail__scope-title">{item.title}</h3>
+                      <p className="detail__scope-text">{item.text}</p>
+                    </Reveal>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {Array.isArray(service.crossLinks) && service.crossLinks.length > 0 && (
+              <nav
+                className="detail__links"
+                aria-label={loc({
+                  uk: 'Повʼязані послуги й розділи',
+                  en: 'Related services & tools',
+                  ru: 'Связанные услуги и разделы',
+                  ar: 'خدمات وأقسام ذات صلة',
+                })}
+              >
+                {service.crossLinks.map((linkItem) => (
+                  <Link className="detail__link-pill" key={linkItem.to} to={lp(linkItem.to)}>
+                    <span>{linkItem.label}</span>
+                    <span className="detail__link-arrow" aria-hidden="true">→</span>
+                  </Link>
+                ))}
+              </nav>
+            )}
           </div>
 
           <aside className="detail__aside">
@@ -320,6 +362,15 @@ export default function ServiceDetail() {
           </ul>
         </div>
       </section>
+
+      {Array.isArray(raw.faq) && raw.faq.length > 0 && (
+        <FAQ
+          items={raw.faq}
+          kicker={loc({ uk: 'FAQ напряму', en: 'Service FAQ', ru: 'Частые вопросы', ar: 'أسئلة الخدمة' })}
+          title={service.title}
+          altBg={relatedBrands.length > 0}
+        />
+      )}
 
       <CTA />
     </PageWrap>

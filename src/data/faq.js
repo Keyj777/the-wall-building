@@ -287,16 +287,16 @@ export const faq = [
     },
     paragraphs: {
       ru: [
-        ['Да. Гарантийные обязательства, сроки и условия обслуживания фиксируются в договоре и зависят от категории выполненных работ, установленного оборудования и используемых материалов.'],
+        ['Да. Гарантийные обязательства, сроки и условия обслуживания фиксируются в договоре, зависят от категории выполненных работ, установленного оборудования и подробно описаны в разделе ', { text: 'Гарантии', to: '/guarantees' }, '.'],
       ],
       en: [
-        ['Yes. Warranty coverage, durations, and aftercare terms are specified in the contract and depend on the scope of construction works, installed equipment, and materials used.'],
+        ['Yes. Warranty coverage, durations, and aftercare terms are specified in the contract depending on construction scope, equipment, and material specifications — see our ', { text: 'Guarantees & UAE compliance', to: '/guarantees' }, ' page for details.'],
       ],
       uk: [
-        ['Так. Гарантійні зобовʼязання, строки та умови обслуговування фіксуються в договорі й залежать від категорії виконаних робіт, встановленого обладнання та використаних матеріалів.'],
+        ['Так. Гарантійні зобовʼязання, строки та умови обслуговування фіксуються в договорі, залежать від категорії робіт і обладнання та детально викладені у розділі ', { text: 'Гарантії', to: '/guarantees' }, '.'],
       ],
       ar: [
-        ['نعم. يتم توثيق التزامات الضمان ومدد التغطية وشروط الصيانة وخدمة ما بعد البيع بوضوح في العقد الرسمي، تبعاً لطبيعة الأعمال الإنشائية والأجهزة والمواد المركبة.'],
+        ['نعم. يتم توثيق التزامات الضمان ومدد التغطية وشروط الصيانة بوضوح في العقد الرسمي، مع استعراض كافة الشروط والاعتمادات في صفحة ', { text: 'الضمانات والجودة', to: '/guarantees' }, '.'],
       ],
     },
   },
@@ -364,20 +364,20 @@ export const faq = [
     },
     paragraphs: {
       ru: [
-        ['Да. Мы сопровождаем процесс подготовки необходимой технической документации и получения согласований с застройщиками, управляющими компаниями и профильными инстанциями в рамках проекта.'],
-        ['Объём сопровождения определяется индивидуально с учётом расположения объекта и местных требований.'],
+        ['Да. В рамках услуги ', { text: 'Управление строительством', to: '/services/project-management' }, ' мы сопровождаем подготовку технической документации и получение разрешений (NOC) в Dubai Municipality (DM), Trakhees, DDA, DEWA, Civil Defence, а также у застройщиков Emaar и Nakheel.'],
+        ['Объём сопровождения определяется индивидуально с учётом локации объекта и регламентов конкретной свободной зоны или комьюнити.'],
       ],
       en: [
-        ['Yes. We assist with preparing technical documentation and securing approvals from master developers, building management, and relevant authorities within your project scope.'],
-        ['The exact scope of permitting support is defined individually based on property location and local regulations.'],
+        ['Yes. As part of our ', { text: 'Construction Management', to: '/services/project-management' }, ' scope, we coordinate technical drawings and NOC approvals across Dubai Municipality (DM), Trakhees, DDA, DEWA, Civil Defence, as well as master developers such as Emaar and Nakheel.'],
+        ['The exact scope of permitting support is defined individually based on community regulations and authority jurisdiction.'],
       ],
       uk: [
-        ['Так. Ми супроводжуємо процес підготовки необхідної технічної документації та отримання погоджень із забудовниками, керуючими компаніями й профільними інстанціями в межах проєкту.'],
-        ['Обсяг супроводу визначається індивідуально з урахуванням розташування обʼєкта та місцевих вимог.'],
+        ['Так. У межах послуги ', { text: 'Управління проєктом', to: '/services/project-management' }, ' ми супроводжуємо підготовку технічної документації та отримання дозволів (NOC) у Dubai Municipality (DM), Trakhees, DDA, DEWA, Civil Defence, а також у девелоперів Emaar та Nakheel.'],
+        ['Обсяг супроводу визначається індивідуально з урахуванням розташування обʼєкта та регламентів комʼюніті.'],
       ],
       ar: [
-        ['نعم. نواكب إعداد الملفات الفنية واستخراج التصاريح والموافقات المطلوبة من المطورين الرئيسيين وإدارات المباني والجهات التنظيمية المعنية ضمن نطاق المشروع.'],
-        ['ويُحدد نطاق هذا الدعم لكل مشروع تبعاً لموقع العقار واللوائح المحلية المعتمدة.'],
+        ['نعم. ضمن خدمة ', { text: 'إدارة المشاريع الهندسية', to: '/services/project-management' }, ' نواكب إعداد المخططات واستخراج تصاريح عدم الممانعة (NOC) والموافقات من بلدية دبي (DM) وتراخيس وهيئة تطوير دبي (DDA) وDEWA والدفاع المدني ومطورين رئيسيين مثل إعمار ونخيل.'],
+        ['ويُحدد نطاق الدعم الرسمي لكل مشروع وفق موقع العقار واللوائح التنظيمية للمجتمع السكني أو الجهة المشرفة.'],
       ],
     },
   },

@@ -157,12 +157,17 @@ export default function About() {
   return (
     <PageWrap>
       <Seo
-        title={loc({ uk: 'Про нас', en: 'About', ru: 'О нас', ar: 'من نحن' })}
+        title={loc({
+          uk: 'Про компанію · Інженери й будівництво в Дубаї',
+          en: 'About Us · Engineering & Fit-Out Studio Dubai',
+          ru: 'О компании · Строительство и дизайн в Дубае',
+          ar: 'عن الشركة · هندسة وبناء وتشطيب الفلل في دبي',
+        })}
         description={loc({
-          uk: '13 років досвіду, 700+ завершених обʼєктів. Інженери, архітектори та будівельники The Wall Building.',
-          en: '13 years of experience, 700+ completed projects. The engineers, architects and builders of The Wall Building.',
-          ru: '13 лет опыта, 700+ завершённых объектов. Инженеры, архитекторы и строители The Wall Building.',
-          ar: '13 عاماً من الخبرة وأكثر من 700 مشروع منجز؛ مهندسون ومعماريون ومقاولون في شركة The Wall Building بدبي وأوروبا.',
+          uk: '13 років досвіду та 700+ завершених обʼєктів. Інженери, архітектори та будівельники The Wall Building у Дубаї (Barsha Heights) та Європі.',
+          en: '13+ years of experience and 700+ completed projects across Dubai and Europe. Architects, MEP engineers and builders delivering turnkey villas & fit-out.',
+          ru: '13 лет опыта и 700+ завершённых объектов. Инженеры, архитекторы и строители The Wall Building в Дубае (Barsha Heights) и Европе.',
+          ar: 'أكثر من 13 عاماً من الخبرة و700 مشروع منجز. مهندسون ومعماريون ومقاولون في دبي (برشا هايتس) وأوروبا لإنجاز المشاريع على المفتاح.',
         })}
         path="/about"
         crumbs={crumbs}

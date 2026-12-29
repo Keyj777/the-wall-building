@@ -25,12 +25,17 @@ export default function Projects() {
   return (
     <PageWrap>
       <Seo
-        title={loc({ uk: 'Проєкти', en: 'Projects', ru: 'Проекты', ar: 'معرض المشاريع' })}
+        title={loc({
+          uk: 'Портфоліо проєктів · Вілли й інтерʼєри в ОАЕ',
+          en: 'Portfolio · Luxury Villas & Interiors in UAE',
+          ru: 'Портфолио проектов · Виллы и интерьеры в Дубае',
+          ar: 'معرض المشاريع · فلل وشقق فاخرة في دبي وأوروبا',
+        })}
         description={loc({
-          uk: 'Приватні резиденції та комерційні обʼєкти в ОАЕ та Європі — портфоліо студії The Wall Building.',
-          en: 'Private residences and commercial spaces in the UAE and Europe — the The Wall Building portfolio.',
-          ru: 'Частные резиденции и коммерческие объекты в ОАЭ и Европе — портфолио студии The Wall Building.',
-          ar: 'معرض مشاريع الفلل الفاخرة والمساحات التجارية المنجزة في الإمارات العربية المتحدة وأوروبا بإدارة The Wall Building.',
+          uk: 'Реалізовані вілли, пентхауси та комерційні обʼєкти в ОАЕ та Європі — портфоліо будівництва, дизайну й ремонту під ключ The Wall Building.',
+          en: 'Completed luxury villas, penthouses and commercial interiors in Dubai, Abu Dhabi & Europe by The Wall Building.',
+          ru: 'Реализованные виллы, апартаменты и коммерческие объекты в Дубае, Абу-Даби и Европе — портфолио студии The Wall Building.',
+          ar: 'معرض أعمال الفلل الفاخرة والبنتهاوس والمساحات التجارية المنجزة في دبي وأبوظبي وأوروبا بإدارة شركة The Wall Building.',
         })}
         path="/projects"
         crumbs={crumbs}

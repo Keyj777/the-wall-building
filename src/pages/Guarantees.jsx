@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import PageWrap from '../components/PageWrap'
 import PageHero from '../components/PageHero'
 import SectionHead from '../components/SectionHead'
@@ -55,24 +56,29 @@ const guarantees = [
 
 const certs = [
   { uk: 'ISO 9001 — менеджмент якості', en: 'ISO 9001 — quality management', ru: 'ISO 9001 — менеджмент качества', ar: 'شهادة ISO 9001 لإدارة الجودة' },
-  { uk: 'ДБН — відповідність нормам', en: 'DBN — code compliance', ru: 'ДБН — соответствие нормам', ar: 'الامتثال الكامل للأكواد والمعايير الهندسية' },
-  { uk: 'Ліцензія на будівельні роботи', en: 'Construction licence', ru: 'Лицензия на строительные работы', ar: 'ترخيص معتمد لأعمال المقاولات والبناء' },
-  { uk: 'Сертифіковані матеріали', en: 'Certified materials', ru: 'Сертифицированные материалы', ar: 'مواد إنشائية وتشطيبات معتمدة بشهادات منشأ' },
+  { uk: 'DM, Trakhees та DDA — відповідність нормам ОАЕ', en: 'DM, Trakhees & DDA — Dubai code compliance', ru: 'DM, Trakhees и DDA — регламенты ОАЭ', ar: 'بلدية دبي وتراخيس وDDA — الامتثال الكامل للأكواد' },
+  { uk: 'Ліцензоване будівництво й фітаут', en: 'Licensed contracting & fit-out', ru: 'Лицензированные строительные работы', ar: 'ترخيص معتمد لأعمال المقاولات والتشطيبات' },
+  { uk: 'Сертифіковані матеріали й постачання', en: 'Certified materials & origin specs', ru: 'Сертифицированные материалы с заводов', ar: 'مواد إنشائية وتشطيبات معتمدة بشهادات منشأ' },
 ]
 
 export default function Guarantees() {
-  const { loc } = useLocale()
+  const { loc, lp } = useLocale()
   const crumbs = [{ label: loc({ uk: 'Гарантії', en: 'Guarantees', ru: 'Гарантии', ar: 'الضمانات' }) }]
 
   return (
     <PageWrap>
       <Seo
-        title={loc({ uk: 'Гарантії', en: 'Guarantees', ru: 'Гарантии', ar: 'الضمانات والجودة' })}
+        title={loc({
+          uk: 'Гарантії 5 років і фіксований кошторис',
+          en: '5-Year Warranty & Dubai Code Compliance',
+          ru: 'Гарантия 5 лет и смета без доплат · Дубай',
+          ar: 'ضمان 5 سنوات والالتزام باشتراطات بلدية دبي',
+        })}
         description={loc({
-          uk: '5 років гарантії на роботи, фіксований кошторис без прихованих доплат, офіційний договір.',
-          en: '5-year warranty on works, a fixed estimate with no hidden charges, a formal contract.',
-          ru: '5 лет гарантии на работы, фиксированная смета без скрытых доплат, официальный договор.',
-          ar: 'ضمان تعاقدي لمدة 5 سنوات، وميزانية ثابتة دون تكاليف خفية، وعقد رسمي واضح البنود.',
+          uk: 'Офіційний договір, 5 років гарантії на роботи, фіксований кошторис без прихованих доплат і дотримання норм DM, Trakhees та DDA.',
+          en: '5-year contractual warranty on Dubai villa construction & fit-out, fixed estimate with zero hidden charges, and DM/Trakhees/DDA compliance.',
+          ru: 'Официальный договор, 5 лет гарантии на строительство и ремонт в Дубае, фиксированная смета без скрытых доплат и соблюдение норм DM и Trakhees.',
+          ar: 'ضمان تعاقدي لمدة 5 سنوات، وميزانية ثابتة دون تكاليف خفية، والتزام هندسي تام بمعايير بلدية دبي وتراخيس وهيئة تطوير دبي.',
         })}
         path="/guarantees"
         crumbs={crumbs}
@@ -116,6 +122,29 @@ export default function Guarantees() {
               <Reveal as="li" className="press__item" key={c.uk} delay={(i % 4) * 0.06}>{loc(c)}</Reveal>
             ))}
           </ul>
+
+          <nav
+            className="detail__links detail__links--center"
+            aria-label={loc({
+              uk: 'Контроль якості та розрахунок бюджету',
+              en: 'Quality control & budget tools',
+              ru: 'Контроль качества и расчёт сметы',
+              ar: 'مراقبة الجودة وحاسبة التكلفة',
+            })}
+          >
+            <Link className="detail__link-pill" to={lp('/services/supervision')}>
+              <span>{loc({ uk: 'Технічний нагляд на обʼєкті', en: 'Technical supervision & snagging', ru: 'Технический надзор на объекте', ar: 'الإشراف الهندسي وفحص الجودة' })}</span>
+              <span className="detail__link-arrow" aria-hidden="true">→</span>
+            </Link>
+            <Link className="detail__link-pill" to={lp('/services/turnkey-construction')}>
+              <span>{loc({ uk: 'Будівництво й ремонт під ключ', en: 'Turnkey villa & fit-out delivery', ru: 'Строительство и ремонт под ключ', ar: 'البناء والتجهيز على المفتاح' })}</span>
+              <span className="detail__link-arrow" aria-hidden="true">→</span>
+            </Link>
+            <Link className="detail__link-pill" to={lp('/estimate')}>
+              <span>{loc({ uk: 'Калькулятор вартості', en: 'Calculate project budget', ru: 'Калькулятор стоимости', ar: 'حاسبة التكلفة التقديرية' })}</span>
+              <span className="detail__link-arrow" aria-hidden="true">→</span>
+            </Link>
+          </nav>
         </div>
       </section>
 

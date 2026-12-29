@@ -20,14 +20,14 @@ const DEFAULT_TITLES = {
   en: 'The Wall Building — Luxury Construction & Renovation in Dubai',
   uk: 'The Wall Building — Преміальне будівництво та дизайн інтерʼєрів у Дубаї',
   ru: 'The Wall Building — Премиальное строительство и ремонт в Дубае',
-  ar: 'The Wall Building — البناء الفاخر والتجديد والتصميم الداخلي في دبي',
+  ar: 'The Wall Building — مقاولات وبناء وتأثيث الفلل في دبي',
 }
 
 const DEFAULT_DESCRIPTIONS = {
-  en: 'Premium villa construction, renovation and bespoke interiors. From concept to turnkey delivery.',
-  uk: 'Будівництво та ремонт вілл преміум-класу, авторські інтерʼєри під ключ у Дубаї та Європі.',
-  ru: 'Строительство и ремонт вилл премиум-класса, авторские интерьеры под ключ в Дубае и Европе.',
-  ar: 'بناء وتجديد الفلل الفاخرة والتصميم الداخلي المصمم حسب الطلب في دبي. من المفهوم الهندسي حتى التسليم على المفتاح.',
+  en: 'Turnkey villa construction, renovation, luxury interior fit-out & FF&E procurement in Dubai & Europe.',
+  uk: 'Будівництво й ремонт вілл, дизайн інтерʼєру та комплектація під ключ у Дубаї та Європі — фіксований кошторис і гарантія 5 років.',
+  ru: 'Строительство и ремонт вилл, дизайн интерьера и комплектация объектов под ключ в Дубае и Европе — фиксированная смета и гарантия 5 лет.',
+  ar: 'شركة مقاولات وتصميم داخلي وتأثيث متكامل للفلل والشقق الفاخرة في دبي وأوروبا — إشراف هندسي وميزانية ثابتة وضمان 5 سنوات.',
 }
 
 const HOME_LABELS = {
