@@ -1,0 +1,13 @@
+{
+  "task_id": "TASK-004-premium-furniture",
+  "status": "RUNNING",
+  "updated_at": "2026-12-29T07:37:35Z",
+  "started_at": "2026-12-29T07:37:35Z",
+  "completed_at": "",
+  "branch": "integration/agent-bridge",
+  "task_sha256": "cd77fde35feecd31314b10ec7f4895fd674d1b8ab79ad80ad9e7344894f7e517",
+  "commit_sha": "93de27b4af1191cff8553c895b86b805d7bb239a",
+  "conversation_id": "8a8d9a23-f6ea-4389-9b0d-fad939736df6",
+  "runner": "antigravity-sidecar",
+  "reason": "Dispatched to Antigravity Conversations API"
+}
